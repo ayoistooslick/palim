@@ -1,5 +1,5 @@
 {
-  "url": "",
-  "anon_key": "",
+  "url": "https://vsagckckutignfgulnzr.supabase.co",
+  "anon_key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZzYWdja2NrdXRpZ25mZ3VsbnpyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYzNDYyMjIsImV4cCI6MjExMTkyMjIyMn0.VwhJkyo2qa2rzjfXGSwlgaww3w1Q6ahqytsABJnry-M",
   "note": "Fill url + anon_key to turn on cooperative rooms. The anon key is a public client key: every table is protected by RLS and every write goes through a SECURITY DEFINER RPC. A build without these values stays fully playable offline in solo rooms."
 }
