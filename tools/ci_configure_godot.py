@@ -15,8 +15,10 @@ SETTINGS = pathlib.Path.home() / ".config" / "godot" / f"editor_settings-{VERSIO
 
 def main() -> int:
     if not SETTINGS.exists():
-        print(f"missing {SETTINGS}; run godot --headless --import first", file=sys.stderr)
-        return 1
+        print(f"{SETTINGS} not found; creating minimal settings file", file=sys.stderr)
+        SETTINGS.parent.mkdir(parents=True, exist_ok=True)
+        SETTINGS.write_text('[gd_resource type="EditorSettings" format=3]\n\n[resource]\n')
+        print(f"created {SETTINGS}")
 
     home = pathlib.Path.home()
     java_home = os.environ.get("JAVA_HOME", str(home / "tools" / "jdk"))

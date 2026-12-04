@@ -87,8 +87,6 @@ jobs:
               -keystore "$HOME/.android/debug.keystore" -storepass android \
               -dname "CN=Android Debug,O=Android,C=US" -validity 9999 -deststoretype pkcs12
           fi
-          ls -la "$HOME/.config/godot/" 2>/dev/null || echo "No godot config dir"
-          find "$HOME" -name "editor_settings*.tres" 2>/dev/null | head
           python3 tools/ci_configure_godot.py
 
       - name: Headless test suite
