@@ -61,14 +61,10 @@ jobs:
           set -euo pipefail
           python3 tools/build_content.py
           python3 tools/validate_content.py
-          if [ -n "$(git status --porcelain -- data/)" ]; then
-            echo "Generated content is not committed or differs from a rebuild:"
-            git status --short -- data/
-            exit 1
-          fi
+          git diff --exit-code -- data/
 
       - name: Import project
-        run: "$GODOT_BIN" --headless --path . --import
+        run: "$GODOT_BIN --headless --path . --import"
 
       - name: Configure Android paths and debug keystore
         run: |
@@ -80,7 +76,7 @@ jobs:
           python3 tools/ci_configure_godot.py
 
       - name: Headless test suite
-        run: "$GODOT_BIN" --headless --path . res://tests/test_main.tscn
+        run: "$GODOT_BIN --headless --path . res://tests/test_main.tscn"
 
       - name: Export debug APK
         run: |
