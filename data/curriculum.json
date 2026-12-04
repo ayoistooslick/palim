@@ -1,0 +1,614 @@
+{
+ "name": "PALIM",
+ "tagline": "NOTHING LEARNED DISAPPEARS.",
+ "version": "PALIM-WAEC-2027.1",
+ "curriculum_year": "2026/2027",
+ "generated_by": "tools/build_content.py",
+ "subjects": [
+  {
+   "id": "mathematics",
+   "name": "Mathematics",
+   "tagline": "Every tally, every total, every proof.",
+   "exam": "Core — examinable in the 2026/2027 WAEC examination",
+   "accent": "D5F36B",
+   "syllabus": {
+    "source": [
+     "https://waecsyllabus.com/mathematics",
+     "https://waeccbt.com/pdf/mathematics-waec-syllabus.pdf",
+     "https://waec2027.com/wp-content/uploads/2026/09/GENERAL-MATHEMATICS.pdf"
+    ],
+    "retrieved": "2026-12-04",
+    "version": "WAEC General Mathematics / Mathematics (Core), 2026/2027 cycle",
+    "status": "section outline verified against published syllabus copies; PALIM topic split authored from those sections"
+   },
+   "sections": [
+    {
+     "name": "Number and Numeration",
+     "topic_ids": [
+      "math.number_bases",
+      "math.modular_arithmetic",
+      "math.fractions_decimals",
+      "math.indices",
+      "math.logarithms",
+      "math.sequences_series",
+      "math.sets",
+      "math.surds",
+      "math.ratio_rates"
+     ]
+    },
+    {
+     "name": "Algebraic Processes",
+     "topic_ids": [
+      "math.algebraic_expressions",
+      "math.simple_equations",
+      "math.simultaneous_equations",
+      "math.quadratic_equations",
+      "math.inequalities",
+      "math.variation",
+      "math.polynomials",
+      "math.graphs_functions",
+      "math.matrices"
+     ]
+    },
+    {
+     "name": "Mensuration",
+     "topic_ids": [
+      "math.plane_shapes",
+      "math.arcs_sectors",
+      "math.solids"
+     ]
+    },
+    {
+     "name": "Plane Geometry",
+     "topic_ids": [
+      "math.angles_polygons",
+      "math.circle_theorems",
+      "math.similarity_congruence"
+     ]
+    },
+    {
+     "name": "Coordinate Geometry",
+     "topic_ids": [
+      "math.straight_line",
+      "math.distance_midpoint"
+     ]
+    },
+    {
+     "name": "Trigonometry",
+     "topic_ids": [
+      "math.trig_ratios",
+      "math.sine_cosine_rules",
+      "math.elevation_depression",
+      "math.bearings"
+     ]
+    },
+    {
+     "name": "Introductory Calculus",
+     "topic_ids": [
+      "math.differentiation",
+      "math.integration"
+     ]
+    },
+    {
+     "name": "Statistics and Probability",
+     "topic_ids": [
+      "math.data_presentation",
+      "math.central_tendency",
+      "math.dispersion",
+      "math.probability"
+     ]
+    },
+    {
+     "name": "Vectors and Transformation",
+     "topic_ids": [
+      "math.vectors"
+     ]
+    }
+   ],
+   "topic_ids": [
+    "math.number_bases",
+    "math.modular_arithmetic",
+    "math.fractions_decimals",
+    "math.indices",
+    "math.logarithms",
+    "math.sequences_series",
+    "math.sets",
+    "math.surds",
+    "math.ratio_rates",
+    "math.algebraic_expressions",
+    "math.simple_equations",
+    "math.simultaneous_equations",
+    "math.quadratic_equations",
+    "math.inequalities",
+    "math.variation",
+    "math.polynomials",
+    "math.graphs_functions",
+    "math.matrices",
+    "math.plane_shapes",
+    "math.arcs_sectors",
+    "math.solids",
+    "math.angles_polygons",
+    "math.circle_theorems",
+    "math.similarity_congruence",
+    "math.straight_line",
+    "math.distance_midpoint",
+    "math.trig_ratios",
+    "math.sine_cosine_rules",
+    "math.elevation_depression",
+    "math.bearings",
+    "math.differentiation",
+    "math.integration",
+    "math.data_presentation",
+    "math.central_tendency",
+    "math.dispersion",
+    "math.probability",
+    "math.vectors"
+   ],
+   "topic_count": 37
+  },
+  {
+   "id": "english",
+   "name": "English Language",
+   "tagline": "The words that carry every other subject.",
+   "exam": "Core — compulsory for every 2026/2027 WAEC candidate",
+   "accent": "E98C69",
+   "syllabus": {
+    "source": [
+     "https://waecsyllabus.com/english-language/",
+     "https://waeccbt.com/pdf/english-language-waec-syllabus.pdf",
+     "https://waec2027.com/wp-content/uploads/2026/08/ENGLISH-LANGUAGE.pdf"
+    ],
+    "retrieved": "2026-12-04",
+    "version": "WAEC English Language, 2026/2027 cycle",
+    "status": "papers and section outline verified against published syllabus copies; PALIM topic split authored from those sections"
+   },
+   "sections": [
+    {
+     "name": "Lexis",
+     "topic_ids": [
+      "engl.vocabulary_fields",
+      "engl.synonyms_antonyms",
+      "engl.idioms",
+      "engl.figurative_language",
+      "engl.word_formation"
+     ]
+    },
+    {
+     "name": "Structure",
+     "topic_ids": [
+      "engl.nouns_pronouns",
+      "engl.verbs_tenses",
+      "engl.concord",
+      "engl.adjectives_adverbs",
+      "engl.prepositions",
+      "engl.conjunctions",
+      "engl.articles_determiners",
+      "engl.phrases_clauses",
+      "engl.sentence_types",
+      "engl.question_tags",
+      "engl.reported_speech",
+      "engl.passive_voice",
+      "engl.conditionals",
+      "engl.modals",
+      "engl.punctuation"
+     ]
+    },
+    {
+     "name": "Comprehension and Summary",
+     "topic_ids": [
+      "engl.comprehension_strategies",
+      "engl.summary_writing"
+     ]
+    },
+    {
+     "name": "Continuous Writing",
+     "topic_ids": [
+      "engl.narrative_essay",
+      "engl.argumentative_essay",
+      "engl.expository_essay",
+      "engl.formal_letter",
+      "engl.informal_letter",
+      "engl.register_tone"
+     ]
+    },
+    {
+     "name": "Oral English",
+     "topic_ids": [
+      "engl.vowel_sounds",
+      "engl.consonant_sounds",
+      "engl.stress_intonation"
+     ]
+    }
+   ],
+   "topic_ids": [
+    "engl.vocabulary_fields",
+    "engl.synonyms_antonyms",
+    "engl.idioms",
+    "engl.figurative_language",
+    "engl.word_formation",
+    "engl.nouns_pronouns",
+    "engl.verbs_tenses",
+    "engl.concord",
+    "engl.adjectives_adverbs",
+    "engl.prepositions",
+    "engl.conjunctions",
+    "engl.articles_determiners",
+    "engl.phrases_clauses",
+    "engl.sentence_types",
+    "engl.question_tags",
+    "engl.reported_speech",
+    "engl.passive_voice",
+    "engl.conditionals",
+    "engl.modals",
+    "engl.punctuation",
+    "engl.comprehension_strategies",
+    "engl.summary_writing",
+    "engl.narrative_essay",
+    "engl.argumentative_essay",
+    "engl.expository_essay",
+    "engl.formal_letter",
+    "engl.informal_letter",
+    "engl.register_tone",
+    "engl.vowel_sounds",
+    "engl.consonant_sounds",
+    "engl.stress_intonation"
+   ],
+   "topic_count": 31
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "tagline": "Measure it, then explain it.",
+   "exam": "Elective — a registered science subject for 2026/2027",
+   "accent": "8FB8FF",
+   "syllabus": {
+    "source": [
+     "https://waecsyllabus.com/physics/",
+     "https://myschool.ng/classroom/waec-syllabus/physics",
+     "https://waec2027.com/wp-content/uploads/"
+    ],
+    "retrieved": "2026-12-04",
+    "version": "WAEC Physics, 2026/2027 cycle",
+    "status": "section outline verified against published syllabus copies; the publisher PDF link is recorded generically and should be re-checked before a print run"
+   },
+   "sections": [
+    {
+     "name": "Mechanics",
+     "topic_ids": [
+      "phys.measurement",
+      "phys.scalars_vectors",
+      "phys.motion",
+      "phys.projectiles",
+      "phys.newton_laws",
+      "phys.momentum",
+      "phys.circular_motion",
+      "phys.work_energy",
+      "phys.machines",
+      "phys.moments",
+      "phys.pressure",
+      "phys.archimedes"
+     ]
+    },
+    {
+     "name": "Thermal Physics",
+     "topic_ids": [
+      "phys.temperature_heat",
+      "phys.expansion",
+      "phys.heat_capacity",
+      "phys.gas_laws",
+      "phys.heat_transfer"
+     ]
+    },
+    {
+     "name": "Waves",
+     "topic_ids": [
+      "phys.wave_properties",
+      "phys.sound",
+      "phys.reflection_light",
+      "phys.refraction_lenses",
+      "phys.optical_instruments"
+     ]
+    },
+    {
+     "name": "Electricity and Magnetism",
+     "topic_ids": [
+      "phys.electrostatics",
+      "phys.current_ohms_law",
+      "phys.resistor_networks",
+      "phys.electrical_power",
+      "phys.magnetism",
+      "phys.induction",
+      "phys.transformers"
+     ]
+    },
+    {
+     "name": "Modern Physics",
+     "topic_ids": [
+      "phys.atomic_structure",
+      "phys.radioactivity",
+      "phys.photoelectric"
+     ]
+    }
+   ],
+   "topic_ids": [
+    "phys.measurement",
+    "phys.scalars_vectors",
+    "phys.motion",
+    "phys.projectiles",
+    "phys.newton_laws",
+    "phys.momentum",
+    "phys.circular_motion",
+    "phys.work_energy",
+    "phys.machines",
+    "phys.moments",
+    "phys.pressure",
+    "phys.archimedes",
+    "phys.temperature_heat",
+    "phys.expansion",
+    "phys.heat_capacity",
+    "phys.gas_laws",
+    "phys.heat_transfer",
+    "phys.wave_properties",
+    "phys.sound",
+    "phys.reflection_light",
+    "phys.refraction_lenses",
+    "phys.optical_instruments",
+    "phys.electrostatics",
+    "phys.current_ohms_law",
+    "phys.resistor_networks",
+    "phys.electrical_power",
+    "phys.magnetism",
+    "phys.induction",
+    "phys.transformers",
+    "phys.atomic_structure",
+    "phys.radioactivity",
+    "phys.photoelectric"
+   ],
+   "topic_count": 32
+  },
+  {
+   "id": "biology",
+   "name": "Biology",
+   "tagline": "From the cell to the whole living world.",
+   "exam": "Elective — a registered science subject for 2026/2027",
+   "accent": "9BE8B8",
+   "syllabus": {
+    "source": [
+     "https://waecsyllabus.com/biology/",
+     "https://myschool.ng/classroom/waec-syllabus/biology",
+     "https://waeccbt.com/pdf/biology-waec-syllabus.pdf"
+    ],
+    "retrieved": "2026-12-04",
+    "version": "WAEC Biology, 2026/2027 cycle",
+    "status": "section outline verified against published syllabus copies; PALIM topic split authored from those sections"
+   },
+   "sections": [
+    {
+     "name": "Cell Biology",
+     "topic_ids": [
+      "bio.characteristics",
+      "bio.cell_structure",
+      "bio.cell_division",
+      "bio.membrane_transport"
+     ]
+    },
+    {
+     "name": "Nutrition",
+     "topic_ids": [
+      "bio.enzymes",
+      "bio.photosynthesis",
+      "bio.mineral_nutrition",
+      "bio.animal_nutrition"
+     ]
+    },
+    {
+     "name": "Transport",
+     "topic_ids": [
+      "bio.plant_transport",
+      "bio.circulation"
+     ]
+    },
+    {
+     "name": "Respiration and Excretion",
+     "topic_ids": [
+      "bio.respiration",
+      "bio.excretion"
+     ]
+    },
+    {
+     "name": "Coordination and Control",
+     "topic_ids": [
+      "bio.nervous_system",
+      "bio.hormones"
+     ]
+    },
+    {
+     "name": "Reproduction",
+     "topic_ids": [
+      "bio.plant_reproduction",
+      "bio.animal_reproduction",
+      "bio.human_reproduction",
+      "bio.growth_development"
+     ]
+    },
+    {
+     "name": "Genetics and Evolution",
+     "topic_ids": [
+      "bio.mendelian_genetics",
+      "bio.chromosomes_variation",
+      "bio.evolution"
+     ]
+    },
+    {
+     "name": "Ecology",
+     "topic_ids": [
+      "bio.ecosystem_energy",
+      "bio.ecological_factors",
+      "bio.nutrient_cycles",
+      "bio.conservation"
+     ]
+    },
+    {
+     "name": "Health and Microbiology",
+     "topic_ids": [
+      "bio.microorganisms",
+      "bio.immunity",
+      "bio.biotechnology"
+     ]
+    }
+   ],
+   "topic_ids": [
+    "bio.characteristics",
+    "bio.cell_structure",
+    "bio.cell_division",
+    "bio.membrane_transport",
+    "bio.enzymes",
+    "bio.photosynthesis",
+    "bio.mineral_nutrition",
+    "bio.animal_nutrition",
+    "bio.plant_transport",
+    "bio.circulation",
+    "bio.respiration",
+    "bio.excretion",
+    "bio.nervous_system",
+    "bio.hormones",
+    "bio.plant_reproduction",
+    "bio.animal_reproduction",
+    "bio.human_reproduction",
+    "bio.growth_development",
+    "bio.mendelian_genetics",
+    "bio.chromosomes_variation",
+    "bio.evolution",
+    "bio.ecosystem_energy",
+    "bio.ecological_factors",
+    "bio.nutrient_cycles",
+    "bio.conservation",
+    "bio.microorganisms",
+    "bio.immunity",
+    "bio.biotechnology"
+   ],
+   "topic_count": 28
+  },
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "tagline": "Matter, measured and changed.",
+   "exam": "Elective — a registered science subject for 2026/2027",
+   "accent": "9E8FD6",
+   "syllabus": {
+    "source": [
+     "https://waecsyllabus.com/chemistry/",
+     "https://myschool.ng/classroom/waec-syllabus/chemistry",
+     "https://waeccbt.com/pdf/chemistry-waec-syllabus.pdf"
+    ],
+    "retrieved": "2026-12-04",
+    "version": "WAEC Chemistry, 2026/2027 cycle",
+    "status": "section outline verified against published syllabus copies; PALIM topic split authored from those sections"
+   },
+   "sections": [
+    {
+     "name": "Atomic Structure and Bonding",
+     "topic_ids": [
+      "chem.matter_separation",
+      "chem.atomic_structure",
+      "chem.periodicity",
+      "chem.bonding"
+     ]
+    },
+    {
+     "name": "Stoichiometry and States of Matter",
+     "topic_ids": [
+      "chem.mole_concept",
+      "chem.stoichiometry",
+      "chem.gas_laws_chem",
+      "chem.solutions_solubility"
+     ]
+    },
+    {
+     "name": "Acids, Bases and Salts",
+     "topic_ids": [
+      "chem.acids_bases",
+      "chem.salts_titration",
+      "chem.ph_indicators",
+      "chem.water_hardness"
+     ]
+    },
+    {
+     "name": "Redox and Electrochemistry",
+     "topic_ids": [
+      "chem.redox",
+      "chem.electrolysis",
+      "chem.electrochemical_cells"
+     ]
+    },
+    {
+     "name": "Energetics and Kinetics",
+     "topic_ids": [
+      "chem.enthalpy",
+      "chem.rates",
+      "chem.equilibrium"
+     ]
+    },
+    {
+     "name": "Organic Chemistry",
+     "topic_ids": [
+      "chem.alkanes",
+      "chem.alkenes",
+      "chem.alcohols",
+      "chem.carboxylic_acids",
+      "chem.soaps",
+      "chem.polymers"
+     ]
+    },
+    {
+     "name": "Metals and Environmental Chemistry",
+     "topic_ids": [
+      "chem.metals_extraction",
+      "chem.alloys_corrosion",
+      "chem.nitrogen_compounds",
+      "chem.sulphur_compounds",
+      "chem.environmental"
+     ]
+    }
+   ],
+   "topic_ids": [
+    "chem.matter_separation",
+    "chem.atomic_structure",
+    "chem.periodicity",
+    "chem.bonding",
+    "chem.mole_concept",
+    "chem.stoichiometry",
+    "chem.gas_laws_chem",
+    "chem.solutions_solubility",
+    "chem.acids_bases",
+    "chem.salts_titration",
+    "chem.ph_indicators",
+    "chem.water_hardness",
+    "chem.redox",
+    "chem.electrolysis",
+    "chem.electrochemical_cells",
+    "chem.enthalpy",
+    "chem.rates",
+    "chem.equilibrium",
+    "chem.alkanes",
+    "chem.alkenes",
+    "chem.alcohols",
+    "chem.carboxylic_acids",
+    "chem.soaps",
+    "chem.polymers",
+    "chem.metals_extraction",
+    "chem.alloys_corrosion",
+    "chem.nitrogen_compounds",
+    "chem.sulphur_compounds",
+    "chem.environmental"
+   ],
+   "topic_count": 29
+  }
+ ],
+ "counts": {
+  "subjects": 5,
+  "topics": 157,
+  "quiz_items": 471,
+  "episodes": 157
+ }
+}

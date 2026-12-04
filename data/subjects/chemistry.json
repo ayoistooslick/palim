@@ -1,0 +1,5590 @@
+{
+ "id": "chemistry",
+ "name": "Chemistry",
+ "tagline": "Matter, measured and changed.",
+ "exam": "Elective — a registered science subject for 2026/2027",
+ "accent": "9E8FD6",
+ "syllabus": {
+  "source": [
+   "https://waecsyllabus.com/chemistry/",
+   "https://myschool.ng/classroom/waec-syllabus/chemistry",
+   "https://waeccbt.com/pdf/chemistry-waec-syllabus.pdf"
+  ],
+  "retrieved": "2026-12-04",
+  "version": "WAEC Chemistry, 2026/2027 cycle",
+  "status": "section outline verified against published syllabus copies; PALIM topic split authored from those sections"
+ },
+ "sections": [
+  {
+   "name": "Atomic Structure and Bonding",
+   "topic_ids": [
+    "chem.matter_separation",
+    "chem.atomic_structure",
+    "chem.periodicity",
+    "chem.bonding"
+   ]
+  },
+  {
+   "name": "Stoichiometry and States of Matter",
+   "topic_ids": [
+    "chem.mole_concept",
+    "chem.stoichiometry",
+    "chem.gas_laws_chem",
+    "chem.solutions_solubility"
+   ]
+  },
+  {
+   "name": "Acids, Bases and Salts",
+   "topic_ids": [
+    "chem.acids_bases",
+    "chem.salts_titration",
+    "chem.ph_indicators",
+    "chem.water_hardness"
+   ]
+  },
+  {
+   "name": "Redox and Electrochemistry",
+   "topic_ids": [
+    "chem.redox",
+    "chem.electrolysis",
+    "chem.electrochemical_cells"
+   ]
+  },
+  {
+   "name": "Energetics and Kinetics",
+   "topic_ids": [
+    "chem.enthalpy",
+    "chem.rates",
+    "chem.equilibrium"
+   ]
+  },
+  {
+   "name": "Organic Chemistry",
+   "topic_ids": [
+    "chem.alkanes",
+    "chem.alkenes",
+    "chem.alcohols",
+    "chem.carboxylic_acids",
+    "chem.soaps",
+    "chem.polymers"
+   ]
+  },
+  {
+   "name": "Metals and Environmental Chemistry",
+   "topic_ids": [
+    "chem.metals_extraction",
+    "chem.alloys_corrosion",
+    "chem.nitrogen_compounds",
+    "chem.sulphur_compounds",
+    "chem.environmental"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "chem.matter_separation",
+   "title": "Matter and Separation Techniques",
+   "section": "Atomic Structure and Bonding",
+   "objectives": [
+    "Classify matter as elements, compounds and mixtures",
+    "Choose a separation method for a given mixture"
+   ],
+   "key_ideas": [
+    "Elements contain one kind of atom; compounds contain elements chemically combined.",
+    "Mixtures keep the properties of their components and can be separated physically.",
+    "The method follows the difference: particle size, boiling point, solubility or magnetism."
+   ],
+   "explanation": "Chemistry begins by sorting matter. A mixture such as muddy water can be separated without a chemical reaction, while a compound such as water needs one. Filtration separates solids from liquids, distillation separates liquids by boiling point, and chromatography separates dissolved substances by how far they travel.",
+   "formula": "none",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "filter funnel",
+     "distillation flask",
+     "chromatography paper"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A mixture of sand and salt is separated by dissolving, filtering and evaporating.",
+     "detail": "Each step uses a different property."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Separate a mixture of sand, salt and iron filings.",
+    "steps": [
+     "Remove iron with a magnet.",
+     "Dissolve the salt in water and filter out the sand.",
+     "Evaporate the filtrate to recover the salt."
+    ],
+    "answer": "Magnet, then dissolve, filter, evaporate"
+   },
+   "guided": {
+    "prompt": "Which method separates two liquids with different boiling points?",
+    "hint": "It uses condensation.",
+    "answer": "Fractional distillation"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Element",
+      "definition": "A substance of one kind of atom."
+     },
+     {
+      "term": "Compound",
+      "definition": "Elements chemically combined."
+     },
+     {
+      "term": "Mixture",
+      "definition": "Substances not chemically combined."
+     },
+     {
+      "term": "Filtrate",
+      "definition": "The liquid that passes through a filter."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.matter_separation.q1",
+     "kind": "retrieval",
+     "prompt": "A compound can be separated by...",
+     "options": [
+      "chemical reaction",
+      "filtration",
+      "using a magnet"
+     ],
+     "answer": 0,
+     "explain": "Its elements are chemically joined.",
+     "marks": 1
+    },
+    {
+     "id": "chem.matter_separation.q2",
+     "kind": "exam",
+     "prompt": "Chromatography separates substances by...",
+     "options": [
+      "how far they travel in a solvent",
+      "boiling point",
+      "particle size"
+     ],
+     "answer": 0,
+     "explain": "Different solubilities give different distances.",
+     "marks": 2
+    },
+    {
+     "id": "chem.matter_separation.q3",
+     "kind": "exam",
+     "prompt": "Iron filings are removed from a mixture with...",
+     "options": [
+      "a magnet",
+      "water",
+      "heat"
+     ],
+     "answer": 0,
+     "explain": "Iron is magnetic.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The indigo vat is contaminated with sand and iron dust, and the first batch dyes the cloth streaky.",
+    "conflict": "The dyers add more dye, the streaks darken, and the whole order is nearly lost.",
+    "mission": "Separate the vat mixture step by step, recover the indigo, and prove the recovered dye gives an even colour.",
+    "resolution": "The recovered indigo dyes evenly, and Baba Sule writes the separation steps into the recipe book.",
+    "recall_prompt": "Choose the separation by the property that differs.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The indigo vat is contaminated with sand and iron dust, and the first batch dyes the cloth streaky."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The dyers add more dye, the streaks darken, and the whole order is nearly lost."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Separate the vat mixture step by step, recover the indigo, and prove the recovered dye gives an even colour."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Chemistry begins by sorting matter. A mixture such as muddy water can be separated without a chemical reaction, while a compound such as water needs one. Filtration separates solids from liquids, distillation separates liquids by boiling point, and chromatography separates dissolved substances by how far they travel."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A mixture of sand and salt is separated by dissolving, filtering and evaporating."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Separate a mixture of sand, salt and iron filings."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which method separates two liquids with different boiling points?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The recovered indigo dyes evenly, and Baba Sule writes the separation steps into the recipe book."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Choose the separation by the property that differs."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.atomic_structure",
+   "title": "Atomic Structure and Isotopes",
+   "section": "Atomic Structure and Bonding",
+   "objectives": [
+    "Describe the subatomic particles",
+    "Calculate relative atomic mass from isotopic abundances"
+   ],
+   "key_ideas": [
+    "Protons and neutrons sit in the nucleus; electrons occupy shells.",
+    "Atomic number is the proton count; mass number is protons plus neutrons.",
+    "Relative atomic mass is the weighted average of isotope masses."
+   ],
+   "explanation": "An atom is mostly empty space. Its chemical identity is set by the proton count, while isotopes of the same element differ only in neutrons. Because isotopes occur in fixed proportions, the relative atomic mass is a weighted average, not a simple mean.",
+   "formula": "RAM = Σ(isotope mass × abundance)/100",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "nucleus",
+     "proton",
+     "neutron",
+     "electron shell"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Chlorine is 75% chlorine-35 and 25% chlorine-37, so its RAM is 35.5.",
+     "detail": "(35×75 + 37×25)/100 = 35.5."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Calculate the RAM of an element with 20% of mass 10 and 80% of mass 11.",
+    "steps": [
+     "Multiply each mass by its percentage.",
+     "20×10 = 200 and 80×11 = 880.",
+     "Total 1080 ÷ 100 = 10.8."
+    ],
+    "answer": "10.8"
+   },
+   "guided": {
+    "prompt": "How many neutrons are in carbon-14?",
+    "hint": "Carbon has 6 protons.",
+    "answer": "8"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Atomic number",
+      "definition": "The number of protons in an atom."
+     },
+     {
+      "term": "Mass number",
+      "definition": "Protons plus neutrons."
+     },
+     {
+      "term": "Isotope",
+      "definition": "Atoms of the same element with different neutrons."
+     },
+     {
+      "term": "Relative atomic mass",
+      "definition": "The weighted average mass of an element's atoms."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.atomic_structure.q1",
+     "kind": "retrieval",
+     "prompt": "The atomic number is the number of...",
+     "options": [
+      "protons",
+      "neutrons",
+      "electrons in the outer shell"
+     ],
+     "answer": 0,
+     "explain": "It is the proton count.",
+     "marks": 1
+    },
+    {
+     "id": "chem.atomic_structure.q2",
+     "kind": "exam",
+     "prompt": "Isotopes differ in...",
+     "options": [
+      "neutrons",
+      "protons",
+      "chemical symbol"
+     ],
+     "answer": 0,
+     "explain": "Same protons, different neutrons.",
+     "marks": 2
+    },
+    {
+     "id": "chem.atomic_structure.q3",
+     "kind": "exam",
+     "prompt": "Chlorine's RAM of 35.5 shows that...",
+     "options": [
+      "it is a mixture of isotopes",
+      "it has 35.5 protons",
+      "it is radioactive"
+     ],
+     "answer": 0,
+     "explain": "RAM is a weighted average.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "A dye's colour fades after a month, and the supplier claims the indigo is pure while the works suspects a lighter isotope blend.",
+    "conflict": "The recipe book has two indigo sources with different recorded masses, and nobody can tell them apart by eye.",
+    "mission": "Compute the relative atomic mass of each sample from its isotopic data, identify the source used, and trace the fading to it.",
+    "resolution": "The faded batch is traced to the lighter source, and the works buys only the heavier one from then on.",
+    "recall_prompt": "Protons name the element; the weighted average names the mass.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A dye's colour fades after a month, and the supplier claims the indigo is pure while the works suspects a lighter isotope blend."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The recipe book has two indigo sources with different recorded masses, and nobody can tell them apart by eye."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Compute the relative atomic mass of each sample from its isotopic data, identify the source used, and trace the fading to it."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "An atom is mostly empty space. Its chemical identity is set by the proton count, while isotopes of the same element differ only in neutrons. Because isotopes occur in fixed proportions, the relative atomic mass is a weighted average, not a simple mean."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Chlorine is 75% chlorine-35 and 25% chlorine-37, so its RAM is 35.5."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Calculate the RAM of an element with 20% of mass 10 and 80% of mass 11."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "How many neutrons are in carbon-14?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The faded batch is traced to the lighter source, and the works buys only the heavier one from then on."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Protons name the element; the weighted average names the mass."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.periodicity",
+   "title": "The Periodic Table and Periodicity",
+   "section": "Atomic Structure and Bonding",
+   "objectives": [
+    "Locate elements by group and period",
+    "Explain trends in reactivity and atomic radius"
+   ],
+   "key_ideas": [
+    "Groups are vertical columns with similar outer-shell electrons.",
+    "Periods are horizontal rows filling successive shells.",
+    "Metallic character increases down a group and decreases across a period."
+   ],
+   "explanation": "The periodic table arranges elements by proton number, so elements with the same outer-shell arrangement fall into the same group. That is why group 1 metals all react vigorously with water and group 7 elements all form salts. Trends follow from how strongly the nucleus holds the outer electrons.",
+   "formula": "none",
+   "diagram": {
+    "kind": "grid",
+    "labels": [
+     "group 1",
+     "group 2",
+     "transition metals",
+     "group 7",
+     "group 0"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Sodium and potassium are both group 1 and both react with water.",
+     "detail": "Potassium is more vigorous because the outer electron is further out."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why reactivity increases down group 1.",
+    "steps": [
+     "Atomic radius increases down the group.",
+     "The outer electron is further from the nucleus and shielded.",
+     "Less energy is needed to remove it, so reactivity rises."
+    ],
+    "answer": "The outer electron is lost more easily"
+   },
+   "guided": {
+    "prompt": "Which group contains the noble gases?",
+    "hint": "They have full outer shells.",
+    "answer": "Group 0"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Group",
+      "definition": "A vertical column of the periodic table."
+     },
+     {
+      "term": "Period",
+      "definition": "A horizontal row."
+     },
+     {
+      "term": "Periodicity",
+      "definition": "Repeating trends across the table."
+     },
+     {
+      "term": "Noble gas",
+      "definition": "An element with a full outer shell."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.periodicity.q1",
+     "kind": "retrieval",
+     "prompt": "Elements in the same group have the same...",
+     "options": [
+      "number of outer electrons",
+      "mass number",
+      "number of shells"
+     ],
+     "answer": 0,
+     "explain": "That gives similar chemistry.",
+     "marks": 1
+    },
+    {
+     "id": "chem.periodicity.q2",
+     "kind": "exam",
+     "prompt": "Across a period, atomic radius generally...",
+     "options": [
+      "decreases",
+      "increases",
+      "stays constant"
+     ],
+     "answer": 0,
+     "explain": "The nuclear charge pulls shells in.",
+     "marks": 2
+    },
+    {
+     "id": "chem.periodicity.q3",
+     "kind": "exam",
+     "prompt": "Group 0 elements are...",
+     "options": [
+      "unreactive",
+      "highly reactive",
+      "all metals"
+     ],
+     "answer": 0,
+     "explain": "Full outer shells make them stable.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The dye works switches to a cheaper caustic soda that behaves differently in the vat, and the colour comes out dull.",
+    "conflict": "The supplier insists the chemical is the same, and the works cannot explain why one batch behaves like a different element.",
+    "mission": "Compare the two samples by group and purity, explain the reactivity difference, and specify the grade the vat needs.",
+    "resolution": "The correct grade is ordered, the colour returns, and the works keeps a periodic table pinned above the vat.",
+    "recall_prompt": "Same outer shell, same chemistry.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The dye works switches to a cheaper caustic soda that behaves differently in the vat, and the colour comes out dull."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The supplier insists the chemical is the same, and the works cannot explain why one batch behaves like a different element."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Compare the two samples by group and purity, explain the reactivity difference, and specify the grade the vat needs."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "The periodic table arranges elements by proton number, so elements with the same outer-shell arrangement fall into the same group. That is why group 1 metals all react vigorously with water and group 7 elements all form salts. Trends follow from how strongly the nucleus holds the outer electrons."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "grid"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Sodium and potassium are both group 1 and both react with water."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why reactivity increases down group 1."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which group contains the noble gases?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The correct grade is ordered, the colour returns, and the works keeps a periodic table pinned above the vat."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Same outer shell, same chemistry."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.bonding",
+   "title": "Chemical Bonding",
+   "section": "Atomic Structure and Bonding",
+   "objectives": [
+    "Distinguish ionic, covalent and metallic bonding",
+    "Relate bonding to physical properties"
+   ],
+   "key_ideas": [
+    "Ionic bonds transfer electrons between metals and non-metals.",
+    "Covalent bonds share electrons between non-metals.",
+    "Metallic bonds are a lattice of ions in a sea of delocalised electrons."
+   ],
+   "explanation": "Atoms bond to reach a stable outer shell. Metal atoms lose electrons and non-metal atoms gain them, creating ions that attract. When two non-metals meet, sharing is more efficient. The type of bond explains melting point, conductivity and solubility.",
+   "formula": "none",
+   "diagram": {
+    "kind": "grid",
+    "labels": [
+     "ionic lattice",
+     "shared pair",
+     "electron sea"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Sodium chloride is ionic and conducts when molten, not when solid.",
+     "detail": "Its ions are fixed in the solid lattice."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why sodium chloride conducts electricity when molten but not when solid.",
+    "steps": [
+     "In the solid, ions are held in a fixed lattice.",
+     "Melting releases the ions.",
+     "Mobile ions carry charge, so the melt conducts."
+    ],
+    "answer": "Ions must be free to move"
+   },
+   "guided": {
+    "prompt": "What type of bond forms between two non-metals?",
+    "hint": "They share electrons.",
+    "answer": "Covalent"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Ionic bond",
+      "definition": "Electrostatic attraction between ions."
+     },
+     {
+      "term": "Covalent bond",
+      "definition": "A shared pair of electrons."
+     },
+     {
+      "term": "Delocalised",
+      "definition": "Electrons free to move through a structure."
+     },
+     {
+      "term": "Lattice",
+      "definition": "A regular repeating arrangement of ions."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.bonding.q1",
+     "kind": "retrieval",
+     "prompt": "An ionic bond forms between...",
+     "options": [
+      "a metal and a non-metal",
+      "two metals",
+      "two noble gases"
+     ],
+     "answer": 0,
+     "explain": "Electrons are transferred.",
+     "marks": 1
+    },
+    {
+     "id": "chem.bonding.q2",
+     "kind": "exam",
+     "prompt": "Covalent compounds usually have...",
+     "options": [
+      "low melting points",
+      "very high melting points",
+      "free ions"
+     ],
+     "answer": 0,
+     "explain": "Weak forces between molecules.",
+     "marks": 2
+    },
+    {
+     "id": "chem.bonding.q3",
+     "kind": "exam",
+     "prompt": "Metals conduct because they have...",
+     "options": [
+      "delocalised electrons",
+      "free protons",
+      "ionic lattices"
+     ],
+     "answer": 0,
+     "explain": "Electrons move through the lattice.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "A new salt is added to the vat to fix the dye, and it dissolves but the cloth still runs.",
+    "conflict": "The works tries a second salt that will not dissolve at all, and the dyers argue about which is stronger.",
+    "mission": "Identify the bonding in each salt, explain why one dissolves and conducts in solution while the other does not, and choose the fixing salt.",
+    "resolution": "The right salt fixes the dye, and the works labels its chemicals by bond type.",
+    "recall_prompt": "Transfer makes ions, sharing makes molecules, a sea makes metals.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A new salt is added to the vat to fix the dye, and it dissolves but the cloth still runs."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The works tries a second salt that will not dissolve at all, and the dyers argue about which is stronger."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Identify the bonding in each salt, explain why one dissolves and conducts in solution while the other does not, and choose the fixing salt."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Atoms bond to reach a stable outer shell. Metal atoms lose electrons and non-metal atoms gain them, creating ions that attract. When two non-metals meet, sharing is more efficient. The type of bond explains melting point, conductivity and solubility."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "grid"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Sodium chloride is ionic and conducts when molten, not when solid."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why sodium chloride conducts electricity when molten but not when solid."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What type of bond forms between two non-metals?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The right salt fixes the dye, and the works labels its chemicals by bond type."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Transfer makes ions, sharing makes molecules, a sea makes metals."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.mole_concept",
+   "title": "The Mole Concept",
+   "section": "Stoichiometry and States of Matter",
+   "objectives": [
+    "Convert between mass, moles and particles",
+    "Use molar concentration"
+   ],
+   "key_ideas": [
+    "One mole contains 6.02 × 10²³ particles.",
+    "Moles equal mass divided by molar mass.",
+    "Concentration is moles of solute per cubic decimetre of solution."
+   ],
+   "explanation": "The mole is chemistry's counting unit, chosen so that one mole of any substance contains the same number of particles. Because atoms have different masses, one mole of different substances weighs different amounts, which is why molar mass is the bridge between the balance and the equation.",
+   "formula": "n = m/M,  n = V × C,  N = n × 6.02 × 10²³",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "mass",
+     "moles",
+     "particles",
+     "volume of solution"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "18 g of water is one mole, containing 6.02 × 10²³ molecules.",
+     "detail": "Molar mass of water is 18 g/mol."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Find the number of moles in 4.4 g of carbon dioxide (M = 44 g/mol).",
+    "steps": [
+     "Use n = m/M.",
+     "n = 4.4/44.",
+     "n = 0.1 mol."
+    ],
+    "answer": "0.1 mol"
+   },
+   "guided": {
+    "prompt": "How many moles are in 20 g of sodium hydroxide (M = 40)?",
+    "hint": "Divide mass by molar mass.",
+    "answer": "0.5 mol"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Mole",
+      "definition": "The amount containing Avogadro's number of particles."
+     },
+     {
+      "term": "Molar mass",
+      "definition": "Mass of one mole in grams."
+     },
+     {
+      "term": "Avogadro's number",
+      "definition": "6.02 × 10²³ particles per mole."
+     },
+     {
+      "term": "Concentration",
+      "definition": "Moles of solute per cubic decimetre."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.mole_concept.q1",
+     "kind": "retrieval",
+     "prompt": "One mole contains...",
+     "options": [
+      "6.02 × 10²³ particles",
+      "1 000 particles",
+      "12 particles"
+     ],
+     "answer": 0,
+     "explain": "That is Avogadro's number.",
+     "marks": 1
+    },
+    {
+     "id": "chem.mole_concept.q2",
+     "kind": "exam",
+     "prompt": "Moles equal...",
+     "options": [
+      "mass ÷ molar mass",
+      "mass × molar mass",
+      "volume ÷ mass"
+     ],
+     "answer": 0,
+     "explain": "n = m/M.",
+     "marks": 2
+    },
+    {
+     "id": "chem.mole_concept.q3",
+     "kind": "exam",
+     "prompt": "2 moles of a substance with M = 20 g/mol weigh...",
+     "options": [
+      "40 g",
+      "10 g",
+      "22 g"
+     ],
+     "answer": 0,
+     "explain": "m = nM = 40 g.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "A vat of dye is mixed by the bucket instead of by mass, and the shade changes with every batch.",
+    "conflict": "The works loses an order, the dyers blame the indigo, and Baba Sule asks for the mixture to be measured in moles.",
+    "mission": "Convert each recipe amount to moles, compare the ratios, and rewrite the recipe so every batch is identical.",
+    "resolution": "The shade is consistent to the eye, and the recipe book now lists every ingredient in moles.",
+    "recall_prompt": "Moles are the bridge between grams and particles.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A vat of dye is mixed by the bucket instead of by mass, and the shade changes with every batch."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The works loses an order, the dyers blame the indigo, and Baba Sule asks for the mixture to be measured in moles."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Convert each recipe amount to moles, compare the ratios, and rewrite the recipe so every batch is identical."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "The mole is chemistry's counting unit, chosen so that one mole of any substance contains the same number of particles. Because atoms have different masses, one mole of different substances weighs different amounts, which is why molar mass is the bridge between the balance and the equation."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "18 g of water is one mole, containing 6.02 × 10²³ molecules."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Find the number of moles in 4.4 g of carbon dioxide (M = 44 g/mol)."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "How many moles are in 20 g of sodium hydroxide (M = 40)?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The shade is consistent to the eye, and the recipe book now lists every ingredient in moles."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Moles are the bridge between grams and particles."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.stoichiometry",
+   "title": "Stoichiometry and Yield",
+   "section": "Stoichiometry and States of Matter",
+   "objectives": [
+    "Use a balanced equation to find reacting masses",
+    "Calculate percentage yield"
+   ],
+   "key_ideas": [
+    "A balanced equation gives the mole ratio of reactants and products.",
+    "The limiting reactant decides how much product forms.",
+    "Percentage yield compares actual and theoretical product."
+   ],
+   "explanation": "A balanced equation is a recipe in moles. Convert the known mass to moles, use the ratio from the equation, then convert back to mass. The limiting reactant runs out first and fixes the maximum possible product, which is the theoretical yield.",
+   "formula": "percentage yield = actual/theoretical × 100",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "balanced equation",
+     "mole ratio",
+     "limiting reactant",
+     "yield"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "2H₂ + O₂ → 2H₂O means 4 g of hydrogen needs 32 g of oxygen.",
+     "detail": "The ratio is 2:1:2 in moles."
+    }
+   ],
+   "worked_example": {
+    "prompt": "What mass of water forms when 4 g of hydrogen burns completely? (H = 1, O = 16)",
+    "steps": [
+     "Moles of H₂ = 4/2 = 2 mol.",
+     "The equation gives 2 mol H₂ → 2 mol H₂O.",
+     "Mass of water = 2 × 18 = 36 g."
+    ],
+    "answer": "36 g"
+   },
+   "guided": {
+    "prompt": "In 2H₂ + O₂ → 2H₂O, how many moles of water come from 1 mole of oxygen?",
+    "hint": "The ratio of O₂ to H₂O is 1:2.",
+    "answer": "2 moles"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Stoichiometry",
+      "definition": "Calculations from balanced equations."
+     },
+     {
+      "term": "Limiting reactant",
+      "definition": "The reactant used up first."
+     },
+     {
+      "term": "Theoretical yield",
+      "definition": "The maximum product predicted."
+     },
+     {
+      "term": "Percentage yield",
+      "definition": "Actual yield as a percentage of theoretical."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.stoichiometry.q1",
+     "kind": "retrieval",
+     "prompt": "A balanced equation gives the...",
+     "options": [
+      "mole ratio",
+      "mass ratio directly in grams",
+      "temperature"
+     ],
+     "answer": 0,
+     "explain": "Coefficients are mole ratios.",
+     "marks": 1
+    },
+    {
+     "id": "chem.stoichiometry.q2",
+     "kind": "exam",
+     "prompt": "The limiting reactant is the one that...",
+     "options": [
+      "runs out first",
+      "is in excess",
+      "is heaviest"
+     ],
+     "answer": 0,
+     "explain": "It caps the product.",
+     "marks": 2
+    },
+    {
+     "id": "chem.stoichiometry.q3",
+     "kind": "exam",
+     "prompt": "A reaction with theoretical yield 50 g and actual 40 g has yield...",
+     "options": [
+      "80%",
+      "125%",
+      "90%"
+     ],
+     "answer": 0,
+     "explain": "40/50 = 0.8.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The works buys indigo by weight but the recipe is written in moles, and every batch uses too little dye.",
+    "conflict": "The cloth is pale, the customer rejects the order, and the dyers suspect the supplier rather than the arithmetic.",
+    "mission": "Convert the recipe to masses, check the limiting reactant, and calculate the exact mass of indigo each vat needs.",
+    "resolution": "The vats are measured correctly, the shade is deep, and the order is delivered on time.",
+    "recall_prompt": "Mass to moles, ratio, moles to mass.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The works buys indigo by weight but the recipe is written in moles, and every batch uses too little dye."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The cloth is pale, the customer rejects the order, and the dyers suspect the supplier rather than the arithmetic."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Convert the recipe to masses, check the limiting reactant, and calculate the exact mass of indigo each vat needs."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "A balanced equation is a recipe in moles. Convert the known mass to moles, use the ratio from the equation, then convert back to mass. The limiting reactant runs out first and fixes the maximum possible product, which is the theoretical yield."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "2H₂ + O₂ → 2H₂O means 4 g of hydrogen needs 32 g of oxygen."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "What mass of water forms when 4 g of hydrogen burns completely? (H = 1, O = 16)"
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "In 2H₂ + O₂ → 2H₂O, how many moles of water come from 1 mole of oxygen?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The vats are measured correctly, the shade is deep, and the order is delivered on time."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Mass to moles, ratio, moles to mass."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.gas_laws_chem",
+   "title": "Gases and Molar Volume",
+   "section": "Stoichiometry and States of Matter",
+   "objectives": [
+    "Use molar volume at standard conditions",
+    "Apply the combined gas equation to reactions"
+   ],
+   "key_ideas": [
+    "One mole of any gas occupies 22.4 dm³ at s.t.p.",
+    "Gas volumes in a reaction follow the mole ratio.",
+    "Temperature must be in kelvin for gas calculations."
+   ],
+   "explanation": "Gases are mostly empty space, so equal volumes at the same temperature and pressure contain equal numbers of molecules. That makes volume a convenient measure for gases: the coefficients in an equation are also volume ratios.",
+   "formula": "V = n × 22.4 dm³ at s.t.p.,  P₁V₁/T₁ = P₂V₂/T₂",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "gas syringe",
+     "22.4 dm³",
+     "s.t.p."
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "2 dm³ of hydrogen reacts with 1 dm³ of oxygen to form water vapour.",
+     "detail": "The volume ratio is 2:1."
+    }
+   ],
+   "worked_example": {
+    "prompt": "What volume of oxygen at s.t.p. is needed to burn 4.48 dm³ of hydrogen?",
+    "steps": [
+     "2H₂ + O₂ → 2H₂O gives a 2:1 volume ratio.",
+     "Oxygen volume = 4.48/2.",
+     "Oxygen volume = 2.24 dm³."
+    ],
+    "answer": "2.24 dm³"
+   },
+   "guided": {
+    "prompt": "What volume does 0.5 mol of gas occupy at s.t.p.?",
+    "hint": "Multiply moles by 22.4 dm³.",
+    "answer": "11.2 dm³"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Molar volume",
+      "definition": "The volume of one mole of gas at stated conditions."
+     },
+     {
+      "term": "s.t.p.",
+      "definition": "Standard temperature and pressure."
+     },
+     {
+      "term": "Combustion",
+      "definition": "Rapid reaction with oxygen releasing heat."
+     },
+     {
+      "term": "Partial pressure",
+      "definition": "The pressure of one gas in a mixture."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.gas_laws_chem.q1",
+     "kind": "retrieval",
+     "prompt": "One mole of gas at s.t.p. occupies...",
+     "options": [
+      "22.4 dm³",
+      "1 dm³",
+      "24 dm³ at all temperatures"
+     ],
+     "answer": 0,
+     "explain": "That is the molar volume at s.t.p.",
+     "marks": 1
+    },
+    {
+     "id": "chem.gas_laws_chem.q2",
+     "kind": "exam",
+     "prompt": "Gas volumes in a reaction follow the...",
+     "options": [
+      "mole ratio",
+      "mass ratio",
+      "density"
+     ],
+     "answer": 0,
+     "explain": "Equal volumes hold equal molecules.",
+     "marks": 2
+    },
+    {
+     "id": "chem.gas_laws_chem.q3",
+     "kind": "exam",
+     "prompt": "Gas calculations require temperature in...",
+     "options": [
+      "kelvin",
+      "celsius",
+      "fahrenheit"
+     ],
+     "answer": 0,
+     "explain": "Ratios need absolute temperature.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The works uses a gas burner to heat the vat, and the flame is yellow and sooty on some days and blue on others.",
+    "conflict": "The cloth is scorched unevenly, and the dyers cannot understand why the same burner behaves differently.",
+    "mission": "Measure the gas volume and air supply, apply the gas laws and the combustion ratio, and set the burner for a clean flame.",
+    "resolution": "The flame burns blue, the scorching stops, and the burner setting is painted on the wall.",
+    "recall_prompt": "Equal volumes, equal molecules; use kelvin.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The works uses a gas burner to heat the vat, and the flame is yellow and sooty on some days and blue on others."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The cloth is scorched unevenly, and the dyers cannot understand why the same burner behaves differently."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Measure the gas volume and air supply, apply the gas laws and the combustion ratio, and set the burner for a clean flame."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Gases are mostly empty space, so equal volumes at the same temperature and pressure contain equal numbers of molecules. That makes volume a convenient measure for gases: the coefficients in an equation are also volume ratios."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "2 dm³ of hydrogen reacts with 1 dm³ of oxygen to form water vapour."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "What volume of oxygen at s.t.p. is needed to burn 4.48 dm³ of hydrogen?"
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What volume does 0.5 mol of gas occupy at s.t.p.?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The flame burns blue, the scorching stops, and the burner setting is painted on the wall."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Equal volumes, equal molecules; use kelvin."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.solutions_solubility",
+   "title": "Solutions and Solubility",
+   "section": "Stoichiometry and States of Matter",
+   "objectives": [
+    "Describe factors affecting solubility",
+    "Use solubility curves to choose a crystallisation method"
+   ],
+   "key_ideas": [
+    "Solubility is the maximum solute a solvent can hold at a given temperature.",
+    "Most solids become more soluble with temperature; gases become less soluble.",
+    "Cooling a saturated solution crystallises the solute."
+   ],
+   "explanation": "Dissolving depends on the solvent and the temperature. A saturated solution holds as much solute as it can at that temperature, so cooling it forces excess solute out as crystals. Gases behave the opposite way, which is why warm soda goes flat.",
+   "formula": "none",
+   "diagram": {
+    "kind": "graph",
+    "labels": [
+     "solubility",
+     "temperature",
+     "saturated point"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Potassium nitrate is much more soluble in hot water than cold.",
+     "detail": "Cooling its solution gives large crystals."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why a warm saturated solution deposits crystals when cooled.",
+    "steps": [
+     "The solution holds the maximum solute at the higher temperature.",
+     "Cooling lowers the solubility.",
+     "The excess solute comes out as crystals."
+    ],
+    "answer": "Solubility falls with temperature"
+   },
+   "guided": {
+    "prompt": "How does temperature affect the solubility of a gas?",
+    "hint": "Warm soda goes flat.",
+    "answer": "It decreases"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Solute",
+      "definition": "The substance dissolved."
+     },
+     {
+      "term": "Solvent",
+      "definition": "The liquid doing the dissolving."
+     },
+     {
+      "term": "Saturated",
+      "definition": "Holding the maximum solute."
+     },
+     {
+      "term": "Crystallisation",
+      "definition": "Forming crystals from a solution."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.solutions_solubility.q1",
+     "kind": "retrieval",
+     "prompt": "A saturated solution...",
+     "options": [
+      "holds the maximum solute at that temperature",
+      "has no solute",
+      "is always cold"
+     ],
+     "answer": 0,
+     "explain": "No more solute will dissolve.",
+     "marks": 1
+    },
+    {
+     "id": "chem.solutions_solubility.q2",
+     "kind": "exam",
+     "prompt": "Solubility of most solids with temperature...",
+     "options": [
+      "increases",
+      "decreases",
+      "stays constant"
+     ],
+     "answer": 0,
+     "explain": "Hot water usually dissolves more.",
+     "marks": 2
+    },
+    {
+     "id": "chem.solutions_solubility.q3",
+     "kind": "exam",
+     "prompt": "Crystallisation is best achieved by...",
+     "options": [
+      "cooling a saturated solution",
+      "adding water",
+      "filtering"
+     ],
+     "answer": 0,
+     "explain": "Cooling reduces solubility.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The works recovers indigo from its waste water by boiling it down, and the recovered dye is gritty and weak.",
+    "conflict": "The dyers add more waste, the crystals get worse, and the works loses money on every recovery.",
+    "mission": "Read the solubility curve, choose cooling crystallisation instead of evaporation, and recover clean dye.",
+    "resolution": "The recovered crystals are smooth and strong, and the waste water is finally worth processing.",
+    "recall_prompt": "Heat dissolves more solid, less gas.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The works recovers indigo from its waste water by boiling it down, and the recovered dye is gritty and weak."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The dyers add more waste, the crystals get worse, and the works loses money on every recovery."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Read the solubility curve, choose cooling crystallisation instead of evaporation, and recover clean dye."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Dissolving depends on the solvent and the temperature. A saturated solution holds as much solute as it can at that temperature, so cooling it forces excess solute out as crystals. Gases behave the opposite way, which is why warm soda goes flat."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "graph"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Potassium nitrate is much more soluble in hot water than cold."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why a warm saturated solution deposits crystals when cooled."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "How does temperature affect the solubility of a gas?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The recovered crystals are smooth and strong, and the waste water is finally worth processing."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Heat dissolves more solid, less gas."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.acids_bases",
+   "title": "Acids, Bases and Neutralisation",
+   "section": "Acids, Bases and Salts",
+   "objectives": [
+    "Compare strong and weak acids",
+    "Write neutralisation equations"
+   ],
+   "key_ideas": [
+    "Acids donate protons; bases accept them.",
+    "Strong acids ionise completely, weak acids only partly.",
+    "Acid plus base gives salt plus water."
+   ],
+   "explanation": "Acidity is about hydrogen ions. A strong acid such as hydrochloric acid releases almost all its protons in water, while a weak acid such as ethanoic acid releases only a few. Neutralisation removes both by joining them into water, leaving the salt behind.",
+   "formula": "HCl + NaOH → NaCl + H₂O",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "acid",
+     "base",
+     "salt",
+     "water"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Hydrochloric acid and sodium hydroxide neutralise to sodium chloride and water.",
+     "detail": "The salt depends on the acid and base used."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Write the equation for sulfuric acid reacting with potassium hydroxide.",
+    "steps": [
+     "Sulfuric acid has two protons, so it needs two hydroxides.",
+     "The salt is potassium sulfate.",
+     "Balance: H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O."
+    ],
+    "answer": "H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O"
+   },
+   "guided": {
+    "prompt": "What is the pH of a neutral solution?",
+    "hint": "It is the middle of the scale.",
+    "answer": "7"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Acid",
+      "definition": "A proton donor."
+     },
+     {
+      "term": "Base",
+      "definition": "A proton acceptor."
+     },
+     {
+      "term": "Neutralisation",
+      "definition": "Acid and base forming salt and water."
+     },
+     {
+      "term": "Indicator",
+      "definition": "A substance changing colour with pH."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.acids_bases.q1",
+     "kind": "retrieval",
+     "prompt": "A strong acid...",
+     "options": [
+      "ionises completely",
+      "ionises partly",
+      "does not ionise"
+     ],
+     "answer": 0,
+     "explain": "Strong acids release all their protons.",
+     "marks": 1
+    },
+    {
+     "id": "chem.acids_bases.q2",
+     "kind": "exam",
+     "prompt": "Acid plus base gives...",
+     "options": [
+      "salt and water",
+      "salt only",
+      "hydrogen only"
+     ],
+     "answer": 0,
+     "explain": "That is neutralisation.",
+     "marks": 2
+    },
+    {
+     "id": "chem.acids_bases.q3",
+     "kind": "exam",
+     "prompt": "A solution of pH 3 is...",
+     "options": [
+      "acidic",
+      "neutral",
+      "alkaline"
+     ],
+     "answer": 0,
+     "explain": "Below 7 is acidic.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The dye vat turns from blue to green after a rain shower, and the dyers add lime without measuring.",
+    "conflict": "The vat swings from too acid to too alkaline, and two batches are ruined in one afternoon.",
+    "mission": "Test the vat with an indicator, calculate the neutralisation needed, and set a measured routine for adjusting it.",
+    "resolution": "The vat holds its colour through the rain, and the adjustment routine is written on the vat lid.",
+    "recall_prompt": "Acid plus base gives salt and water; strong means fully ionised.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The dye vat turns from blue to green after a rain shower, and the dyers add lime without measuring."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The vat swings from too acid to too alkaline, and two batches are ruined in one afternoon."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test the vat with an indicator, calculate the neutralisation needed, and set a measured routine for adjusting it."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Acidity is about hydrogen ions. A strong acid such as hydrochloric acid releases almost all its protons in water, while a weak acid such as ethanoic acid releases only a few. Neutralisation removes both by joining them into water, leaving the salt behind."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Hydrochloric acid and sodium hydroxide neutralise to sodium chloride and water."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Write the equation for sulfuric acid reacting with potassium hydroxide."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What is the pH of a neutral solution?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The vat holds its colour through the rain, and the adjustment routine is written on the vat lid."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Acid plus base gives salt and water; strong means fully ionised."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.salts_titration",
+   "title": "Salts and Titration",
+   "section": "Acids, Bases and Salts",
+   "objectives": [
+    "Choose a method to prepare a named salt",
+    "Use titration data to find concentration"
+   ],
+   "key_ideas": [
+    "Soluble salts are made by reacting an acid with a base, carbonate or metal.",
+    "Insoluble salts are made by precipitation.",
+    "Titration finds the volume of one solution needed to neutralise another."
+   ],
+   "explanation": "Which method you use depends on solubility. A soluble salt can be crystallised from the reaction mixture; an insoluble salt must be precipitated by mixing two solutions. Titration is the measuring version: a burette delivers acid until the indicator changes, and the volumes give the concentration.",
+   "formula": "C₁V₁/n₁ = C₂V₂/n₂",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "burette",
+     "pipette",
+     "conical flask",
+     "indicator"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "25 cm³ of 0.1 M NaOH needs 25 cm³ of 0.1 M HCl for neutralisation.",
+     "detail": "The ratio is 1:1."
+    }
+   ],
+   "worked_example": {
+    "prompt": "25 cm³ of 0.1 M NaOH is neutralised by 20 cm³ of HCl. Find the acid concentration.",
+    "steps": [
+     "Moles of NaOH = 0.1 × 25/1000 = 0.0025 mol.",
+     "The reaction is 1:1, so moles of HCl = 0.0025 mol.",
+     "Concentration = 0.0025/(20/1000) = 0.125 M."
+    ],
+    "answer": "0.125 M"
+   },
+   "guided": {
+    "prompt": "Which method makes an insoluble salt?",
+    "hint": "Two solutions are mixed and a solid forms.",
+    "answer": "Precipitation"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Titration",
+      "definition": "Volumetric analysis using a burette."
+     },
+     {
+      "term": "Precipitation",
+      "definition": "Forming an insoluble solid from solutions."
+     },
+     {
+      "term": "Burette",
+      "definition": "A graduated tube delivering measured volumes."
+     },
+     {
+      "term": "End point",
+      "definition": "The point where the indicator changes."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.salts_titration.q1",
+     "kind": "retrieval",
+     "prompt": "An insoluble salt is best prepared by...",
+     "options": [
+      "precipitation",
+      "evaporation",
+      "filtration alone"
+     ],
+     "answer": 0,
+     "explain": "Mixing two solutions forms a solid.",
+     "marks": 1
+    },
+    {
+     "id": "chem.salts_titration.q2",
+     "kind": "exam",
+     "prompt": "Titration measures...",
+     "options": [
+      "the volume needed to neutralise",
+      "the mass of a solid",
+      "the boiling point"
+     ],
+     "answer": 0,
+     "explain": "A burette delivers the titrant.",
+     "marks": 2
+    },
+    {
+     "id": "chem.salts_titration.q3",
+     "kind": "exam",
+     "prompt": "25 cm³ of 0.2 M acid contains how many moles?",
+     "options": [
+      "0.005",
+      "0.05",
+      "0.2"
+     ],
+     "answer": 0,
+     "explain": "0.2 × 0.025 = 0.005.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The works needs a fixing salt that is no longer supplied, and the recipe book gives only its name and its insolubility.",
+    "conflict": "The dyers try to dissolve it, fail, and conclude the recipe is wrong.",
+    "mission": "Identify the salt's solubility, choose precipitation as the preparation method, and make a test batch that fixes the dye.",
+    "resolution": "The salt is prepared by precipitation and fixes the dye, and the recipe book gains a method page.",
+    "recall_prompt": "Soluble by reaction, insoluble by precipitation, measured by titration.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The works needs a fixing salt that is no longer supplied, and the recipe book gives only its name and its insolubility."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The dyers try to dissolve it, fail, and conclude the recipe is wrong."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Identify the salt's solubility, choose precipitation as the preparation method, and make a test batch that fixes the dye."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Which method you use depends on solubility. A soluble salt can be crystallised from the reaction mixture; an insoluble salt must be precipitated by mixing two solutions. Titration is the measuring version: a burette delivers acid until the indicator changes, and the volumes give the concentration."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "25 cm³ of 0.1 M NaOH needs 25 cm³ of 0.1 M HCl for neutralisation."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "25 cm³ of 0.1 M NaOH is neutralised by 20 cm³ of HCl. Find the acid concentration."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which method makes an insoluble salt?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The salt is prepared by precipitation and fixes the dye, and the recipe book gains a method page."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Soluble by reaction, insoluble by precipitation, measured by titration."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.ph_indicators",
+   "title": "pH and Indicators",
+   "section": "Acids, Bases and Salts",
+   "objectives": [
+    "Interpret the pH scale",
+    "Choose an indicator for a given titration"
+   ],
+   "key_ideas": [
+    "pH measures hydrogen ion concentration on a logarithmic scale.",
+    "Each indicator changes colour over a specific pH range.",
+    "A universal indicator gives an approximate pH by colour."
+   ],
+   "explanation": "Because pH is logarithmic, a drop of one unit means ten times more hydrogen ions. Indicators are weak acids that change colour over a narrow range, so the right indicator must match the pH at the equivalence point of the titration.",
+   "formula": "pH = −log[H⁺]",
+   "diagram": {
+    "kind": "bar",
+    "labels": [
+     "0 acid",
+     "7 neutral",
+     "14 alkaline"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A solution of pH 2 is ten times more acidic than one of pH 3.",
+     "detail": "The scale is logarithmic."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Find the pH of a solution with [H⁺] = 0.001 mol/dm³.",
+    "steps": [
+     "Write 0.001 as 10⁻³.",
+     "pH = −log(10⁻³).",
+     "pH = 3."
+    ],
+    "answer": "3"
+   },
+   "guided": {
+    "prompt": "Which indicator suits a strong acid–strong base titration?",
+    "hint": "Its range covers neutral pH.",
+    "answer": "Phenolphthalein or methyl orange"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "pH",
+      "definition": "A logarithmic measure of hydrogen ion concentration."
+     },
+     {
+      "term": "Indicator",
+      "definition": "A dye changing colour with pH."
+     },
+     {
+      "term": "Equivalence point",
+      "definition": "The point of complete neutralisation."
+     },
+     {
+      "term": "Logarithmic",
+      "definition": "Scaling by powers of ten."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.ph_indicators.q1",
+     "kind": "retrieval",
+     "prompt": "A solution of pH 11 is...",
+     "options": [
+      "alkaline",
+      "acidic",
+      "neutral"
+     ],
+     "answer": 0,
+     "explain": "Above 7 is alkaline.",
+     "marks": 1
+    },
+    {
+     "id": "chem.ph_indicators.q2",
+     "kind": "exam",
+     "prompt": "A pH drop from 4 to 2 means hydrogen ion concentration...",
+     "options": [
+      "increases a hundredfold",
+      "doubles",
+      "halves"
+     ],
+     "answer": 0,
+     "explain": "Two units means 10² times.",
+     "marks": 2
+    },
+    {
+     "id": "chem.ph_indicators.q3",
+     "kind": "exam",
+     "prompt": "Universal indicator...",
+     "options": [
+      "shows approximate pH by colour",
+      "measures mass",
+      "only detects acids"
+     ],
+     "answer": 0,
+     "explain": "It gives a colour range.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The works judges the vat by smell, and a new apprentice cannot tell acid from alkaline.",
+    "conflict": "Two vats are ruined in a week, and Baba Sule decides the works needs a measurement instead of a nose.",
+    "mission": "Test the vat with universal indicator across the process, record the pH at each stage, and post a colour chart by the vat.",
+    "resolution": "The apprentice reads the chart correctly, and no vat is ruined that month.",
+    "recall_prompt": "One pH unit is a factor of ten.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The works judges the vat by smell, and a new apprentice cannot tell acid from alkaline."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "Two vats are ruined in a week, and Baba Sule decides the works needs a measurement instead of a nose."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test the vat with universal indicator across the process, record the pH at each stage, and post a colour chart by the vat."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Because pH is logarithmic, a drop of one unit means ten times more hydrogen ions. Indicators are weak acids that change colour over a narrow range, so the right indicator must match the pH at the equivalence point of the titration."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "bar"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A solution of pH 2 is ten times more acidic than one of pH 3."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Find the pH of a solution with [H⁺] = 0.001 mol/dm³."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which indicator suits a strong acid–strong base titration?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The apprentice reads the chart correctly, and no vat is ruined that month."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "One pH unit is a factor of ten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.water_hardness",
+   "title": "Water and Hardness",
+   "section": "Acids, Bases and Salts",
+   "objectives": [
+    "Distinguish temporary and permanent hardness",
+    "Describe methods of softening water"
+   ],
+   "key_ideas": [
+    "Hard water contains dissolved calcium and magnesium ions.",
+    "Temporary hardness is removed by boiling; permanent hardness is not.",
+    "Ion exchange and washing soda soften permanent hardness."
+   ],
+   "explanation": "Hard water wastes soap because its calcium ions react with soap to form scum. Temporary hardness comes from hydrogencarbonates, which decompose on boiling. Permanent hardness comes from sulfates and chlorides, which survive boiling and need a chemical or ion-exchange treatment.",
+   "formula": "none",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "boiling",
+     "ion exchange column",
+     "soap scum"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Water that lathers easily after boiling had temporary hardness.",
+     "detail": "Boiling removed the hydrogencarbonate."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why hard water wastes soap.",
+    "steps": [
+     "Soap reacts with calcium and magnesium ions.",
+     "The product is an insoluble scum.",
+     "Soap is used up before any lather forms."
+    ],
+    "answer": "Calcium ions form scum with soap"
+   },
+   "guided": {
+    "prompt": "Which type of hardness is removed by boiling?",
+    "hint": "It comes from hydrogencarbonates.",
+    "answer": "Temporary hardness"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Hardness",
+      "definition": "The presence of dissolved calcium and magnesium ions."
+     },
+     {
+      "term": "Scum",
+      "definition": "The insoluble product of soap and hard water."
+     },
+     {
+      "term": "Ion exchange",
+      "definition": "Replacing hard ions with soft ones."
+     },
+     {
+      "term": "Lather",
+      "definition": "The foam soap forms in soft water."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.water_hardness.q1",
+     "kind": "retrieval",
+     "prompt": "Temporary hardness is caused by...",
+     "options": [
+      "calcium hydrogencarbonate",
+      "calcium sulfate",
+      "sodium chloride"
+     ],
+     "answer": 0,
+     "explain": "It decomposes on boiling.",
+     "marks": 1
+    },
+    {
+     "id": "chem.water_hardness.q2",
+     "kind": "exam",
+     "prompt": "Permanent hardness is removed by...",
+     "options": [
+      "ion exchange",
+      "boiling",
+      "filtering"
+     ],
+     "answer": 0,
+     "explain": "Boiling does not remove it.",
+     "marks": 2
+    },
+    {
+     "id": "chem.water_hardness.q3",
+     "kind": "exam",
+     "prompt": "Hard water forms scum with...",
+     "options": [
+      "soap",
+      "salt",
+      "indigo"
+     ],
+     "answer": 0,
+     "explain": "Calcium ions react with soap.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The works moves to a new borehole, and every vat now needs twice the soap to clean the cloth.",
+    "conflict": "The dyers blame the soap supplier, the supplier blames the cloth, and the works is losing money on every wash.",
+    "mission": "Test the water for hardness, identify which type it is, and choose the softening method that suits the works' volume.",
+    "resolution": "The water is softened, soap use halves, and the borehole becomes an asset instead of a cost.",
+    "recall_prompt": "Boiling fixes temporary hardness only.; ion exchange fixes both.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The works moves to a new borehole, and every vat now needs twice the soap to clean the cloth."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The dyers blame the soap supplier, the supplier blames the cloth, and the works is losing money on every wash."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test the water for hardness, identify which type it is, and choose the softening method that suits the works' volume."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Hard water wastes soap because its calcium ions react with soap to form scum. Temporary hardness comes from hydrogencarbonates, which decompose on boiling. Permanent hardness comes from sulfates and chlorides, which survive boiling and need a chemical or ion-exchange treatment."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Water that lathers easily after boiling had temporary hardness."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why hard water wastes soap."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which type of hardness is removed by boiling?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The water is softened, soap use halves, and the borehole becomes an asset instead of a cost."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Boiling fixes temporary hardness only.; ion exchange fixes both."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.redox",
+   "title": "Oxidation and Reduction",
+   "section": "Redox and Electrochemistry",
+   "objectives": [
+    "Identify oxidation and reduction in a reaction",
+    "Assign oxidation numbers"
+   ],
+   "key_ideas": [
+    "Oxidation is loss of electrons; reduction is gain.",
+    "An oxidising agent is reduced; a reducing agent is oxidised.",
+    "Oxidation numbers track electron shifts."
+   ],
+   "explanation": "Redox reactions move electrons. The species that loses electrons is oxidised and acts as the reducing agent; the one that gains them is reduced and acts as the oxidising agent. The two always happen together, which is why the name is a blend.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "reducing agent",
+     "loses electrons",
+     "oxidised",
+     "oxidising agent gains electrons"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "In Zn + CuSO₄ → ZnSO₄ + Cu, zinc is oxidised and copper ions are reduced.",
+     "detail": "Zinc is the reducing agent."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Find the oxidation number of sulfur in H₂SO₄.",
+    "steps": [
+     "Hydrogen is +1 each, total +2.",
+     "Oxygen is −2 each, total −8.",
+     "For neutrality, S must be +6."
+    ],
+    "answer": "+6"
+   },
+   "guided": {
+    "prompt": "What happens to a substance that gains electrons?",
+    "hint": "It gains negative charge.",
+    "answer": "It is reduced"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Oxidation",
+      "definition": "Loss of electrons."
+     },
+     {
+      "term": "Reduction",
+      "definition": "Gain of electrons."
+     },
+     {
+      "term": "Oxidising agent",
+      "definition": "A species that accepts electrons."
+     },
+     {
+      "term": "Oxidation number",
+      "definition": "A bookkeeping charge for an atom."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.redox.q1",
+     "kind": "retrieval",
+     "prompt": "Oxidation is...",
+     "options": [
+      "loss of electrons",
+      "gain of electrons",
+      "gain of protons"
+     ],
+     "answer": 0,
+     "explain": "OIL RIG: oxidation is loss.",
+     "marks": 1
+    },
+    {
+     "id": "chem.redox.q2",
+     "kind": "exam",
+     "prompt": "An oxidising agent is itself...",
+     "options": [
+      "reduced",
+      "oxidised",
+      "unchanged"
+     ],
+     "answer": 0,
+     "explain": "It takes electrons and is reduced.",
+     "marks": 2
+    },
+    {
+     "id": "chem.redox.q3",
+     "kind": "exam",
+     "prompt": "The oxidation number of oxygen in most compounds is...",
+     "options": [
+      "−2",
+      "+2",
+      "0"
+     ],
+     "answer": 0,
+     "explain": "Oxygen is usually −2.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The indigo vat works only when it is 'reduced' with a secret ingredient, and the new apprentice uses the wrong one.",
+    "conflict": "The vat turns permanently blue and will not dye, and the works cannot afford another batch of indigo.",
+    "mission": "Identify which ingredient is the reducing agent, explain the electron transfer, and restore the vat's chemistry.",
+    "resolution": "The correct reducing agent revives the vat, and the recipe book records it by its chemical role.",
+    "recall_prompt": "OIL RIG: oxidation is loss, reduction is gain.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The indigo vat works only when it is 'reduced' with a secret ingredient, and the new apprentice uses the wrong one."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The vat turns permanently blue and will not dye, and the works cannot afford another batch of indigo."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Identify which ingredient is the reducing agent, explain the electron transfer, and restore the vat's chemistry."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Redox reactions move electrons. The species that loses electrons is oxidised and acts as the reducing agent; the one that gains them is reduced and acts as the oxidising agent. The two always happen together, which is why the name is a blend."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "In Zn + CuSO₄ → ZnSO₄ + Cu, zinc is oxidised and copper ions are reduced."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Find the oxidation number of sulfur in H₂SO₄."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What happens to a substance that gains electrons?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The correct reducing agent revives the vat, and the recipe book records it by its chemical role."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "OIL RIG: oxidation is loss, reduction is gain."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.electrolysis",
+   "title": "Electrolysis",
+   "section": "Redox and Electrochemistry",
+   "objectives": [
+    "Predict the products of electrolysis",
+    "Explain the role of the electrodes and electrolyte"
+   ],
+   "key_ideas": [
+    "Electrolysis uses electrical energy to drive a non-spontaneous reaction.",
+    "The cathode attracts cations; the anode attracts anions.",
+    "The product depends on the ions present and their ease of discharge."
+   ],
+   "explanation": "In electrolysis a power supply pushes electrons through a circuit, forcing ions to move and discharge at the electrodes. At the cathode, positive ions gain electrons and are reduced. At the anode, negative ions lose electrons and are oxidised.",
+   "formula": "none",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "battery",
+     "cathode",
+     "anode",
+     "electrolyte"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Electrolysis of molten sodium chloride gives sodium at the cathode and chlorine at the anode.",
+     "detail": "The ions discharge at their opposite electrodes."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Predict the products of electrolysing copper sulfate solution with copper electrodes.",
+    "steps": [
+     "Copper ions are reduced at the cathode.",
+     "Copper metal dissolves at the anode into solution.",
+     "The net effect is transfer of copper from anode to cathode."
+    ],
+    "answer": "Copper at both electrodes"
+   },
+   "guided": {
+    "prompt": "Which electrode attracts positive ions?",
+    "hint": "Positive ions move to the negative electrode.",
+    "answer": "The cathode"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Electrolysis",
+      "definition": "Driving a reaction with electricity."
+     },
+     {
+      "term": "Cathode",
+      "definition": "The negative electrode where reduction occurs."
+     },
+     {
+      "term": "Anode",
+      "definition": "The positive electrode where oxidation occurs."
+     },
+     {
+      "term": "Electrolyte",
+      "definition": "A solution or melt conducting ions."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.electrolysis.q1",
+     "kind": "retrieval",
+     "prompt": "Reduction occurs at the...",
+     "options": [
+      "cathode",
+      "anode",
+      "salt bridge"
+     ],
+     "answer": 0,
+     "explain": "Cations gain electrons there.",
+     "marks": 1
+    },
+    {
+     "id": "chem.electrolysis.q2",
+     "kind": "exam",
+     "prompt": "Electrolysis requires...",
+     "options": [
+      "a power supply",
+      "only a salt bridge",
+      "no electrolyte"
+     ],
+     "answer": 0,
+     "explain": "It is driven by electricity.",
+     "marks": 2
+    },
+    {
+     "id": "chem.electrolysis.q3",
+     "kind": "exam",
+     "prompt": "Electrolysis of molten NaCl gives...",
+     "options": [
+      "sodium and chlorine",
+      "hydrogen and oxygen",
+      "sodium chloride"
+     ],
+     "answer": 0,
+     "explain": "The ions discharge at the electrodes.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The works tries to recover copper from its waste water by electrolysis, but the deposit is powdery and the current is wasted.",
+    "conflict": "The dyers add more power, the deposit worsens, and the works asks why the same setup works in the textbook.",
+    "mission": "Compare the ions in the waste with a pure solution, predict the competing discharges, and adjust the voltage and electrodes.",
+    "resolution": "Copper plates cleanly, the waste water is cleaned, and the recovered metal pays for the cell.",
+    "recall_prompt": "Cathode reduces, anode oxidises, power drives it.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The works tries to recover copper from its waste water by electrolysis, but the deposit is powdery and the current is wasted."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The dyers add more power, the deposit worsens, and the works asks why the same setup works in the textbook."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Compare the ions in the waste with a pure solution, predict the competing discharges, and adjust the voltage and electrodes."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "In electrolysis a power supply pushes electrons through a circuit, forcing ions to move and discharge at the electrodes. At the cathode, positive ions gain electrons and are reduced. At the anode, negative ions lose electrons and are oxidised."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Electrolysis of molten sodium chloride gives sodium at the cathode and chlorine at the anode."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Predict the products of electrolysing copper sulfate solution with copper electrodes."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which electrode attracts positive ions?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "Copper plates cleanly, the waste water is cleaned, and the recovered metal pays for the cell."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Cathode reduces, anode oxidises, power drives it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.electrochemical_cells",
+   "title": "Electrochemical Cells",
+   "section": "Redox and Electrochemistry",
+   "objectives": [
+    "Describe the structure of a simple cell",
+    "Use the reactivity series to predict cell voltage direction"
+   ],
+   "key_ideas": [
+    "A galvanic cell converts chemical energy into electrical energy.",
+    "The more reactive metal is the negative electrode.",
+    "A salt bridge completes the circuit without mixing the solutions."
+   ],
+   "explanation": "A cell works because two metals have different tendencies to lose electrons. The more reactive metal oxidises and releases electrons, which travel through the external circuit to the less reactive electrode. The salt bridge keeps the charges balanced so the current can keep flowing.",
+   "formula": "none",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "zinc electrode",
+     "copper electrode",
+     "salt bridge",
+     "voltmeter"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A zinc–copper cell makes zinc the negative electrode.",
+     "detail": "Zinc is more reactive than copper."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Which electrode is negative in a zinc–copper cell and why?",
+    "steps": [
+     "Zinc loses electrons more readily than copper.",
+     "The electrode that loses electrons is the negative one.",
+     "So zinc is the negative electrode."
+    ],
+    "answer": "Zinc, because it is more reactive"
+   },
+   "guided": {
+    "prompt": "What is the job of the salt bridge?",
+    "hint": "It keeps the circuit complete and charges balanced.",
+    "answer": "It completes the circuit"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Galvanic cell",
+      "definition": "A cell producing electricity from a chemical reaction."
+     },
+     {
+      "term": "Salt bridge",
+      "definition": "A conductor completing the cell circuit."
+     },
+     {
+      "term": "Electrode potential",
+      "definition": "A metal's tendency to lose electrons."
+     },
+     {
+      "term": "Reactivity series",
+      "definition": "Metals ordered by reactivity."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.electrochemical_cells.q1",
+     "kind": "retrieval",
+     "prompt": "In a galvanic cell, the more reactive metal is the...",
+     "options": [
+      "negative electrode",
+      "positive electrode",
+      "salt bridge"
+     ],
+     "answer": 0,
+     "explain": "It loses electrons more readily.",
+     "marks": 1
+    },
+    {
+     "id": "chem.electrochemical_cells.q2",
+     "kind": "exam",
+     "prompt": "A salt bridge...",
+     "options": [
+      "completes the circuit",
+      "stops the current",
+      "stores charge"
+     ],
+     "answer": 0,
+     "explain": "It balances the ions.",
+     "marks": 2
+    },
+    {
+     "id": "chem.electrochemical_cells.q3",
+     "kind": "exam",
+     "prompt": "A cell converts...",
+     "options": [
+      "chemical energy to electrical energy",
+      "electrical to chemical only",
+      "heat to light"
+     ],
+     "answer": 0,
+     "explain": "That is the purpose of a galvanic cell.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The works' backup battery dies during a night shift, and the lamps go out with the vats still hot.",
+    "conflict": "The battery is replaced with a cheaper type, and the new one dies even faster.",
+    "mission": "Build a simple cell from the metals in the workshop, measure which is more reactive, and choose a battery chemistry that lasts.",
+    "resolution": "The workshop's homemade cell lights the lamps, and the battery order is corrected.",
+    "recall_prompt": "More reactive metal gives up electrons and turns negative.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The works' backup battery dies during a night shift, and the lamps go out with the vats still hot."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The battery is replaced with a cheaper type, and the new one dies even faster."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Build a simple cell from the metals in the workshop, measure which is more reactive, and choose a battery chemistry that lasts."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "A cell works because two metals have different tendencies to lose electrons. The more reactive metal oxidises and releases electrons, which travel through the external circuit to the less reactive electrode. The salt bridge keeps the charges balanced so the current can keep flowing."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A zinc–copper cell makes zinc the negative electrode."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Which electrode is negative in a zinc–copper cell and why?"
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What is the job of the salt bridge?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The workshop's homemade cell lights the lamps, and the battery order is corrected."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "More reactive metal gives up electrons and turns negative."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.enthalpy",
+   "title": "Energy Changes in Reactions",
+   "section": "Energetics and Kinetics",
+   "objectives": [
+    "Distinguish exothermic from endothermic reactions",
+    "Calculate heat change from calorimetry data"
+   ],
+   "key_ideas": [
+    "Exothermic reactions release heat and have a negative enthalpy change.",
+    "Endothermic reactions absorb heat and have a positive enthalpy change.",
+    "Bond breaking absorbs energy; bond forming releases it."
+   ],
+   "explanation": "Every reaction either releases or absorbs energy. If the bonds formed are stronger than the bonds broken, the surplus is released as heat. That is why burning is exothermic while decomposing limestone needs continuous heating.",
+   "formula": "q = mcΔT,  ΔH = −q/n",
+   "diagram": {
+    "kind": "graph",
+    "labels": [
+     "energy",
+     "reactants",
+     "products",
+     "activation energy"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Combustion of methane releases heat, so ΔH is negative.",
+     "detail": "The products have less energy than the reactants."
+    }
+   ],
+   "worked_example": {
+    "prompt": "50 g of water rises by 10 °C when a reaction runs. Find the heat released (c = 4.2 J/g K).",
+    "steps": [
+     "Use q = mcΔT.",
+     "q = 50 × 4.2 × 10.",
+     "q = 2100 J."
+    ],
+    "answer": "2100 J"
+   },
+   "guided": {
+    "prompt": "Is a reaction that feels cold to the touch exothermic or endothermic?",
+    "hint": "It is taking heat from its surroundings.",
+    "answer": "Endothermic"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Exothermic",
+      "definition": "Releasing heat to the surroundings."
+     },
+     {
+      "term": "Endothermic",
+      "definition": "Absorbing heat from the surroundings."
+     },
+     {
+      "term": "Enthalpy change",
+      "definition": "The heat change at constant pressure."
+     },
+     {
+      "term": "Calorimetry",
+      "definition": "Measuring heat changes experimentally."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.enthalpy.q1",
+     "kind": "retrieval",
+     "prompt": "An exothermic reaction...",
+     "options": [
+      "releases heat",
+      "absorbs heat",
+      "has no energy change"
+     ],
+     "answer": 0,
+     "explain": "The surroundings warm up.",
+     "marks": 1
+    },
+    {
+     "id": "chem.enthalpy.q2",
+     "kind": "exam",
+     "prompt": "Bond breaking is...",
+     "options": [
+      "endothermic",
+      "exothermic",
+      "neither"
+     ],
+     "answer": 0,
+     "explain": "Energy is needed to break bonds.",
+     "marks": 2
+    },
+    {
+     "id": "chem.enthalpy.q3",
+     "kind": "exam",
+     "prompt": "A negative ΔH means the reaction is...",
+     "options": [
+      "exothermic",
+      "endothermic",
+      "at equilibrium"
+     ],
+     "answer": 0,
+     "explain": "Energy leaves the system.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The dye works heats its vats with firewood, and a new supplier delivers wood that burns with little heat.",
+    "conflict": "The vats never reach dyeing temperature, the colour is weak, and the supplier insists the wood is the same species.",
+    "mission": "Measure the heat released per kilogram of each wood by calorimetry, compare the results, and specify the fuel the works needs.",
+    "resolution": "The works buys by heat value instead of by weight, and the vats reach temperature again.",
+    "recall_prompt": "Bonds broken cost, bonds formed pay; the balance is the heat.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The dye works heats its vats with firewood, and a new supplier delivers wood that burns with little heat."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The vats never reach dyeing temperature, the colour is weak, and the supplier insists the wood is the same species."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Measure the heat released per kilogram of each wood by calorimetry, compare the results, and specify the fuel the works needs."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Every reaction either releases or absorbs energy. If the bonds formed are stronger than the bonds broken, the surplus is released as heat. That is why burning is exothermic while decomposing limestone needs continuous heating."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "graph"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Combustion of methane releases heat, so ΔH is negative."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "50 g of water rises by 10 °C when a reaction runs. Find the heat released (c = 4.2 J/g K)."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Is a reaction that feels cold to the touch exothermic or endothermic?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The works buys by heat value instead of by weight, and the vats reach temperature again."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Bonds broken cost, bonds formed pay; the balance is the heat."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.rates",
+   "title": "Rates of Reaction",
+   "section": "Energetics and Kinetics",
+   "objectives": [
+    "Explain collision theory",
+    "Predict how concentration, temperature and surface area change the rate"
+   ],
+   "key_ideas": [
+    "Particles must collide with enough energy for a reaction to occur.",
+    "Higher temperature increases both collision frequency and energy.",
+    "A catalyst lowers the activation energy without being used up."
+   ],
+   "explanation": "Reactions happen when particles collide with sufficient energy. Anything that increases the number of effective collisions speeds the reaction: more concentrated solutions, warmer mixtures, smaller pieces and catalysts. A catalyst provides an easier route, lowering the energy barrier.",
+   "formula": "none",
+   "diagram": {
+    "kind": "graph",
+    "labels": [
+     "rate",
+     "time",
+     "with catalyst",
+     "without catalyst"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Powdered chalk reacts faster with acid than a single lump.",
+     "detail": "More surface area means more collisions."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why food cooks faster in a pressure pot.",
+    "steps": [
+     "The temperature inside the pot is above 100 °C.",
+     "Particles collide more often and with more energy.",
+     "The reaction rate rises, so cooking finishes sooner."
+    ],
+    "answer": "Higher temperature and pressure raise the rate"
+   },
+   "guided": {
+    "prompt": "What does a catalyst do to activation energy?",
+    "hint": "It provides an easier route.",
+    "answer": "It lowers it"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Activation energy",
+      "definition": "The minimum energy needed to react."
+     },
+     {
+      "term": "Collision theory",
+      "definition": "Reactions need effective collisions."
+     },
+     {
+      "term": "Catalyst",
+      "definition": "A substance speeding a reaction without being consumed."
+     },
+     {
+      "term": "Rate",
+      "definition": "Change in concentration per unit time."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.rates.q1",
+     "kind": "retrieval",
+     "prompt": "A catalyst...",
+     "options": [
+      "lowers activation energy",
+      "raises activation energy",
+      "is used up"
+     ],
+     "answer": 0,
+     "explain": "It offers an easier path.",
+     "marks": 1
+    },
+    {
+     "id": "chem.rates.q2",
+     "kind": "exam",
+     "prompt": "Increasing surface area...",
+     "options": [
+      "increases the rate",
+      "decreases the rate",
+      "has no effect"
+     ],
+     "answer": 0,
+     "explain": "More exposed particles collide more.",
+     "marks": 2
+    },
+    {
+     "id": "chem.rates.q3",
+     "kind": "exam",
+     "prompt": "Raising temperature speeds a reaction because...",
+     "options": [
+      "collisions are more frequent and energetic",
+      "particles get larger",
+      "the catalyst changes"
+     ],
+     "answer": 0,
+     "explain": "Both frequency and energy rise.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "A vat of dye takes two days to develop, and the works cannot meet an order due in three.",
+    "conflict": "The dyers add more dye, the shade goes wrong, and the deadline slips closer.",
+    "mission": "Test how temperature, concentration and particle size change the development rate, then choose the fastest safe condition.",
+    "resolution": "The dye develops overnight, the order ships on time, and the new conditions are written into the recipe.",
+    "recall_prompt": "More effective collisions, faster reaction.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A vat of dye takes two days to develop, and the works cannot meet an order due in three."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The dyers add more dye, the shade goes wrong, and the deadline slips closer."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test how temperature, concentration and particle size change the development rate, then choose the fastest safe condition."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Reactions happen when particles collide with sufficient energy. Anything that increases the number of effective collisions speeds the reaction: more concentrated solutions, warmer mixtures, smaller pieces and catalysts. A catalyst provides an easier route, lowering the energy barrier."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "graph"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Powdered chalk reacts faster with acid than a single lump."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why food cooks faster in a pressure pot."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What does a catalyst do to activation energy?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The dye develops overnight, the order ships on time, and the new conditions are written into the recipe."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "More effective collisions, faster reaction."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.equilibrium",
+   "title": "Chemical Equilibrium",
+   "section": "Energetics and Kinetics",
+   "objectives": [
+    "Describe dynamic equilibrium",
+    "Apply Le Chatelier's principle to the Haber process"
+   ],
+   "key_ideas": [
+    "At equilibrium, forward and reverse rates are equal.",
+    "Concentrations stay constant but the reaction has not stopped.",
+    "A change in conditions shifts the position of equilibrium."
+   ],
+   "explanation": "Some reactions are reversible: products turn back into reactants. Equilibrium is reached when both directions run at the same rate, so concentrations stop changing even though molecules keep reacting. Le Chatelier's principle says the system shifts to oppose any change imposed on it.",
+   "formula": "N₂ + 3H₂ ⇌ 2NH₃,  ΔH negative",
+   "diagram": {
+    "kind": "graph",
+    "labels": [
+     "rate forward",
+     "rate reverse",
+     "equilibrium"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "In the Haber process, high pressure favours ammonia because there are fewer gas molecules on the product side.",
+     "detail": "Four moles become two."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Predict the effect of raising the pressure on the Haber equilibrium.",
+    "steps": [
+     "The left side has four moles of gas, the right has two.",
+     "Higher pressure favours the side with fewer molecules.",
+     "The equilibrium shifts to the right, increasing ammonia."
+    ],
+    "answer": "It shifts towards ammonia"
+   },
+   "guided": {
+    "prompt": "What happens to the rates at equilibrium?",
+    "hint": "Both directions run at the same speed.",
+    "answer": "They become equal"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Equilibrium",
+      "definition": "A state where forward and reverse rates are equal."
+     },
+     {
+      "term": "Le Chatelier's principle",
+      "definition": "A system shifts to oppose a change."
+     },
+     {
+      "term": "Reversible reaction",
+      "definition": "A reaction that can proceed both ways."
+     },
+     {
+      "term": "Yield",
+      "definition": "The amount of product obtained."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.equilibrium.q1",
+     "kind": "retrieval",
+     "prompt": "At equilibrium, the forward and reverse rates are...",
+     "options": [
+      "equal",
+      "zero",
+      "increasing"
+     ],
+     "answer": 0,
+     "explain": "That is dynamic equilibrium.",
+     "marks": 1
+    },
+    {
+     "id": "chem.equilibrium.q2",
+     "kind": "exam",
+     "prompt": "Raising pressure favours the side with...",
+     "options": [
+      "fewer gas molecules",
+      "more gas molecules",
+      "no gas"
+     ],
+     "answer": 0,
+     "explain": "The system shifts to reduce pressure.",
+     "marks": 2
+    },
+    {
+     "id": "chem.equilibrium.q3",
+     "kind": "exam",
+     "prompt": "The Haber process makes...",
+     "options": [
+      "ammonia",
+      "nitric acid",
+      "sulfuric acid"
+     ],
+     "answer": 0,
+     "explain": "Nitrogen and hydrogen form ammonia.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The works makes its own ammonia for the dye bath, and the yield falls whenever the compressor runs slow.",
+    "conflict": "The dyers add more nitrogen, the yield hardly moves, and the ammonia cost climbs.",
+    "mission": "Apply Le Chatelier's principle to the reactor conditions, identify the effective change, and set the pressure and temperature that raise the yield.",
+    "resolution": "The yield rises without extra gas, and the reactor settings are painted on its side.",
+    "recall_prompt": "Equilibrium is balanced rates, not a stopped reaction.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The works makes its own ammonia for the dye bath, and the yield falls whenever the compressor runs slow."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The dyers add more nitrogen, the yield hardly moves, and the ammonia cost climbs."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Apply Le Chatelier's principle to the reactor conditions, identify the effective change, and set the pressure and temperature that raise the yield."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Some reactions are reversible: products turn back into reactants. Equilibrium is reached when both directions run at the same rate, so concentrations stop changing even though molecules keep reacting. Le Chatelier's principle says the system shifts to oppose any change imposed on it."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "graph"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "In the Haber process, high pressure favours ammonia because there are fewer gas molecules on the product side."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Predict the effect of raising the pressure on the Haber equilibrium."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What happens to the rates at equilibrium?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The yield rises without extra gas, and the reactor settings are painted on its side."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Equilibrium is balanced rates, not a stopped reaction."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.alkanes",
+   "title": "Alkanes",
+   "section": "Organic Chemistry",
+   "objectives": [
+    "Name and draw straight-chain alkanes",
+    "Describe substitution and combustion of alkanes"
+   ],
+   "key_ideas": [
+    "Alkanes have the general formula CₙH₂ₙ₊₂ and only single bonds.",
+    "They are saturated and fairly unreactive.",
+    "With light, halogens substitute for hydrogen."
+   ],
+   "explanation": "Alkanes are the simplest hydrocarbons, joined by single bonds. Because the bonds are strong and non-polar, alkanes do not react with acids or bases, but they burn readily and undergo substitution with halogens in sunlight. They are the main fuels of cooking and transport.",
+   "formula": "CₙH₂ₙ₊₂",
+   "diagram": {
+    "kind": "molecule",
+    "labels": [
+     "methane CH₄",
+     "ethane C₂H₆",
+     "propane C₃H₈"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Methane burns completely to carbon dioxide and water.",
+     "detail": "CH₄ + 2O₂ → CO₂ + 2H₂O."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Write the molecular formula of the alkane with 6 carbon atoms.",
+    "steps": [
+     "Use CₙH₂ₙ₊₂.",
+     "With n = 6, hydrogen = 2(6) + 2 = 14.",
+     "The formula is C₆H₁₄."
+    ],
+    "answer": "C₆H₁₄"
+   },
+   "guided": {
+    "prompt": "What is the general formula of an alkane?",
+    "hint": "It has the maximum hydrogen for its carbons.",
+    "answer": "CₙH₂ₙ₊₂"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Hydrocarbon",
+      "definition": "A compound of hydrogen and carbon only."
+     },
+     {
+      "term": "Saturated",
+      "definition": "Containing only single bonds."
+     },
+     {
+      "term": "Substitution",
+      "definition": "Replacing one atom or group with another."
+     },
+     {
+      "term": "Cracking",
+      "definition": "Breaking large alkanes into smaller useful ones."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.alkanes.q1",
+     "kind": "retrieval",
+     "prompt": "Alkanes are...",
+     "options": [
+      "saturated hydrocarbons",
+      "unsaturated hydrocarbons",
+      "alcohols"
+     ],
+     "answer": 0,
+     "explain": "They have only single bonds.",
+     "marks": 1
+    },
+    {
+     "id": "chem.alkanes.q2",
+     "kind": "exam",
+     "prompt": "The formula of propane is...",
+     "options": [
+      "C₃H₈",
+      "C₃H₆",
+      "C₃H₄"
+     ],
+     "answer": 0,
+     "explain": "n = 3 gives 8 hydrogens.",
+     "marks": 2
+    },
+    {
+     "id": "chem.alkanes.q3",
+     "kind": "exam",
+     "prompt": "Alkanes react with halogens by...",
+     "options": [
+      "substitution",
+      "addition",
+      "polymerisation"
+     ],
+     "answer": 0,
+     "explain": "A hydrogen is replaced.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "A delivery of kerosene for the dye works lamp smells wrong and smokes heavily.",
+    "conflict": "The lamp blackens the cloth, the supplier claims the fuel is standard, and the works cannot prove otherwise.",
+    "mission": "Compare the combustion of the alkane fractions, test for incomplete combustion, and reject the contaminated fuel.",
+    "resolution": "The next delivery burns cleanly, and the works tests every drum before it enters the store.",
+    "recall_prompt": "Single bonds, maximum hydrogen, substitution in light.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A delivery of kerosene for the dye works lamp smells wrong and smokes heavily."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The lamp blackens the cloth, the supplier claims the fuel is standard, and the works cannot prove otherwise."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Compare the combustion of the alkane fractions, test for incomplete combustion, and reject the contaminated fuel."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Alkanes are the simplest hydrocarbons, joined by single bonds. Because the bonds are strong and non-polar, alkanes do not react with acids or bases, but they burn readily and undergo substitution with halogens in sunlight. They are the main fuels of cooking and transport."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "molecule"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Methane burns completely to carbon dioxide and water."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Write the molecular formula of the alkane with 6 carbon atoms."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What is the general formula of an alkane?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The next delivery burns cleanly, and the works tests every drum before it enters the store."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Single bonds, maximum hydrogen, substitution in light."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.alkenes",
+   "title": "Alkenes",
+   "section": "Organic Chemistry",
+   "objectives": [
+    "Name alkenes and describe addition reactions",
+    "Use bromine water to test for unsaturation"
+   ],
+   "key_ideas": [
+    "Alkenes contain a carbon-to-carbon double bond and have the formula CₙH₂ₙ.",
+    "They undergo addition reactions across the double bond.",
+    "Bromine water is decolourised by an alkene."
+   ],
+   "explanation": "A double bond holds extra electrons, which makes alkenes more reactive than alkanes. Reagents add across the double bond, turning it into a single bond. That is why bromine water loses its colour: the bromine adds to the alkene and no free bromine remains.",
+   "formula": "CₙH₂ₙ",
+   "diagram": {
+    "kind": "molecule",
+    "labels": [
+     "ethene C₂H₄",
+     "double bond",
+     "addition product"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Ethene decolourises bromine water; ethane does not.",
+     "detail": "The test distinguishes saturated from unsaturated."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Name the product of ethene reacting with bromine.",
+    "steps": [
+     "Bromine adds across the double bond.",
+     "One bromine atom attaches to each carbon.",
+     "The product is 1,2-dibromoethane."
+    ],
+    "answer": "1,2-dibromoethane"
+   },
+   "guided": {
+    "prompt": "What does decolourised bromine water show?",
+    "hint": "It reacts with a double bond.",
+    "answer": "The compound is unsaturated"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Alkene",
+      "definition": "A hydrocarbon with one double bond."
+     },
+     {
+      "term": "Addition reaction",
+      "definition": "Adding atoms across a double bond."
+     },
+     {
+      "term": "Unsaturated",
+      "definition": "Containing a multiple bond."
+     },
+     {
+      "term": "Polymerisation",
+      "definition": "Joining monomers into a long chain."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.alkenes.q1",
+     "kind": "retrieval",
+     "prompt": "Alkenes contain...",
+     "options": [
+      "a carbon-carbon double bond",
+      "only single bonds",
+      "a hydroxyl group"
+     ],
+     "answer": 0,
+     "explain": "The double bond defines them.",
+     "marks": 1
+    },
+    {
+     "id": "chem.alkenes.q2",
+     "kind": "exam",
+     "prompt": "Ethene decolourises...",
+     "options": [
+      "bromine water",
+      "limewater",
+      "universal indicator"
+     ],
+     "answer": 0,
+     "explain": "Bromine adds across the double bond.",
+     "marks": 2
+    },
+    {
+     "id": "chem.alkenes.q3",
+     "kind": "exam",
+     "prompt": "The general formula of alkenes is...",
+     "options": [
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ₋₂"
+     ],
+     "answer": 0,
+     "explain": "Two hydrogens fewer than the alkane.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The works buys a cheaper lamp oil that will not burn properly, and the seller claims it is the same as before.",
+    "conflict": "The flame is smoky, the cloth is spotted, and the works needs a quick chemical test at the gate.",
+    "mission": "Test the oil with bromine water, interpret the result, and reject the batch that is unsaturated.",
+    "resolution": "The test takes a minute, the bad oil is rejected at the gate, and the lamps burn cleanly.",
+    "recall_prompt": "Double bond adds; bromine water turns colourless.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The works buys a cheaper lamp oil that will not burn properly, and the seller claims it is the same as before."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The flame is smoky, the cloth is spotted, and the works needs a quick chemical test at the gate."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test the oil with bromine water, interpret the result, and reject the batch that is unsaturated."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "A double bond holds extra electrons, which makes alkenes more reactive than alkanes. Reagents add across the double bond, turning it into a single bond. That is why bromine water loses its colour: the bromine adds to the alkene and no free bromine remains."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "molecule"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Ethene decolourises bromine water; ethane does not."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Name the product of ethene reacting with bromine."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What does decolourised bromine water show?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The test takes a minute, the bad oil is rejected at the gate, and the lamps burn cleanly."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Double bond adds; bromine water turns colourless."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.alcohols",
+   "title": "Alkanols",
+   "section": "Organic Chemistry",
+   "objectives": [
+    "Name alcohols and describe their preparation",
+    "Describe oxidation and dehydration of ethanol"
+   ],
+   "key_ideas": [
+    "Alcohols contain the −OH group and have the formula CₙH₂ₙ₊₁OH.",
+    "Ethanol is made by fermentation or by hydration of ethene.",
+    "Oxidation gives an aldehyde then a carboxylic acid; dehydration gives an alkene."
+   ],
+   "explanation": "The hydroxyl group makes alcohols polar and gives them their characteristic reactions. Fermentation converts sugar to ethanol with yeast, while industrial hydration adds water to ethene. Oxidising agents convert ethanol to ethanoic acid, which is why exposed wine turns sour.",
+   "formula": "CₙH₂ₙ₊₁OH",
+   "diagram": {
+    "kind": "molecule",
+    "labels": [
+     "ethanol",
+     "−OH group",
+     "oxidation",
+     "ethanoic acid"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Ethanol oxidises to ethanoic acid in air with the right bacteria.",
+     "detail": "That is how vinegar is made."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Write the structure of ethanol and name its functional group.",
+    "steps": [
+     "Two carbons carry five hydrogens and one OH group.",
+     "The formula is C₂H₅OH.",
+     "The functional group is −OH, hydroxyl."
+    ],
+    "answer": "CH₃CH₂OH, hydroxyl group"
+   },
+   "guided": {
+    "prompt": "What gas is released when ethanol is dehydrated?",
+    "hint": "The reaction removes water.",
+    "answer": "Water"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Alkanol",
+      "definition": "An alcohol derived from an alkane."
+     },
+     {
+      "term": "Hydroxyl",
+      "definition": "The −OH functional group."
+     },
+     {
+      "term": "Fermentation",
+      "definition": "Conversion of sugar to ethanol by yeast."
+     },
+     {
+      "term": "Dehydration",
+      "definition": "Removal of water from a molecule."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.alcohols.q1",
+     "kind": "retrieval",
+     "prompt": "The functional group of an alcohol is...",
+     "options": [
+      "−OH",
+      "−COOH",
+      "C=C"
+     ],
+     "answer": 0,
+     "explain": "The hydroxyl group defines alcohols.",
+     "marks": 1
+    },
+    {
+     "id": "chem.alcohols.q2",
+     "kind": "exam",
+     "prompt": "Ethanol is produced by fermentation of...",
+     "options": [
+      "sugar",
+      "protein",
+      "fat"
+     ],
+     "answer": 0,
+     "explain": "Yeast converts sugar to ethanol.",
+     "marks": 2
+    },
+    {
+     "id": "chem.alcohols.q3",
+     "kind": "exam",
+     "prompt": "Oxidising ethanol produces...",
+     "options": [
+      "ethanoic acid",
+      "ethene",
+      "ethane"
+     ],
+     "answer": 0,
+     "explain": "The acid is the final oxidation product.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "A drum of ethanol bought for the works' varnish turns sour within a week and ruins a batch of dyed cloth.",
+    "conflict": "The supplier blames the storage, and the works cannot tell whether the drum was pure on arrival.",
+    "mission": "Test the drum for oxidation products, explain how ethanol turns to ethanoic acid, and set the storage that prevents it.",
+    "resolution": "The next drum is stored sealed and cool, and the varnish survives the season.",
+    "recall_prompt": "Alcohol has −OH; oxidation makes acid.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A drum of ethanol bought for the works' varnish turns sour within a week and ruins a batch of dyed cloth."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The supplier blames the storage, and the works cannot tell whether the drum was pure on arrival."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test the drum for oxidation products, explain how ethanol turns to ethanoic acid, and set the storage that prevents it."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "The hydroxyl group makes alcohols polar and gives them their characteristic reactions. Fermentation converts sugar to ethanol with yeast, while industrial hydration adds water to ethene. Oxidising agents convert ethanol to ethanoic acid, which is why exposed wine turns sour."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "molecule"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Ethanol oxidises to ethanoic acid in air with the right bacteria."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Write the structure of ethanol and name its functional group."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What gas is released when ethanol is dehydrated?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The next drum is stored sealed and cool, and the varnish survives the season."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Alcohol has −OH; oxidation makes acid."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.carboxylic_acids",
+   "title": "Alkanoic Acids and Esters",
+   "section": "Organic Chemistry",
+   "objectives": [
+    "Describe the reactions of carboxylic acids",
+    "Explain esterification and the uses of esters"
+   ],
+   "key_ideas": [
+    "Carboxylic acids contain the −COOH group.",
+    "They react with alcohols to form esters and water.",
+    "Esters are responsible for many fruit smells and flavourings."
+   ],
+   "explanation": "The carboxyl group is weakly acidic because its hydrogen can be lost as a proton. Reacting a carboxylic acid with an alcohol in the presence of an acid catalyst forms an ester, which has a characteristic fruity smell. That reaction is the basis of flavours, perfumes and some plastics.",
+   "formula": "RCOOH + R'OH ⇌ RCOOR' + H₂O",
+   "diagram": {
+    "kind": "molecule",
+    "labels": [
+     "−COOH",
+     "alcohol",
+     "ester",
+     "water"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Ethanoic acid and ethanol form ethyl ethanoate.",
+     "detail": "The ester smells of pear drops."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Name the ester formed from ethanoic acid and methanol.",
+    "steps": [
+     "The alcohol part gives the first name: methyl.",
+     "The acid part gives the second: ethanoate.",
+     "The ester is methyl ethanoate."
+    ],
+    "answer": "Methyl ethanoate"
+   },
+   "guided": {
+    "prompt": "What small molecule is released during esterification?",
+    "hint": "The reaction is a condensation.",
+    "answer": "Water"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Carboxyl group",
+      "definition": "The −COOH functional group."
+     },
+     {
+      "term": "Ester",
+      "definition": "The product of an acid and an alcohol."
+     },
+     {
+      "term": "Esterification",
+      "definition": "Forming an ester with an acid catalyst."
+     },
+     {
+      "term": "Condensation",
+      "definition": "Joining two molecules with loss of a small one."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.carboxylic_acids.q1",
+     "kind": "retrieval",
+     "prompt": "The functional group of a carboxylic acid is...",
+     "options": [
+      "−COOH",
+      "−OH",
+      "−CHO"
+     ],
+     "answer": 0,
+     "explain": "The carboxyl group is −COOH.",
+     "marks": 1
+    },
+    {
+     "id": "chem.carboxylic_acids.q2",
+     "kind": "exam",
+     "prompt": "Carboxylic acid plus alcohol gives...",
+     "options": [
+      "ester and water",
+      "salt and water",
+      "alkene and water"
+     ],
+     "answer": 0,
+     "explain": "That is esterification.",
+     "marks": 2
+    },
+    {
+     "id": "chem.carboxylic_acids.q3",
+     "kind": "exam",
+     "prompt": "Esters are often used as...",
+     "options": [
+      "flavourings and perfumes",
+      "fuels only",
+      "fertilisers"
+     ],
+     "answer": 0,
+     "explain": "They carry fruity smells.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The works wants a fruity scent for its dyed cloth and buys a cheap ester that smells of nail polish instead.",
+    "conflict": "The customer rejects the order, the supplier refuses a refund, and the works needs to identify the compound.",
+    "mission": "Test the sample, identify the ester from its acid and alcohol parts, and order the correct one by name.",
+    "resolution": "The right ester arrives, the order is accepted, and the recipe book records the exact name.",
+    "recall_prompt": "Acid plus alcohol makes an ester and water.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The works wants a fruity scent for its dyed cloth and buys a cheap ester that smells of nail polish instead."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The customer rejects the order, the supplier refuses a refund, and the works needs to identify the compound."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test the sample, identify the ester from its acid and alcohol parts, and order the correct one by name."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "The carboxyl group is weakly acidic because its hydrogen can be lost as a proton. Reacting a carboxylic acid with an alcohol in the presence of an acid catalyst forms an ester, which has a characteristic fruity smell. That reaction is the basis of flavours, perfumes and some plastics."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "molecule"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Ethanoic acid and ethanol form ethyl ethanoate."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Name the ester formed from ethanoic acid and methanol."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What small molecule is released during esterification?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The right ester arrives, the order is accepted, and the recipe book records the exact name."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Acid plus alcohol makes an ester and water."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.soaps",
+   "title": "Soaps and Detergents",
+   "section": "Organic Chemistry",
+   "objectives": [
+    "Describe the preparation of soap",
+    "Explain how soap removes grease"
+   ],
+   "key_ideas": [
+    "Soap is made by boiling fat or oil with sodium hydroxide.",
+    "A soap molecule has a water-loving head and a grease-loving tail.",
+    "Hard water forms scum with soap; detergents avoid this."
+   ],
+   "explanation": "Soap is a salt of a long-chain fatty acid, made by saponification. Its tail dissolves in grease while its head stays in water, so it lifts oil into droplets that rinse away. Detergents are similar but work even in hard water because they do not form scum with calcium ions.",
+   "formula": "fat + NaOH → soap + glycerol",
+   "diagram": {
+    "kind": "molecule",
+    "labels": [
+     "hydrophilic head",
+     "hydrophobic tail",
+     "micelle",
+     "grease"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Boiling palm oil with caustic soda produces a local black soap.",
+     "detail": "The glycerol is a by-product."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why soap does not lather well in hard water.",
+    "steps": [
+     "Hard water contains calcium and magnesium ions.",
+     "They react with soap to form an insoluble scum.",
+     "The soap is used up before lather forms."
+    ],
+    "answer": "Calcium ions form scum"
+   },
+   "guided": {
+    "prompt": "What is the by-product of soap making?",
+    "hint": "It is used in cosmetics.",
+    "answer": "Glycerol"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Saponification",
+      "definition": "Making soap from fat and alkali."
+     },
+     {
+      "term": "Micelle",
+      "definition": "A cluster of soap molecules around grease."
+     },
+     {
+      "term": "Hydrophilic",
+      "definition": "Attracted to water."
+     },
+     {
+      "term": "Hydrophobic",
+      "definition": "Repelled by water and attracted to grease."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.soaps.q1",
+     "kind": "retrieval",
+     "prompt": "Soap is made by boiling fat with...",
+     "options": [
+      "sodium hydroxide",
+      "sulfuric acid",
+      "ethanol"
+     ],
+     "answer": 0,
+     "explain": "That is saponification.",
+     "marks": 1
+    },
+    {
+     "id": "chem.soaps.q2",
+     "kind": "exam",
+     "prompt": "Soap removes grease because its tail...",
+     "options": [
+      "dissolves in grease",
+      "dissolves in water",
+      "repels water"
+     ],
+     "answer": 0,
+     "explain": "The tail is hydrophobic.",
+     "marks": 2
+    },
+    {
+     "id": "chem.soaps.q3",
+     "kind": "exam",
+     "prompt": "Soap forms scum in...",
+     "options": [
+      "hard water",
+      "soft water",
+      "distilled water"
+     ],
+     "answer": 0,
+     "explain": "Calcium ions create scum.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The works switches its washing to a cheaper soap and the cloth comes out greasy and streaked.",
+    "conflict": "The dyers blame the river water, the soap seller blames the cloth, and the orders pile up unfinished.",
+    "mission": "Test whether the soap is true soap or a filler, compare its action in the local water, and choose a washing agent that works.",
+    "resolution": "The correct agent lifts the grease, and the washing step is written into the works' routine.",
+    "recall_prompt": "A soap molecule has two ends, one for water and one for grease.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The works switches its washing to a cheaper soap and the cloth comes out greasy and streaked."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The dyers blame the river water, the soap seller blames the cloth, and the orders pile up unfinished."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test whether the soap is true soap or a filler, compare its action in the local water, and choose a washing agent that works."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Soap is a salt of a long-chain fatty acid, made by saponification. Its tail dissolves in grease while its head stays in water, so it lifts oil into droplets that rinse away. Detergents are similar but work even in hard water because they do not form scum with calcium ions."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "molecule"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Boiling palm oil with caustic soda produces a local black soap."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why soap does not lather well in hard water."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What is the by-product of soap making?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The correct agent lifts the grease, and the washing step is written into the works' routine."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "A soap molecule has two ends, one for water and one for grease."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.polymers",
+   "title": "Polymers",
+   "section": "Organic Chemistry",
+   "objectives": [
+    "Distinguish addition from condensation polymers",
+    "Discuss the environmental impact of plastics"
+   ],
+   "key_ideas": [
+    "Polymers are long chains built from repeating monomers.",
+    "Addition polymers form from alkenes without losing any atoms.",
+    "Condensation polymers form with the loss of a small molecule."
+   ],
+   "explanation": "Polymerisation joins many small molecules into one large one. Addition polymerisation opens double bonds and links the monomers with nothing lost, as in polythene. Condensation polymerisation joins two different monomers and releases water, as in nylon. Most plastics resist decay, which is both their strength and their environmental problem.",
+   "formula": "n CH₂=CH₂ → (−CH₂−CH₂−)ₙ",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "monomer",
+     "polymerisation",
+     "polymer chain",
+     "plastic product"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Ethene polymerises to polythene.",
+     "detail": "The double bonds open and link the chains."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why polythene is an addition polymer.",
+    "steps": [
+     "Ethene monomers join through their double bonds.",
+     "Every atom of the monomer appears in the polymer.",
+     "Nothing is eliminated, so it is addition."
+    ],
+    "answer": "No atoms are lost"
+   },
+   "guided": {
+    "prompt": "What small molecule is lost in condensation polymerisation?",
+    "hint": "It is the same molecule formed in esterification.",
+    "answer": "Water"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Monomer",
+      "definition": "A small molecule that joins into a polymer."
+     },
+     {
+      "term": "Polymer",
+      "definition": "A long chain of repeating units."
+     },
+     {
+      "term": "Addition polymer",
+      "definition": "Formed without losing atoms."
+     },
+     {
+      "term": "Condensation polymer",
+      "definition": "Formed with loss of a small molecule."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.polymers.q1",
+     "kind": "retrieval",
+     "prompt": "Polythene is made by...",
+     "options": [
+      "addition polymerisation",
+      "condensation polymerisation",
+      "esterification"
+     ],
+     "answer": 0,
+     "explain": "Ethene adds without losing atoms.",
+     "marks": 1
+    },
+    {
+     "id": "chem.polymers.q2",
+     "kind": "exam",
+     "prompt": "Condensation polymerisation releases...",
+     "options": [
+      "a small molecule such as water",
+      "nothing",
+      "oxygen"
+     ],
+     "answer": 0,
+     "explain": "A by-product is eliminated.",
+     "marks": 2
+    },
+    {
+     "id": "chem.polymers.q3",
+     "kind": "exam",
+     "prompt": "A major environmental problem with plastics is that they...",
+     "options": [
+      "do not decay easily",
+      "dissolve in water",
+      "burn spontaneously"
+     ],
+     "answer": 0,
+     "explain": "They persist in the environment.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The works wraps its cloth in cheap plastic that tears in the rain and leaves flakes on the dye.",
+    "conflict": "The customer returns the order, and the works cannot tell which plastic will survive the journey.",
+    "mission": "Compare addition and condensation polymers, test the films for strength and water resistance, and choose the right wrap.",
+    "resolution": "The new wrap survives the rain, and the works stops buying plastic by price alone.",
+    "recall_prompt": "Addition keeps every atom; condensation loses a small one.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The works wraps its cloth in cheap plastic that tears in the rain and leaves flakes on the dye."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The customer returns the order, and the works cannot tell which plastic will survive the journey."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Compare addition and condensation polymers, test the films for strength and water resistance, and choose the right wrap."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Polymerisation joins many small molecules into one large one. Addition polymerisation opens double bonds and links the monomers with nothing lost, as in polythene. Condensation polymerisation joins two different monomers and releases water, as in nylon. Most plastics resist decay, which is both their strength and their environmental problem."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Ethene polymerises to polythene."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why polythene is an addition polymer."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What small molecule is lost in condensation polymerisation?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The new wrap survives the rain, and the works stops buying plastic by price alone."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Addition keeps every atom; condensation loses a small one."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.metals_extraction",
+   "title": "Extraction of Metals",
+   "section": "Metals and Environmental Chemistry",
+   "objectives": [
+    "Relate extraction method to reactivity",
+    "Describe the blast furnace process"
+   ],
+   "key_ideas": [
+    "Very reactive metals are extracted by electrolysis.",
+    "Moderately reactive metals are reduced with carbon.",
+    "Unreactive metals occur native."
+   ],
+   "explanation": "A metal can only be extracted by something that holds electrons more weakly, or by electricity. Sodium and aluminium are too reactive for carbon, so they need electrolysis. Iron sits in the middle and is reduced by carbon monoxide in the blast furnace, while gold is found already free.",
+   "formula": "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "blast furnace",
+     "iron ore",
+     "coke",
+     "limestone",
+     "molten iron"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Aluminium is extracted by electrolysis of molten alumina.",
+     "detail": "Carbon cannot reduce it."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why iron is extracted with carbon but aluminium is not.",
+    "steps": [
+     "Carbon can reduce metals below it in the reactivity series.",
+     "Iron is below carbon, so carbon monoxide reduces it.",
+     "Aluminium is above carbon, so electrolysis is needed."
+    ],
+    "answer": "Aluminium is more reactive"
+   },
+   "guided": {
+    "prompt": "What is the reducing agent in the blast furnace?",
+    "hint": "It is formed from coke and carbon dioxide.",
+    "answer": "Carbon monoxide"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Ore",
+      "definition": "A mineral from which a metal is extracted."
+     },
+     {
+      "term": "Reduction",
+      "definition": "Removal of oxygen or gain of electrons."
+     },
+     {
+      "term": "Electrolysis",
+      "definition": "Extraction using electricity."
+     },
+     {
+      "term": "Native",
+      "definition": "Occurring as the free element."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.metals_extraction.q1",
+     "kind": "retrieval",
+     "prompt": "Sodium is extracted by...",
+     "options": [
+      "electrolysis",
+      "carbon reduction",
+      "native collection"
+     ],
+     "answer": 0,
+     "explain": "It is too reactive for carbon.",
+     "marks": 1
+    },
+    {
+     "id": "chem.metals_extraction.q2",
+     "kind": "exam",
+     "prompt": "In the blast furnace, iron oxide is reduced by...",
+     "options": [
+      "carbon monoxide",
+      "oxygen",
+      "limestone"
+     ],
+     "answer": 0,
+     "explain": "CO removes the oxygen.",
+     "marks": 2
+    },
+    {
+     "id": "chem.metals_extraction.q3",
+     "kind": "exam",
+     "prompt": "Gold is found...",
+     "options": [
+      "native",
+      "only in compounds",
+      "as a gas"
+     ],
+     "answer": 0,
+     "explain": "It is unreactive enough to occur free.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The works' iron vat supports corrode through in one season, and the supplier offers a cheaper metal that fails faster.",
+    "conflict": "The vats leak dye into the river, the works is fined, and the choice of metal becomes urgent.",
+    "mission": "Compare the reactivity and extraction of the candidate metals, explain why the cheap one corrodes, and specify a metal that survives.",
+    "resolution": "The new supports last three seasons, and the river stays clear.",
+    "recall_prompt": "Reactivity decides: electrolysis, carbon, or nothing at all.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The works' iron vat supports corrode through in one season, and the supplier offers a cheaper metal that fails faster."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The vats leak dye into the river, the works is fined, and the choice of metal becomes urgent."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Compare the reactivity and extraction of the candidate metals, explain why the cheap one corrodes, and specify a metal that survives."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "A metal can only be extracted by something that holds electrons more weakly, or by electricity. Sodium and aluminium are too reactive for carbon, so they need electrolysis. Iron sits in the middle and is reduced by carbon monoxide in the blast furnace, while gold is found already free."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Aluminium is extracted by electrolysis of molten alumina."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why iron is extracted with carbon but aluminium is not."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What is the reducing agent in the blast furnace?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The new supports last three seasons, and the river stays clear."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Reactivity decides: electrolysis, carbon, or nothing at all."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.alloys_corrosion",
+   "title": "Alloys and Corrosion",
+   "section": "Metals and Environmental Chemistry",
+   "objectives": [
+    "Explain why alloys are used",
+    "Describe the conditions and prevention of rusting"
+   ],
+   "key_ideas": [
+    "An alloy is a mixture of metals with improved properties.",
+    "Rusting needs both oxygen and water.",
+    "Coating, greasing or galvanising prevents rust."
+   ],
+   "explanation": "Pure metals are often soft, so they are mixed to make alloys that are harder or more resistant. Iron rusts when water and oxygen meet its surface, forming hydrated iron oxide. Blocking either the water or the oxygen stops the reaction, which is what paint, grease and zinc coatings do.",
+   "formula": "none",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "iron nail in water",
+     "oil layer",
+     "zinc coating",
+     "rust"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Steel is iron with carbon; brass is copper with zinc.",
+     "detail": "The alloy is stronger than either metal alone."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why a galvanised nail rusts more slowly than a plain nail.",
+    "steps": [
+     "Zinc coats the iron and keeps out water and oxygen.",
+     "Zinc is more reactive, so it corrodes first.",
+     "The iron is protected even where the coat is scratched."
+    ],
+    "answer": "Zinc protects the iron"
+   },
+   "guided": {
+    "prompt": "Which two substances are needed for iron to rust?",
+    "hint": "One is a gas and one is a liquid.",
+    "answer": "Oxygen and water"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Alloy",
+      "definition": "A mixture of metals or a metal with a non-metal."
+     },
+     {
+      "term": "Corrosion",
+      "definition": "Gradual destruction of a metal by its environment."
+     },
+     {
+      "term": "Galvanising",
+      "definition": "Coating iron with zinc."
+     },
+     {
+      "term": "Sacrificial protection",
+      "definition": "Using a more reactive metal to protect one less reactive."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.alloys_corrosion.q1",
+     "kind": "retrieval",
+     "prompt": "Rusting requires...",
+     "options": [
+      "oxygen and water",
+      "oxygen only",
+      "water only"
+     ],
+     "answer": 0,
+     "explain": "Both are needed.",
+     "marks": 1
+    },
+    {
+     "id": "chem.alloys_corrosion.q2",
+     "kind": "exam",
+     "prompt": "Steel is an alloy of iron and...",
+     "options": [
+      "carbon",
+      "zinc",
+      "copper"
+     ],
+     "answer": 0,
+     "explain": "Carbon hardens the iron.",
+     "marks": 2
+    },
+    {
+     "id": "chem.alloys_corrosion.q3",
+     "kind": "exam",
+     "prompt": "Galvanising coats iron with...",
+     "options": [
+      "zinc",
+      "tin",
+      "paint"
+     ],
+     "answer": 0,
+     "explain": "Zinc sacrifices itself.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The works' iron drying racks rust within weeks of the rainy season, staining every batch of cloth.",
+    "conflict": "The dyers paint the racks, the paint flakes, and the rust returns before the next order.",
+    "mission": "Test the corrosion conditions, choose a protection method that survives the humidity, and treat the racks properly.",
+    "resolution": "The racks are galvanised, the staining stops, and the works keeps a maintenance calendar.",
+    "recall_prompt": "No water or no oxygen means no rust.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The works' iron drying racks rust within weeks of the rainy season, staining every batch of cloth."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The dyers paint the racks, the paint flakes, and the rust returns before the next order."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test the corrosion conditions, choose a protection method that survives the humidity, and treat the racks properly."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Pure metals are often soft, so they are mixed to make alloys that are harder or more resistant. Iron rusts when water and oxygen meet its surface, forming hydrated iron oxide. Blocking either the water or the oxygen stops the reaction, which is what paint, grease and zinc coatings do."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Steel is iron with carbon; brass is copper with zinc."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why a galvanised nail rusts more slowly than a plain nail."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which two substances are needed for iron to rust?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The racks are galvanised, the staining stops, and the works keeps a maintenance calendar."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "No water or no oxygen means no rust."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.nitrogen_compounds",
+   "title": "Nitrogen and Its Compounds",
+   "section": "Metals and Environmental Chemistry",
+   "objectives": [
+    "Describe the manufacture of ammonia and nitric acid",
+    "Explain the use and impact of nitrogen fertilisers"
+   ],
+   "key_ideas": [
+    "Ammonia is made from nitrogen and hydrogen in the Haber process.",
+    "Ammonia is oxidised to nitric acid in the Ostwald process.",
+    "Fertilisers boost yields but can pollute water."
+   ],
+   "explanation": "Nitrogen gas is unreactive, so it must be fixed into compounds before plants can use it. The Haber process combines it with hydrogen over an iron catalyst, and the ammonia is either used directly or oxidised to nitric acid. Fertilisers made from these compounds feed crops, but runoff can cause algal blooms.",
+   "formula": "N₂ + 3H₂ ⇌ 2NH₃",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "air",
+     "nitrogen",
+     "Haber reactor",
+     "ammonia",
+     "fertiliser"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Ammonium nitrate is a common nitrogen fertiliser.",
+     "detail": "It supplies nitrogen in a soluble form."
+    }
+   ],
+   "worked_example": {
+    "prompt": "State the conditions used in the Haber process.",
+    "steps": [
+     "Temperature around 450 °C balances rate and yield.",
+     "Pressure around 200 atmospheres favours ammonia.",
+     "Iron is the catalyst."
+    ],
+    "answer": "About 450 °C, 200 atm, iron catalyst"
+   },
+   "guided": {
+    "prompt": "What catalyst is used in the Haber process?",
+    "hint": "It is a metal.",
+    "answer": "Iron"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Haber process",
+      "definition": "Industrial ammonia synthesis."
+     },
+     {
+      "term": "Ostwald process",
+      "definition": "Industrial nitric acid production."
+     },
+     {
+      "term": "Fertiliser",
+      "definition": "A substance supplying plant nutrients."
+     },
+     {
+      "term": "Eutrophication",
+      "definition": "Nutrient enrichment causing algal growth."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.nitrogen_compounds.q1",
+     "kind": "retrieval",
+     "prompt": "The Haber process makes...",
+     "options": [
+      "ammonia",
+      "nitric acid",
+      "nitrogen gas"
+     ],
+     "answer": 0,
+     "explain": "N₂ and H₂ form NH₃.",
+     "marks": 1
+    },
+    {
+     "id": "chem.nitrogen_compounds.q2",
+     "kind": "exam",
+     "prompt": "Ammonia is oxidised industrially to...",
+     "options": [
+      "nitric acid",
+      "nitrogen gas",
+      "ammonium sulfate"
+     ],
+     "answer": 0,
+     "explain": "The Ostwald process makes nitric acid.",
+     "marks": 2
+    },
+    {
+     "id": "chem.nitrogen_compounds.q3",
+     "kind": "exam",
+     "prompt": "Excess fertiliser runoff can cause...",
+     "options": [
+      "algal blooms",
+      "acid rain",
+      "ozone holes"
+     ],
+     "answer": 0,
+     "explain": "Nutrients feed algae.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The river beside the dye works turns green each dry season, and the fish begin to die.",
+    "conflict": "The dyers blame the upstream farm, the farmer blames the works, and the cause cannot be proved.",
+    "mission": "Test the river for nitrate, trace it to fertiliser runoff, and agree a buffer strip with the farm.",
+    "resolution": "The nitrate level falls, the algae clear, and both businesses sign the buffer agreement.",
+    "recall_prompt": "Fix nitrogen, make ammonia, feed crops, watch the water.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The river beside the dye works turns green each dry season, and the fish begin to die."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The dyers blame the upstream farm, the farmer blames the works, and the cause cannot be proved."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test the river for nitrate, trace it to fertiliser runoff, and agree a buffer strip with the farm."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Nitrogen gas is unreactive, so it must be fixed into compounds before plants can use it. The Haber process combines it with hydrogen over an iron catalyst, and the ammonia is either used directly or oxidised to nitric acid. Fertilisers made from these compounds feed crops, but runoff can cause algal blooms."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Ammonium nitrate is a common nitrogen fertiliser."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "State the conditions used in the Haber process."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What catalyst is used in the Haber process?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The nitrate level falls, the algae clear, and both businesses sign the buffer agreement."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Fix nitrogen, make ammonia, feed crops, watch the water."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.sulphur_compounds",
+   "title": "Sulphur and Its Compounds",
+   "section": "Metals and Environmental Chemistry",
+   "objectives": [
+    "Describe the contact process",
+    "Explain the formation and effects of acid rain"
+   ],
+   "key_ideas": [
+    "Sulphur dioxide is oxidised to sulphur trioxide over a vanadium catalyst.",
+    "Sulphur trioxide dissolves to form sulfuric acid.",
+    "Sulphur dioxide in the atmosphere contributes to acid rain."
+   ],
+   "explanation": "Sulfuric acid is the most widely used industrial acid, made by burning sulphur and oxidising the dioxide. The same sulphur dioxide escapes from burning fuel and smelting, where it dissolves in rainwater to form acid rain, which corrodes metals and damages crops.",
+   "formula": "2SO₂ + O₂ ⇌ 2SO₃",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "sulphur burner",
+     "vanadium catalyst",
+     "absorption tower",
+     "acid rain"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Sulphur dioxide from a smelter can acidify a lake many kilometres away.",
+     "detail": "The gas travels before it dissolves."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why the contact process uses a catalyst.",
+    "steps": [
+     "The oxidation of sulphur dioxide is slow at moderate temperature.",
+     "Vanadium(V) oxide speeds the reaction.",
+     "The plant reaches equilibrium faster without changing the final position."
+    ],
+    "answer": "To reach equilibrium faster"
+   },
+   "guided": {
+    "prompt": "What acid is formed when sulphur dioxide dissolves in rain?",
+    "hint": "It is a weak acid in rain but a strong industrial acid when fully oxidised.",
+    "answer": "Sulphurous acid"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Contact process",
+      "definition": "Industrial sulfuric acid production."
+     },
+     {
+      "term": "Acid rain",
+      "definition": "Rain made acidic by dissolved gases."
+     },
+     {
+      "term": "Catalyst",
+      "definition": "A substance speeding a reaction."
+     },
+     {
+      "term": "Scrubber",
+      "definition": "A device removing pollutants from exhaust gas."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.sulphur_compounds.q1",
+     "kind": "retrieval",
+     "prompt": "Sulfuric acid is made by the...",
+     "options": [
+      "contact process",
+      "Haber process",
+      "Ostwald process"
+     ],
+     "answer": 0,
+     "explain": "Sulphur dioxide is oxidised.",
+     "marks": 1
+    },
+    {
+     "id": "chem.sulphur_compounds.q2",
+     "kind": "exam",
+     "prompt": "The catalyst in the contact process is...",
+     "options": [
+      "vanadium(V) oxide",
+      "iron",
+      "platinum only"
+     ],
+     "answer": 0,
+     "explain": "Vanadium(V) oxide is used.",
+     "marks": 2
+    },
+    {
+     "id": "chem.sulphur_compounds.q3",
+     "kind": "exam",
+     "prompt": "Acid rain is mainly caused by...",
+     "options": [
+      "sulphur and nitrogen oxides",
+      "carbon dioxide only",
+      "ozone"
+     ],
+     "answer": 0,
+     "explain": "These oxides form acids in water.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The dye works' roof and gutters corrode within two years, and the metal supplier refuses to replace them.",
+    "conflict": "The corrosion is blamed on the river air, and the works cannot prove what is eating the metal.",
+    "mission": "Test the rainwater for acidity and sulfate, identify the nearby source, and propose a scrubber for the furnace.",
+    "resolution": "The scrubber cuts the emissions, the gutters last, and the works measures rainwater every month.",
+    "recall_prompt": "Burn sulphur, oxidise it, dissolve it; watch the rain.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The dye works' roof and gutters corrode within two years, and the metal supplier refuses to replace them."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The corrosion is blamed on the river air, and the works cannot prove what is eating the metal."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test the rainwater for acidity and sulfate, identify the nearby source, and propose a scrubber for the furnace."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Sulfuric acid is the most widely used industrial acid, made by burning sulphur and oxidising the dioxide. The same sulphur dioxide escapes from burning fuel and smelting, where it dissolves in rainwater to form acid rain, which corrodes metals and damages crops."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Sulphur dioxide from a smelter can acidify a lake many kilometres away."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why the contact process uses a catalyst."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What acid is formed when sulphur dioxide dissolves in rain?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The scrubber cuts the emissions, the gutters last, and the works measures rainwater every month."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Burn sulphur, oxidise it, dissolve it; watch the rain."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chem.environmental",
+   "title": "Environmental Chemistry",
+   "section": "Metals and Environmental Chemistry",
+   "objectives": [
+    "Identify the main air and water pollutants",
+    "Describe treatment of water and waste"
+   ],
+   "key_ideas": [
+    "Carbon dioxide and methane are greenhouse gases.",
+    "Water is treated by screening, sedimentation, filtration and chlorination.",
+    "Reducing, reusing and recycling limit waste."
+   ],
+   "explanation": "Industrial chemistry has costs. Burning fuel adds greenhouse gases, untreated effluent poisons rivers, and non-biodegradable waste persists. Treatment and reduction tackle the problem from both ends: clean what must be released, and release less in the first place.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "screening",
+     "sedimentation",
+     "filtration",
+     "chlorination",
+     "safe water"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Chlorination kills pathogens in treated water.",
+     "detail": "It is the final disinfection step."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why water is chlorinated last.",
+    "steps": [
+     "Filtration removes suspended solids and some organisms.",
+     "Chlorine then kills remaining pathogens.",
+     "Adding chlorine last keeps it effective in the finished water."
+    ],
+    "answer": "To disinfect after particles are removed"
+   },
+   "guided": {
+    "prompt": "Which gas is the main greenhouse gas from burning fossil fuels?",
+    "hint": "It is also produced by respiration.",
+    "answer": "Carbon dioxide"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Pollutant",
+      "definition": "A substance harming the environment."
+     },
+     {
+      "term": "Greenhouse gas",
+      "definition": "A gas trapping heat in the atmosphere."
+     },
+     {
+      "term": "Effluent",
+      "definition": "Liquid waste discharged into the environment."
+     },
+     {
+      "term": "Biodegradable",
+      "definition": "Capable of being broken down by organisms."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "chem.environmental.q1",
+     "kind": "retrieval",
+     "prompt": "Chlorination of water is used to...",
+     "options": [
+      "kill pathogens",
+      "remove colour",
+      "soften it"
+     ],
+     "answer": 0,
+     "explain": "Chlorine disinfects.",
+     "marks": 1
+    },
+    {
+     "id": "chem.environmental.q2",
+     "kind": "exam",
+     "prompt": "The main greenhouse gas from fossil fuels is...",
+     "options": [
+      "carbon dioxide",
+      "oxygen",
+      "nitrogen"
+     ],
+     "answer": 0,
+     "explain": "CO₂ traps heat.",
+     "marks": 2
+    },
+    {
+     "id": "chem.environmental.q3",
+     "kind": "exam",
+     "prompt": "The best waste strategy is to...",
+     "options": [
+      "reduce, reuse, recycle",
+      "burn everything",
+      "dump at sea"
+     ],
+     "answer": 0,
+     "explain": "Prevention comes first.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
+    "hook": "The dye works discharges hot, coloured water into the river, and the downstream village complains its fish have gone.",
+    "conflict": "The works denies responsibility, the village blocks the road, and the dispute reaches the local council.",
+    "mission": "Test the effluent for colour, heat and oxygen demand, design a settling and cooling stage, and agree a discharge standard.",
+    "resolution": "The effluent clears, the fish return, and the works posts its discharge results on the gate.",
+    "recall_prompt": "Clean what you release, and release less.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The dye works discharges hot, coloured water into the river, and the downstream village complains its fish have gone."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The works denies responsibility, the village blocks the road, and the dispute reaches the local council."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test the effluent for colour, heat and oxygen demand, design a settling and cooling stage, and agree a discharge standard."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Industrial chemistry has costs. Burning fuel adds greenhouse gases, untreated effluent poisons rivers, and non-biodegradable waste persists. Treatment and reduction tackle the problem from both ends: clean what must be released, and release less in the first place."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Chlorination kills pathogens in treated water."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why water is chlorinated last."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which gas is the main greenhouse gas from burning fossil fuels?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The effluent clears, the fish return, and the works posts its discharge results on the gate."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Clean what you release, and release less."
+     }
+    ]
+   }
+  }
+ ]
+}
