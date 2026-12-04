@@ -1,0 +1,5969 @@
+{
+ "id": "english",
+ "name": "English Language",
+ "tagline": "The words that carry every other subject.",
+ "exam": "Core — compulsory for every 2026/2027 WAEC candidate",
+ "accent": "E98C69",
+ "syllabus": {
+  "source": [
+   "https://waecsyllabus.com/english-language/",
+   "https://waeccbt.com/pdf/english-language-waec-syllabus.pdf",
+   "https://waec2027.com/wp-content/uploads/2026/08/ENGLISH-LANGUAGE.pdf"
+  ],
+  "retrieved": "2026-12-04",
+  "version": "WAEC English Language, 2026/2027 cycle",
+  "status": "papers and section outline verified against published syllabus copies; PALIM topic split authored from those sections"
+ },
+ "sections": [
+  {
+   "name": "Lexis",
+   "topic_ids": [
+    "engl.vocabulary_fields",
+    "engl.synonyms_antonyms",
+    "engl.idioms",
+    "engl.figurative_language",
+    "engl.word_formation"
+   ]
+  },
+  {
+   "name": "Structure",
+   "topic_ids": [
+    "engl.nouns_pronouns",
+    "engl.verbs_tenses",
+    "engl.concord",
+    "engl.adjectives_adverbs",
+    "engl.prepositions",
+    "engl.conjunctions",
+    "engl.articles_determiners",
+    "engl.phrases_clauses",
+    "engl.sentence_types",
+    "engl.question_tags",
+    "engl.reported_speech",
+    "engl.passive_voice",
+    "engl.conditionals",
+    "engl.modals",
+    "engl.punctuation"
+   ]
+  },
+  {
+   "name": "Comprehension and Summary",
+   "topic_ids": [
+    "engl.comprehension_strategies",
+    "engl.summary_writing"
+   ]
+  },
+  {
+   "name": "Continuous Writing",
+   "topic_ids": [
+    "engl.narrative_essay",
+    "engl.argumentative_essay",
+    "engl.expository_essay",
+    "engl.formal_letter",
+    "engl.informal_letter",
+    "engl.register_tone"
+   ]
+  },
+  {
+   "name": "Oral English",
+   "topic_ids": [
+    "engl.vowel_sounds",
+    "engl.consonant_sounds",
+    "engl.stress_intonation"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "engl.vocabulary_fields",
+   "title": "Vocabulary of Everyday Fields",
+   "section": "Lexis",
+   "objectives": [
+    "Use the precise word for a field of work",
+    "Choose the word that fits a context rather than a dictionary gloss"
+   ],
+   "key_ideas": [
+    "Every field has words that look ordinary but mean something specific inside it.",
+    "A synonym is only correct if it fits the register and the collocation.",
+    "Learn words in phrases, because words travel with their neighbours."
+   ],
+   "explanation": "WAEC lexis tests whether you can choose the word a real speaker of the field would use. 'Prescribe' belongs to medicine, 'invoice' to commerce, 'bail' to law, 'harvest' to farming. Learning a word in a sentence makes the choice obvious in the exam.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "field",
+     "word",
+     "collocation",
+     "sentence"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A doctor writes a prescription; a trader writes an invoice; a court grants bail.",
+     "detail": "Each sentence uses the field's own verb, not a general one."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Choose the best word: The farmer decided to ___ his yams before the rain came.",
+    "steps": [
+     "The field is farming.",
+     "The action is collecting a mature crop.",
+     "The farming verb is harvest, not collect or gather."
+    ],
+    "answer": "harvest"
+   },
+   "guided": {
+    "prompt": "Which word belongs to banking: teller, waiter or dealer?",
+    "hint": "Think of who counts money across a counter.",
+    "answer": "teller"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Register",
+      "definition": "The vocabulary suited to a particular situation."
+     },
+     {
+      "term": "Collocation",
+      "definition": "Words that habitually appear together."
+     },
+     {
+      "term": "Invoice",
+      "definition": "A commercial document requesting payment."
+     },
+     {
+      "term": "Prescription",
+      "definition": "A doctor's written order for medicine."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.vocabulary_fields.q1",
+     "kind": "retrieval",
+     "prompt": "A bank official who serves customers at the counter is a...",
+     "options": [
+      "teller",
+      "cashier clerk",
+      "accountant"
+     ],
+     "answer": 0,
+     "explain": "The counter officer in a bank is the teller.",
+     "marks": 1
+    },
+    {
+     "id": "engl.vocabulary_fields.q2",
+     "kind": "exam",
+     "prompt": "The legal term for money paid to release an accused person is...",
+     "options": [
+      "bail",
+      "fine",
+      "levy"
+     ],
+     "answer": 0,
+     "explain": "Bail secures release pending trial; a fine is a punishment.",
+     "marks": 2
+    },
+    {
+     "id": "engl.vocabulary_fields.q3",
+     "kind": "exam",
+     "prompt": "A doctor's written instruction for medicine is a...",
+     "options": [
+      "prescription",
+      "receipt",
+      "recipe"
+     ],
+     "answer": 0,
+     "explain": "Prescription is the medical term.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The school notice board announces a harvest sale, but it is written in words borrowed from a law court.",
+    "conflict": "Parents arrive expecting an auction of land, traders bring bid forms, and the actual yam sale is nearly cancelled.",
+    "mission": "Replace each borrowed word with the word the field actually uses, then rewrite the notice in plain school English.",
+    "resolution": "The rewritten notice brings the right crowd, and Mr Adeyemi pins a rule beside it: every field has its own verbs.",
+    "recall_prompt": "Learn the word with the field, not from a dictionary alone.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The school notice board announces a harvest sale, but it is written in words borrowed from a law court."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "Parents arrive expecting an auction of land, traders bring bid forms, and the actual yam sale is nearly cancelled."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Replace each borrowed word with the word the field actually uses, then rewrite the notice in plain school English."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "WAEC lexis tests whether you can choose the word a real speaker of the field would use. 'Prescribe' belongs to medicine, 'invoice' to commerce, 'bail' to law, 'harvest' to farming. Learning a word in a sentence makes the choice obvious in the exam."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A doctor writes a prescription; a trader writes an invoice; a court grants bail."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Choose the best word: The farmer decided to ___ his yams before the rain came."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which word belongs to banking: teller, waiter or dealer?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The rewritten notice brings the right crowd, and Mr Adeyemi pins a rule beside it: every field has its own verbs."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Learn the word with the field, not from a dictionary alone."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.synonyms_antonyms",
+   "title": "Synonyms and Antonyms",
+   "section": "Lexis",
+   "objectives": [
+    "Choose the closest synonym in context",
+    "Identify opposites without changing the sense relation"
+   ],
+   "key_ideas": [
+    "Synonyms share a core meaning but differ in strength and register.",
+    "Antonyms are opposites on the same scale of meaning.",
+    "Context decides which near-synonym is correct."
+   ],
+   "explanation": "A synonym is rarely an exact double. 'Refuse', 'decline' and 'reject' all say no, but with different force and politeness. The exam asks which option can replace the word in the sentence without changing the meaning or the tone.",
+   "formula": "none",
+   "diagram": {
+    "kind": "bar",
+    "labels": [
+     "weak",
+     "neutral",
+     "strong",
+     "opposite"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'The headmaster declined the invitation' cannot become 'refused' without sounding ruder.",
+     "detail": "Decline is the politer synonym."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Choose the word closest in meaning: The chairman was furious about the missing file.",
+    "steps": [
+     "Furious is a strong word for anger.",
+     "Angry matches the meaning without the extreme force.",
+     "Annoyed is too weak; enraged is too strong."
+    ],
+    "answer": "angry"
+   },
+   "guided": {
+    "prompt": "Give an antonym of 'scarce'.",
+    "hint": "Think of what you have when nothing is scarce.",
+    "answer": "abundant"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Synonym",
+      "definition": "A word close in meaning to another."
+     },
+     {
+      "term": "Antonym",
+      "definition": "A word opposite in meaning."
+     },
+     {
+      "term": "Connotation",
+      "definition": "The feeling a word carries beyond its meaning."
+     },
+     {
+      "term": "Register",
+      "definition": "The level of formality of a word or phrase."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.synonyms_antonyms.q1",
+     "kind": "retrieval",
+     "prompt": "Which is closest in meaning to 'diligent'?",
+     "options": [
+      "hard-working",
+      "intelligent",
+      "cheerful"
+     ],
+     "answer": 0,
+     "explain": "Diligence is steady effort, not cleverness.",
+     "marks": 1
+    },
+    {
+     "id": "engl.synonyms_antonyms.q2",
+     "kind": "exam",
+     "prompt": "The antonym of 'generous' is...",
+     "options": [
+      "stingy",
+      "wealthy",
+      "generous"
+     ],
+     "answer": 0,
+     "explain": "Stingy is the opposite on the same scale.",
+     "marks": 2
+    },
+    {
+     "id": "engl.synonyms_antonyms.q3",
+     "kind": "exam",
+     "prompt": "'The evidence was sufficient' can be rewritten as...",
+     "options": [
+      "The evidence was enough",
+      "The evidence was excessive",
+      "The evidence was doubtful"
+     ],
+     "answer": 0,
+     "explain": "Sufficient means enough.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "Two prefects write rival notices about the same lost bell, one calling it 'mislaid' and the other 'stolen'.",
+    "conflict": "The accused porter is nearly punished because a synonym was chosen with too much force.",
+    "mission": "Match each word to its true strength, replace the accusation with the word the evidence supports, and post one notice.",
+    "resolution": "The porter is cleared, and the prefects learn that a synonym can carry an accusation.",
+    "recall_prompt": "Closest meaning, same tone: check both.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "Two prefects write rival notices about the same lost bell, one calling it 'mislaid' and the other 'stolen'."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The accused porter is nearly punished because a synonym was chosen with too much force."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Match each word to its true strength, replace the accusation with the word the evidence supports, and post one notice."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "A synonym is rarely an exact double. 'Refuse', 'decline' and 'reject' all say no, but with different force and politeness. The exam asks which option can replace the word in the sentence without changing the meaning or the tone."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "bar"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'The headmaster declined the invitation' cannot become 'refused' without sounding ruder."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Choose the word closest in meaning: The chairman was furious about the missing file."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Give an antonym of 'scarce'."
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The porter is cleared, and the prefects learn that a synonym can carry an accusation."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Closest meaning, same tone: check both."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.idioms",
+   "title": "Idioms and Collocations",
+   "section": "Lexis",
+   "objectives": [
+    "Interpret idioms from context",
+    "Use fixed expressions in their correct form"
+   ],
+   "key_ideas": [
+    "An idiom's meaning cannot be built from its separate words.",
+    "Collocations are words that habitually travel together.",
+    "The tense and article inside a fixed expression usually do not change."
+   ],
+   "explanation": "'To bury the hatchet' has nothing to do with hatchets; it means to end a quarrel. Idioms are learned whole. Collocations such as 'make a decision' and 'take a decision' vary by variety, but 'do a decision' is wrong in both.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "words",
+     "fixed phrase",
+     "figurative meaning"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'She passed with flying colours' means she passed excellently.",
+     "detail": "The colours are figurative, not real flags."
+    }
+   ],
+   "worked_example": {
+    "prompt": "What does 'the principal turned a deaf ear to the plea' mean?",
+    "steps": [
+     "The phrase is figurative, not about hearing.",
+     "Turning a deaf ear means refusing to listen.",
+     "It means he ignored the plea."
+    ],
+    "answer": "He ignored it"
+   },
+   "guided": {
+    "prompt": "Complete the collocation: 'to ___ a decision'.",
+    "hint": "The verb usually paired with decision is not 'do'.",
+    "answer": "make"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Idiom",
+      "definition": "A fixed phrase with a figurative meaning."
+     },
+     {
+      "term": "Collocation",
+      "definition": "A habitual word partnership."
+     },
+     {
+      "term": "Literal",
+      "definition": "Meaning exactly what the words say."
+     },
+     {
+      "term": "Figurative",
+      "definition": "Meaning beyond the literal words."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.idioms.q1",
+     "kind": "retrieval",
+     "prompt": "'To bury the hatchet' means to...",
+     "options": [
+      "end a quarrel",
+      "hide evidence",
+      "plant a tree"
+     ],
+     "answer": 0,
+     "explain": "The idiom means making peace.",
+     "marks": 1
+    },
+    {
+     "id": "engl.idioms.q2",
+     "kind": "exam",
+     "prompt": "'He is the apple of his mother's eye' means he is...",
+     "options": [
+      "greatly loved",
+      "always hungry",
+      "very tall"
+     ],
+     "answer": 0,
+     "explain": "It describes a favourite child.",
+     "marks": 2
+    },
+    {
+     "id": "engl.idioms.q3",
+     "kind": "exam",
+     "prompt": "Choose the correct collocation.",
+     "options": [
+      "make progress",
+      "do progress",
+      "take progress"
+     ],
+     "answer": 0,
+     "explain": "English pairs progress with make.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "A visiting inspector says the school must 'pull up its socks', and the whole assembly begins tugging at their socks.",
+    "conflict": "The misunderstanding spreads until the inspector's report is read as a comment on uniform.",
+    "mission": "Explain idiom by idiom what the report actually demands, then rewrite it in literal language the assembly can act on.",
+    "resolution": "The school pulls up its results instead of its socks, and the inspector's next visit is a celebration.",
+    "recall_prompt": "Idioms are learned whole; the words do not add up.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A visiting inspector says the school must 'pull up its socks', and the whole assembly begins tugging at their socks."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The misunderstanding spreads until the inspector's report is read as a comment on uniform."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Explain idiom by idiom what the report actually demands, then rewrite it in literal language the assembly can act on."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "'To bury the hatchet' has nothing to do with hatchets; it means to end a quarrel. Idioms are learned whole. Collocations such as 'make a decision' and 'take a decision' vary by variety, but 'do a decision' is wrong in both."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'She passed with flying colours' means she passed excellently."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "What does 'the principal turned a deaf ear to the plea' mean?"
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Complete the collocation: 'to ___ a decision'."
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The school pulls up its results instead of its socks, and the inspector's next visit is a celebration."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Idioms are learned whole; the words do not add up."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.figurative_language",
+   "title": "Figurative Language",
+   "section": "Lexis",
+   "objectives": [
+    "Identify similes, metaphors and personification",
+    "Explain the effect of a figure of speech"
+   ],
+   "key_ideas": [
+    "A simile compares using like or as; a metaphor states the comparison directly.",
+    "Personification gives human qualities to non-human things.",
+    "Figurative language is recognised by the fact that a literal reading fails."
+   ],
+   "explanation": "Figures of speech compress an idea into an image. 'The market was a sea of heads' is a metaphor; 'like a sea' would make it a simile. The exam often asks you to name the figure and then say what it suggests, so always give both.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "literal words",
+     "comparison",
+     "image",
+     "effect"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'The wind whispered through the palms' personifies the wind.",
+     "detail": "Whispering is a human act."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Name the figure and explain: 'Her voice was velvet.'",
+    "steps": [
+     "No 'like' or 'as' appears, so it is not a simile.",
+     "A voice is directly called velvet, which is a metaphor.",
+     "The image suggests smoothness and luxury."
+    ],
+    "answer": "Metaphor: it suggests a smooth, rich voice."
+   },
+   "guided": {
+    "prompt": "Name the figure in 'He fought like a lion'.",
+    "hint": "The word 'like' signals the comparison.",
+    "answer": "Simile"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Simile",
+      "definition": "A comparison using like or as."
+     },
+     {
+      "term": "Metaphor",
+      "definition": "A direct comparison without like or as."
+     },
+     {
+      "term": "Personification",
+      "definition": "Giving human traits to non-human things."
+     },
+     {
+      "term": "Hyperbole",
+      "definition": "Deliberate exaggeration for effect."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.figurative_language.q1",
+     "kind": "retrieval",
+     "prompt": "'The classroom was an oven' is an example of...",
+     "options": [
+      "metaphor",
+      "simile",
+      "onomatopoeia"
+     ],
+     "answer": 0,
+     "explain": "It states the comparison without like or as.",
+     "marks": 1
+    },
+    {
+     "id": "engl.figurative_language.q2",
+     "kind": "exam",
+     "prompt": "'As brave as a lion' is a...",
+     "options": [
+      "simile",
+      "metaphor",
+      "hyperbole"
+     ],
+     "answer": 0,
+     "explain": "The word as signals a simile.",
+     "marks": 2
+    },
+    {
+     "id": "engl.figurative_language.q3",
+     "kind": "exam",
+     "prompt": "Giving human qualities to an object is called...",
+     "options": [
+      "personification",
+      "alliteration",
+      "irony"
+     ],
+     "answer": 0,
+     "explain": "Personification humanises the non-human.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "A visiting poet describes the school's broken bell as 'a cracked voice in the courtyard', and the caretaker orders a new bell.",
+    "conflict": "The headmaster thinks the poet has insulted the school, and the poem is nearly banned from the prize day programme.",
+    "mission": "Separate the literal claim from the image, explain what the figure suggests, and show that no insult was intended.",
+    "resolution": "The poem is read on prize day, and the cracked bell is kept as a monument to the line.",
+    "recall_prompt": "Name the figure, then say what image it creates.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A visiting poet describes the school's broken bell as 'a cracked voice in the courtyard', and the caretaker orders a new bell."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The headmaster thinks the poet has insulted the school, and the poem is nearly banned from the prize day programme."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Separate the literal claim from the image, explain what the figure suggests, and show that no insult was intended."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Figures of speech compress an idea into an image. 'The market was a sea of heads' is a metaphor; 'like a sea' would make it a simile. The exam often asks you to name the figure and then say what it suggests, so always give both."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'The wind whispered through the palms' personifies the wind."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Name the figure and explain: 'Her voice was velvet.'"
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Name the figure in 'He fought like a lion'."
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The poem is read on prize day, and the cracked bell is kept as a monument to the line."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Name the figure, then say what image it creates."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.word_formation",
+   "title": "Word Formation",
+   "section": "Lexis",
+   "objectives": [
+    "Build words with prefixes and suffixes",
+    "Choose the correct form of a word for a sentence"
+   ],
+   "key_ideas": [
+    "A prefix changes meaning; a suffix often changes word class.",
+    "The same root can yield a noun, verb, adjective and adverb.",
+    "Spelling changes at some boundaries, such as happy to happiness."
+   ],
+   "explanation": "English builds new words by adding pieces to a root. 'Care' becomes 'careful', 'careless', 'carefully' and 'carefulness'. The exam usually supplies the root in brackets and asks for the form the sentence needs, so decide the word class first.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "root",
+     "prefix",
+     "suffix",
+     "new word class"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "From 'strong': strength (noun), strengthen (verb), strongly (adverb).",
+     "detail": "The class changes with the ending."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Complete: Her ___ (kind) surprised the whole class.",
+    "steps": [
+     "The sentence needs a noun as the subject.",
+     "The noun form of kind is kindness.",
+     "Her kindness surprised the whole class."
+    ],
+    "answer": "kindness"
+   },
+   "guided": {
+    "prompt": "What is the adverb formed from 'quick'?",
+    "hint": "Most adverbs add -ly to the adjective.",
+    "answer": "quickly"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Prefix",
+      "definition": "A word part added at the front."
+     },
+     {
+      "term": "Suffix",
+      "definition": "A word part added at the end."
+     },
+     {
+      "term": "Root",
+      "definition": "The core part carrying the basic meaning."
+     },
+     {
+      "term": "Word class",
+      "definition": "The grammatical category of a word."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.word_formation.q1",
+     "kind": "retrieval",
+     "prompt": "The noun form of 'decide' is...",
+     "options": [
+      "decision",
+      "decisive",
+      "decidedly"
+     ],
+     "answer": 0,
+     "explain": "Decision is the noun.",
+     "marks": 1
+    },
+    {
+     "id": "engl.word_formation.q2",
+     "kind": "exam",
+     "prompt": "Which prefix makes 'possible' mean not possible?",
+     "options": [
+      "im-",
+      "un-",
+      "dis-"
+     ],
+     "answer": 0,
+     "explain": "Impossible uses im- before p.",
+     "marks": 2
+    },
+    {
+     "id": "engl.word_formation.q3",
+     "kind": "exam",
+     "prompt": "The adjective formed from 'danger' is...",
+     "options": [
+      "dangerous",
+      "dangerously",
+      "danger"
+     ],
+     "answer": 0,
+     "explain": "Dangerous is the adjective.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The school's speech-day programme prints 'The headmaster will speech to the parents', and the printers refuse to redo it free.",
+    "conflict": "Parents read the error as a joke at the school's expense, and the headmaster refuses to speak at all.",
+    "mission": "Rebuild each wrong word from its root, agree the right word class for every slot, and correct the programme by hand.",
+    "resolution": "The programme is corrected before noon, and the headmaster speaks after all.",
+    "recall_prompt": "Decide the word class the sentence needs, then build the form.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The school's speech-day programme prints 'The headmaster will speech to the parents', and the printers refuse to redo it free."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "Parents read the error as a joke at the school's expense, and the headmaster refuses to speak at all."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Rebuild each wrong word from its root, agree the right word class for every slot, and correct the programme by hand."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "English builds new words by adding pieces to a root. 'Care' becomes 'careful', 'careless', 'carefully' and 'carefulness'. The exam usually supplies the root in brackets and asks for the form the sentence needs, so decide the word class first."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "From 'strong': strength (noun), strengthen (verb), strongly (adverb)."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Complete: Her ___ (kind) surprised the whole class."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What is the adverb formed from 'quick'?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The programme is corrected before noon, and the headmaster speaks after all."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Decide the word class the sentence needs, then build the form."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.nouns_pronouns",
+   "title": "Nouns and Pronouns",
+   "section": "Structure",
+   "objectives": [
+    "Use singular and plural forms correctly",
+    "Match pronouns to their antecedents and case"
+   ],
+   "key_ideas": [
+    "Countable nouns take plurals; uncountable nouns do not.",
+    "Subject pronouns take the subject case; object pronouns take the object case.",
+    "A pronoun must agree with the noun it replaces in number and gender."
+   ],
+   "explanation": "Pronouns replace nouns to avoid repetition, but the replacement must fit the grammar of the slot. 'Between you and me' is correct because between takes the object case. Collective nouns such as 'team' take a singular verb when acting as one body.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "noun",
+     "antecedent",
+     "pronoun",
+     "agreement"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'The girls lost their books' not 'her books'.",
+     "detail": "The pronoun agrees with a plural antecedent."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Choose the correct pronoun: The prize was shared between Ada and ___.",
+    "steps": [
+     "Between is a preposition, so it takes the object case.",
+     "The object form of I is me.",
+     "The prize was shared between Ada and me."
+    ],
+    "answer": "me"
+   },
+   "guided": {
+    "prompt": "What is the plural of 'child'?",
+    "hint": "It is an irregular plural, not childs.",
+    "answer": "children"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Antecedent",
+      "definition": "The noun a pronoun stands for."
+     },
+     {
+      "term": "Collective noun",
+      "definition": "A word naming a group as one body."
+     },
+     {
+      "term": "Countable",
+      "definition": "A noun that can be counted and pluralised."
+     },
+     {
+      "term": "Case",
+      "definition": "The form a pronoun takes for its job in the sentence."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.nouns_pronouns.q1",
+     "kind": "retrieval",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "Each of the boys has his book.",
+      "Each of the boys have their book.",
+      "Each of the boys have his book."
+     ],
+     "answer": 0,
+     "explain": "Each is singular and takes a singular verb and pronoun.",
+     "marks": 1
+    },
+    {
+     "id": "engl.nouns_pronouns.q2",
+     "kind": "exam",
+     "prompt": "The plural of 'criterion' is...",
+     "options": [
+      "criteria",
+      "criterions",
+      "criterion"
+     ],
+     "answer": 0,
+     "explain": "Criteria is the Greek plural.",
+     "marks": 2
+    },
+    {
+     "id": "engl.nouns_pronouns.q3",
+     "kind": "exam",
+     "prompt": "'Between you and ___' takes which pronoun?",
+     "options": [
+      "me",
+      "I",
+      "myself"
+     ],
+     "answer": 0,
+     "explain": "A preposition takes the object case.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The prize list reads 'Each of the winners must collect their certificate from the office', and the office cannot decide who should come.",
+    "conflict": "Every winner sends a friend, the certificates are handed to the wrong people, and the list is suspended.",
+    "mission": "Repair every pronoun and agreement slip, then rewrite the instruction so each winner knows exactly what to do.",
+    "resolution": "The list is reissued with pronouns that point at one person only, and the certificates reach their owners.",
+    "recall_prompt": "A pronoun must agree with the noun it replaces.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The prize list reads 'Each of the winners must collect their certificate from the office', and the office cannot decide who should come."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "Every winner sends a friend, the certificates are handed to the wrong people, and the list is suspended."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Repair every pronoun and agreement slip, then rewrite the instruction so each winner knows exactly what to do."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Pronouns replace nouns to avoid repetition, but the replacement must fit the grammar of the slot. 'Between you and me' is correct because between takes the object case. Collective nouns such as 'team' take a singular verb when acting as one body."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'The girls lost their books' not 'her books'."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Choose the correct pronoun: The prize was shared between Ada and ___."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What is the plural of 'child'?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The list is reissued with pronouns that point at one person only, and the certificates reach their owners."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "A pronoun must agree with the noun it replaces."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.verbs_tenses",
+   "title": "Verbs and Tenses",
+   "section": "Structure",
+   "objectives": [
+    "Choose the tense the time markers demand",
+    "Keep tenses consistent inside a passage"
+   ],
+   "key_ideas": [
+    "Simple tenses state facts; continuous tenses show ongoing action; perfect tenses link two times.",
+    "Time markers such as 'since', 'ago' and 'already' narrow the tense.",
+    "Reported speech and narratives usually shift tense back one step."
+   ],
+   "explanation": "Tense is not decoration; it places the action on a timeline. 'I have lived here since 2019' links the past to now, while 'I lived here in 2019' closes the period. Read the time marker before choosing the form.",
+   "formula": "none",
+   "diagram": {
+    "kind": "number_line",
+    "labels": [
+     "past",
+     "present perfect",
+     "present",
+     "future"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'She has finished' means the result matters now; 'she finished' reports a closed past event.",
+     "detail": "The perfect tense connects to the present."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Choose the correct form: By the time we arrived, the rain ___.",
+    "steps": [
+     "Two past events, one earlier than the other.",
+     "The earlier event takes the past perfect.",
+     "The rain had stopped before we arrived."
+    ],
+    "answer": "had stopped"
+   },
+   "guided": {
+    "prompt": "Complete with the correct tense: He ___ (live) here since 2020.",
+    "hint": "Since marks a period continuing to now.",
+    "answer": "has lived"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Tense",
+      "definition": "The form of a verb that places an action in time."
+     },
+     {
+      "term": "Aspect",
+      "definition": "Whether an action is simple, continuous or perfect."
+     },
+     {
+      "term": "Past perfect",
+      "definition": "The tense for an action before another past action."
+     },
+     {
+      "term": "Time marker",
+      "definition": "A word such as since or ago that fixes the tense."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.verbs_tenses.q1",
+     "kind": "retrieval",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "She has been teaching here since 2018.",
+      "She is teaching here since 2018.",
+      "She teaches here since 2018."
+     ],
+     "answer": 0,
+     "explain": "Since with a continuing action takes the present perfect.",
+     "marks": 1
+    },
+    {
+     "id": "engl.verbs_tenses.q2",
+     "kind": "exam",
+     "prompt": "'By the time the bell rang, the pupils ___ out.'",
+     "options": [
+      "had gone",
+      "have gone",
+      "go"
+     ],
+     "answer": 0,
+     "explain": "The earlier past action takes the past perfect.",
+     "marks": 2
+    },
+    {
+     "id": "engl.verbs_tenses.q3",
+     "kind": "exam",
+     "prompt": "Which sentence reports a finished past event?",
+     "options": [
+      "I visited Kano last year.",
+      "I have visited Kano.",
+      "I am visiting Kano."
+     ],
+     "answer": 0,
+     "explain": "The simple past with a definite past time marker.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The school logbook mixes its tenses, so the same fire is recorded as happening, having happened and about to happen.",
+    "conflict": "The education officer cannot tell which events are finished, and the school's grant is held back pending a clear history.",
+    "mission": "Place every entry on a timeline, correct the tenses, and rewrite the log so past, present and future are unmistakable.",
+    "resolution": "The grant is released, and the logbook is rebound with the dates ruled down the margin.",
+    "recall_prompt": "Find the time marker first; it chooses the tense.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The school logbook mixes its tenses, so the same fire is recorded as happening, having happened and about to happen."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The education officer cannot tell which events are finished, and the school's grant is held back pending a clear history."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Place every entry on a timeline, correct the tenses, and rewrite the log so past, present and future are unmistakable."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Tense is not decoration; it places the action on a timeline. 'I have lived here since 2019' links the past to now, while 'I lived here in 2019' closes the period. Read the time marker before choosing the form."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "number_line"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'She has finished' means the result matters now; 'she finished' reports a closed past event."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Choose the correct form: By the time we arrived, the rain ___."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Complete with the correct tense: He ___ (live) here since 2020."
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The grant is released, and the logbook is rebound with the dates ruled down the margin."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Find the time marker first; it chooses the tense."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.concord",
+   "title": "Concord",
+   "section": "Structure",
+   "objectives": [
+    "Match subjects and verbs in number",
+    "Handle tricky subjects such as 'each', 'neither' and collective nouns"
+   ],
+   "key_ideas": [
+    "A singular subject takes a singular verb; a plural subject takes a plural verb.",
+    "Words between the subject and verb do not change the agreement.",
+    "Each, every, either and neither are singular."
+   ],
+   "explanation": "Concord is agreement between the subject and its verb. The trap is a phrase inserted between them: in 'the box of books is heavy', the subject is box, not books. Find the true subject before choosing the verb.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "subject",
+     "inserted phrase",
+     "true subject",
+     "verb agrees"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'The list of names was long' not 'were long'.",
+     "detail": "The subject is list."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Choose the correct verb: Neither the teacher nor the pupils ___ ready.",
+    "steps": [
+     "With neither...nor, the verb agrees with the nearer subject.",
+     "The nearer subject is pupils, which is plural.",
+     "So the verb is were."
+    ],
+    "answer": "were"
+   },
+   "guided": {
+    "prompt": "Choose the correct verb: Each of the girls ___ a pen.",
+    "hint": "Each is singular.",
+    "answer": "has"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Concord",
+      "definition": "Agreement between words in number and person."
+     },
+     {
+      "term": "Subject",
+      "definition": "The noun the sentence is about."
+     },
+     {
+      "term": "Collective noun",
+      "definition": "A group noun such as team or committee."
+     },
+     {
+      "term": "Singular",
+      "definition": "One person or thing."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.concord.q1",
+     "kind": "retrieval",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "The bag of oranges is on the table.",
+      "The bag of oranges are on the table.",
+      "The bag of oranges were on the table."
+     ],
+     "answer": 0,
+     "explain": "The subject is bag, which is singular.",
+     "marks": 1
+    },
+    {
+     "id": "engl.concord.q2",
+     "kind": "exam",
+     "prompt": "'Neither of the boys ___ present.'",
+     "options": [
+      "was",
+      "were",
+      "are"
+     ],
+     "answer": 0,
+     "explain": "Neither is singular.",
+     "marks": 2
+    },
+    {
+     "id": "engl.concord.q3",
+     "kind": "exam",
+     "prompt": "'The news ___ good today.'",
+     "options": [
+      "is",
+      "are",
+      "were"
+     ],
+     "answer": 0,
+     "explain": "News is an uncountable singular noun.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The school's new rulebook says 'The committee have agreed to meet', and the committee insists it never agreed to anything.",
+    "conflict": "The minutes are challenged, the meeting is cancelled twice, and the prefects are blamed for the confusion.",
+    "mission": "Read each sentence down to its true subject, repair the concord, and rewrite the minutes so the decision is clear.",
+    "resolution": "The committee meets once, agrees once, and the minutes are signed without argument.",
+    "recall_prompt": "Find the true subject, ignore the phrase between.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The school's new rulebook says 'The committee have agreed to meet', and the committee insists it never agreed to anything."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The minutes are challenged, the meeting is cancelled twice, and the prefects are blamed for the confusion."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Read each sentence down to its true subject, repair the concord, and rewrite the minutes so the decision is clear."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Concord is agreement between the subject and its verb. The trap is a phrase inserted between them: in 'the box of books is heavy', the subject is box, not books. Find the true subject before choosing the verb."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'The list of names was long' not 'were long'."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Choose the correct verb: Neither the teacher nor the pupils ___ ready."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Choose the correct verb: Each of the girls ___ a pen."
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The committee meets once, agrees once, and the minutes are signed without argument."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Find the true subject, ignore the phrase between."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.adjectives_adverbs",
+   "title": "Adjectives and Adverbs",
+   "section": "Structure",
+   "objectives": [
+    "Form comparatives and superlatives correctly",
+    "Place adverbs where they modify clearly"
+   ],
+   "key_ideas": [
+    "Short adjectives compare with -er and -est; longer ones use more and most.",
+    "Never use double comparatives such as 'more better'.",
+    "Adverbs modify verbs, adjectives or other adverbs, and their position changes emphasis."
+   ],
+   "explanation": "Comparison must be complete: 'taller than' needs something to compare with. Adverbs ending in -ly usually describe how, but some words such as 'hard' and 'hardly' have different meanings, so check the sense before choosing.",
+   "formula": "none",
+   "diagram": {
+    "kind": "bar",
+    "labels": [
+     "positive",
+     "comparative",
+     "superlative"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'This road is longer than that one' not 'more longer'.",
+     "detail": "Long takes -er."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Correct the sentence: She sings more better than her sister.",
+    "steps": [
+     "Better is already comparative.",
+     "More better doubles the comparison.",
+     "Remove more."
+    ],
+    "answer": "She sings better than her sister."
+   },
+   "guided": {
+    "prompt": "What is the superlative of 'good'?",
+    "hint": "It is irregular.",
+    "answer": "best"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Comparative",
+      "definition": "The form comparing two things."
+     },
+     {
+      "term": "Superlative",
+      "definition": "The form comparing three or more."
+     },
+     {
+      "term": "Adverb",
+      "definition": "A word describing how, when or where."
+     },
+     {
+      "term": "Double comparison",
+      "definition": "Using both more and -er, which is wrong."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.adjectives_adverbs.q1",
+     "kind": "retrieval",
+     "prompt": "Choose the correct comparative of 'easy'.",
+     "options": [
+      "easier",
+      "more easy",
+      "easiest"
+     ],
+     "answer": 0,
+     "explain": "Two-syllable adjectives ending in y take -er.",
+     "marks": 1
+    },
+    {
+     "id": "engl.adjectives_adverbs.q2",
+     "kind": "exam",
+     "prompt": "'He works hardly' should be...",
+     "options": [
+      "He works hard.",
+      "He works harder.",
+      "He hardly works."
+     ],
+     "answer": 0,
+     "explain": "Hardly means scarcely, not with effort.",
+     "marks": 2
+    },
+    {
+     "id": "engl.adjectives_adverbs.q3",
+     "kind": "exam",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "She is the tallest girl in the class.",
+      "She is the most tallest girl in the class.",
+      "She is taller than all in the class than."
+     ],
+     "answer": 0,
+     "explain": "Tall takes -est, with no extra most.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The inter-house sports programme calls one runner 'the most fastest' and another 'more taller than the champion'.",
+    "conflict": "The results are disputed, and the trophy is withheld because the programme contradicts itself.",
+    "mission": "Repair every comparison, decide the true ranking, and reissue a programme that a referee can defend.",
+    "resolution": "The trophy is awarded, and the programme is reprinted with comparisons that hold.",
+    "recall_prompt": "One comparison at a time: never 'more better'.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The inter-house sports programme calls one runner 'the most fastest' and another 'more taller than the champion'."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The results are disputed, and the trophy is withheld because the programme contradicts itself."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Repair every comparison, decide the true ranking, and reissue a programme that a referee can defend."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Comparison must be complete: 'taller than' needs something to compare with. Adverbs ending in -ly usually describe how, but some words such as 'hard' and 'hardly' have different meanings, so check the sense before choosing."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "bar"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'This road is longer than that one' not 'more longer'."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Correct the sentence: She sings more better than her sister."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What is the superlative of 'good'?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The trophy is awarded, and the programme is reprinted with comparisons that hold."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "One comparison at a time: never 'more better'."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.prepositions",
+   "title": "Prepositions",
+   "section": "Structure",
+   "objectives": [
+    "Choose the preposition the verb requires",
+    "Use prepositions of time and place correctly"
+   ],
+   "key_ideas": [
+    "Some verbs carry a fixed preposition: depend on, insist on, apologise for.",
+    "In, on and at narrow from large to small for place and time.",
+    "A preposition takes an object, never a subject pronoun."
+   ],
+   "explanation": "Prepositions are small words with strict partners. You are 'good at' a subject but 'interested in' it. The exam tests those partnerships, so learn the verb and its preposition as one item.",
+   "formula": "none",
+   "diagram": {
+    "kind": "number_line",
+    "labels": [
+     "in (month)",
+     "on (day)",
+     "at (hour)"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'She is good at mathematics' not 'good in mathematics'.",
+     "detail": "Good pairs with at for skills."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Choose the correct preposition: The committee insisted ___ a recount.",
+    "steps": [
+     "Insist is followed by on.",
+     "It takes a noun phrase after it.",
+     "The committee insisted on a recount."
+    ],
+    "answer": "on"
+   },
+   "guided": {
+    "prompt": "Complete: He apologised ___ arriving late.",
+    "hint": "Apologise pairs with for.",
+    "answer": "for"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Preposition",
+      "definition": "A word linking a noun to the rest of the sentence."
+     },
+     {
+      "term": "Object",
+      "definition": "The noun that follows a preposition."
+     },
+     {
+      "term": "Collocation",
+      "definition": "A habitual word partnership."
+     },
+     {
+      "term": "Phrase",
+      "definition": "A group of words acting as one unit."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.prepositions.q1",
+     "kind": "retrieval",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      "She is interested in biology.",
+      "She is interested on biology.",
+      "She is interested at biology."
+     ],
+     "answer": 0,
+     "explain": "Interested pairs with in.",
+     "marks": 1
+    },
+    {
+     "id": "engl.prepositions.q2",
+     "kind": "exam",
+     "prompt": "The meeting is ___ Monday.",
+     "options": [
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": 0,
+     "explain": "Days take on.",
+     "marks": 2
+    },
+    {
+     "id": "engl.prepositions.q3",
+     "kind": "exam",
+     "prompt": "He is good ___ solving problems.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 0,
+     "explain": "Skill pairs with at.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "A transfer letter says a teacher is 'posted in Ilesha at September', and the teacher reports to the wrong office on the wrong day.",
+    "conflict": "The school loses a week of lessons, and the education office blames the teacher for misreading a clear letter.",
+    "mission": "Correct every preposition of place and time, then rewrite the posting so no one can arrive at the wrong office.",
+    "resolution": "The letter is reissued and the teacher arrives on the right day, at the right school, in the right month.",
+    "recall_prompt": "Learn the verb and its preposition together.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A transfer letter says a teacher is 'posted in Ilesha at September', and the teacher reports to the wrong office on the wrong day."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The school loses a week of lessons, and the education office blames the teacher for misreading a clear letter."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Correct every preposition of place and time, then rewrite the posting so no one can arrive at the wrong office."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Prepositions are small words with strict partners. You are 'good at' a subject but 'interested in' it. The exam tests those partnerships, so learn the verb and its preposition as one item."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "number_line"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'She is good at mathematics' not 'good in mathematics'."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Choose the correct preposition: The committee insisted ___ a recount."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Complete: He apologised ___ arriving late."
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The letter is reissued and the teacher arrives on the right day, at the right school, in the right month."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Learn the verb and its preposition together."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.conjunctions",
+   "title": "Conjunctions and Connectors",
+   "section": "Structure",
+   "objectives": [
+    "Join clauses with the right conjunction",
+    "Use connectors to show contrast, cause and addition"
+   ],
+   "key_ideas": [
+    "Coordinating conjunctions join equal clauses: and, but, or, so, yet, for, nor.",
+    "Subordinating conjunctions make one clause depend on another: because, although, unless.",
+    "Correlatives work in pairs: either...or, neither...nor, not only...but also."
+   ],
+   "explanation": "A conjunction announces the relationship between two ideas. 'Although' signals contrast, 'because' signals cause, and 'unless' signals a condition. Choosing the wrong one changes the argument even when the grammar is correct.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "clause A",
+     "connector",
+     "clause B",
+     "relationship"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'Although it rained, the match continued' shows contrast.",
+     "detail": "But would be too informal for some registers."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Join with a suitable conjunction: The road was flooded. The bus still came.",
+    "steps": [
+     "The ideas contrast.",
+     "Although introduces a concession.",
+     "Put the concession first and the main clause second."
+    ],
+    "answer": "Although the road was flooded, the bus still came."
+   },
+   "guided": {
+    "prompt": "Complete: You will fail ___ you work harder.",
+    "hint": "The second clause states the only escape from the first.",
+    "answer": "unless"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Conjunction",
+      "definition": "A word joining words or clauses."
+     },
+     {
+      "term": "Subordinate clause",
+      "definition": "A clause that depends on a main clause."
+     },
+     {
+      "term": "Correlative",
+      "definition": "A conjunction used in a pair."
+     },
+     {
+      "term": "Concession",
+      "definition": "Admitting a contrasting point."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.conjunctions.q1",
+     "kind": "retrieval",
+     "prompt": "Which conjunction shows contrast?",
+     "options": [
+      "although",
+      "because",
+      "therefore"
+     ],
+     "answer": 0,
+     "explain": "Although concedes a difference.",
+     "marks": 1
+    },
+    {
+     "id": "engl.conjunctions.q2",
+     "kind": "exam",
+     "prompt": "Complete: Neither the prefect ___ the teacher was told.",
+     "options": [
+      "nor",
+      "or",
+      "and"
+     ],
+     "answer": 0,
+     "explain": "Neither pairs with nor.",
+     "marks": 2
+    },
+    {
+     "id": "engl.conjunctions.q3",
+     "kind": "exam",
+     "prompt": "'He was tired, ___ he finished the work.'",
+     "options": [
+      "yet",
+      "so",
+      "unless"
+     ],
+     "answer": 0,
+     "explain": "Yet shows contrast between tiredness and finishing.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The school's assembly notice says 'Because the hall is closed, the assembly holds in the hall', and nobody can act on it.",
+    "conflict": "Prefects send pupils in two directions at once, and the first bell is missed entirely.",
+    "mission": "Repair each connector so the cause, contrast and condition are true, then post a notice with no contradiction.",
+    "resolution": "The assembly meets in the courtyard, and the notice is filed as the year's clearest example of a good connector.",
+    "recall_prompt": "The connector must state the true relationship.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The school's assembly notice says 'Because the hall is closed, the assembly holds in the hall', and nobody can act on it."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "Prefects send pupils in two directions at once, and the first bell is missed entirely."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Repair each connector so the cause, contrast and condition are true, then post a notice with no contradiction."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "A conjunction announces the relationship between two ideas. 'Although' signals contrast, 'because' signals cause, and 'unless' signals a condition. Choosing the wrong one changes the argument even when the grammar is correct."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'Although it rained, the match continued' shows contrast."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Join with a suitable conjunction: The road was flooded. The bus still came."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Complete: You will fail ___ you work harder."
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The assembly meets in the courtyard, and the notice is filed as the year's clearest example of a good connector."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "The connector must state the true relationship."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.articles_determiners",
+   "title": "Articles and Determiners",
+   "section": "Structure",
+   "objectives": [
+    "Choose between a, an and the",
+    "Use quantifiers that agree with countable and uncountable nouns"
+   ],
+   "key_ideas": [
+    "A and an introduce something new; the points to something already known.",
+    "The choice of a or an depends on the sound, not the letter.",
+    "Much goes with uncountable nouns; many goes with countable ones."
+   ],
+   "explanation": "Articles tell the reader whether a thing is new or already identified. 'An hour' takes an because the h is silent, while 'a university' takes a because it begins with the y sound. Determiners such as some, any, few and little carry their own rules about countability.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "new information",
+     "a/an",
+     "known information",
+     "the"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'She bought a bag. The bag was heavy.'",
+     "detail": "The second mention takes the."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Choose the articles: ___ honest trader kept ___ ledger that the whole market trusted.",
+    "steps": [
+     "Honest begins with a vowel sound, so it takes an.",
+     "The ledger is mentioned for the first time, so it takes a.",
+     "An honest trader kept a ledger."
+    ],
+    "answer": "An; a"
+   },
+   "guided": {
+    "prompt": "Complete: He waited for ___ hour.",
+    "hint": "The h in hour is silent.",
+    "answer": "an"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Article",
+      "definition": "A, an or the, signalling a noun."
+     },
+     {
+      "term": "Definite",
+      "definition": "Pointing to something already known."
+     },
+     {
+      "term": "Indefinite",
+      "definition": "Introducing something not yet identified."
+     },
+     {
+      "term": "Quantifier",
+      "definition": "A word stating how much or how many."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.articles_determiners.q1",
+     "kind": "retrieval",
+     "prompt": "Choose the correct phrase.",
+     "options": [
+      "an hour",
+      "a hour",
+      "the hour a"
+     ],
+     "answer": 0,
+     "explain": "Hour begins with a vowel sound.",
+     "marks": 1
+    },
+    {
+     "id": "engl.articles_determiners.q2",
+     "kind": "exam",
+     "prompt": "'She is ___ honest woman.'",
+     "options": [
+      "an",
+      "a",
+      "the"
+     ],
+     "answer": 0,
+     "explain": "Honest begins with a vowel sound.",
+     "marks": 2
+    },
+    {
+     "id": "engl.articles_determiners.q3",
+     "kind": "exam",
+     "prompt": "Which determiner fits 'information'?",
+     "options": [
+      "much",
+      "many",
+      "few"
+     ],
+     "answer": 0,
+     "explain": "Information is uncountable.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The school's admission notice reads 'A university requires an uniform and the identification card', and the tailor makes the wrong uniforms.",
+    "conflict": "Parents buy the wrong colour, the tailor is not paid, and the notice is torn down in protest.",
+    "mission": "Correct every article by sound and by whether the thing is already known, then reissue the notice with a clear list.",
+    "resolution": "The uniforms arrive correct, and the notice is kept as a model for the next admission season.",
+    "recall_prompt": "Articles follow sound, not spelling.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The school's admission notice reads 'A university requires an uniform and the identification card', and the tailor makes the wrong uniforms."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "Parents buy the wrong colour, the tailor is not paid, and the notice is torn down in protest."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Correct every article by sound and by whether the thing is already known, then reissue the notice with a clear list."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Articles tell the reader whether a thing is new or already identified. 'An hour' takes an because the h is silent, while 'a university' takes a because it begins with the y sound. Determiners such as some, any, few and little carry their own rules about countability."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'She bought a bag. The bag was heavy.'"
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Choose the articles: ___ honest trader kept ___ ledger that the whole market trusted."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Complete: He waited for ___ hour."
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The uniforms arrive correct, and the notice is kept as a model for the next admission season."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Articles follow sound, not spelling."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.phrases_clauses",
+   "title": "Phrases and Clauses",
+   "section": "Structure",
+   "objectives": [
+    "Distinguish phrases from clauses",
+    "Identify noun, adjectival and adverbial clauses"
+   ],
+   "key_ideas": [
+    "A clause has a subject and a finite verb; a phrase does not.",
+    "A noun clause does the work of a noun; an adjectival clause describes a noun.",
+    "An adverbial clause answers how, when, where or why."
+   ],
+   "explanation": "The difference matters because clauses can stand as sentences when independent, while phrases cannot. Naming the job a group of words does tells you how to punctuate it and where to place it.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "group of words",
+     "finite verb?",
+     "clause",
+     "phrase"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'Because the bell rang' is a clause; 'after the bell' is a phrase.",
+     "detail": "Only the clause has a subject and finite verb."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Name the underlined group: The boy who won the race is my brother.",
+    "steps": [
+     "The group has a subject (who) and a verb (won).",
+     "It describes the noun boy.",
+     "That makes it an adjectival (relative) clause."
+    ],
+    "answer": "Adjectival clause"
+   },
+   "guided": {
+    "prompt": "Is 'in the morning' a phrase or a clause?",
+    "hint": "There is no subject and finite verb.",
+    "answer": "Phrase"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Clause",
+      "definition": "A group with a subject and a finite verb."
+     },
+     {
+      "term": "Phrase",
+      "definition": "A group without a finite verb."
+     },
+     {
+      "term": "Finite verb",
+      "definition": "A verb showing tense and agreeing with its subject."
+     },
+     {
+      "term": "Relative clause",
+      "definition": "A clause beginning with who, which or that."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.phrases_clauses.q1",
+     "kind": "retrieval",
+     "prompt": "Which group is a clause?",
+     "options": [
+      "when the rain stopped",
+      "after the rain",
+      "in the rain"
+     ],
+     "answer": 0,
+     "explain": "It has a subject and a finite verb.",
+     "marks": 1
+    },
+    {
+     "id": "engl.phrases_clauses.q2",
+     "kind": "exam",
+     "prompt": "'That he passed' in 'I know that he passed' is a...",
+     "options": [
+      "noun clause",
+      "adjectival clause",
+      "phrase"
+     ],
+     "answer": 0,
+     "explain": "It acts as the object of know.",
+     "marks": 2
+    },
+    {
+     "id": "engl.phrases_clauses.q3",
+     "kind": "exam",
+     "prompt": "An adverbial clause answers...",
+     "options": [
+      "when, where, why or how",
+      "which one",
+      "who"
+     ],
+     "answer": 0,
+     "explain": "It modifies the verb.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "A scholarship form asks for 'the reason for your absence when you were ill', and every applicant writes something different.",
+    "conflict": "The forms are rejected as unclear, and the scholarship is delayed by a whole term.",
+    "mission": "Separate the phrase from the clause in the question, rewrite it as one clear instruction, and show applicants how to answer it.",
+    "resolution": "The forms are completed correctly, and the scholarship is awarded before the term ends.",
+    "recall_prompt": "Subject plus finite verb makes a clause.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A scholarship form asks for 'the reason for your absence when you were ill', and every applicant writes something different."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The forms are rejected as unclear, and the scholarship is delayed by a whole term."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Separate the phrase from the clause in the question, rewrite it as one clear instruction, and show applicants how to answer it."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "The difference matters because clauses can stand as sentences when independent, while phrases cannot. Naming the job a group of words does tells you how to punctuate it and where to place it."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'Because the bell rang' is a clause; 'after the bell' is a phrase."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Name the underlined group: The boy who won the race is my brother."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Is 'in the morning' a phrase or a clause?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The forms are completed correctly, and the scholarship is awarded before the term ends."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Subject plus finite verb makes a clause."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.sentence_types",
+   "title": "Sentence Types and Structures",
+   "section": "Structure",
+   "objectives": [
+    "Classify sentences by purpose and structure",
+    "Combine clauses without creating fragments or run-ons"
+   ],
+   "key_ideas": [
+    "Declarative states, interrogative asks, imperative commands, exclamatory exclaims.",
+    "Simple has one clause; compound joins independent clauses; complex has a subordinate clause.",
+    "A fragment lacks a complete thought; a run-on joins clauses without punctuation."
+   ],
+   "explanation": "Sentence structure is about how many clauses you have and how they relate. A compound sentence balances two independent clauses; a complex sentence makes one depend on the other. Knowing this helps you vary rhythm in an essay and avoid fragments in the exam.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "one clause",
+     "simple",
+     "two independent",
+     "compound",
+     "subordinate added",
+     "complex"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'The bell rang and the pupils left' is compound.",
+     "detail": "Two independent clauses joined by and."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Classify: Although the hall was full, the speaker arrived late.",
+    "steps": [
+     "Although introduces a subordinate clause.",
+     "The main clause is the speaker arrived late.",
+     "One subordinate plus one main clause makes it complex."
+    ],
+    "answer": "Complex"
+   },
+   "guided": {
+    "prompt": "What type of sentence is 'Close the door'?",
+    "hint": "It gives a command.",
+    "answer": "Imperative"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Simple sentence",
+      "definition": "One independent clause."
+     },
+     {
+      "term": "Compound sentence",
+      "definition": "Two or more independent clauses joined."
+     },
+     {
+      "term": "Complex sentence",
+      "definition": "A main clause plus a subordinate clause."
+     },
+     {
+      "term": "Fragment",
+      "definition": "An incomplete sentence."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.sentence_types.q1",
+     "kind": "retrieval",
+     "prompt": "'She studied hard, so she passed' is a...",
+     "options": [
+      "compound sentence",
+      "simple sentence",
+      "complex sentence"
+     ],
+     "answer": 0,
+     "explain": "Two independent clauses joined by so.",
+     "marks": 1
+    },
+    {
+     "id": "engl.sentence_types.q2",
+     "kind": "exam",
+     "prompt": "An imperative sentence...",
+     "options": [
+      "gives a command",
+      "asks a question",
+      "states a fact"
+     ],
+     "answer": 0,
+     "explain": "It tells someone to do something.",
+     "marks": 2
+    },
+    {
+     "id": "engl.sentence_types.q3",
+     "kind": "exam",
+     "prompt": "A sentence fragment is...",
+     "options": [
+      "an incomplete sentence",
+      "a long sentence",
+      "a compound sentence"
+     ],
+     "answer": 0,
+     "explain": "It lacks a complete thought.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The school's emergency drill instruction is one sentence of forty words with no full stop, and the prefects cannot follow it.",
+    "conflict": "Pupils run in three directions, the drill is declared a failure, and the inspector demands a rewrite.",
+    "mission": "Break the instruction into simple, compound and complex sentences in the right order, then read it aloud as a drill.",
+    "resolution": "The second drill clears the hall in ninety seconds, and the instruction is framed in the corridor.",
+    "recall_prompt": "Count the clauses, then name the structure.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The school's emergency drill instruction is one sentence of forty words with no full stop, and the prefects cannot follow it."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "Pupils run in three directions, the drill is declared a failure, and the inspector demands a rewrite."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Break the instruction into simple, compound and complex sentences in the right order, then read it aloud as a drill."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Sentence structure is about how many clauses you have and how they relate. A compound sentence balances two independent clauses; a complex sentence makes one depend on the other. Knowing this helps you vary rhythm in an essay and avoid fragments in the exam."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'The bell rang and the pupils left' is compound."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Classify: Although the hall was full, the speaker arrived late."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What type of sentence is 'Close the door'?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The second drill clears the hall in ninety seconds, and the instruction is framed in the corridor."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Count the clauses, then name the structure."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.question_tags",
+   "title": "Question Tags",
+   "section": "Structure",
+   "objectives": [
+    "Form question tags that match the statement",
+    "Handle negative statements and auxiliary verbs"
+   ],
+   "key_ideas": [
+    "A positive statement takes a negative tag; a negative statement takes a positive tag.",
+    "The tag repeats the auxiliary verb and the subject pronoun.",
+    "When there is no auxiliary, use do, does or did."
+   ],
+   "explanation": "A question tag invites agreement or confirmation. The tag mirrors the statement in opposite polarity and copies its auxiliary. If the statement has no auxiliary, the tag supplies do, does or did in the right tense.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "statement",
+     "find auxiliary",
+     "flip polarity",
+     "add pronoun"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'You are coming, aren't you?'",
+     "detail": "Positive statement, negative tag, same auxiliary."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Add the tag: The pupils had finished, ___?",
+    "steps": [
+     "The statement is positive, so the tag is negative.",
+     "The auxiliary is had; the subject is the pupils.",
+     "The tag is hadn't they."
+    ],
+    "answer": "hadn't they"
+   },
+   "guided": {
+    "prompt": "Add the tag: She likes mangoes, ___?",
+    "hint": "There is no auxiliary, so use does.",
+    "answer": "doesn't she"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Question tag",
+      "definition": "A short question added to a statement."
+     },
+     {
+      "term": "Auxiliary verb",
+      "definition": "A helping verb such as be, have or do."
+     },
+     {
+      "term": "Polarity",
+      "definition": "Whether a clause is positive or negative."
+     },
+     {
+      "term": "Intonation",
+      "definition": "The rise or fall of the voice."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.question_tags.q1",
+     "kind": "retrieval",
+     "prompt": "'You have eaten, ___?'",
+     "options": [
+      "haven't you",
+      "have you",
+      "didn't you"
+     ],
+     "answer": 0,
+     "explain": "Positive statement, negative tag with the same auxiliary.",
+     "marks": 1
+    },
+    {
+     "id": "engl.question_tags.q2",
+     "kind": "exam",
+     "prompt": "'She doesn't sing, ___?'",
+     "options": [
+      "does she",
+      "doesn't she",
+      "is she"
+     ],
+     "answer": 0,
+     "explain": "A negative statement takes a positive tag.",
+     "marks": 2
+    },
+    {
+     "id": "engl.question_tags.q3",
+     "kind": "exam",
+     "prompt": "'They went home, ___?'",
+     "options": [
+      "didn't they",
+      "don't they",
+      "weren't they"
+     ],
+     "answer": 0,
+     "explain": "Use did for a simple past statement.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The head prefect ends every announcement with 'isn't it', whatever the statement, and the assembly stops trusting the notices.",
+    "conflict": "A fire-drill announcement is mistaken for a joke because the tag invites the wrong answer.",
+    "mission": "Match every tag to its statement's auxiliary and polarity, then deliver the announcements so the school responds correctly.",
+    "resolution": "The next announcement is obeyed at once, and 'isn't it' is retired from the hall.",
+    "recall_prompt": "Flip the polarity, copy the auxiliary.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The head prefect ends every announcement with 'isn't it', whatever the statement, and the assembly stops trusting the notices."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "A fire-drill announcement is mistaken for a joke because the tag invites the wrong answer."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Match every tag to its statement's auxiliary and polarity, then deliver the announcements so the school responds correctly."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "A question tag invites agreement or confirmation. The tag mirrors the statement in opposite polarity and copies its auxiliary. If the statement has no auxiliary, the tag supplies do, does or did in the right tense."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'You are coming, aren't you?'"
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Add the tag: The pupils had finished, ___?"
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Add the tag: She likes mangoes, ___?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The next announcement is obeyed at once, and 'isn't it' is retired from the hall."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Flip the polarity, copy the auxiliary."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.reported_speech",
+   "title": "Direct and Indirect Speech",
+   "section": "Structure",
+   "objectives": [
+    "Convert direct speech to reported speech",
+    "Shift tenses, pronouns and time words correctly"
+   ],
+   "key_ideas": [
+    "Reporting someone's words usually moves the tense one step back.",
+    "Pronouns change to fit the reporter's point of view.",
+    "Time and place words shift: today becomes that day, here becomes there."
+   ],
+   "explanation": "Reported speech retells what someone said without quoting. The reporting verb sets the shift: if it is in the past, the reported verb moves back one tense. Questions are reported with if or whether, and commands become told somebody to do something.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "direct speech",
+     "reporting verb",
+     "shift tense",
+     "indirect speech"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'I am tired,' she said becomes She said that she was tired.",
+     "detail": "The verb shifts from am to was."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Report: The teacher said, 'Bring your books tomorrow.'",
+    "steps": [
+     "The sentence is a command, so use told plus to.",
+     "Tomorrow becomes the next day.",
+     "Your becomes our to fit the reporter."
+    ],
+    "answer": "The teacher told us to bring our books the next day."
+   },
+   "guided": {
+    "prompt": "Report: He said, 'I will come.'",
+    "hint": "Will shifts back to would.",
+    "answer": "He said that he would come."
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Direct speech",
+      "definition": "The exact words in quotation marks."
+     },
+     {
+      "term": "Indirect speech",
+      "definition": "A report of the words without quoting."
+     },
+     {
+      "term": "Reporting verb",
+      "definition": "The verb such as said or asked."
+     },
+     {
+      "term": "Backshift",
+      "definition": "Moving the tense one step into the past."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.reported_speech.q1",
+     "kind": "retrieval",
+     "prompt": "Report: She said, 'I am ready.'",
+     "options": [
+      "She said that she was ready.",
+      "She said that I am ready.",
+      "She says that she is ready."
+     ],
+     "answer": 0,
+     "explain": "The tense and pronoun shift back.",
+     "marks": 1
+    },
+    {
+     "id": "engl.reported_speech.q2",
+     "kind": "exam",
+     "prompt": "Report: He asked, 'Where do you live?'",
+     "options": [
+      "He asked where I lived.",
+      "He asked where do I live.",
+      "He asked where did I live?"
+     ],
+     "answer": 0,
+     "explain": "Reported questions drop the question order.",
+     "marks": 2
+    },
+    {
+     "id": "engl.reported_speech.q3",
+     "kind": "exam",
+     "prompt": "In reported speech, 'tomorrow' usually becomes...",
+     "options": [
+      "the next day",
+      "today",
+      "yesterday"
+     ],
+     "answer": 0,
+     "explain": "Time words shift with the tense.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "A prefect reports the headmaster's speech as 'he said we should all go home immediately', and the school empties before lunch.",
+    "conflict": "The headmaster meant the opposite, the parents are furious, and the prefect swears he repeated the words faithfully.",
+    "mission": "Rebuild the direct quotation, shift the tense and pronouns correctly, and show where the meaning turned around.",
+    "resolution": "The report is rewritten and read to the assembly, and the prefect learns that reporting is not repeating.",
+    "recall_prompt": "Report the meaning, then shift the tense and pronouns.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A prefect reports the headmaster's speech as 'he said we should all go home immediately', and the school empties before lunch."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The headmaster meant the opposite, the parents are furious, and the prefect swears he repeated the words faithfully."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Rebuild the direct quotation, shift the tense and pronouns correctly, and show where the meaning turned around."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Reported speech retells what someone said without quoting. The reporting verb sets the shift: if it is in the past, the reported verb moves back one tense. Questions are reported with if or whether, and commands become told somebody to do something."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'I am tired,' she said becomes She said that she was tired."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Report: The teacher said, 'Bring your books tomorrow.'"
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Report: He said, 'I will come.'"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The report is rewritten and read to the assembly, and the prefect learns that reporting is not repeating."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Report the meaning, then shift the tense and pronouns."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.passive_voice",
+   "title": "Active and Passive Voice",
+   "section": "Structure",
+   "objectives": [
+    "Convert active sentences to passive and back",
+    "Choose the voice that suits the emphasis"
+   ],
+   "key_ideas": [
+    "In the active voice the subject does the action; in the passive it receives it.",
+    "The passive is formed with a form of be plus the past participle.",
+    "The passive is useful when the doer is unknown or unimportant."
+   ],
+   "explanation": "Voice controls attention. 'The prefect locked the gate' puts the prefect first; 'The gate was locked' puts the gate first and hides the doer. In reports and science writing the passive keeps the focus on what happened rather than who did it.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "doer",
+     "action",
+     "receiver",
+     "flip emphasis"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'The caretaker repaired the bell' becomes 'The bell was repaired by the caretaker'.",
+     "detail": "The object moves to the front."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Turn into the passive: The committee cancelled the meeting.",
+    "steps": [
+     "The object is the meeting; move it to the front.",
+     "Use the past of be: was.",
+     "Add the past participle cancelled."
+    ],
+    "answer": "The meeting was cancelled by the committee."
+   },
+   "guided": {
+    "prompt": "Turn into the passive: The pupils wrote the play.",
+    "hint": "The object is the play.",
+    "answer": "The play was written by the pupils."
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Active voice",
+      "definition": "The subject performs the action."
+     },
+     {
+      "term": "Passive voice",
+      "definition": "The subject receives the action."
+     },
+     {
+      "term": "Past participle",
+      "definition": "The verb form used after be in the passive."
+     },
+     {
+      "term": "Doer",
+      "definition": "The person or thing performing the action."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.passive_voice.q1",
+     "kind": "retrieval",
+     "prompt": "Passive form of 'The chef cooked the meal':",
+     "options": [
+      "The meal was cooked by the chef.",
+      "The meal cooked the chef.",
+      "The chef was cooked by the meal."
+     ],
+     "answer": 0,
+     "explain": "Object first, be plus past participle.",
+     "marks": 1
+    },
+    {
+     "id": "engl.passive_voice.q2",
+     "kind": "exam",
+     "prompt": "The passive is most useful when...",
+     "options": [
+      "the doer is unknown",
+      "the doer is important",
+      "the sentence is a command"
+     ],
+     "answer": 0,
+     "explain": "It lets you report without naming a doer.",
+     "marks": 2
+    },
+    {
+     "id": "engl.passive_voice.q3",
+     "kind": "exam",
+     "prompt": "'The letter has been sent' is in the...",
+     "options": [
+      "passive voice",
+      "active voice",
+      "imperative mood"
+     ],
+     "answer": 0,
+     "explain": "Has been sent is a passive perfect form.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "A theft report says 'someone stole the trophy', so the investigation stalls because nobody is named.",
+    "conflict": "The trophy is never found, and the innocent caretaker is blamed by rumour instead of evidence.",
+    "mission": "Rewrite the report in the active voice where a doer is known and the passive where it is not, then state plainly what is unknown.",
+    "resolution": "The rewritten report names no innocent person, and the search finally has a direction.",
+    "recall_prompt": "Passive puts the receiver first and the doer last.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A theft report says 'someone stole the trophy', so the investigation stalls because nobody is named."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The trophy is never found, and the innocent caretaker is blamed by rumour instead of evidence."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Rewrite the report in the active voice where a doer is known and the passive where it is not, then state plainly what is unknown."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Voice controls attention. 'The prefect locked the gate' puts the prefect first; 'The gate was locked' puts the gate first and hides the doer. In reports and science writing the passive keeps the focus on what happened rather than who did it."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'The caretaker repaired the bell' becomes 'The bell was repaired by the caretaker'."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Turn into the passive: The committee cancelled the meeting."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Turn into the passive: The pupils wrote the play."
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The rewritten report names no innocent person, and the search finally has a direction."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Passive puts the receiver first and the doer last."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.conditionals",
+   "title": "Conditionals",
+   "section": "Structure",
+   "objectives": [
+    "Use the three conditional patterns",
+    "Match the if-clause to the correct result clause"
+   ],
+   "key_ideas": [
+    "First conditional: real future possibility, if plus present, will plus verb.",
+    "Second conditional: unreal present, if plus past, would plus verb.",
+    "Third conditional: unreal past, if plus past perfect, would have plus participle."
+   ],
+   "explanation": "A conditional states a condition and its result. The tense in the if-clause tells you whether the condition is likely, imaginary or impossible. Mixing the patterns produces sentences that cannot be true, which is exactly what the exam tests.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "if + present",
+     "will + verb",
+     "if + past",
+     "would + verb"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "If it rains, the match will be postponed.",
+     "detail": "A real future possibility."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Complete: If I ___ (know) you were coming, I would have cooked.",
+    "steps": [
+     "The result uses would have cooked, which is unreal past.",
+     "The if-clause must use the past perfect.",
+     "If I had known you were coming."
+    ],
+    "answer": "had known"
+   },
+   "guided": {
+    "prompt": "Complete: If I were you, I ___ apologise.",
+    "hint": "Were signals an unreal present condition.",
+    "answer": "would"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Conditional",
+      "definition": "A sentence stating a condition and result."
+     },
+     {
+      "term": "If-clause",
+      "definition": "The clause stating the condition."
+     },
+     {
+      "term": "Unreal",
+      "definition": "Contrary to fact, imagined rather than true."
+     },
+     {
+      "term": "Result clause",
+      "definition": "The clause stating what follows."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.conditionals.q1",
+     "kind": "retrieval",
+     "prompt": "If it rains tomorrow, we ___ the match.",
+     "options": [
+      "will postpone",
+      "would postpone",
+      "had postponed"
+     ],
+     "answer": 0,
+     "explain": "A real future condition takes will.",
+     "marks": 1
+    },
+    {
+     "id": "engl.conditionals.q2",
+     "kind": "exam",
+     "prompt": "If I had studied, I ___ passed.",
+     "options": [
+      "would have",
+      "will have",
+      "would"
+     ],
+     "answer": 0,
+     "explain": "Unreal past takes would have plus participle.",
+     "marks": 2
+    },
+    {
+     "id": "engl.conditionals.q3",
+     "kind": "exam",
+     "prompt": "'If I were rich' describes...",
+     "options": [
+      "an unreal present",
+      "a real future",
+      "an unreal past"
+     ],
+     "answer": 0,
+     "explain": "Were signals an imaginary present.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The school's fire notice says 'If there is a fire, run to the hall and lock the doors', and the hall is where the fire starts.",
+    "conflict": "The drill sends pupils into the danger, and the inspector closes the school until the notice is rewritten.",
+    "mission": "Correct the conditional logic, decide the real action for each condition, and post a notice that saves rather than traps.",
+    "resolution": "The rewritten notice sends pupils to the field, and the school reopens with a drill that works.",
+    "recall_prompt": "Present for real, past for imaginary, past perfect for regret.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The school's fire notice says 'If there is a fire, run to the hall and lock the doors', and the hall is where the fire starts."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The drill sends pupils into the danger, and the inspector closes the school until the notice is rewritten."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Correct the conditional logic, decide the real action for each condition, and post a notice that saves rather than traps."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "A conditional states a condition and its result. The tense in the if-clause tells you whether the condition is likely, imaginary or impossible. Mixing the patterns produces sentences that cannot be true, which is exactly what the exam tests."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "If it rains, the match will be postponed."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Complete: If I ___ (know) you were coming, I would have cooked."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Complete: If I were you, I ___ apologise."
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The rewritten notice sends pupils to the field, and the school reopens with a drill that works."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Present for real, past for imaginary, past perfect for regret."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.modals",
+   "title": "Modal Auxiliaries",
+   "section": "Structure",
+   "objectives": [
+    "Use modals to express ability, permission, obligation and possibility",
+    "Choose the modal that matches the strength of the meaning"
+   ],
+   "key_ideas": [
+    "Can shows ability or permission; may shows permission or possibility.",
+    "Must shows strong obligation; should shows advice.",
+    "Modals are followed by the bare infinitive, never by to or -s."
+   ],
+   "explanation": "Modals are small verbs that colour the main verb with possibility, duty or permission. The strength matters: must is stronger than should, and could is more tentative than can. Using the wrong modal can turn advice into a command.",
+   "formula": "none",
+   "diagram": {
+    "kind": "bar",
+    "labels": [
+     "may",
+     "can",
+     "should",
+     "must"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "You must wear the helmet is an order; you should wear it is advice.",
+     "detail": "The modal sets the strength."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Choose the modal: Visitors ___ not enter without a pass. (prohibition)",
+    "steps": [
+     "The sentence states a rule, not advice.",
+     "Prohibition takes must not.",
+     "Visitors must not enter without a pass."
+    ],
+    "answer": "must"
+   },
+   "guided": {
+    "prompt": "Which modal expresses ability: can or must?",
+    "hint": "Think of what you are able to do.",
+    "answer": "can"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Modal",
+      "definition": "A helping verb expressing possibility or duty."
+     },
+     {
+      "term": "Obligation",
+      "definition": "A duty that must be done."
+     },
+     {
+      "term": "Prohibition",
+      "definition": "A rule forbidding an action."
+     },
+     {
+      "term": "Bare infinitive",
+      "definition": "The verb with no to."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.modals.q1",
+     "kind": "retrieval",
+     "prompt": "Which modal shows strong obligation?",
+     "options": [
+      "must",
+      "may",
+      "could"
+     ],
+     "answer": 0,
+     "explain": "Must is the strongest obligation.",
+     "marks": 1
+    },
+    {
+     "id": "engl.modals.q2",
+     "kind": "exam",
+     "prompt": "'You ___ smoke here' expresses prohibition.",
+     "options": [
+      "must not",
+      "might not",
+      "need not"
+     ],
+     "answer": 0,
+     "explain": "Must not forbids the action.",
+     "marks": 2
+    },
+    {
+     "id": "engl.modals.q3",
+     "kind": "exam",
+     "prompt": "Modals are followed by...",
+     "options": [
+      "the bare infinitive",
+      "to plus verb",
+      "the past participle"
+     ],
+     "answer": 0,
+     "explain": "You say can go, not can to go.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The school gate notice changes from 'Visitors may report at the office' to 'Visitors must report', and the office is overwhelmed.",
+    "conflict": "Traders, parents and inspectors all queue for passes, and lessons stop for two days.",
+    "mission": "Restore each modal to the strength the rule actually intends, then post separate notices for visitors and staff.",
+    "resolution": "The office breathes again, and the gate notices finally match the rules they describe.",
+    "recall_prompt": "Must is a rule, should is advice, may is permission.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The school gate notice changes from 'Visitors may report at the office' to 'Visitors must report', and the office is overwhelmed."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "Traders, parents and inspectors all queue for passes, and lessons stop for two days."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Restore each modal to the strength the rule actually intends, then post separate notices for visitors and staff."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Modals are small verbs that colour the main verb with possibility, duty or permission. The strength matters: must is stronger than should, and could is more tentative than can. Using the wrong modal can turn advice into a command."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "bar"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "You must wear the helmet is an order; you should wear it is advice."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Choose the modal: Visitors ___ not enter without a pass. (prohibition)"
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which modal expresses ability: can or must?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The office breathes again, and the gate notices finally match the rules they describe."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Must is a rule, should is advice, may is permission."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.punctuation",
+   "title": "Punctuation",
+   "section": "Structure",
+   "objectives": [
+    "Use commas, semicolons and apostrophes correctly",
+    "Punctuate direct speech and lists"
+   ],
+   "key_ideas": [
+    "A comma separates items and marks off extra information.",
+    "A semicolon joins two closely related independent clauses.",
+    "An apostrophe shows possession or a contraction, never a plural."
+   ],
+   "explanation": "Punctuation is the rhythm and the joints of written English. A missing comma can join two ideas into nonsense, and a misplaced apostrophe can change who owns what. Read the sentence aloud to hear where the pauses belong.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "clause",
+     "semicolon",
+     "clause",
+     "full stop"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "'The pupils' books were new' means the books of several pupils.",
+     "detail": "The apostrophe follows the plural s."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Punctuate: the headmaster said bring your books",
+    "steps": [
+     "A reporting clause is followed by a comma.",
+     "Direct speech sits in quotation marks.",
+     "The quoted sentence takes its own capital letter and full stop."
+    ],
+    "answer": "The headmaster said, 'Bring your books.'"
+   },
+   "guided": {
+    "prompt": "Where does the apostrophe go in 'the girls uniforms'?",
+    "hint": "The uniforms belong to more than one girl.",
+    "answer": "the girls' uniforms"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Comma",
+      "definition": "A mark separating items or clauses."
+     },
+     {
+      "term": "Semicolon",
+      "definition": "A mark joining related independent clauses."
+     },
+     {
+      "term": "Apostrophe",
+      "definition": "A mark showing possession or a contraction."
+     },
+     {
+      "term": "Quotation mark",
+      "definition": "A pair of marks enclosing spoken words."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.punctuation.q1",
+     "kind": "retrieval",
+     "prompt": "Which sentence is punctuated correctly?",
+     "options": [
+      "The girls' bags were left in the hall.",
+      "The girls bags' were left in the hall.",
+      "The girl's bags were left in the hall for all the girls."
+     ],
+     "answer": 0,
+     "explain": "Plural possession puts the apostrophe after the s.",
+     "marks": 1
+    },
+    {
+     "id": "engl.punctuation.q2",
+     "kind": "exam",
+     "prompt": "A semicolon can join...",
+     "options": [
+      "two related independent clauses",
+      "a noun and a verb",
+      "two single words"
+     ],
+     "answer": 0,
+     "explain": "It links clauses that could stand alone.",
+     "marks": 2
+    },
+    {
+     "id": "engl.punctuation.q3",
+     "kind": "exam",
+     "prompt": "Which needs a capital letter?",
+     "options": [
+      "the first word of a sentence",
+      "every noun",
+      "every adjective"
+     ],
+     "answer": 0,
+     "explain": "Sentences and proper nouns take capitals.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The school's inter-house notice reads 'No pupils are allowed to use the field the prefects will lock it', and nobody knows whether the field is open.",
+    "conflict": "Half the school arrives for practice, the gate is locked, and two windows are broken in the crush.",
+    "mission": "Punctuate the notice into two clear sentences, mark the ownership in the equipment list, and repost it before practice.",
+    "resolution": "Practice happens without incident, and the notice is used in class as the lesson on full stops.",
+    "recall_prompt": "Punctuation is the rhythm and the joints of the sentence.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The school's inter-house notice reads 'No pupils are allowed to use the field the prefects will lock it', and nobody knows whether the field is open."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "Half the school arrives for practice, the gate is locked, and two windows are broken in the crush."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Punctuate the notice into two clear sentences, mark the ownership in the equipment list, and repost it before practice."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Punctuation is the rhythm and the joints of written English. A missing comma can join two ideas into nonsense, and a misplaced apostrophe can change who owns what. Read the sentence aloud to hear where the pauses belong."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "'The pupils' books were new' means the books of several pupils."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Punctuate: the headmaster said bring your books"
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Where does the apostrophe go in 'the girls uniforms'?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "Practice happens without incident, and the notice is used in class as the lesson on full stops."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Punctuation is the rhythm and the joints of the sentence."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.comprehension_strategies",
+   "title": "Comprehension Strategies",
+   "section": "Comprehension and Summary",
+   "objectives": [
+    "Read a passage for fact, inference and attitude",
+    "Answer in your own words without copying the passage"
+   ],
+   "key_ideas": [
+    "Read the questions before the passage so you know what to hunt for.",
+    "Factual answers are in the passage; inference answers must be worked out from it.",
+    "Answer in your own words, keeping the same meaning."
+   ],
+   "explanation": "Comprehension tests whether you can find, infer and restate. The answer to a factual question is a phrase in the passage; the answer to an inference question is a conclusion the passage supports without stating. Copying whole sentences rarely earns full marks because it does not prove understanding.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "question",
+     "locate",
+     "infer",
+     "restate"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Passage: 'The road was quiet, but the market was loud.' Inference: the market was busy.",
+     "detail": "Loud suggests activity, not sound alone."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Passage: 'Musa arrived at noon, soaked and breathless.' Why was he breathless?",
+    "steps": [
+     "Soaked suggests rain; breathless suggests effort.",
+     "He arrived at noon, so he had travelled in the rain.",
+     "The inference is that he hurried or ran through the rain."
+    ],
+    "answer": "He had hurried"
+   },
+   "guided": {
+    "prompt": "Passage: 'The pupils groaned when the bell rang.' What does groaned suggest?",
+    "hint": "It is a reaction to something unwelcome.",
+    "answer": "They were unwilling or disappointed."
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Factual question",
+      "definition": "A question answered directly by the passage."
+     },
+     {
+      "term": "Inference",
+      "definition": "A conclusion supported by clues."
+     },
+     {
+      "term": "Tone",
+      "definition": "The writer's attitude."
+     },
+     {
+      "term": "Paraphrase",
+      "definition": "Restating in your own words."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.comprehension_strategies.q1",
+     "kind": "retrieval",
+     "prompt": "An inference is...",
+     "options": [
+      "a conclusion drawn from clues",
+      "a copied sentence",
+      "a dictionary definition"
+     ],
+     "answer": 0,
+     "explain": "It is worked out, not stated.",
+     "marks": 1
+    },
+    {
+     "id": "engl.comprehension_strategies.q2",
+     "kind": "exam",
+     "prompt": "The best first step in comprehension is to...",
+     "options": [
+      "read the questions",
+      "memorise the passage",
+      "copy the first paragraph"
+     ],
+     "answer": 0,
+     "explain": "Questions tell you what to look for.",
+     "marks": 2
+    },
+    {
+     "id": "engl.comprehension_strategies.q3",
+     "kind": "exam",
+     "prompt": "Answers should be written...",
+     "options": [
+      "in your own words",
+      "word for word",
+      "in bullet points only"
+     ],
+     "answer": 0,
+     "explain": "Rewording proves understanding.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The school receives a letter from the ministry that nobody understands, and each teacher reads a different instruction from it.",
+    "conflict": "Three departments prepare three different reports, and the ministry returns all of them unread.",
+    "mission": "Read the letter for its facts, its inferences and its tone, then write one answer in plain school English that everyone can sign.",
+    "resolution": "The ministry accepts the single report, and the letter is kept as the comprehension passage for the next term.",
+    "recall_prompt": "Find the fact, work out the inference, restate in your words.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The school receives a letter from the ministry that nobody understands, and each teacher reads a different instruction from it."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "Three departments prepare three different reports, and the ministry returns all of them unread."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Read the letter for its facts, its inferences and its tone, then write one answer in plain school English that everyone can sign."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Comprehension tests whether you can find, infer and restate. The answer to a factual question is a phrase in the passage; the answer to an inference question is a conclusion the passage supports without stating. Copying whole sentences rarely earns full marks because it does not prove understanding."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Passage: 'The road was quiet, but the market was loud.' Inference: the market was busy."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Passage: 'Musa arrived at noon, soaked and breathless.' Why was he breathless?"
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Passage: 'The pupils groaned when the bell rang.' What does groaned suggest?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The ministry accepts the single report, and the letter is kept as the comprehension passage for the next term."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Find the fact, work out the inference, restate in your words."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.summary_writing",
+   "title": "Summary Writing",
+   "section": "Comprehension and Summary",
+   "objectives": [
+    "Extract only the points a summary question asks for",
+    "Write concise answers without examples or repetition"
+   ],
+   "key_ideas": [
+    "A summary keeps the main points and drops examples, illustrations and repetition.",
+    "Answer only the specific question asked, not the whole passage.",
+    "Use your own words and keep each point to one clear sentence."
+   ],
+   "explanation": "Summary is compression with a purpose. The question names the aspect to summarise, and every point must belong to that aspect. A common mistake is to summarise the passage rather than the question, which wastes words and loses marks.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "passage",
+     "select points",
+     "remove examples",
+     "compress"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A passage about market noise may ask only for the causes of the noise.",
+     "detail": "Effects are left out entirely."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Summarise in one sentence: Heavy rain flooded the road. The bridge was closed. Buses stopped running.",
+    "steps": [
+     "All three sentences share one cause: the rain.",
+     "Flooding, closure and stopped buses are effects.",
+     "Compress to one cause-effect sentence."
+    ],
+    "answer": "Heavy rain made travel impossible."
+   },
+   "guided": {
+    "prompt": "Should a summary include an example from the passage?",
+    "hint": "Examples illustrate a point rather than being the point.",
+    "answer": "No"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Summary",
+      "definition": "A short statement of the main points."
+     },
+     {
+      "term": "Aspect",
+      "definition": "The specific part of a passage a question targets."
+     },
+     {
+      "term": "Redundancy",
+      "definition": "Needless repetition."
+     },
+     {
+      "term": "Compression",
+      "definition": "Expressing the same idea in fewer words."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.summary_writing.q1",
+     "kind": "retrieval",
+     "prompt": "A summary should include...",
+     "options": [
+      "main points only",
+      "every example",
+      "the writer's name"
+     ],
+     "answer": 0,
+     "explain": "Examples and repetition are dropped.",
+     "marks": 1
+    },
+    {
+     "id": "engl.summary_writing.q2",
+     "kind": "exam",
+     "prompt": "The most common summary mistake is...",
+     "options": [
+      "summarising the whole passage instead of the question",
+      "using short sentences",
+      "writing in your own words"
+     ],
+     "answer": 0,
+     "explain": "Answer only the asked aspect.",
+     "marks": 2
+    },
+    {
+     "id": "engl.summary_writing.q3",
+     "kind": "exam",
+     "prompt": "A good summary uses...",
+     "options": [
+      "your own words",
+      "the passage verbatim",
+      "quotations"
+     ],
+     "answer": 0,
+     "explain": "Rewording shows understanding.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The headmaster must send the ministry a one-page report on why attendance fell, but the staff submit four pages of complaints.",
+    "conflict": "The ministry returns the report for being too long, and the school's funding decision is delayed.",
+    "mission": "Extract only the causes of falling attendance, compress each to one sentence, and produce the page the ministry asked for.",
+    "resolution": "The page is accepted, and the staff learn that a summary answers one question only.",
+    "recall_prompt": "Answer the question, not the passage.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The headmaster must send the ministry a one-page report on why attendance fell, but the staff submit four pages of complaints."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The ministry returns the report for being too long, and the school's funding decision is delayed."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Extract only the causes of falling attendance, compress each to one sentence, and produce the page the ministry asked for."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Summary is compression with a purpose. The question names the aspect to summarise, and every point must belong to that aspect. A common mistake is to summarise the passage rather than the question, which wastes words and loses marks."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A passage about market noise may ask only for the causes of the noise."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Summarise in one sentence: Heavy rain flooded the road. The bridge was closed. Buses stopped running."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Should a summary include an example from the passage?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The page is accepted, and the staff learn that a summary answers one question only."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Answer the question, not the passage."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.narrative_essay",
+   "title": "Narrative Writing",
+   "section": "Continuous Writing",
+   "objectives": [
+    "Structure a story with a clear beginning, middle and end",
+    "Use tense, dialogue and detail to hold a reader"
+   ],
+   "key_ideas": [
+    "A narrative needs a problem, a turning point and a resolution.",
+    "Keep one consistent tense unless the story deliberately looks back.",
+    "Dialogue and sensory detail make a scene real; too much description slows it."
+   ],
+   "explanation": "A narrative essay is judged on content, organisation, expression and accuracy. The safest structure is a scene that starts close to the action, a complication that forces a choice, and an ending that shows what changed. Plan the turning point before you write the first line.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "hook",
+     "complication",
+     "turning point",
+     "resolution"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A story about a lost bell might open with the silence at assembly, not with the history of the school.",
+     "detail": "Start where the trouble is."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Plan a narrative on 'The day the market closed early'.",
+    "steps": [
+     "Choose a narrator who is present but not powerful.",
+     "Place the complication early: the announcement.",
+     "Resolve with a discovery that changes the narrator's understanding."
+    ],
+    "answer": "Open at the announcement, show the rumour spreading, end with the truth"
+   },
+   "guided": {
+    "prompt": "Which tense should a narrative usually keep?",
+    "hint": "Stories told as if happening now use one main tense.",
+    "answer": "Past tense"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Complication",
+      "definition": "The problem that drives a story."
+     },
+     {
+      "term": "Turning point",
+      "definition": "The moment the outcome changes."
+     },
+     {
+      "term": "Narrator",
+      "definition": "The voice telling the story."
+     },
+     {
+      "term": "Resolution",
+      "definition": "How the story ends and what changes."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.narrative_essay.q1",
+     "kind": "retrieval",
+     "prompt": "A narrative essay needs...",
+     "options": [
+      "a complication and a resolution",
+      "a list of facts",
+      "a formal salutation"
+     ],
+     "answer": 0,
+     "explain": "A story needs conflict and change.",
+     "marks": 1
+    },
+    {
+     "id": "engl.narrative_essay.q2",
+     "kind": "exam",
+     "prompt": "The best opening for a narrative is...",
+     "options": [
+      "a scene already in motion",
+      "a dictionary definition",
+      "a summary of the plot"
+     ],
+     "answer": 0,
+     "explain": "Start close to the action.",
+     "marks": 2
+    },
+    {
+     "id": "engl.narrative_essay.q3",
+     "kind": "exam",
+     "prompt": "Dialogue in a narrative should...",
+     "options": [
+      "reveal character or move the plot",
+      "fill space",
+      "repeat the narration"
+     ],
+     "answer": 0,
+     "explain": "Every line should do work.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "A prize-day essay competition asks for a story called 'The Silence', and every entry begins with the same dictionary definition of silence.",
+    "conflict": "The judges cannot choose a winner because no entry actually tells a story, and the prize is almost withdrawn.",
+    "mission": "Write a story that opens inside a scene, carries one complication, and earns its ending through a choice.",
+    "resolution": "One entry wins, and Mr Adeyemi pins it on the board with the note: begin where the trouble begins.",
+    "recall_prompt": "Begin where the trouble begins, end where something changes.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A prize-day essay competition asks for a story called 'The Silence', and every entry begins with the same dictionary definition of silence."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The judges cannot choose a winner because no entry actually tells a story, and the prize is almost withdrawn."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Write a story that opens inside a scene, carries one complication, and earns its ending through a choice."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "A narrative essay is judged on content, organisation, expression and accuracy. The safest structure is a scene that starts close to the action, a complication that forces a choice, and an ending that shows what changed. Plan the turning point before you write the first line."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A story about a lost bell might open with the silence at assembly, not with the history of the school."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Plan a narrative on 'The day the market closed early'."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which tense should a narrative usually keep?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "One entry wins, and Mr Adeyemi pins it on the board with the note: begin where the trouble begins."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Begin where the trouble begins, end where something changes."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.argumentative_essay",
+   "title": "Argumentative Writing",
+   "section": "Continuous Writing",
+   "objectives": [
+    "Take a clear position and defend it",
+    "Answer the opposing view with evidence"
+   ],
+   "key_ideas": [
+    "State your position in the introduction and keep it to the end.",
+    "Each paragraph carries one reason, supported by an example.",
+    "Acknowledge the opposing view before you refute it."
+   ],
+   "explanation": "An argument essay is a case, not a list of opinions. The examiner looks for a clear stance, reasons in a logical order, and a rebuttal that takes the other side seriously. Emotional language weakens a case; concrete examples strengthen it.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "position",
+     "reason 1",
+     "reason 2",
+     "rebuttal",
+     "conclusion"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A debate on school uniforms might concede cost, then argue that uniforms reduce visible inequality.",
+     "detail": "Concede, then answer."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Plan the argument: 'Boarding school is better than day school'.",
+    "steps": [
+     "Choose the side you can support with examples.",
+     "Order reasons from strongest to most personal.",
+     "End by restating the position in fresh words."
+    ],
+    "answer": "Position, three reasons, one rebuttal, restated conclusion"
+   },
+   "guided": {
+    "prompt": "What should the conclusion of an argument essay do?",
+    "hint": "It should not introduce a new reason.",
+    "answer": "Restate the position and sum up the case"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Position",
+      "definition": "The side you argue for."
+     },
+     {
+      "term": "Rebuttal",
+      "definition": "A direct answer to the opposing argument."
+     },
+     {
+      "term": "Evidence",
+      "definition": "Facts or examples supporting a reason."
+     },
+     {
+      "term": "Concession",
+      "definition": "Admitting a point the other side is right about."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.argumentative_essay.q1",
+     "kind": "retrieval",
+     "prompt": "An argument essay must...",
+     "options": [
+      "state and defend a position",
+      "describe a scene",
+      "list both sides equally"
+     ],
+     "answer": 0,
+     "explain": "It is a case for one side.",
+     "marks": 1
+    },
+    {
+     "id": "engl.argumentative_essay.q2",
+     "kind": "exam",
+     "prompt": "A rebuttal is...",
+     "options": [
+      "an answer to the opposing view",
+      "a new reason",
+      "a conclusion"
+     ],
+     "answer": 0,
+     "explain": "It responds to the other side.",
+     "marks": 2
+    },
+    {
+     "id": "engl.argumentative_essay.q3",
+     "kind": "exam",
+     "prompt": "Each body paragraph should contain...",
+     "options": [
+      "one reason with support",
+      "three unrelated reasons",
+      "only opinions"
+     ],
+     "answer": 0,
+     "explain": "One point per paragraph keeps the case clear.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The school debate final collapses when both sides spend their time insulting each other and never answer a point.",
+    "conflict": "The trophy is withheld, the audience leaves confused, and the principal cancels debates for the term.",
+    "mission": "Rebuild both speeches with a clear position, ordered reasons and a real rebuttal, then stage the final again.",
+    "resolution": "The final is held before the whole school, and the trophy is awarded on the strength of the rebuttal alone.",
+    "recall_prompt": "One position, ordered reasons, a real rebuttal.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The school debate final collapses when both sides spend their time insulting each other and never answer a point."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The trophy is withheld, the audience leaves confused, and the principal cancels debates for the term."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Rebuild both speeches with a clear position, ordered reasons and a real rebuttal, then stage the final again."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "An argument essay is a case, not a list of opinions. The examiner looks for a clear stance, reasons in a logical order, and a rebuttal that takes the other side seriously. Emotional language weakens a case; concrete examples strengthen it."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A debate on school uniforms might concede cost, then argue that uniforms reduce visible inequality."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Plan the argument: 'Boarding school is better than day school'."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What should the conclusion of an argument essay do?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The final is held before the whole school, and the trophy is awarded on the strength of the rebuttal alone."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "One position, ordered reasons, a real rebuttal."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.expository_essay",
+   "title": "Expository Writing",
+   "section": "Continuous Writing",
+   "objectives": [
+    "Explain a process or idea in logical order",
+    "Use definitions, examples and sequence markers"
+   ],
+   "key_ideas": [
+    "Expository writing explains rather than persuades or narrates.",
+    "Sequence markers such as first, next and finally make a process followable.",
+    "A definition plus an example makes an abstract idea concrete."
+   ],
+   "explanation": "Exposition answers how or why. The reader should be able to follow the explanation without prior knowledge, so define terms before using them and keep steps in order. Unlike argument, there is no side to defend: clarity is the whole job.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "define",
+     "explain",
+     "example",
+     "conclude"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Explaining how garri is processed: peel, grate, ferment, press, sift, fry.",
+     "detail": "Each step depends on the one before."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Plan an expository essay on 'How a bill becomes a law'.",
+    "steps": [
+     "Define the term in one sentence.",
+     "List the stages: drafting, reading, committee, passage, assent.",
+     "Use time markers so the reader never loses the sequence."
+    ],
+    "answer": "Define a bill, then the stages in order"
+   },
+   "guided": {
+    "prompt": "Which markers suit an expository process?",
+    "hint": "They show order.",
+    "answer": "First, next, then, finally"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Exposition",
+      "definition": "Writing that explains."
+     },
+     {
+      "term": "Sequence marker",
+      "definition": "A word showing order."
+     },
+     {
+      "term": "Definition",
+      "definition": "A statement of what a term means."
+     },
+     {
+      "term": "Process",
+      "definition": "A series of steps producing a result."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.expository_essay.q1",
+     "kind": "retrieval",
+     "prompt": "Expository writing mainly...",
+     "options": [
+      "explains",
+      "persuades",
+      "entertains"
+     ],
+     "answer": 0,
+     "explain": "Its purpose is explanation.",
+     "marks": 1
+    },
+    {
+     "id": "engl.expository_essay.q2",
+     "kind": "exam",
+     "prompt": "Sequence markers help the reader...",
+     "options": [
+      "follow the order of steps",
+      "feel emotion",
+      "agree with a side"
+     ],
+     "answer": 0,
+     "explain": "They make a process followable.",
+     "marks": 2
+    },
+    {
+     "id": "engl.expository_essay.q3",
+     "kind": "exam",
+     "prompt": "A good definition is followed by...",
+     "options": [
+      "an example",
+      "a rebuttal",
+      "a joke"
+     ],
+     "answer": 0,
+     "explain": "An example makes it concrete.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The school clinic asks for a one-page explanation of how to treat a sprained ankle, and receives a story about a football match instead.",
+    "conflict": "Pupils follow the story, wrap the ankle wrongly, and the clinic treats three avoidable injuries in a week.",
+    "mission": "Write the explanation in ordered steps with a definition and a warning, and post it where the games are played.",
+    "resolution": "The injuries stop, and the clinic keeps the page as its model of clear exposition.",
+    "recall_prompt": "Define, then explain in order, then show an example.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The school clinic asks for a one-page explanation of how to treat a sprained ankle, and receives a story about a football match instead."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "Pupils follow the story, wrap the ankle wrongly, and the clinic treats three avoidable injuries in a week."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Write the explanation in ordered steps with a definition and a warning, and post it where the games are played."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Exposition answers how or why. The reader should be able to follow the explanation without prior knowledge, so define terms before using them and keep steps in order. Unlike argument, there is no side to defend: clarity is the whole job."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Explaining how garri is processed: peel, grate, ferment, press, sift, fry."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Plan an expository essay on 'How a bill becomes a law'."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which markers suit an expository process?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The injuries stop, and the clinic keeps the page as its model of clear exposition."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Define, then explain in order, then show an example."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.formal_letter",
+   "title": "Formal Letters and Applications",
+   "section": "Continuous Writing",
+   "objectives": [
+    "Lay out a formal letter correctly",
+    "Write an application that states its purpose and qualifications"
+   ],
+   "key_ideas": [
+    "A formal letter carries two addresses, a date, a salutation, a heading and a closing.",
+    "State your purpose in the first paragraph, not the last.",
+    "Use formal register: no contractions, slang or personal asides."
+   ],
+   "explanation": "A formal letter is judged partly on layout and partly on tone. The receiver's address comes first in modern Nigerian practice, followed by the date, the salutation, a bold heading, the body and the complimentary close. Each paragraph should do one job.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "addresses",
+     "date",
+     "salutation",
+     "heading",
+     "body",
+     "close"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "An application opens: 'I write to apply for the post of laboratory assistant advertised in...'",
+     "detail": "Purpose in the first line."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Draft the opening of an application for a teaching post.",
+    "steps": [
+     "Name the post exactly as advertised.",
+     "Name the source and date of the advertisement.",
+     "Keep the sentence formal and direct."
+    ],
+    "answer": "I write to apply for the post of Biology teacher advertised in the Guardian of 3 December."
+   },
+   "guided": {
+    "prompt": "Which closing suits a formal letter: 'Yours faithfully' or 'Cheers'?",
+    "hint": "Formal letters close with a fixed formula.",
+    "answer": "Yours faithfully"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Salutation",
+      "definition": "The greeting that opens a letter."
+     },
+     {
+      "term": "Complimentary close",
+      "definition": "The formal ending of a letter."
+     },
+     {
+      "term": "Heading",
+      "definition": "A short title stating the letter's subject."
+     },
+     {
+      "term": "Register",
+      "definition": "The level of formality of the language."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.formal_letter.q1",
+     "kind": "retrieval",
+     "prompt": "A formal letter includes...",
+     "options": [
+      "sender and receiver addresses with a date",
+      "only a first name",
+      "a nickname salutation"
+     ],
+     "answer": 0,
+     "explain": "Layout is part of the mark.",
+     "marks": 1
+    },
+    {
+     "id": "engl.formal_letter.q2",
+     "kind": "exam",
+     "prompt": "The purpose of an application belongs...",
+     "options": [
+      "in the first paragraph",
+      "in the last line",
+      "in a postscript"
+     ],
+     "answer": 0,
+     "explain": "State it early.",
+     "marks": 2
+    },
+    {
+     "id": "engl.formal_letter.q3",
+     "kind": "exam",
+     "prompt": "Formal letters avoid...",
+     "options": [
+      "contractions and slang",
+      "headings",
+      "paragraphs"
+     ],
+     "answer": 0,
+     "explain": "Register must stay formal.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "A parent writes to the school about a bursary but addresses it 'Dear School', includes three unrelated complaints, and forgets the date.",
+    "conflict": "The letter is filed without action, the bursary deadline passes, and the child loses the place.",
+    "mission": "Rewrite the letter with proper layout, one purpose and a formal tone, then submit it before the deadline.",
+    "resolution": "The bursary is granted, and the office keeps the corrected letter as its sample of formal layout.",
+    "recall_prompt": "Two addresses, a date, a heading, one purpose, a formal close.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A parent writes to the school about a bursary but addresses it 'Dear School', includes three unrelated complaints, and forgets the date."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The letter is filed without action, the bursary deadline passes, and the child loses the place."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Rewrite the letter with proper layout, one purpose and a formal tone, then submit it before the deadline."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "A formal letter is judged partly on layout and partly on tone. The receiver's address comes first in modern Nigerian practice, followed by the date, the salutation, a bold heading, the body and the complimentary close. Each paragraph should do one job."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "An application opens: 'I write to apply for the post of laboratory assistant advertised in...'"
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Draft the opening of an application for a teaching post."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which closing suits a formal letter: 'Yours faithfully' or 'Cheers'?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The bursary is granted, and the office keeps the corrected letter as its sample of formal layout."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Two addresses, a date, a heading, one purpose, a formal close."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.informal_letter",
+   "title": "Informal Letters",
+   "section": "Continuous Writing",
+   "objectives": [
+    "Write a personal letter with a warm but organised tone",
+    "Balance news, feeling and a clear request"
+   ],
+   "key_ideas": [
+    "An informal letter uses one address, a friendly salutation and a personal close.",
+    "Paragraphs should each carry one piece of news or one feeling.",
+    "Contractions and warmth are allowed, but the letter still needs structure."
+   ],
+   "explanation": "An informal letter is a conversation on paper. The examiner still wants paragraphs and a clear sequence, even though the register is relaxed. A good personal letter tells, asks and closes warmly, without becoming a list of unrelated events.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "greeting",
+     "news",
+     "request",
+     "warm close"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Opening: 'How are you, and how is Uncle Bala's leg?'",
+     "detail": "A personal letter begins with the other person."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Open a letter to a cousin about your new school.",
+    "steps": [
+     "Use a warm, direct greeting.",
+     "Hook with one concrete detail.",
+     "Promises the body of the letter."
+    ],
+    "answer": "It has been three weeks since I moved, and I already have a story for you."
+   },
+   "guided": {
+    "prompt": "Which closing suits a letter to a friend?",
+    "hint": "It should feel personal, not official.",
+    "answer": "Yours sincerely"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Informal",
+      "definition": "Relaxed, personal language."
+     },
+     {
+      "term": "Salutation",
+      "definition": "The opening greeting."
+     },
+     {
+      "term": "Register",
+      "definition": "The formality level of the language."
+     },
+     {
+      "term": "Postscript",
+      "definition": "A note added after the signature."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.informal_letter.q1",
+     "kind": "retrieval",
+     "prompt": "An informal letter usually has...",
+     "options": [
+      "one address",
+      "two addresses",
+      "no address"
+     ],
+     "answer": 0,
+     "explain": "The writer's address is enough.",
+     "marks": 1
+    },
+    {
+     "id": "engl.informal_letter.q2",
+     "kind": "exam",
+     "prompt": "Informal letters may use...",
+     "options": [
+      "contractions",
+      "legal jargon",
+      "no paragraphs"
+     ],
+     "answer": 0,
+     "explain": "The register is relaxed but still organised.",
+     "marks": 2
+    },
+    {
+     "id": "engl.informal_letter.q3",
+     "kind": "exam",
+     "prompt": "A personal letter should open by...",
+     "options": [
+      "greeting the reader",
+      "stating a complaint",
+      "listing dates"
+     ],
+     "answer": 0,
+     "explain": "Begin with the person.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "A pupil writes home about the new school but lists complaints for two pages and forgets to mention the scholarship he won.",
+    "conflict": "His parents arrive ready to withdraw him, and the headmaster has to explain the award himself.",
+    "mission": "Rewrite the letter with the news in order, the good and the difficult, and one clear request for the visit.",
+    "resolution": "The visit becomes a celebration, and the pupil learns that order matters even in a friendly letter.",
+    "recall_prompt": "Warm tone, clear paragraphs, one address.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A pupil writes home about the new school but lists complaints for two pages and forgets to mention the scholarship he won."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "His parents arrive ready to withdraw him, and the headmaster has to explain the award himself."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Rewrite the letter with the news in order, the good and the difficult, and one clear request for the visit."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "An informal letter is a conversation on paper. The examiner still wants paragraphs and a clear sequence, even though the register is relaxed. A good personal letter tells, asks and closes warmly, without becoming a list of unrelated events."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Opening: 'How are you, and how is Uncle Bala's leg?'"
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Open a letter to a cousin about your new school."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which closing suits a letter to a friend?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The visit becomes a celebration, and the pupil learns that order matters even in a friendly letter."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Warm tone, clear paragraphs, one address."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.register_tone",
+   "title": "Register and Tone",
+   "section": "Continuous Writing",
+   "objectives": [
+    "Match language to audience and purpose",
+    "Detect shifts in tone within a passage"
+   ],
+   "key_ideas": [
+    "Register is the level of formality suited to the situation.",
+    "Tone is the writer's attitude towards the subject.",
+    "A register shift can be deliberate for effect or an error that weakens the writing."
+   ],
+   "explanation": "The same message changes with its audience. A notice to pupils and a letter to the ministry both announce a closure, but only one may use contractions or exclamation marks. Tone is heard in word choice: 'insist', 'beg' and 'suggest' carry different attitudes.",
+   "formula": "none",
+   "diagram": {
+    "kind": "bar",
+    "labels": [
+     "intimate",
+     "casual",
+     "consultative",
+     "formal"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A headmaster's speech may be warm; the same content in a circular must be formal.",
+     "detail": "Audience decides register."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Which tone is used: 'The committee reluctantly accepted the proposal'?",
+    "steps": [
+     "The adverb reluctantly signals hesitation.",
+     "Accepted is neutral; reluctantly colours it.",
+     "The tone is unwilling agreement."
+    ],
+    "answer": "Reluctant or unwilling"
+   },
+   "guided": {
+    "prompt": "Which register suits a letter to a ministry?",
+    "hint": "It is official and distant.",
+    "answer": "Formal"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Register",
+      "definition": "Language suited to an audience and purpose."
+     },
+     {
+      "term": "Tone",
+      "definition": "The writer's attitude."
+     },
+     {
+      "term": "Audience",
+      "definition": "The intended reader."
+     },
+     {
+      "term": "Circular",
+      "definition": "An official notice sent to many people."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.register_tone.q1",
+     "kind": "retrieval",
+     "prompt": "Register means...",
+     "options": [
+      "the formality suited to a situation",
+      "the length of a text",
+      "the number of paragraphs"
+     ],
+     "answer": 0,
+     "explain": "It is about fit to audience.",
+     "marks": 1
+    },
+    {
+     "id": "engl.register_tone.q2",
+     "kind": "exam",
+     "prompt": "'Reluctantly' signals which tone?",
+     "options": [
+      "unwilling",
+      "delighted",
+      "neutral"
+     ],
+     "answer": 0,
+     "explain": "It colours the action as unwilling.",
+     "marks": 2
+    },
+    {
+     "id": "engl.register_tone.q3",
+     "kind": "exam",
+     "prompt": "A circular to parents should be...",
+     "options": [
+      "formal and clear",
+      "full of slang",
+      "written as a story"
+     ],
+     "answer": 0,
+     "explain": "Official notices need formal register.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The school's circular to parents begins 'Hey guys, no school tomorrow!', and half the parents treat it as a joke.",
+    "conflict": "Attendance is chaotic, the ministry asks for an explanation, and the circular is quoted in the staff meeting.",
+    "mission": "Rewrite the circular in the register its readers require, then write a second version for pupils without losing the facts.",
+    "resolution": "Both versions are posted, and the school keeps them side by side as a lesson in register.",
+    "recall_prompt": "Same news, different audience, different register.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The school's circular to parents begins 'Hey guys, no school tomorrow!', and half the parents treat it as a joke."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "Attendance is chaotic, the ministry asks for an explanation, and the circular is quoted in the staff meeting."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Rewrite the circular in the register its readers require, then write a second version for pupils without losing the facts."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "The same message changes with its audience. A notice to pupils and a letter to the ministry both announce a closure, but only one may use contractions or exclamation marks. Tone is heard in word choice: 'insist', 'beg' and 'suggest' carry different attitudes."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "bar"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A headmaster's speech may be warm; the same content in a circular must be formal."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Which tone is used: 'The committee reluctantly accepted the proposal'?"
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which register suits a letter to a ministry?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "Both versions are posted, and the school keeps them side by side as a lesson in register."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Same news, different audience, different register."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.vowel_sounds",
+   "title": "Vowel Sounds",
+   "section": "Oral English",
+   "objectives": [
+    "Distinguish short and long vowels",
+    "Match words that share a vowel sound"
+   ],
+   "key_ideas": [
+    "English has more vowel sounds than vowel letters.",
+    "Length changes meaning: ship and sheep are different words.",
+    "The same letter can represent different sounds in different words."
+   ],
+   "explanation": "Oral English tests sounds, not spelling. The short /ɪ/ in ship and the long /iː/ in sheep are separate phonemes. Learn sounds in contrast pairs so your ear can hear the difference, then match words by sound rather than by letters.",
+   "formula": "none",
+   "diagram": {
+    "kind": "grid",
+    "labels": [
+     "/ɪ/ ship",
+     "/iː/ sheep",
+     "/æ/ cat",
+     "/ɑː/ cart"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Seat and sit differ only in vowel length.",
+     "detail": "The consonant frame is the same."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Which word has the same vowel sound as 'beat'?",
+    "steps": [
+     "Beat has the long /iː/.",
+     "Seat also has /iː/.",
+     "Bit has the short /ɪ/ and does not match."
+    ],
+    "answer": "seat"
+   },
+   "guided": {
+    "prompt": "Does 'food' have the same vowel as 'good'?",
+    "hint": "One is long /uː/, the other short /ʊ/.",
+    "answer": "No"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Phoneme",
+      "definition": "The smallest unit of sound that changes meaning."
+     },
+     {
+      "term": "Short vowel",
+      "definition": "A vowel sound held briefly."
+     },
+     {
+      "term": "Long vowel",
+      "definition": "A vowel sound held longer."
+     },
+     {
+      "term": "Homophone",
+      "definition": "A word that sounds like another but differs in spelling."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.vowel_sounds.q1",
+     "kind": "retrieval",
+     "prompt": "Which word has the long /iː/ sound?",
+     "options": [
+      "sheep",
+      "ship",
+      "chip"
+     ],
+     "answer": 0,
+     "explain": "Sheep carries the long vowel.",
+     "marks": 1
+    },
+    {
+     "id": "engl.vowel_sounds.q2",
+     "kind": "exam",
+     "prompt": "'Cot' and 'caught' differ in...",
+     "options": [
+      "vowel sound",
+      "consonants",
+      "stress"
+     ],
+     "answer": 0,
+     "explain": "The vowel changes from /ɒ/ to /ɔː/.",
+     "marks": 2
+    },
+    {
+     "id": "engl.vowel_sounds.q3",
+     "kind": "exam",
+     "prompt": "Which pair are homophones?",
+     "options": [
+      "see and sea",
+      "sit and seat",
+      "cat and cart"
+     ],
+     "answer": 0,
+     "explain": "They sound the same but are spelled differently.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "A visiting examiner asks a pupil to read 'I live here' and hears 'I leave here', and the whole hall laughs.",
+    "conflict": "The pupil is marked down not for grammar but for a vowel, and he insists the spelling is the same.",
+    "mission": "Practise the short and long pairs, hear the difference, and read the sentence so the examiner hears the right word.",
+    "resolution": "The pupil passes the oral, and the hall learns that English has more sounds than letters.",
+    "recall_prompt": "Hear the sound, not the spelling.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A visiting examiner asks a pupil to read 'I live here' and hears 'I leave here', and the whole hall laughs."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The pupil is marked down not for grammar but for a vowel, and he insists the spelling is the same."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Practise the short and long pairs, hear the difference, and read the sentence so the examiner hears the right word."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Oral English tests sounds, not spelling. The short /ɪ/ in ship and the long /iː/ in sheep are separate phonemes. Learn sounds in contrast pairs so your ear can hear the difference, then match words by sound rather than by letters."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "grid"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Seat and sit differ only in vowel length."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Which word has the same vowel sound as 'beat'?"
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Does 'food' have the same vowel as 'good'?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The pupil passes the oral, and the hall learns that English has more sounds than letters."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Hear the sound, not the spelling."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.consonant_sounds",
+   "title": "Consonant Sounds",
+   "section": "Oral English",
+   "objectives": [
+    "Distinguish consonant pairs such as /θ/ and /ð/",
+    "Identify silent letters and consonant clusters"
+   ],
+   "key_ideas": [
+    "Consonants are made by blocking or narrowing the airstream.",
+    "Voiced and voiceless pairs feel different in the throat.",
+    "Silent letters change spelling without changing sound."
+   ],
+   "explanation": "Consonant contrasts carry meaning. 'Thin' and 'then' differ only in voicing, and 'light' and 'right' differ in the first sound. Put a hand on your throat: a voiced sound vibrates, a voiceless one does not.",
+   "formula": "none",
+   "diagram": {
+    "kind": "grid",
+    "labels": [
+     "/θ/ think",
+     "/ð/ this",
+     "/l/ light",
+     "/r/ right"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Think begins with a voiceless th; this begins with a voiced th.",
+     "detail": "The throat tells them apart."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Which word begins with the same consonant as 'church'?",
+    "steps": [
+     "Church begins with /tʃ/.",
+     "Choose also begins with /tʃ/.",
+     "Shine begins with /ʃ/, which is different."
+    ],
+    "answer": "choose"
+   },
+   "guided": {
+    "prompt": "Is the 'k' in 'knee' pronounced?",
+    "hint": "It is a silent letter.",
+    "answer": "No"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Voiced",
+      "definition": "A sound made with vibrating vocal cords."
+     },
+     {
+      "term": "Voiceless",
+      "definition": "A sound made without vocal cord vibration."
+     },
+     {
+      "term": "Silent letter",
+      "definition": "A letter written but not pronounced."
+     },
+     {
+      "term": "Cluster",
+      "definition": "Two or more consonants together."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.consonant_sounds.q1",
+     "kind": "retrieval",
+     "prompt": "Which word begins with a voiced th?",
+     "options": [
+      "this",
+      "think",
+      "thick"
+     ],
+     "answer": 0,
+     "explain": "This uses /ð/, the voiced sound.",
+     "marks": 1
+    },
+    {
+     "id": "engl.consonant_sounds.q2",
+     "kind": "exam",
+     "prompt": "The 'k' in 'knife' is...",
+     "options": [
+      "silent",
+      "voiced",
+      "aspirated"
+     ],
+     "answer": 0,
+     "explain": "It is not pronounced.",
+     "marks": 2
+    },
+    {
+     "id": "engl.consonant_sounds.q3",
+     "kind": "exam",
+     "prompt": "Which pair differs only by voicing?",
+     "options": [
+      "thin and then",
+      "light and night",
+      "cat and cut"
+     ],
+     "answer": 0,
+     "explain": "The th pair is voiceless and voiced.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "The school choir sings 'we will rise' but half the voices sing 'we will rice', and the harmony collapses.",
+    "conflict": "The conductor blames the altos, the altos blame the tenors, and the competition entry is nearly withdrawn.",
+    "mission": "Drill the consonant pairs that caused the slip, then rehearse the line until every voice lands on the same sound.",
+    "resolution": "The choir wins the competition, and the conductor writes the pairs on the rehearsal board.",
+    "recall_prompt": "Voiced sounds vibrate; voiceless ones do not.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The school choir sings 'we will rise' but half the voices sing 'we will rice', and the harmony collapses."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The conductor blames the altos, the altos blame the tenors, and the competition entry is nearly withdrawn."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Drill the consonant pairs that caused the slip, then rehearse the line until every voice lands on the same sound."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Consonant contrasts carry meaning. 'Thin' and 'then' differ only in voicing, and 'light' and 'right' differ in the first sound. Put a hand on your throat: a voiced sound vibrates, a voiceless one does not."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "grid"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Think begins with a voiceless th; this begins with a voiced th."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Which word begins with the same consonant as 'church'?"
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Is the 'k' in 'knee' pronounced?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The choir wins the competition, and the conductor writes the pairs on the rehearsal board."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Voiced sounds vibrate; voiceless ones do not."
+     }
+    ]
+   }
+  },
+  {
+   "id": "engl.stress_intonation",
+   "title": "Stress and Intonation",
+   "section": "Oral English",
+   "objectives": [
+    "Place word stress correctly",
+    "Use falling and rising intonation for statements and questions"
+   ],
+   "key_ideas": [
+    "Word stress is the strongest syllable in a word.",
+    "Stress can change meaning, as in REcord and reCORD.",
+    "Statements usually fall; yes/no questions usually rise."
+   ],
+   "explanation": "English is stress-timed, so some syllables are stronger than others. Emphatic stress can change the meaning of a whole sentence: 'I didn't say that' depends on which word is stressed. Intonation then shapes the sentence as a statement or a question.",
+   "formula": "none",
+   "diagram": {
+    "kind": "bar",
+    "labels": [
+     "RE-cord (noun)",
+     "re-CORD (verb)",
+     "falling statement",
+     "rising question"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "PREsent is a gift; preSENT is to give.",
+     "detail": "Stress moves with the word class."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Which syllable is stressed in 'photograph'?",
+    "steps": [
+     "Pho-to-graph has three syllables.",
+     "The strongest is the first syllable.",
+     "The related photograph-y shifts stress later, which is why the pattern must be learned."
+    ],
+    "answer": "The first"
+   },
+   "guided": {
+    "prompt": "Does a yes/no question usually rise or fall?",
+    "hint": "Think of asking 'Are you coming?'",
+    "answer": "Rise"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Stress",
+      "definition": "The strongest syllable or word in speech."
+     },
+     {
+      "term": "Intonation",
+      "definition": "The rise and fall of the voice."
+     },
+     {
+      "term": "Emphatic stress",
+      "definition": "Stress used to highlight a word."
+     },
+     {
+      "term": "Syllable",
+      "definition": "A unit of pronunciation with one vowel sound."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "engl.stress_intonation.q1",
+     "kind": "retrieval",
+     "prompt": "Stress in 'RE-cord' versus 're-CORD' differs because...",
+     "options": [
+      "one is a noun and one a verb",
+      "they are different words entirely",
+      "the spelling changed"
+     ],
+     "answer": 0,
+     "explain": "Word class drives stress placement.",
+     "marks": 1
+    },
+    {
+     "id": "engl.stress_intonation.q2",
+     "kind": "exam",
+     "prompt": "A falling intonation usually marks...",
+     "options": [
+      "a statement",
+      "a yes/no question",
+      "a list"
+     ],
+     "answer": 0,
+     "explain": "Statements fall at the end.",
+     "marks": 2
+    },
+    {
+     "id": "engl.stress_intonation.q3",
+     "kind": "exam",
+     "prompt": "Emphatic stress is used to...",
+     "options": [
+      "change the focus of a sentence",
+      "make the sentence longer",
+      "change the tense"
+     ],
+     "answer": 0,
+     "explain": "It shifts attention to one word.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "the debate hall of Government Secondary School, Ilesha",
+    "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
+    "hook": "A pupil says 'I did not STEAL the book' and the prefect hears an admission, because the stress landed on the wrong word.",
+    "conflict": "The case goes to the headmaster, and the real culprit nearly escapes while the wrong boy is punished.",
+    "mission": "Show how stress moves the meaning of the sentence, then say it with the emphasis that clears the innocent pupil.",
+    "resolution": "The headmaster hears the difference, and the school adds stress drills to the oral English class.",
+    "recall_prompt": "Stress the right syllable, and let statements fall.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A pupil says 'I did not STEAL the book' and the prefect hears an admission, because the stress landed on the wrong word."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The case goes to the headmaster, and the real culprit nearly escapes while the wrong boy is punished."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Show how stress moves the meaning of the sentence, then say it with the emphasis that clears the innocent pupil."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "English is stress-timed, so some syllables are stronger than others. Emphatic stress can change the meaning of a whole sentence: 'I didn't say that' depends on which word is stressed. Intonation then shapes the sentence as a statement or a question."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "bar"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "PREsent is a gift; preSENT is to give."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Which syllable is stressed in 'photograph'?"
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Does a yes/no question usually rise or fall?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The headmaster hears the difference, and the school adds stress drills to the oral English class."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Stress the right syllable, and let statements fall."
+     }
+    ]
+   }
+  }
+ ]
+}

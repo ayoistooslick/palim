@@ -1,0 +1,5 @@
+{
+  "url": "",
+  "anon_key": "",
+  "note": "Fill url + anon_key to turn on cooperative rooms. The anon key is a public client key: every table is protected by RLS and every write goes through a SECURITY DEFINER RPC. A build without these values stays fully playable offline in solo rooms."
+}

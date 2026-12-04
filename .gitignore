@@ -1,0 +1,23 @@
+# Godot
+.godot/
+*.translation
+export_credentials.cfg
+
+# Build output (dist/ is committed on purpose: it carries the debug APK)
+build/
+*.aab
+*.pck
+*.idsig
+
+# Local configuration / secrets
+config/local.json
+.env
+.env.*
+*.keystore
+*.jks
+
+# Tooling
+__pycache__/
+.venv/
+node_modules/
+.DS_Store

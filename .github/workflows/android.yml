@@ -1,0 +1,100 @@
+name: Android APK
+
+on:
+  push:
+    branches: ["main", "freebuff/**"]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Validate, test, export
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GODOT_VERSION: "4.7.2"
+      GODOT_BIN: ${{ github.workspace }}/.toolchain/godot
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Android packages
+        run: sdkmanager --install "platform-tools" "platforms;android-35" "build-tools;35.0.0"
+
+      - name: Godot engine
+        run: |
+          set -euo pipefail
+          mkdir -p .toolchain
+          curl -fsSL -o godot.zip \
+            "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
+          unzip -q godot.zip -d .toolchain
+          mv ".toolchain/Godot_v${GODOT_VERSION}-stable_linux.x86_64" "$GODOT_BIN"
+          chmod +x "$GODOT_BIN"
+          "$GODOT_BIN" --version
+
+      - name: Godot export templates
+        run: |
+          set -euo pipefail
+          curl -fsSL -o templates.tpz \
+            "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_export_templates.tpz"
+          mkdir -p "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}.stable"
+          unzip -q templates.tpz -d /tmp/templates
+          mv /tmp/templates/templates/* "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}.stable/"
+          ls "$HOME/.local/share/godot/export_templates/${GODOT_VERSION}.stable" | head
+
+      - name: Python content checks
+        run: |
+          set -euo pipefail
+          python3 tools/build_content.py
+          python3 tools/validate_content.py
+          if [ -n "$(git status --porcelain -- data/)" ]; then
+            echo "Generated content is not committed or differs from a rebuild:"
+            git status --short -- data/
+            exit 1
+          fi
+
+      - name: Import project
+        run: "$GODOT_BIN" --headless --path . --import
+
+      - name: Configure Android paths and debug keystore
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.android"
+          keytool -keyalg RSA -genkeypair -alias androiddebugkey -keypass android \
+            -keystore "$HOME/.android/debug.keystore" -storepass android \
+            -dname "CN=Android Debug,O=Android,C=US" -validity 9999 -deststoretype pkcs12
+          python3 tools/ci_configure_godot.py
+
+      - name: Headless test suite
+        run: "$GODOT_BIN" --headless --path . res://tests/test_main.tscn
+
+      - name: Export debug APK
+        run: |
+          set -euo pipefail
+          mkdir -p build
+          "$GODOT_BIN" --headless --path . --export-debug "Android" build/palim-debug.apk
+          "${ANDROID_HOME}/build-tools/35.0.0/apksigner" verify --print-certs build/palim-debug.apk
+          "${ANDROID_HOME}/build-tools/35.0.0/aapt2" dump badging build/palim-debug.apk | head -5
+          ls -lh build/palim-debug.apk
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: palim-debug-apk
+          path: build/palim-debug.apk
+          if-no-files-found: error
+          retention-days: 30

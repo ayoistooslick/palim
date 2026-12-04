@@ -1,0 +1,5431 @@
+{
+ "id": "biology",
+ "name": "Biology",
+ "tagline": "From the cell to the whole living world.",
+ "exam": "Elective — a registered science subject for 2026/2027",
+ "accent": "9BE8B8",
+ "syllabus": {
+  "source": [
+   "https://waecsyllabus.com/biology/",
+   "https://myschool.ng/classroom/waec-syllabus/biology",
+   "https://waeccbt.com/pdf/biology-waec-syllabus.pdf"
+  ],
+  "retrieved": "2026-12-04",
+  "version": "WAEC Biology, 2026/2027 cycle",
+  "status": "section outline verified against published syllabus copies; PALIM topic split authored from those sections"
+ },
+ "sections": [
+  {
+   "name": "Cell Biology",
+   "topic_ids": [
+    "bio.characteristics",
+    "bio.cell_structure",
+    "bio.cell_division",
+    "bio.membrane_transport"
+   ]
+  },
+  {
+   "name": "Nutrition",
+   "topic_ids": [
+    "bio.enzymes",
+    "bio.photosynthesis",
+    "bio.mineral_nutrition",
+    "bio.animal_nutrition"
+   ]
+  },
+  {
+   "name": "Transport",
+   "topic_ids": [
+    "bio.plant_transport",
+    "bio.circulation"
+   ]
+  },
+  {
+   "name": "Respiration and Excretion",
+   "topic_ids": [
+    "bio.respiration",
+    "bio.excretion"
+   ]
+  },
+  {
+   "name": "Coordination and Control",
+   "topic_ids": [
+    "bio.nervous_system",
+    "bio.hormones"
+   ]
+  },
+  {
+   "name": "Reproduction",
+   "topic_ids": [
+    "bio.plant_reproduction",
+    "bio.animal_reproduction",
+    "bio.human_reproduction",
+    "bio.growth_development"
+   ]
+  },
+  {
+   "name": "Genetics and Evolution",
+   "topic_ids": [
+    "bio.mendelian_genetics",
+    "bio.chromosomes_variation",
+    "bio.evolution"
+   ]
+  },
+  {
+   "name": "Ecology",
+   "topic_ids": [
+    "bio.ecosystem_energy",
+    "bio.ecological_factors",
+    "bio.nutrient_cycles",
+    "bio.conservation"
+   ]
+  },
+  {
+   "name": "Health and Microbiology",
+   "topic_ids": [
+    "bio.microorganisms",
+    "bio.immunity",
+    "bio.biotechnology"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "bio.characteristics",
+   "title": "Characteristics and Classification of Living Things",
+   "section": "Cell Biology",
+   "objectives": [
+    "List the characteristics shared by living organisms",
+    "Use binomial nomenclature correctly"
+   ],
+   "key_ideas": [
+    "Living things move, respire, sense, grow, reproduce, excrete and need nutrition.",
+    "Classification groups organisms by shared features.",
+    "A scientific name has a genus and a species, written in italics."
+   ],
+   "explanation": "Biology begins with recognising life. The classic checklist — movement, respiration, sensitivity, growth, reproduction, excretion and nutrition — separates living from non-living. Classification then organises the enormous variety into kingdoms, phyla, classes, orders, families, genera and species.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "kingdom",
+     "phylum",
+     "class",
+     "order",
+     "family",
+     "genus",
+     "species"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Maize is Zea mays: Zea is the genus, mays the species.",
+     "detail": "The name is the same in every language."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Classify a named organism: the domestic cat.",
+    "steps": [
+     "It is multicellular and consumes food: Animalia.",
+     "It has a backbone: Chordata.",
+     "It has hair and mammary glands: Mammalia, then down to Felis catus."
+    ],
+    "answer": "Animalia, Chordata, Mammalia, Carnivora, Felidae, Felis, catus"
+   },
+   "guided": {
+    "prompt": "What is the scientific name of man?",
+    "hint": "Genus Homo, species sapiens.",
+    "answer": "Homo sapiens"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Binomial nomenclature",
+      "definition": "The two-part scientific naming system."
+     },
+     {
+      "term": "Species",
+      "definition": "A group able to breed and produce fertile offspring."
+     },
+     {
+      "term": "Kingdom",
+      "definition": "The broadest classification group."
+     },
+     {
+      "term": "Taxonomy",
+      "definition": "The science of classifying organisms."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.characteristics.q1",
+     "kind": "retrieval",
+     "prompt": "Which is NOT a characteristic of living things?",
+     "options": [
+      "Crystallisation",
+      "Respiration",
+      "Excretion"
+     ],
+     "answer": 0,
+     "explain": "Crystallisation is a physical process, not life.",
+     "marks": 1
+    },
+    {
+     "id": "bio.characteristics.q2",
+     "kind": "exam",
+     "prompt": "In Homo sapiens, Homo is the...",
+     "options": [
+      "genus",
+      "species",
+      "family"
+     ],
+     "answer": 0,
+     "explain": "The first name is the genus.",
+     "marks": 2
+    },
+    {
+     "id": "bio.characteristics.q3",
+     "kind": "exam",
+     "prompt": "The correct way to write a scientific name is...",
+     "options": [
+      "Genus species, both italicised",
+      "GENUS SPECIES, capitals",
+      "species Genus, underlined"
+     ],
+     "answer": 0,
+     "explain": "Genus capitalised, species lower case, both italicised.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "A new insect appears on the farm, and three labourers give it three different local names, so nobody can agree on what is eating the crop.",
+    "conflict": "The spray ordered for one name does nothing, the blight spreads, and the harvest is at risk.",
+    "mission": "Use shared features to identify the insect to order and family, record its scientific name, and match the treatment to the organism.",
+    "resolution": "One name goes on the farm record, and the correct treatment stops the spread within a week.",
+    "recall_prompt": "Seven life processes, two names, one species.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A new insect appears on the farm, and three labourers give it three different local names, so nobody can agree on what is eating the crop."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The spray ordered for one name does nothing, the blight spreads, and the harvest is at risk."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Use shared features to identify the insect to order and family, record its scientific name, and match the treatment to the organism."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Biology begins with recognising life. The classic checklist — movement, respiration, sensitivity, growth, reproduction, excretion and nutrition — separates living from non-living. Classification then organises the enormous variety into kingdoms, phyla, classes, orders, families, genera and species."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Maize is Zea mays: Zea is the genus, mays the species."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Classify a named organism: the domestic cat."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What is the scientific name of man?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "One name goes on the farm record, and the correct treatment stops the spread within a week."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Seven life processes, two names, one species."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.cell_structure",
+   "title": "Cell Structure and Organelles",
+   "section": "Cell Biology",
+   "objectives": [
+    "Identify the organelles of plant and animal cells",
+    "Relate each organelle to its function"
+   ],
+   "key_ideas": [
+    "The cell membrane controls what enters and leaves.",
+    "Mitochondria release energy; chloroplasts carry out photosynthesis.",
+    "Plant cells have a cellulose wall, a large vacuole and chloroplasts; animal cells do not."
+   ],
+   "explanation": "A cell is a factory with departments. The nucleus holds the instructions, ribosomes build proteins, mitochondria release energy, and the membrane decides what crosses the boundary. Plant cells add a rigid wall and chloroplasts, which is why they can stand upright and make their own food.",
+   "formula": "none",
+   "diagram": {
+    "kind": "cell",
+    "labels": [
+     "nucleus",
+     "mitochondrion",
+     "chloroplast",
+     "vacuole",
+     "cell wall"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A root hair cell has no chloroplasts because it is underground.",
+     "detail": "Structure follows function."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why a muscle cell contains many mitochondria.",
+    "steps": [
+     "Muscle contraction requires ATP.",
+     "Mitochondria are the site of aerobic respiration.",
+     "Many mitochondria mean a high rate of energy release."
+    ],
+    "answer": "It needs a large energy supply"
+   },
+   "guided": {
+    "prompt": "Which organelle controls the activities of the cell?",
+    "hint": "It contains the genetic material.",
+    "answer": "The nucleus"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Organelle",
+      "definition": "A specialised structure inside a cell."
+     },
+     {
+      "term": "Selectively permeable",
+      "definition": "Allowing some substances through but not others."
+     },
+     {
+      "term": "Chloroplast",
+      "definition": "The organelle where photosynthesis occurs."
+     },
+     {
+      "term": "Vacuole",
+      "definition": "A fluid-filled space storing sap or water."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.cell_structure.q1",
+     "kind": "retrieval",
+     "prompt": "Which organelle is the site of aerobic respiration?",
+     "options": [
+      "Mitochondrion",
+      "Ribosome",
+      "Vacuole"
+     ],
+     "answer": 0,
+     "explain": "Mitochondria release energy as ATP.",
+     "marks": 1
+    },
+    {
+     "id": "bio.cell_structure.q2",
+     "kind": "exam",
+     "prompt": "Which structure is found in plant cells but not animal cells?",
+     "options": [
+      "Cell wall",
+      "Nucleus",
+      "Cell membrane"
+     ],
+     "answer": 0,
+     "explain": "Only plants have a cellulose wall.",
+     "marks": 2
+    },
+    {
+     "id": "bio.cell_structure.q3",
+     "kind": "exam",
+     "prompt": "The cell membrane is...",
+     "options": [
+      "selectively permeable",
+      "rigid and impermeable",
+      "made of cellulose"
+     ],
+     "answer": 0,
+     "explain": "It controls what passes.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "The laboratory receives leaf samples from the blighted farm, and the microscope shows cells that have lost their green bodies.",
+    "conflict": "The farm assumes the soil is poisoned, buys fertiliser it does not need, and the blight continues.",
+    "mission": "Identify the affected organelles under the microscope, compare healthy and diseased cells, and name the process that has stopped.",
+    "resolution": "The diagnosis is chloroplast damage, the treatment changes, and the next planting survives.",
+    "recall_prompt": "Structure follows function at every level of the cell.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The laboratory receives leaf samples from the blighted farm, and the microscope shows cells that have lost their green bodies."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The farm assumes the soil is poisoned, buys fertiliser it does not need, and the blight continues."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Identify the affected organelles under the microscope, compare healthy and diseased cells, and name the process that has stopped."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "A cell is a factory with departments. The nucleus holds the instructions, ribosomes build proteins, mitochondria release energy, and the membrane decides what crosses the boundary. Plant cells add a rigid wall and chloroplasts, which is why they can stand upright and make their own food."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "cell"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A root hair cell has no chloroplasts because it is underground."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why a muscle cell contains many mitochondria."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which organelle controls the activities of the cell?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The diagnosis is chloroplast damage, the treatment changes, and the next planting survives."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Structure follows function at every level of the cell."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.cell_division",
+   "title": "Cell Division",
+   "section": "Cell Biology",
+   "objectives": [
+    "Describe mitosis and meiosis",
+    "Explain the significance of each type of division"
+   ],
+   "key_ideas": [
+    "Mitosis produces two genetically identical diploid cells for growth and repair.",
+    "Meiosis produces four genetically different haploid gametes.",
+    "Crossing over and independent assortment create variation."
+   ],
+   "explanation": "Growth needs copies; reproduction needs halved sets that can combine. Mitosis copies every chromosome so the daughter cells match the parent. Meiosis halves the chromosome number and shuffles the genes, which is why offspring differ from their parents and from each other.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "parent cell",
+     "mitosis: 2 identical",
+     "meiosis: 4 different"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A human body cell has 46 chromosomes; a gamete has 23.",
+     "detail": "Meiosis halves the number."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why meiosis is necessary before fertilisation.",
+    "steps": [
+     "Each gamete carries half the chromosome set.",
+     "Fertilisation joins two gametes.",
+     "The zygote then has the full diploid number."
+    ],
+    "answer": "It keeps the chromosome number constant"
+   },
+   "guided": {
+    "prompt": "How many daughter cells does meiosis produce?",
+    "hint": "It produces gametes in a set of four.",
+    "answer": "Four"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Mitosis",
+      "definition": "Division producing identical body cells."
+     },
+     {
+      "term": "Meiosis",
+      "definition": "Division producing haploid gametes."
+     },
+     {
+      "term": "Diploid",
+      "definition": "Having two sets of chromosomes."
+     },
+     {
+      "term": "Crossing over",
+      "definition": "Exchange of genetic material between chromosomes."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.cell_division.q1",
+     "kind": "retrieval",
+     "prompt": "Mitosis produces...",
+     "options": [
+      "two identical diploid cells",
+      "four haploid cells",
+      "one haploid cell"
+     ],
+     "answer": 0,
+     "explain": "It copies the parent cell exactly.",
+     "marks": 1
+    },
+    {
+     "id": "bio.cell_division.q2",
+     "kind": "exam",
+     "prompt": "Meiosis is important because it...",
+     "options": [
+      "creates genetic variation",
+      "doubles chromosomes",
+      "repairs tissues"
+     ],
+     "answer": 0,
+     "explain": "Crossing over and assortment vary the gametes.",
+     "marks": 2
+    },
+    {
+     "id": "bio.cell_division.q3",
+     "kind": "exam",
+     "prompt": "A human gamete contains how many chromosomes?",
+     "options": [
+      "23",
+      "46",
+      "92"
+     ],
+     "answer": 0,
+     "explain": "Half the diploid number.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "The farm's seed stock is producing plants that all look identical, and a single disease is wiping out whole rows.",
+    "conflict": "The laboratory finds no variation to breed from, and the farm's survival depends on a resistant line that does not exist.",
+    "mission": "Explain why the seed was produced by mitosis-like cloning, show where meiosis would have created variation, and plan a cross for resistance.",
+    "resolution": "The next season is planted from a crossed line, and half the new rows survive the blight.",
+    "recall_prompt": "Mitosis copies, meiosis shuffles and halves.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The farm's seed stock is producing plants that all look identical, and a single disease is wiping out whole rows."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The laboratory finds no variation to breed from, and the farm's survival depends on a resistant line that does not exist."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Explain why the seed was produced by mitosis-like cloning, show where meiosis would have created variation, and plan a cross for resistance."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Growth needs copies; reproduction needs halved sets that can combine. Mitosis copies every chromosome so the daughter cells match the parent. Meiosis halves the chromosome number and shuffles the genes, which is why offspring differ from their parents and from each other."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A human body cell has 46 chromosomes; a gamete has 23."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why meiosis is necessary before fertilisation."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "How many daughter cells does meiosis produce?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The next season is planted from a crossed line, and half the new rows survive the blight."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Mitosis copies, meiosis shuffles and halves."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.membrane_transport",
+   "title": "Transport Across Membranes",
+   "section": "Cell Biology",
+   "objectives": [
+    "Compare diffusion, osmosis and active transport",
+    "Predict the movement of water between solutions"
+   ],
+   "key_ideas": [
+    "Diffusion moves particles from high to low concentration without energy.",
+    "Osmosis is the movement of water through a semi-permeable membrane.",
+    "Active transport moves substances against a gradient using energy."
+   ],
+   "explanation": "The membrane lets small molecules through but not large ones. Diffusion and osmosis happen by themselves, driven by concentration. Active transport goes the other way and costs ATP, which is why a root hair cell can absorb minerals from dilute soil water.",
+   "formula": "none",
+   "diagram": {
+    "kind": "cell",
+    "labels": [
+     "high concentration",
+     "semi-permeable membrane",
+     "water movement",
+     "low concentration"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A potato strip in pure water becomes turgid because water enters by osmosis.",
+     "detail": "Water moves to the more concentrated sap."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Predict what happens to a plant cell placed in a strong sugar solution.",
+    "steps": [
+     "The external solution is more concentrated than the cell sap.",
+     "Water leaves the cell by osmosis.",
+     "The vacuole shrinks and the membrane pulls away from the wall."
+    ],
+    "answer": "It loses water and becomes plasmolysed"
+   },
+   "guided": {
+    "prompt": "Which process requires energy?",
+    "hint": "It moves substances against the concentration gradient.",
+    "answer": "Active transport"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Diffusion",
+      "definition": "Net movement from high to low concentration."
+     },
+     {
+      "term": "Osmosis",
+      "definition": "Diffusion of water across a semi-permeable membrane."
+     },
+     {
+      "term": "Plasmolysis",
+      "definition": "Shrinking of the cell membrane away from the wall."
+     },
+     {
+      "term": "Turgid",
+      "definition": "Firm and swollen with water."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.membrane_transport.q1",
+     "kind": "retrieval",
+     "prompt": "Osmosis is the movement of...",
+     "options": [
+      "water through a semi-permeable membrane",
+      "salt against a gradient",
+      "all particles equally"
+     ],
+     "answer": 0,
+     "explain": "Osmosis is a special diffusion of water.",
+     "marks": 1
+    },
+    {
+     "id": "bio.membrane_transport.q2",
+     "kind": "exam",
+     "prompt": "A plant cell in pure water becomes...",
+     "options": [
+      "turgid",
+      "plasmolysed",
+      "flaccid"
+     ],
+     "answer": 0,
+     "explain": "Water enters the cell.",
+     "marks": 2
+    },
+    {
+     "id": "bio.membrane_transport.q3",
+     "kind": "exam",
+     "prompt": "Active transport requires...",
+     "options": [
+      "energy from ATP",
+      "no membrane",
+      "a high external concentration"
+     ],
+     "answer": 0,
+     "explain": "It works against the gradient.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "A labourer waters the seedlings with a strong fertiliser mix at midday, and by evening every leaf is limp.",
+    "conflict": "The farm believes the seedlings are thirsty and waters them again with the same mix, and the whole bed collapses.",
+    "mission": "Test the soil solution concentration, predict the water movement by osmosis, and prescribe fresh water to reverse the damage.",
+    "resolution": "The surviving seedlings recover after flushing, and the fertiliser chart is rewritten with dilution rates.",
+    "recall_prompt": "Water follows concentration; active transport pays for the reverse.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A labourer waters the seedlings with a strong fertiliser mix at midday, and by evening every leaf is limp."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The farm believes the seedlings are thirsty and waters them again with the same mix, and the whole bed collapses."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test the soil solution concentration, predict the water movement by osmosis, and prescribe fresh water to reverse the damage."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "The membrane lets small molecules through but not large ones. Diffusion and osmosis happen by themselves, driven by concentration. Active transport goes the other way and costs ATP, which is why a root hair cell can absorb minerals from dilute soil water."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "cell"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A potato strip in pure water becomes turgid because water enters by osmosis."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Predict what happens to a plant cell placed in a strong sugar solution."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which process requires energy?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The surviving seedlings recover after flushing, and the fertiliser chart is rewritten with dilution rates."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Water follows concentration; active transport pays for the reverse."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.enzymes",
+   "title": "Enzymes",
+   "section": "Nutrition",
+   "objectives": [
+    "Explain enzyme action and specificity",
+    "Describe how temperature and pH affect enzymes"
+   ],
+   "key_ideas": [
+    "Enzymes are protein catalysts that speed up reactions without being used up.",
+    "Each enzyme has an active site specific to its substrate.",
+    "High temperature denatures enzymes; extreme pH does too."
+   ],
+   "explanation": "An enzyme lowers the energy needed for a reaction by holding its substrate in the right position. Because the active site has a precise shape, one enzyme works on one substrate. Heat beyond the optimum changes that shape permanently, which is why boiled egg white never sets again.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "substrate",
+     "active site",
+     "enzyme-substrate complex",
+     "products"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Salivary amylase digests starch to maltose at about 37 °C.",
+     "detail": "Body temperature is the optimum."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why starch digestion stops when saliva is boiled.",
+    "steps": [
+     "Boiling breaks bonds holding the enzyme's shape.",
+     "The active site changes shape.",
+     "The substrate no longer fits, so no digestion occurs."
+    ],
+    "answer": "The enzyme is denatured"
+   },
+   "guided": {
+    "prompt": "What happens to an enzyme above its optimum temperature?",
+    "hint": "The shape of the active site changes.",
+    "answer": "It is denatured"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Catalyst",
+      "definition": "A substance that speeds a reaction without being used up."
+     },
+     {
+      "term": "Active site",
+      "definition": "The region of an enzyme where the substrate binds."
+     },
+     {
+      "term": "Denaturation",
+      "definition": "Loss of an enzyme's shape and function."
+     },
+     {
+      "term": "Optimum",
+      "definition": "The condition giving the highest rate."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.enzymes.q1",
+     "kind": "retrieval",
+     "prompt": "Enzymes are made of...",
+     "options": [
+      "protein",
+      "carbohydrate",
+      "lipid"
+     ],
+     "answer": 0,
+     "explain": "Enzymes are protein catalysts.",
+     "marks": 1
+    },
+    {
+     "id": "bio.enzymes.q2",
+     "kind": "exam",
+     "prompt": "The optimum temperature for human enzymes is about...",
+     "options": [
+      "37 °C",
+      "60 °C",
+      "20 °C"
+     ],
+     "answer": 0,
+     "explain": "Body temperature is the optimum.",
+     "marks": 2
+    },
+    {
+     "id": "bio.enzymes.q3",
+     "kind": "exam",
+     "prompt": "An enzyme is specific because...",
+     "options": [
+      "its active site fits one substrate",
+      "it is used up",
+      "it works at any pH"
+     ],
+     "answer": 0,
+     "explain": "Shape determines the substrate.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "The farm's silage pit turns sour within a day, and the cattle refuse it even though the grass was fresh.",
+    "conflict": "The farmer adds more salt, the smell worsens, and the laboratory is asked to explain before the herd goes hungry.",
+    "mission": "Test how the pit's temperature and acidity affect the fermenting enzymes, then set conditions that let the right microbes work.",
+    "resolution": "The next pit ferments sweetly, and the cattle eat through the dry season.",
+    "recall_prompt": "Enzymes are shape-specific; heat destroys the shape.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The farm's silage pit turns sour within a day, and the cattle refuse it even though the grass was fresh."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The farmer adds more salt, the smell worsens, and the laboratory is asked to explain before the herd goes hungry."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test how the pit's temperature and acidity affect the fermenting enzymes, then set conditions that let the right microbes work."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "An enzyme lowers the energy needed for a reaction by holding its substrate in the right position. Because the active site has a precise shape, one enzyme works on one substrate. Heat beyond the optimum changes that shape permanently, which is why boiled egg white never sets again."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Salivary amylase digests starch to maltose at about 37 °C."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why starch digestion stops when saliva is boiled."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What happens to an enzyme above its optimum temperature?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The next pit ferments sweetly, and the cattle eat through the dry season."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Enzymes are shape-specific; heat destroys the shape."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.photosynthesis",
+   "title": "Photosynthesis",
+   "section": "Nutrition",
+   "objectives": [
+    "State the equation for photosynthesis",
+    "Explain how light intensity, carbon dioxide and temperature limit the rate"
+   ],
+   "key_ideas": [
+    "Photosynthesis converts light energy into chemical energy in glucose.",
+    "Chlorophyll absorbs light, mainly red and blue.",
+    "The rate increases with light intensity until another factor becomes limiting."
+   ],
+   "explanation": "Green plants build glucose from carbon dioxide and water using light energy trapped by chlorophyll. Oxygen is released as a by-product. Increasing one factor raises the rate only until another runs short, which is why a graph flattens even in full sunlight.",
+   "formula": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "leaf",
+     "sunlight",
+     "CO₂ in",
+     "O₂ out",
+     "chloroplast"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A plant in bright light with plenty of carbon dioxide produces oxygen fastest.",
+     "detail": "Both factors must be adequate."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why the rate of photosynthesis stops rising at high light intensity.",
+    "steps": [
+     "Light is no longer the limiting factor.",
+     "Carbon dioxide concentration or temperature now limits the rate.",
+     "Adding more light cannot help until that factor increases."
+    ],
+    "answer": "Another factor becomes limiting"
+   },
+   "guided": {
+    "prompt": "Which gas is released during photosynthesis?",
+    "hint": "It is the gas animals need for respiration.",
+    "answer": "Oxygen"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Photosynthesis",
+      "definition": "Building glucose from carbon dioxide and water using light."
+     },
+     {
+      "term": "Chlorophyll",
+      "definition": "The green pigment that absorbs light."
+     },
+     {
+      "term": "Limiting factor",
+      "definition": "The factor in shortest supply that caps the rate."
+     },
+     {
+      "term": "Stomata",
+      "definition": "Pores through which gases enter and leave a leaf."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.photosynthesis.q1",
+     "kind": "retrieval",
+     "prompt": "Photosynthesis releases...",
+     "options": [
+      "oxygen",
+      "carbon dioxide",
+      "nitrogen"
+     ],
+     "answer": 0,
+     "explain": "Oxygen is a by-product.",
+     "marks": 1
+    },
+    {
+     "id": "bio.photosynthesis.q2",
+     "kind": "exam",
+     "prompt": "Chlorophyll mainly absorbs...",
+     "options": [
+      "red and blue light",
+      "green light",
+      "infrared"
+     ],
+     "answer": 0,
+     "explain": "Green is reflected, which is why leaves look green.",
+     "marks": 2
+    },
+    {
+     "id": "bio.photosynthesis.q3",
+     "kind": "exam",
+     "prompt": "When a graph of rate against light intensity flattens, the cause is...",
+     "options": [
+      "another limiting factor",
+      "too much chlorophyll",
+      "no water"
+     ],
+     "answer": 0,
+     "explain": "A second factor has become limiting.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "The farm's greenhouse tomatoes grow tall but produce little fruit, and the farmer adds more fertiliser with no effect.",
+    "conflict": "The laboratory measures light, carbon dioxide and temperature in the greenhouse and finds the roof glass is dirty.",
+    "mission": "Test each factor in turn, identify the limiting one from the graph, and correct the greenhouse before the fruiting season ends.",
+    "resolution": "The glass is cleaned, the rate doubles, and the fruit sets within three weeks.",
+    "recall_prompt": "Light builds glucose; the shortest factor sets the rate.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The farm's greenhouse tomatoes grow tall but produce little fruit, and the farmer adds more fertiliser with no effect."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The laboratory measures light, carbon dioxide and temperature in the greenhouse and finds the roof glass is dirty."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test each factor in turn, identify the limiting one from the graph, and correct the greenhouse before the fruiting season ends."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Green plants build glucose from carbon dioxide and water using light energy trapped by chlorophyll. Oxygen is released as a by-product. Increasing one factor raises the rate only until another runs short, which is why a graph flattens even in full sunlight."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A plant in bright light with plenty of carbon dioxide produces oxygen fastest."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why the rate of photosynthesis stops rising at high light intensity."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which gas is released during photosynthesis?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The glass is cleaned, the rate doubles, and the fruit sets within three weeks."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Light builds glucose; the shortest factor sets the rate."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.mineral_nutrition",
+   "title": "Mineral Nutrition in Plants",
+   "section": "Nutrition",
+   "objectives": [
+    "Name the macronutrients and their functions",
+    "Explain nitrogen fixation and deficiency symptoms"
+   ],
+   "key_ideas": [
+    "Nitrogen, phosphorus and potassium are the main macronutrients.",
+    "Nitrogen is needed for proteins; magnesium for chlorophyll.",
+    "Legumes fix nitrogen with bacteria in root nodules."
+   ],
+   "explanation": "Plants build proteins, nucleic acids and chlorophyll from minerals absorbed as ions. A shortage shows in the leaves first: yellowing from lack of nitrogen or magnesium, poor roots from lack of phosphorus. Legumes host nitrogen-fixing bacteria, which is why farmers rotate them with cereals.",
+   "formula": "none",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "root nodule",
+     "nitrogen-fixing bacteria",
+     "deficient leaf"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A maize plant with pale yellow lower leaves is likely short of nitrogen.",
+     "detail": "Nitrogen is mobile, so old leaves yellow first."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why farmers rotate maize with cowpea.",
+    "steps": [
+     "Cowpea roots host nitrogen-fixing bacteria.",
+     "The bacteria convert atmospheric nitrogen into usable compounds.",
+     "Rotating the crop restores soil nitrogen for the next maize season."
+    ],
+    "answer": "Cowpea adds nitrogen to the soil"
+   },
+   "guided": {
+    "prompt": "Which mineral is needed to make chlorophyll?",
+    "hint": "It sits at the centre of the chlorophyll molecule.",
+    "answer": "Magnesium"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Macronutrient",
+      "definition": "A mineral needed in large amounts."
+     },
+     {
+      "term": "Nitrogen fixation",
+      "definition": "Converting atmospheric nitrogen into usable compounds."
+     },
+     {
+      "term": "Deficiency",
+      "definition": "A shortage of an essential nutrient."
+     },
+     {
+      "term": "Root nodule",
+      "definition": "A swelling housing nitrogen-fixing bacteria."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.mineral_nutrition.q1",
+     "kind": "retrieval",
+     "prompt": "Nitrogen is needed mainly for...",
+     "options": [
+      "proteins",
+      "chlorophyll",
+      "cell walls"
+     ],
+     "answer": 0,
+     "explain": "Nitrogen is a component of amino acids.",
+     "marks": 1
+    },
+    {
+     "id": "bio.mineral_nutrition.q2",
+     "kind": "exam",
+     "prompt": "A legume fixes nitrogen with...",
+     "options": [
+      "bacteria in root nodules",
+      "fungi in the soil",
+      "its own leaves"
+     ],
+     "answer": 0,
+     "explain": "Rhizobium lives in root nodules.",
+     "marks": 2
+    },
+    {
+     "id": "bio.mineral_nutrition.q3",
+     "kind": "exam",
+     "prompt": "Yellowing of older leaves first suggests a shortage of...",
+     "options": [
+      "a mobile mineral such as nitrogen",
+      "water",
+      "light"
+     ],
+     "answer": 0,
+     "explain": "The plant moves nitrogen to new growth.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "Half of Aminu's maize turns yellow from the bottom leaves upward, and the farmer buys the most expensive fertiliser in the market.",
+    "conflict": "The yellowing spreads, the cost rises, and the laboratory finds the soil is short of one specific mineral, not all of them.",
+    "mission": "Diagnose the deficiency from the leaf pattern, test the soil, and prescribe the mineral the crop actually lacks.",
+    "resolution": "The next rows green up within ten days, and the farm saves money by treating one deficiency instead of five.",
+    "recall_prompt": "Read the leaf pattern to name the missing mineral.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "Half of Aminu's maize turns yellow from the bottom leaves upward, and the farmer buys the most expensive fertiliser in the market."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The yellowing spreads, the cost rises, and the laboratory finds the soil is short of one specific mineral, not all of them."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Diagnose the deficiency from the leaf pattern, test the soil, and prescribe the mineral the crop actually lacks."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Plants build proteins, nucleic acids and chlorophyll from minerals absorbed as ions. A shortage shows in the leaves first: yellowing from lack of nitrogen or magnesium, poor roots from lack of phosphorus. Legumes host nitrogen-fixing bacteria, which is why farmers rotate them with cereals."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A maize plant with pale yellow lower leaves is likely short of nitrogen."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why farmers rotate maize with cowpea."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which mineral is needed to make chlorophyll?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The next rows green up within ten days, and the farm saves money by treating one deficiency instead of five."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Read the leaf pattern to name the missing mineral."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.animal_nutrition",
+   "title": "Nutrition in Animals",
+   "section": "Nutrition",
+   "objectives": [
+    "Describe the human digestive system",
+    "Relate each enzyme to the food it digests"
+   ],
+   "key_ideas": [
+    "Digestion breaks large food molecules into absorbable ones.",
+    "Different enzymes work in the mouth, stomach and small intestine.",
+    "Villi increase the surface area for absorption."
+   ],
+   "explanation": "Food must be broken down before it can cross a membrane. Mechanical digestion begins in the mouth, and chemical digestion follows the food through the gut, with each region supplying the enzymes its conditions suit. The small intestine's villi then absorb the products into the blood.",
+   "formula": "none",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "mouth",
+     "stomach",
+     "small intestine",
+     "villi",
+     "large intestine"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Pepsin digests protein in the acidic stomach.",
+     "detail": "Its optimum pH is about 2."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Trace a starch molecule from bread to the blood.",
+    "steps": [
+     "Amylase in saliva begins the breakdown to maltose.",
+     "Pancreatic amylase continues in the small intestine.",
+     "Maltase converts maltose to glucose, which is absorbed by the villi."
+    ],
+    "answer": "Starch → maltose → glucose → absorbed in the ileum"
+   },
+   "guided": {
+    "prompt": "Where is most water absorbed from digested food?",
+    "hint": "It is the last major section of the gut.",
+    "answer": "The large intestine"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Digestion",
+      "definition": "Breaking food into absorbable molecules."
+     },
+     {
+      "term": "Villus",
+      "definition": "A finger-like fold increasing intestinal surface area."
+     },
+     {
+      "term": "Peristalsis",
+      "definition": "Wave-like muscular movement along the gut."
+     },
+     {
+      "term": "Emulsification",
+      "definition": "Breaking fat into small droplets."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.animal_nutrition.q1",
+     "kind": "retrieval",
+     "prompt": "Protein digestion begins in the...",
+     "options": [
+      "stomach",
+      "mouth",
+      "large intestine"
+     ],
+     "answer": 0,
+     "explain": "Pepsin acts in the stomach.",
+     "marks": 1
+    },
+    {
+     "id": "bio.animal_nutrition.q2",
+     "kind": "exam",
+     "prompt": "Villi increase...",
+     "options": [
+      "surface area for absorption",
+      "enzyme production",
+      "water loss"
+     ],
+     "answer": 0,
+     "explain": "More surface means faster absorption.",
+     "marks": 2
+    },
+    {
+     "id": "bio.animal_nutrition.q3",
+     "kind": "exam",
+     "prompt": "Bile is produced by the...",
+     "options": [
+      "liver",
+      "pancreas",
+      "stomach"
+     ],
+     "answer": 0,
+     "explain": "Bile emulsifies fats and is stored in the gall bladder.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "A farmhand collapses during harvest and is found to be eating only cassava, which lacks complete protein.",
+    "conflict": "He weakens through the season, the farm loses a worker, and the clinic asks the laboratory to explain the diet.",
+    "mission": "Analyse the diet for the missing nutrients, explain which enzymes and foods are needed, and design a cheap local meal plan.",
+    "resolution": "The farmhand recovers on a mixed diet of beans, maize and greens, and the meal plan is pinned in the farm store.",
+    "recall_prompt": "Each region of the gut has the enzyme its conditions suit.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A farmhand collapses during harvest and is found to be eating only cassava, which lacks complete protein."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "He weakens through the season, the farm loses a worker, and the clinic asks the laboratory to explain the diet."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Analyse the diet for the missing nutrients, explain which enzymes and foods are needed, and design a cheap local meal plan."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Food must be broken down before it can cross a membrane. Mechanical digestion begins in the mouth, and chemical digestion follows the food through the gut, with each region supplying the enzymes its conditions suit. The small intestine's villi then absorb the products into the blood."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Pepsin digests protein in the acidic stomach."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Trace a starch molecule from bread to the blood."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Where is most water absorbed from digested food?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The farmhand recovers on a mixed diet of beans, maize and greens, and the meal plan is pinned in the farm store."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Each region of the gut has the enzyme its conditions suit."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.plant_transport",
+   "title": "Transport in Plants",
+   "section": "Transport",
+   "objectives": [
+    "Explain transpiration and its role",
+    "Distinguish xylem from phloem transport"
+   ],
+   "key_ideas": [
+    "Xylem carries water and minerals upward from the roots.",
+    "Phloem carries sugars from leaves to the rest of the plant.",
+    "Transpiration pulls water up and cools the leaf."
+   ],
+   "explanation": "Plants have two plumbing systems. Xylem vessels are dead, hollow tubes that carry water upward, driven by evaporation from the leaves. Phloem is living tissue that carries dissolved sugars to roots, fruits and growing tips. Wilting happens when transpiration outruns supply.",
+   "formula": "none",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "xylem",
+     "phloem",
+     "stoma",
+     "root hair",
+     "transpiration stream"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A leafy shoot in a potometer takes up more water on a windy day.",
+     "detail": "Wind increases transpiration."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why a plant wilts on a hot afternoon.",
+    "steps": [
+     "High temperature and bright light increase evaporation from the leaves.",
+     "The roots cannot replace water fast enough.",
+     "Cells lose turgor and the plant wilts."
+    ],
+    "answer": "Transpiration exceeds water uptake"
+   },
+   "guided": {
+    "prompt": "Which tissue carries sugars from the leaves?",
+    "hint": "It is the living transport tissue.",
+    "answer": "Phloem"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Transpiration",
+      "definition": "Loss of water vapour from leaves."
+     },
+     {
+      "term": "Translocation",
+      "definition": "Movement of sugars through phloem."
+     },
+     {
+      "term": "Stoma",
+      "definition": "A leaf pore controlling gas exchange."
+     },
+     {
+      "term": "Potometer",
+      "definition": "An instrument measuring water uptake."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.plant_transport.q1",
+     "kind": "retrieval",
+     "prompt": "Xylem transports...",
+     "options": [
+      "water and minerals",
+      "sugars",
+      "oxygen only"
+     ],
+     "answer": 0,
+     "explain": "Xylem is the water-conducting tissue.",
+     "marks": 1
+    },
+    {
+     "id": "bio.plant_transport.q2",
+     "kind": "exam",
+     "prompt": "Transpiration occurs mainly through...",
+     "options": [
+      "stomata",
+      "root hairs",
+      "the stem"
+     ],
+     "answer": 0,
+     "explain": "Stomata are the leaf pores.",
+     "marks": 2
+    },
+    {
+     "id": "bio.plant_transport.q3",
+     "kind": "exam",
+     "prompt": "Phloem transport requires...",
+     "options": [
+      "living cells",
+      "dead hollow tubes",
+      "no energy"
+     ],
+     "answer": 0,
+     "explain": "Phloem tissue is alive.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "The farm's transplanted seedlings wilt every afternoon even though the soil is wet.",
+    "conflict": "The farmer waters more, the roots begin to rot, and the laboratory is asked why wet soil is not saving the plants.",
+    "mission": "Measure transpiration and root damage, show why the roots cannot absorb, and change the transplant method to protect the root hairs.",
+    "resolution": "The seedlings establish without wilting, and the farm stops overwatering.",
+    "recall_prompt": "Xylem lifts water, phloem carries sugar.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The farm's transplanted seedlings wilt every afternoon even though the soil is wet."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The farmer waters more, the roots begin to rot, and the laboratory is asked why wet soil is not saving the plants."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Measure transpiration and root damage, show why the roots cannot absorb, and change the transplant method to protect the root hairs."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Plants have two plumbing systems. Xylem vessels are dead, hollow tubes that carry water upward, driven by evaporation from the leaves. Phloem is living tissue that carries dissolved sugars to roots, fruits and growing tips. Wilting happens when transpiration outruns supply."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A leafy shoot in a potometer takes up more water on a windy day."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why a plant wilts on a hot afternoon."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which tissue carries sugars from the leaves?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The seedlings establish without wilting, and the farm stops overwatering."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Xylem lifts water, phloem carries sugar."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.circulation",
+   "title": "Transport in Animals",
+   "section": "Transport",
+   "objectives": [
+    "Describe the structure and function of the heart",
+    "Compare arteries, veins and capillaries"
+   ],
+   "key_ideas": [
+    "The heart has four chambers and a double circulation.",
+    "Arteries carry blood away from the heart at high pressure.",
+    "Capillaries have thin walls for exchange."
+   ],
+   "explanation": "Mammals need a fast, double circulation because warm bodies use oxygen quickly. The right side pumps blood to the lungs and the left side pumps it around the body, so oxygenated blood never mixes with deoxygenated blood. Vessel structure matches pressure: thick elastic arteries, thin wide veins with valves, and one-cell-thick capillaries.",
+   "formula": "none",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "right atrium",
+     "right ventricle",
+     "left atrium",
+     "left ventricle",
+     "aorta"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "The left ventricle has the thickest wall because it pumps to the whole body.",
+     "detail": "Structure follows pressure."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why the left ventricle wall is thicker than the right.",
+    "steps": [
+     "The left ventricle sends blood around the whole body.",
+     "The right ventricle sends blood only to the lungs.",
+     "A greater distance needs a greater pressure, so the wall is thicker."
+    ],
+    "answer": "It pumps blood at higher pressure"
+   },
+   "guided": {
+    "prompt": "Which blood vessels carry blood towards the heart?",
+    "hint": "They are thinner-walled and have valves.",
+    "answer": "Veins"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Double circulation",
+      "definition": "Blood passes through the heart twice per circuit."
+     },
+     {
+      "term": "Arteriole",
+      "definition": "A small artery feeding capillaries."
+     },
+     {
+      "term": "Valve",
+      "definition": "A flap preventing backflow."
+     },
+     {
+      "term": "Plasma",
+      "definition": "The liquid part of blood."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.circulation.q1",
+     "kind": "retrieval",
+     "prompt": "Arteries carry blood...",
+     "options": [
+      "away from the heart",
+      "towards the heart",
+      "only to the lungs"
+     ],
+     "answer": 0,
+     "explain": "They leave the heart under pressure.",
+     "marks": 1
+    },
+    {
+     "id": "bio.circulation.q2",
+     "kind": "exam",
+     "prompt": "Gas exchange occurs in...",
+     "options": [
+      "capillaries",
+      "arteries",
+      "veins"
+     ],
+     "answer": 0,
+     "explain": "Their walls are one cell thick.",
+     "marks": 2
+    },
+    {
+     "id": "bio.circulation.q3",
+     "kind": "exam",
+     "prompt": "The chamber with the thickest wall is the...",
+     "options": [
+      "left ventricle",
+      "right atrium",
+      "left atrium"
+     ],
+     "answer": 0,
+     "explain": "It pumps to the whole body.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "A farm dog collapses after a long chase, and the vet finds a heart murmur that the owner never noticed.",
+    "conflict": "The dog is retired from work, the farm loses its herder, and the laboratory is asked to explain the circulation.",
+    "mission": "Trace the blood through the four chambers, show where the murmur disrupts flow, and explain why the dog tires so quickly.",
+    "resolution": "The herder is replaced by a younger dog, and the owner learns to check the pulse before buying.",
+    "recall_prompt": "Right to the lungs, left to the body.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A farm dog collapses after a long chase, and the vet finds a heart murmur that the owner never noticed."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The dog is retired from work, the farm loses its herder, and the laboratory is asked to explain the circulation."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Trace the blood through the four chambers, show where the murmur disrupts flow, and explain why the dog tires so quickly."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Mammals need a fast, double circulation because warm bodies use oxygen quickly. The right side pumps blood to the lungs and the left side pumps it around the body, so oxygenated blood never mixes with deoxygenated blood. Vessel structure matches pressure: thick elastic arteries, thin wide veins with valves, and one-cell-thick capillaries."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "The left ventricle has the thickest wall because it pumps to the whole body."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why the left ventricle wall is thicker than the right."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which blood vessels carry blood towards the heart?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The herder is replaced by a younger dog, and the owner learns to check the pulse before buying."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Right to the lungs, left to the body."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.respiration",
+   "title": "Respiration",
+   "section": "Respiration and Excretion",
+   "objectives": [
+    "Compare aerobic and anaerobic respiration",
+    "Explain the role of ATP"
+   ],
+   "key_ideas": [
+    "Aerobic respiration releases much more energy than anaerobic.",
+    "Anaerobic respiration in muscles produces lactic acid.",
+    "ATP is the energy currency of the cell."
+   ],
+   "explanation": "Respiration releases energy from glucose inside cells. With oxygen, glucose is broken down completely to carbon dioxide and water, releasing a large amount of energy. Without oxygen, only a small amount is released and lactic acid builds up, which is why muscles ache after a sprint.",
+   "formula": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "glucose",
+     "with oxygen: CO₂ + H₂O",
+     "without: lactic acid",
+     "ATP"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Yeast respires anaerobically to produce ethanol and carbon dioxide.",
+     "detail": "This is fermentation."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why a sprinter breathes heavily after a race.",
+    "steps": [
+     "The sprint used anaerobic respiration, producing lactic acid.",
+     "The acid must be oxidised to clear it.",
+     "Extra oxygen is needed, so breathing stays fast."
+    ],
+    "answer": "Oxygen is needed to break down lactic acid"
+   },
+   "guided": {
+    "prompt": "Which respiration releases more energy per glucose molecule?",
+    "hint": "It uses oxygen.",
+    "answer": "Aerobic respiration"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Aerobic",
+      "definition": "Requiring oxygen."
+     },
+     {
+      "term": "Anaerobic",
+      "definition": "Occurring without oxygen."
+     },
+     {
+      "term": "Fermentation",
+      "definition": "Anaerobic breakdown of sugars by microorganisms."
+     },
+     {
+      "term": "ATP",
+      "definition": "The molecule that carries usable energy in cells."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.respiration.q1",
+     "kind": "retrieval",
+     "prompt": "Anaerobic respiration in muscles produces...",
+     "options": [
+      "lactic acid",
+      "ethanol",
+      "oxygen"
+     ],
+     "answer": 0,
+     "explain": "Lactic acid builds up in muscles.",
+     "marks": 1
+    },
+    {
+     "id": "bio.respiration.q2",
+     "kind": "exam",
+     "prompt": "Aerobic respiration needs...",
+     "options": [
+      "oxygen",
+      "carbon dioxide",
+      "nitrogen"
+     ],
+     "answer": 0,
+     "explain": "Oxygen is the final electron acceptor.",
+     "marks": 2
+    },
+    {
+     "id": "bio.respiration.q3",
+     "kind": "exam",
+     "prompt": "ATP is...",
+     "options": [
+      "the cell's energy currency",
+      "a waste product",
+      "a mineral"
+     ],
+     "answer": 0,
+     "explain": "It transfers energy within cells.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "The farm's palm wine tapper finds his wine sour by midday, and the buyers refuse the batch.",
+    "conflict": "He adds more sugar, the sourness worsens, and the laboratory is asked what the yeast is doing.",
+    "mission": "Explain aerobic versus anaerobic respiration in the fermenting palm sap, find the oxygen leak, and seal the container correctly.",
+    "resolution": "The next batch ferments cleanly, and the tapper keeps the container sealed until sale.",
+    "recall_prompt": "Oxygen gives full breakdown; without it, acid builds up.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The farm's palm wine tapper finds his wine sour by midday, and the buyers refuse the batch."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "He adds more sugar, the sourness worsens, and the laboratory is asked what the yeast is doing."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Explain aerobic versus anaerobic respiration in the fermenting palm sap, find the oxygen leak, and seal the container correctly."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Respiration releases energy from glucose inside cells. With oxygen, glucose is broken down completely to carbon dioxide and water, releasing a large amount of energy. Without oxygen, only a small amount is released and lactic acid builds up, which is why muscles ache after a sprint."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Yeast respires anaerobically to produce ethanol and carbon dioxide."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why a sprinter breathes heavily after a race."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which respiration releases more energy per glucose molecule?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The next batch ferments cleanly, and the tapper keeps the container sealed until sale."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Oxygen gives full breakdown; without it, acid builds up."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.excretion",
+   "title": "Excretion and Homeostasis",
+   "section": "Respiration and Excretion",
+   "objectives": [
+    "Identify the excretory organs and their products",
+    "Explain how the kidney regulates water and salt"
+   ],
+   "key_ideas": [
+    "Excretion removes metabolic waste, not undigested food.",
+    "The kidneys filter blood and reabsorb useful substances.",
+    "Homeostasis keeps internal conditions steady."
+   ],
+   "explanation": "Cells produce wastes that must be removed: carbon dioxide from respiration, urea from protein breakdown. The kidney filters blood under pressure, then reabsorbs water, glucose and salts so only waste leaves as urine. That reabsorption is how the body holds its water balance steady.",
+   "formula": "none",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "kidney",
+     "nephron",
+     "filter",
+     "reabsorption",
+     "urine"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "On a hot day, less urine is produced because more water is lost as sweat.",
+     "detail": "The kidney conserves water."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why a person who drinks a lot of water produces more urine.",
+    "steps": [
+     "Blood water concentration falls.",
+     "The kidney reabsorbs less water.",
+     "More dilute urine is produced."
+    ],
+    "answer": "Less water is reabsorbed"
+   },
+   "guided": {
+    "prompt": "Which organ removes carbon dioxide?",
+    "hint": "It is the organ of gas exchange.",
+    "answer": "The lungs"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Excretion",
+      "definition": "Removal of metabolic waste."
+     },
+     {
+      "term": "Osmoregulation",
+      "definition": "Control of water and salt balance."
+     },
+     {
+      "term": "Nephron",
+      "definition": "The filtering unit of the kidney."
+     },
+     {
+      "term": "Homeostasis",
+      "definition": "Maintenance of a stable internal environment."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.excretion.q1",
+     "kind": "retrieval",
+     "prompt": "Urea is produced from the breakdown of...",
+     "options": [
+      "protein",
+      "starch",
+      "fat"
+     ],
+     "answer": 0,
+     "explain": "Protein breakdown produces urea.",
+     "marks": 1
+    },
+    {
+     "id": "bio.excretion.q2",
+     "kind": "exam",
+     "prompt": "The kidney reabsorbs...",
+     "options": [
+      "water, glucose and salts",
+      "urea only",
+      "nothing"
+     ],
+     "answer": 0,
+     "explain": "Useful substances return to the blood.",
+     "marks": 2
+    },
+    {
+     "id": "bio.excretion.q3",
+     "kind": "exam",
+     "prompt": "Homeostasis means...",
+     "options": [
+      "keeping internal conditions steady",
+      "removing all water",
+      "increasing body temperature"
+     ],
+     "answer": 0,
+     "explain": "It maintains a stable internal environment.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "A farm worker collapses in the heat and passes almost no urine for a day.",
+    "conflict": "The clinic suspects kidney damage, the family fears the worst, and the laboratory measures his fluid balance.",
+    "mission": "Explain how the kidney responds to dehydration, interpret the urine concentration, and treat the water loss before damage occurs.",
+    "resolution": "The worker recovers with oral rehydration, and the farm changes its midday work schedule.",
+    "recall_prompt": "Filter, then reabsorb; waste leaves, water stays.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A farm worker collapses in the heat and passes almost no urine for a day."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The clinic suspects kidney damage, the family fears the worst, and the laboratory measures his fluid balance."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Explain how the kidney responds to dehydration, interpret the urine concentration, and treat the water loss before damage occurs."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Cells produce wastes that must be removed: carbon dioxide from respiration, urea from protein breakdown. The kidney filters blood under pressure, then reabsorbs water, glucose and salts so only waste leaves as urine. That reabsorption is how the body holds its water balance steady."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "On a hot day, less urine is produced because more water is lost as sweat."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why a person who drinks a lot of water produces more urine."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which organ removes carbon dioxide?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The worker recovers with oral rehydration, and the farm changes its midday work schedule."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Filter, then reabsorb; waste leaves, water stays."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.nervous_system",
+   "title": "Nervous Coordination",
+   "section": "Coordination and Control",
+   "objectives": [
+    "Describe the reflex arc",
+    "Explain the role of the synapse"
+   ],
+   "key_ideas": [
+    "Neurones carry electrical impulses.",
+    "A reflex arc bypasses conscious thought for speed.",
+    "Synapses pass impulses chemically between neurones."
+   ],
+   "explanation": "Nervous coordination is fast and electrical. A receptor detects a stimulus, a sensory neurone carries the impulse to the spinal cord, a relay neurone passes it to a motor neurone, and an effector responds. Reflexes use this shortcut so the body reacts before the brain has finished thinking.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "stimulus",
+     "receptor",
+     "sensory neurone",
+     "relay",
+     "motor neurone",
+     "effector"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Touching a hot pot pulls the hand away before the pain is felt.",
+     "detail": "The spinal cord shortcuts the brain."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why a reflex is faster than a voluntary action.",
+    "steps": [
+     "The impulse does not travel to the brain for a decision.",
+     "It passes through a relay neurone in the spinal cord.",
+     "Fewer synapses mean a shorter delay."
+    ],
+    "answer": "The pathway is shorter"
+   },
+   "guided": {
+    "prompt": "What is the gap between two neurones called?",
+    "hint": "The impulse crosses it chemically.",
+    "answer": "A synapse"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Neurone",
+      "definition": "A nerve cell conducting impulses."
+     },
+     {
+      "term": "Reflex action",
+      "definition": "An automatic rapid response."
+     },
+     {
+      "term": "Synapse",
+      "definition": "The junction between two neurones."
+     },
+     {
+      "term": "Effector",
+      "definition": "A muscle or gland that responds."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.nervous_system.q1",
+     "kind": "retrieval",
+     "prompt": "A reflex arc passes through...",
+     "options": [
+      "the spinal cord",
+      "the brain only",
+      "the muscles only"
+     ],
+     "answer": 0,
+     "explain": "Relay neurones in the cord shortcut the brain.",
+     "marks": 1
+    },
+    {
+     "id": "bio.nervous_system.q2",
+     "kind": "exam",
+     "prompt": "The gap between neurones is the...",
+     "options": [
+      "synapse",
+      "axon",
+      "dendrite"
+     ],
+     "answer": 0,
+     "explain": "Impulses cross it chemically.",
+     "marks": 2
+    },
+    {
+     "id": "bio.nervous_system.q3",
+     "kind": "exam",
+     "prompt": "Which neurone carries impulses to the central nervous system?",
+     "options": [
+      "Sensory neurone",
+      "Motor neurone",
+      "Relay neurone"
+     ],
+     "answer": 0,
+     "explain": "Sensory neurones carry impulses inward.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "A farmhand is bitten by a snake and the leg swells before anyone can decide what to do.",
+    "conflict": "The farm clinic has no antivenom, the journey to town takes hours, and the laboratory is asked how the body is responding.",
+    "mission": "Map the reflex and inflammatory response, explain the swelling, and set out the first-aid steps that buy time.",
+    "resolution": "The farmhand reaches town in time, and the farm posts a first-aid chart in every store.",
+    "recall_prompt": "Receptor, sensory, relay, motor, effector.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A farmhand is bitten by a snake and the leg swells before anyone can decide what to do."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The farm clinic has no antivenom, the journey to town takes hours, and the laboratory is asked how the body is responding."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Map the reflex and inflammatory response, explain the swelling, and set out the first-aid steps that buy time."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Nervous coordination is fast and electrical. A receptor detects a stimulus, a sensory neurone carries the impulse to the spinal cord, a relay neurone passes it to a motor neurone, and an effector responds. Reflexes use this shortcut so the body reacts before the brain has finished thinking."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Touching a hot pot pulls the hand away before the pain is felt."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why a reflex is faster than a voluntary action."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What is the gap between two neurones called?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The farmhand reaches town in time, and the farm posts a first-aid chart in every store."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Receptor, sensory, relay, motor, effector."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.hormones",
+   "title": "Hormonal Coordination",
+   "section": "Coordination and Control",
+   "objectives": [
+    "Name the main endocrine glands and their hormones",
+    "Compare hormonal and nervous control"
+   ],
+   "key_ideas": [
+    "Hormones are chemicals carried in the blood.",
+    "Insulin lowers blood glucose; glucagon raises it.",
+    "Hormonal responses are slower but longer-lasting than nervous ones."
+   ],
+   "explanation": "The endocrine system coordinates the body through chemicals. A gland releases a hormone into the blood, and only cells with the matching receptor respond. Insulin is the classic example: after a meal, it signals the liver and muscles to store glucose, keeping the blood concentration steady.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "gland",
+     "hormone in blood",
+     "target cell",
+     "response"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Adrenaline prepares the body for action by raising heart rate.",
+     "detail": "It is released by the adrenal glands."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain what happens when blood glucose rises after a meal.",
+    "steps": [
+     "The pancreas detects the rise.",
+     "It releases insulin into the blood.",
+     "Liver and muscle cells take up glucose and store it as glycogen."
+    ],
+    "answer": "Insulin is released and glucose is stored"
+   },
+   "guided": {
+    "prompt": "Which hormone lowers blood glucose?",
+    "hint": "It is produced by the pancreas.",
+    "answer": "Insulin"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Hormone",
+      "definition": "A chemical messenger carried in the blood."
+     },
+     {
+      "term": "Endocrine gland",
+      "definition": "A gland that secretes hormones into the blood."
+     },
+     {
+      "term": "Insulin",
+      "definition": "The hormone lowering blood glucose."
+     },
+     {
+      "term": "Feedback",
+      "definition": "A loop where the output affects the input."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.hormones.q1",
+     "kind": "retrieval",
+     "prompt": "Insulin is produced by the...",
+     "options": [
+      "pancreas",
+      "liver",
+      "kidney"
+     ],
+     "answer": 0,
+     "explain": "The pancreas releases insulin.",
+     "marks": 1
+    },
+    {
+     "id": "bio.hormones.q2",
+     "kind": "exam",
+     "prompt": "Hormones travel in the...",
+     "options": [
+      "blood",
+      "nerve impulses",
+      "lymph only"
+     ],
+     "answer": 0,
+     "explain": "They are chemical messengers in blood.",
+     "marks": 2
+    },
+    {
+     "id": "bio.hormones.q3",
+     "kind": "exam",
+     "prompt": "Compared with nervous control, hormonal control is...",
+     "options": [
+      "slower and longer lasting",
+      "faster and shorter",
+      "identical"
+     ],
+     "answer": 0,
+     "explain": "Hormones act more slowly but persist.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "A farm worker is always thirsty and tired, and the clinic finds sugar in his urine.",
+    "conflict": "The family assumes witchcraft, the worker keeps working, and he collapses during harvest.",
+    "mission": "Explain the insulin feedback loop, interpret the urine test, and get the worker to treatment before the next crisis.",
+    "resolution": "The worker is diagnosed and treated, and the farm clinic begins screening every labourer at hiring.",
+    "recall_prompt": "Gland, blood, receptor, response — slower but longer.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A farm worker is always thirsty and tired, and the clinic finds sugar in his urine."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The family assumes witchcraft, the worker keeps working, and he collapses during harvest."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Explain the insulin feedback loop, interpret the urine test, and get the worker to treatment before the next crisis."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "The endocrine system coordinates the body through chemicals. A gland releases a hormone into the blood, and only cells with the matching receptor respond. Insulin is the classic example: after a meal, it signals the liver and muscles to store glucose, keeping the blood concentration steady."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Adrenaline prepares the body for action by raising heart rate."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain what happens when blood glucose rises after a meal."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which hormone lowers blood glucose?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The worker is diagnosed and treated, and the farm clinic begins screening every labourer at hiring."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Gland, blood, receptor, response — slower but longer."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.plant_reproduction",
+   "title": "Reproduction in Plants",
+   "section": "Reproduction",
+   "objectives": [
+    "Describe pollination and fertilisation in flowering plants",
+    "Explain seed and fruit dispersal"
+   ],
+   "key_ideas": [
+    "Pollination is the transfer of pollen to a stigma.",
+    "Fertilisation follows when the male gamete fuses with the egg.",
+    "Seeds are dispersed by wind, water, animals or explosive mechanisms."
+   ],
+   "explanation": "A flower is a reproductive organ. Pollen must reach a stigma, either from the same flower or another one, and then a pollen tube grows down to the ovule. The fertilised ovule becomes a seed and the ovary becomes a fruit, which is then carried away from the parent plant.",
+   "formula": "none",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "stigma",
+     "anther",
+     "ovary",
+     "ovule",
+     "pollen tube"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A maize plant relies on wind to carry its light pollen.",
+     "detail": "Wind-pollinated flowers have no bright petals."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why wind-pollinated flowers produce large amounts of pollen.",
+    "steps": [
+     "Wind is an unreliable carrier.",
+     "Only a tiny fraction reaches another stigma.",
+     "Producing large amounts raises the chance of fertilisation."
+    ],
+    "answer": "Most pollen is wasted"
+   },
+   "guided": {
+    "prompt": "What does a fertilised ovule become?",
+    "hint": "It is inside the ovary.",
+    "answer": "A seed"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Pollination",
+      "definition": "Transfer of pollen to a stigma."
+     },
+     {
+      "term": "Fertilisation",
+      "definition": "Fusion of a male and female gamete."
+     },
+     {
+      "term": "Dispersal",
+      "definition": "Movement of seeds away from the parent."
+     },
+     {
+      "term": "Ovary",
+      "definition": "The female structure that becomes the fruit."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.plant_reproduction.q1",
+     "kind": "retrieval",
+     "prompt": "Pollination is the transfer of pollen to the...",
+     "options": [
+      "stigma",
+      "ovule",
+      "sepal"
+     ],
+     "answer": 0,
+     "explain": "The stigma receives the pollen.",
+     "marks": 1
+    },
+    {
+     "id": "bio.plant_reproduction.q2",
+     "kind": "exam",
+     "prompt": "After fertilisation, the ovary becomes the...",
+     "options": [
+      "fruit",
+      "seed",
+      "flower"
+     ],
+     "answer": 0,
+     "explain": "The ovary develops into fruit.",
+     "marks": 2
+    },
+    {
+     "id": "bio.plant_reproduction.q3",
+     "kind": "exam",
+     "prompt": "Wind-pollinated flowers usually have...",
+     "options": [
+      "large amounts of pollen",
+      "bright petals",
+      "scent"
+     ],
+     "answer": 0,
+     "explain": "Wind is an unreliable carrier.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "The farm's pawpaw trees flower heavily but set almost no fruit, and the farmer cannot understand why.",
+    "conflict": "The laboratory finds no insect activity because a nearby field was sprayed, and the wind is too weak to carry the heavy pollen.",
+    "mission": "Identify the pollinator the crop depends on, explain why pollination fails, and restore a pollinator strip before flowering ends.",
+    "resolution": "Fruit sets on every tree, and the farm keeps a strip of flowering plants along the fence for good.",
+    "recall_prompt": "Pollen to stigma, gametes fuse, ovary makes fruit.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The farm's pawpaw trees flower heavily but set almost no fruit, and the farmer cannot understand why."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The laboratory finds no insect activity because a nearby field was sprayed, and the wind is too weak to carry the heavy pollen."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Identify the pollinator the crop depends on, explain why pollination fails, and restore a pollinator strip before flowering ends."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "A flower is a reproductive organ. Pollen must reach a stigma, either from the same flower or another one, and then a pollen tube grows down to the ovule. The fertilised ovule becomes a seed and the ovary becomes a fruit, which is then carried away from the parent plant."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A maize plant relies on wind to carry its light pollen."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why wind-pollinated flowers produce large amounts of pollen."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What does a fertilised ovule become?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "Fruit sets on every tree, and the farm keeps a strip of flowering plants along the fence for good."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Pollen to stigma, gametes fuse, ovary makes fruit."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.animal_reproduction",
+   "title": "Reproduction in Animals",
+   "section": "Reproduction",
+   "objectives": [
+    "Compare external and internal fertilisation",
+    "Describe courtship and parental care in named animals"
+   ],
+   "key_ideas": [
+    "External fertilisation needs water; internal fertilisation needs a mating act.",
+    "Many eggs are produced when survival of offspring is uncertain.",
+    "Parental care raises the survival of the young."
+   ],
+   "explanation": "Animals reproduce by joining gametes. Frogs release eggs and sperm into water, where fertilisation happens outside the body and many eggs are eaten. Mammals keep fertilisation inside the body, protect the developing young and care for them afterwards, so they can afford fewer offspring.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "courtship",
+     "gamete release",
+     "fertilisation",
+     "development",
+     "young"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A frog lays thousands of eggs in a pond.",
+     "detail": "Many die, so it produces many."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why a frog produces more eggs than a goat produces young.",
+    "steps": [
+     "Frog eggs are fertilised outside the body and are eaten by predators.",
+     "The goat's young develop inside and are cared for.",
+     "Survival odds determine the number produced."
+    ],
+    "answer": "Most frog eggs do not survive"
+   },
+   "guided": {
+    "prompt": "Which type of fertilisation occurs outside the body?",
+    "hint": "It happens in water.",
+    "answer": "External fertilisation"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Gamete",
+      "definition": "A reproductive cell."
+     },
+     {
+      "term": "External fertilisation",
+      "definition": "Fertilisation outside the body."
+     },
+     {
+      "term": "Internal fertilisation",
+      "definition": "Fertilisation inside the female body."
+     },
+     {
+      "term": "Parental care",
+      "definition": "Protection and feeding of the young."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.animal_reproduction.q1",
+     "kind": "retrieval",
+     "prompt": "External fertilisation requires...",
+     "options": [
+      "water",
+      "a placenta",
+      "courtship only"
+     ],
+     "answer": 0,
+     "explain": "Gametes meet in water.",
+     "marks": 1
+    },
+    {
+     "id": "bio.animal_reproduction.q2",
+     "kind": "exam",
+     "prompt": "Animals with high parental care usually produce...",
+     "options": [
+      "fewer offspring",
+      "more offspring",
+      "no gametes"
+     ],
+     "answer": 0,
+     "explain": "Care raises survival, so fewer are needed.",
+     "marks": 2
+    },
+    {
+     "id": "bio.animal_reproduction.q3",
+     "kind": "exam",
+     "prompt": "Frog eggs are laid in...",
+     "options": [
+      "water",
+      "dry soil",
+      "trees"
+     ],
+     "answer": 0,
+     "explain": "They are covered in jelly and laid in water.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "The farm pond has stopped producing frogs, and the paddy yield falls because the insects the frogs ate are now thriving.",
+    "conflict": "Pesticide is sprayed, the frogs stay away, and the laboratory finds the breeding season was disrupted by a dry pond.",
+    "mission": "Explain the frog's external fertilisation and its water dependence, then restore the pond hydrology before the rains.",
+    "resolution": "The frogs return, the insects fall, and the paddy recovers without extra spray.",
+    "recall_prompt": "Water for external, bodies for internal.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The farm pond has stopped producing frogs, and the paddy yield falls because the insects the frogs ate are now thriving."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "Pesticide is sprayed, the frogs stay away, and the laboratory finds the breeding season was disrupted by a dry pond."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Explain the frog's external fertilisation and its water dependence, then restore the pond hydrology before the rains."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Animals reproduce by joining gametes. Frogs release eggs and sperm into water, where fertilisation happens outside the body and many eggs are eaten. Mammals keep fertilisation inside the body, protect the developing young and care for them afterwards, so they can afford fewer offspring."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A frog lays thousands of eggs in a pond."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why a frog produces more eggs than a goat produces young."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which type of fertilisation occurs outside the body?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The frogs return, the insects fall, and the paddy recovers without extra spray."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Water for external, bodies for internal."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.human_reproduction",
+   "title": "Reproduction in Humans",
+   "section": "Reproduction",
+   "objectives": [
+    "Identify the parts of the male and female reproductive systems",
+    "Describe the menstrual cycle and its hormonal control"
+   ],
+   "key_ideas": [
+    "The testes produce sperm; the ovaries release eggs.",
+    "Fertilisation normally occurs in the oviduct.",
+    "The menstrual cycle is controlled by oestrogen and progesterone."
+   ],
+   "explanation": "Human reproduction depends on a monthly cycle in the female and continuous sperm production in the male. An egg is released at ovulation, travels along the oviduct, and is fertilised there if sperm are present. Hormones rebuild and then shed the uterus lining if no embryo implants.",
+   "formula": "none",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "ovary",
+     "oviduct",
+     "uterus",
+     "cervix",
+     "testis"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Ovulation usually occurs around the middle of a 28-day cycle.",
+     "detail": "Fertilisation is most likely near that time."
+    }
+   ],
+   "worked_example": {
+    "prompt": "State where fertilisation normally occurs and where the embryo implants.",
+    "steps": [
+     "Sperm swim up through the cervix and uterus.",
+     "They meet the egg in the oviduct.",
+     "The embryo travels to the uterus and implants in the lining."
+    ],
+    "answer": "Oviduct, then uterus"
+   },
+   "guided": {
+    "prompt": "Which hormone triggers ovulation?",
+    "hint": "It is a surge in a pituitary hormone.",
+    "answer": "Luteinising hormone"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Ovulation",
+      "definition": "Release of an egg from the ovary."
+     },
+     {
+      "term": "Implantation",
+      "definition": "Attachment of the embryo to the uterus lining."
+     },
+     {
+      "term": "Oviduct",
+      "definition": "The tube where fertilisation occurs."
+     },
+     {
+      "term": "Menstruation",
+      "definition": "Shedding of the uterus lining."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.human_reproduction.q1",
+     "kind": "retrieval",
+     "prompt": "Fertilisation in humans normally occurs in the...",
+     "options": [
+      "oviduct",
+      "uterus",
+      "vagina"
+     ],
+     "answer": 0,
+     "explain": "The egg is fertilised in the oviduct.",
+     "marks": 1
+    },
+    {
+     "id": "bio.human_reproduction.q2",
+     "kind": "exam",
+     "prompt": "The hormone that maintains the uterus lining is...",
+     "options": [
+      "progesterone",
+      "insulin",
+      "adrenaline"
+     ],
+     "answer": 0,
+     "explain": "Progesterone maintains the lining.",
+     "marks": 2
+    },
+    {
+     "id": "bio.human_reproduction.q3",
+     "kind": "exam",
+     "prompt": "Sperm are produced in the...",
+     "options": [
+      "testes",
+      "ovaries",
+      "prostate"
+     ],
+     "answer": 0,
+     "explain": "The testes produce sperm.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "A young couple on the farm has waited two years for a pregnancy, and the family blames the wife.",
+    "conflict": "The couple stops seeking help, the marriage strains, and the laboratory is asked what can actually be tested.",
+    "mission": "Explain fertilisation and the cycle, list the tests that apply to both partners, and direct the couple to a proper clinic.",
+    "resolution": "Both partners are tested, a treatable cause is found, and the family's blame ends before it does more harm.",
+    "recall_prompt": "Ovulation, oviduct, implantation, or a period.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A young couple on the farm has waited two years for a pregnancy, and the family blames the wife."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The couple stops seeking help, the marriage strains, and the laboratory is asked what can actually be tested."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Explain fertilisation and the cycle, list the tests that apply to both partners, and direct the couple to a proper clinic."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Human reproduction depends on a monthly cycle in the female and continuous sperm production in the male. An egg is released at ovulation, travels along the oviduct, and is fertilised there if sperm are present. Hormones rebuild and then shed the uterus lining if no embryo implants."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Ovulation usually occurs around the middle of a 28-day cycle."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "State where fertilisation normally occurs and where the embryo implants."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which hormone triggers ovulation?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "Both partners are tested, a treatable cause is found, and the family's blame ends before it does more harm."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Ovulation, oviduct, implantation, or a period."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.growth_development",
+   "title": "Growth and Development",
+   "section": "Reproduction",
+   "objectives": [
+    "Interpret growth curves",
+    "Distinguish growth from development"
+   ],
+   "key_ideas": [
+    "Growth is an increase in size or mass; development is an increase in complexity.",
+    "Growth curves show sigmoid patterns in many organisms.",
+    "Metamorphosis changes body form between stages."
+   ],
+   "explanation": "Growth is measurable as length or mass, but development is about new structures and abilities. Insects may hatch as larvae that look nothing like the adult, changing completely through metamorphosis. Measuring growth over time gives a curve whose steep part shows the fastest period.",
+   "formula": "none",
+   "diagram": {
+    "kind": "graph",
+    "labels": [
+     "lag phase",
+     "exponential growth",
+     "plateau"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A locust passes through egg, nymph and adult stages.",
+     "detail": "Incomplete metamorphosis keeps a similar body plan."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain the steep part of a growth curve.",
+    "steps": [
+     "The gradient of a mass-time graph is the growth rate.",
+     "The steepest section therefore shows the highest rate.",
+     "That period usually follows a lag phase."
+    ],
+    "answer": "It is the period of fastest growth"
+   },
+   "guided": {
+    "prompt": "What is the change from tadpole to frog called?",
+    "hint": "The body form changes completely.",
+    "answer": "Metamorphosis"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Growth",
+      "definition": "An increase in size or mass."
+     },
+     {
+      "term": "Development",
+      "definition": "An increase in complexity and function."
+     },
+     {
+      "term": "Metamorphosis",
+      "definition": "A change of body form during development."
+     },
+     {
+      "term": "Larva",
+      "definition": "The young stage that differs from the adult."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.growth_development.q1",
+     "kind": "retrieval",
+     "prompt": "Growth is best measured as an increase in...",
+     "options": [
+      "size or mass",
+      "complexity",
+      "behaviour"
+     ],
+     "answer": 0,
+     "explain": "Growth is a change in size or mass.",
+     "marks": 1
+    },
+    {
+     "id": "bio.growth_development.q2",
+     "kind": "exam",
+     "prompt": "The steepest part of a growth curve shows...",
+     "options": [
+      "the fastest growth rate",
+      "no growth",
+      "decline"
+     ],
+     "answer": 0,
+     "explain": "Gradient equals rate.",
+     "marks": 2
+    },
+    {
+     "id": "bio.growth_development.q3",
+     "kind": "exam",
+     "prompt": "Metamorphosis is a change in...",
+     "options": [
+      "body form",
+      "colour only",
+      "temperature"
+     ],
+     "answer": 0,
+     "explain": "The body plan changes between stages.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "The farm's chicks hatch together but half of them stop growing after two weeks, while the rest thrive.",
+    "conflict": "The farmer blames the feed, changes brands twice, and the laboratory finds the slow birds are in a cold, crowded pen.",
+    "mission": "Measure growth rates against temperature and space, explain the plateau on the growth curve, and change the pen conditions.",
+    "resolution": "The slow birds catch up, and the farm keeps a growth chart for every batch.",
+    "recall_prompt": "Growth adds size; development adds complexity.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The farm's chicks hatch together but half of them stop growing after two weeks, while the rest thrive."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The farmer blames the feed, changes brands twice, and the laboratory finds the slow birds are in a cold, crowded pen."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Measure growth rates against temperature and space, explain the plateau on the growth curve, and change the pen conditions."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Growth is measurable as length or mass, but development is about new structures and abilities. Insects may hatch as larvae that look nothing like the adult, changing completely through metamorphosis. Measuring growth over time gives a curve whose steep part shows the fastest period."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "graph"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A locust passes through egg, nymph and adult stages."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain the steep part of a growth curve."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What is the change from tadpole to frog called?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The slow birds catch up, and the farm keeps a growth chart for every batch."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Growth adds size; development adds complexity."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.mendelian_genetics",
+   "title": "Mendelian Genetics",
+   "section": "Genetics and Evolution",
+   "objectives": [
+    "Use genetic diagrams for monohybrid crosses",
+    "Distinguish genotype from phenotype"
+   ],
+   "key_ideas": [
+    "Genes occur in pairs called alleles.",
+    "A dominant allele masks a recessive one.",
+    "A monohybrid cross predicts offspring ratios."
+   ],
+   "explanation": "Mendel's insight was that inherited factors come in pairs and separate when gametes form. A cross between two heterozygotes gives a 3:1 ratio of dominant to recessive phenotypes. Genotype is the allele pair; phenotype is what you can see.",
+   "formula": "none",
+   "diagram": {
+    "kind": "grid",
+    "labels": [
+     "T",
+     "t",
+     "T",
+     "TT",
+     "Tt",
+     "t",
+     "Tt",
+     "tt"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Two heterozygous tall plants (Tt × Tt) give 3 tall to 1 short.",
+     "detail": "Only tt is short."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Cross a heterozygous tall plant with a short plant. State the expected ratio.",
+    "steps": [
+     "Tt × tt gives gametes T, t and t, t.",
+     "Offspring are Tt and tt in equal numbers.",
+     "The ratio is 1 tall to 1 short."
+    ],
+    "answer": "1 tall : 1 short"
+   },
+   "guided": {
+    "prompt": "What is the genotype of a short pea plant?",
+    "hint": "Short is recessive, so both alleles must be recessive.",
+    "answer": "tt"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Allele",
+      "definition": "A version of a gene."
+     },
+     {
+      "term": "Homozygous",
+      "definition": "Two identical alleles."
+     },
+     {
+      "term": "Heterozygous",
+      "definition": "Two different alleles."
+     },
+     {
+      "term": "Phenotype",
+      "definition": "The observable characteristic."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.mendelian_genetics.q1",
+     "kind": "retrieval",
+     "prompt": "A dominant allele...",
+     "options": [
+      "masks the recessive allele",
+      "is always lethal",
+      "never appears in the phenotype"
+     ],
+     "answer": 0,
+     "explain": "It shows even when paired with a recessive allele.",
+     "marks": 1
+    },
+    {
+     "id": "bio.mendelian_genetics.q2",
+     "kind": "exam",
+     "prompt": "Tt × Tt gives a phenotypic ratio of...",
+     "options": [
+      "3:1",
+      "1:1",
+      "9:3:3:1"
+     ],
+     "answer": 0,
+     "explain": "Three tall to one short.",
+     "marks": 2
+    },
+    {
+     "id": "bio.mendelian_genetics.q3",
+     "kind": "exam",
+     "prompt": "Genotype refers to...",
+     "options": [
+      "the allele pair",
+      "the visible trait",
+      "the environment"
+     ],
+     "answer": 0,
+     "explain": "Phenotype is what is seen.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "A farmer saves seed from his best tall maize, and the next generation is half short and yields poorly.",
+    "conflict": "He accuses the seed seller, the seller accuses the soil, and the laboratory is asked to explain the field.",
+    "mission": "Test the parent plants, draw the cross, and show why a heterozygous parent produces short offspring.",
+    "resolution": "The farmer keeps seed only from pure-breeding plants, and the short plants disappear from the field.",
+    "recall_prompt": "Alleles pair, separate, and recombine 3:1.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A farmer saves seed from his best tall maize, and the next generation is half short and yields poorly."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "He accuses the seed seller, the seller accuses the soil, and the laboratory is asked to explain the field."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test the parent plants, draw the cross, and show why a heterozygous parent produces short offspring."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Mendel's insight was that inherited factors come in pairs and separate when gametes form. A cross between two heterozygotes gives a 3:1 ratio of dominant to recessive phenotypes. Genotype is the allele pair; phenotype is what you can see."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "grid"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Two heterozygous tall plants (Tt × Tt) give 3 tall to 1 short."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Cross a heterozygous tall plant with a short plant. State the expected ratio."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What is the genotype of a short pea plant?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The farmer keeps seed only from pure-breeding plants, and the short plants disappear from the field."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Alleles pair, separate, and recombine 3:1."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.chromosomes_variation",
+   "title": "Chromosomes and Variation",
+   "section": "Genetics and Evolution",
+   "objectives": [
+    "Describe the structure of DNA and chromosomes",
+    "Explain the sources of genetic variation"
+   ],
+   "key_ideas": [
+    "DNA carries the genetic code in a double helix.",
+    "Genes are sections of DNA that code for proteins.",
+    "Mutation, crossing over and sexual reproduction create variation."
+   ],
+   "explanation": "Chromosomes are long DNA molecules wrapped around proteins. A gene is a stretch of that DNA coding for one product. Variation comes from mutation, from the shuffling of chromosomes during meiosis, and from the random joining of gametes at fertilisation.",
+   "formula": "none",
+   "diagram": {
+    "kind": "apparatus",
+    "labels": [
+     "double helix",
+     "chromosome",
+     "gene",
+     "base pair"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A change in one base pair can change the protein produced.",
+     "detail": "That is a mutation."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why siblings from the same parents are not identical.",
+    "steps": [
+     "Each parent produces many different gametes through meiosis.",
+     "Crossing over and independent assortment mix the alleles.",
+     "Any two fertilisations combine different gametes, so the offspring differ."
+    ],
+    "answer": "Meiosis and fertilisation shuffle alleles"
+   },
+   "guided": {
+    "prompt": "What shape is a DNA molecule?",
+    "hint": "It looks like a twisted ladder.",
+    "answer": "Double helix"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "DNA",
+      "definition": "The molecule carrying genetic information."
+     },
+     {
+      "term": "Chromosome",
+      "definition": "A packaged DNA molecule."
+     },
+     {
+      "term": "Mutation",
+      "definition": "A change in the DNA sequence."
+     },
+     {
+      "term": "Variation",
+      "definition": "Differences between individuals."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.chromosomes_variation.q1",
+     "kind": "retrieval",
+     "prompt": "DNA has the shape of a...",
+     "options": [
+      "double helix",
+      "single strand",
+      "sphere"
+     ],
+     "answer": 0,
+     "explain": "Two strands twist together.",
+     "marks": 1
+    },
+    {
+     "id": "bio.chromosomes_variation.q2",
+     "kind": "exam",
+     "prompt": "A gene is...",
+     "options": [
+      "a section of DNA coding for a protein",
+      "a whole chromosome",
+      "a protein"
+     ],
+     "answer": 0,
+     "explain": "Genes are DNA segments.",
+     "marks": 2
+    },
+    {
+     "id": "bio.chromosomes_variation.q3",
+     "kind": "exam",
+     "prompt": "Which does NOT create genetic variation?",
+     "options": [
+      "Mitosis",
+      "Crossing over",
+      "Mutation"
+     ],
+     "answer": 0,
+     "explain": "Mitosis produces identical cells.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "A new variety of cassava on the farm resists mosaic disease, but nobody knows where the resistance came from.",
+    "conflict": "The farm wants to sell the cuttings, the laboratory must prove the trait is inherited, and a buyer demands evidence.",
+    "mission": "Trace the trait through the parent plants, explain the source of the variation, and show the cross that proves it is genetic.",
+    "resolution": "The resistance is proved heritable, and the cuttings are sold with a documented pedigree.",
+    "recall_prompt": "DNA makes genes, meiosis shuffles them, mutation changes them.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A new variety of cassava on the farm resists mosaic disease, but nobody knows where the resistance came from."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The farm wants to sell the cuttings, the laboratory must prove the trait is inherited, and a buyer demands evidence."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Trace the trait through the parent plants, explain the source of the variation, and show the cross that proves it is genetic."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Chromosomes are long DNA molecules wrapped around proteins. A gene is a stretch of that DNA coding for one product. Variation comes from mutation, from the shuffling of chromosomes during meiosis, and from the random joining of gametes at fertilisation."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "apparatus"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A change in one base pair can change the protein produced."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why siblings from the same parents are not identical."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What shape is a DNA molecule?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The resistance is proved heritable, and the cuttings are sold with a documented pedigree."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "DNA makes genes, meiosis shuffles them, mutation changes them."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.evolution",
+   "title": "Evolution and Adaptation",
+   "section": "Genetics and Evolution",
+   "objectives": [
+    "Explain natural selection",
+    "Describe evidence for evolution"
+   ],
+   "key_ideas": [
+    "Individuals vary, and some variants survive better.",
+    "Survivors pass their advantageous alleles to the next generation.",
+    "Fossils, anatomy and DNA provide evidence for evolution."
+   ],
+   "explanation": "Evolution is a change in the inherited characteristics of a population over generations. It happens because more young are produced than can survive, and those with useful variations leave more offspring. Over long periods, the population's allele frequencies shift, which is natural selection in action.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "variation",
+     "selection pressure",
+     "survivors reproduce",
+     "frequency shifts"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Insects resistant to a pesticide survive and multiply.",
+     "detail": "The pesticide becomes ineffective."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain how pesticide resistance evolves in a pest population.",
+    "steps": [
+     "A few individuals carry a resistance allele.",
+     "Spraying kills the susceptible majority.",
+     "The survivors breed, so resistance becomes common."
+    ],
+    "answer": "Resistant individuals survive and breed"
+   },
+   "guided": {
+    "prompt": "What is the main driver of natural selection?",
+    "hint": "It comes from the environment.",
+    "answer": "Selection pressure"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Natural selection",
+      "definition": "Differential survival and reproduction of variants."
+     },
+     {
+      "term": "Adaptation",
+      "definition": "A feature that improves fitness."
+     },
+     {
+      "term": "Fossil",
+      "definition": "Preserved remains of past life."
+     },
+     {
+      "term": "Selection pressure",
+      "definition": "An environmental factor favouring some variants."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.evolution.q1",
+     "kind": "retrieval",
+     "prompt": "Natural selection acts on...",
+     "options": [
+      "variation within a population",
+      "individual choice",
+      "acquired traits"
+     ],
+     "answer": 0,
+     "explain": "Selection works on existing variation.",
+     "marks": 1
+    },
+    {
+     "id": "bio.evolution.q2",
+     "kind": "exam",
+     "prompt": "Fossils provide evidence of...",
+     "options": [
+      "past life forms",
+      "future evolution",
+      "mutation rates"
+     ],
+     "answer": 0,
+     "explain": "They record organisms that lived before.",
+     "marks": 2
+    },
+    {
+     "id": "bio.evolution.q3",
+     "kind": "exam",
+     "prompt": "An adaptation is...",
+     "options": [
+      "a feature improving survival",
+      "a random mutation",
+      "a learned habit"
+     ],
+     "answer": 0,
+     "explain": "Adaptations suit organisms to their environment.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "The farm's pesticide stops working after three seasons, and the farmer doubles the dose without success.",
+    "conflict": "The cost rises, the pests return stronger, and the laboratory is asked why the chemical has failed.",
+    "mission": "Explain how resistance evolved in the pest population, show the selection pressure, and plan a rotation that slows it down.",
+    "resolution": "The farm rotates chemicals and predators, and the pest population falls without stronger doses.",
+    "recall_prompt": "Variation plus pressure equals change over generations.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The farm's pesticide stops working after three seasons, and the farmer doubles the dose without success."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The cost rises, the pests return stronger, and the laboratory is asked why the chemical has failed."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Explain how resistance evolved in the pest population, show the selection pressure, and plan a rotation that slows it down."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Evolution is a change in the inherited characteristics of a population over generations. It happens because more young are produced than can survive, and those with useful variations leave more offspring. Over long periods, the population's allele frequencies shift, which is natural selection in action."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Insects resistant to a pesticide survive and multiply."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain how pesticide resistance evolves in a pest population."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What is the main driver of natural selection?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The farm rotates chemicals and predators, and the pest population falls without stronger doses."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Variation plus pressure equals change over generations."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.ecosystem_energy",
+   "title": "Ecosystems and Energy Flow",
+   "section": "Ecology",
+   "objectives": [
+    "Construct food chains and webs",
+    "Explain energy loss between trophic levels"
+   ],
+   "key_ideas": [
+    "Energy enters an ecosystem through photosynthesis.",
+    "Energy is lost as heat at every trophic level.",
+    "Pyramids of numbers and biomass summarise feeding relationships."
+   ],
+   "explanation": "A food chain traces energy from producer to consumer. Only about a tenth of the energy at one level reaches the next, because most is lost as heat and in waste. That is why food chains are short and why eating lower on the chain feeds more people.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "sun",
+     "producer",
+     "primary consumer",
+     "secondary consumer",
+     "decomposer"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Grass → grasshopper → lizard → hawk is a four-level chain.",
+     "detail": "Energy falls at each arrow."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why a food chain rarely has more than five levels.",
+    "steps": [
+     "Each level passes on only about 10% of its energy.",
+     "After four transfers, less than 0.1% remains.",
+     "There is not enough energy to support another level."
+    ],
+    "answer": "Too little energy remains"
+   },
+   "guided": {
+    "prompt": "Where does the energy in a food chain begin?",
+    "hint": "It comes from outside the ecosystem.",
+    "answer": "The sun"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Producer",
+      "definition": "An organism making its own food."
+     },
+     {
+      "term": "Trophic level",
+      "definition": "A feeding position in a chain."
+     },
+     {
+      "term": "Decomposer",
+      "definition": "An organism breaking down dead matter."
+     },
+     {
+      "term": "Food web",
+      "definition": "Interconnected food chains."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.ecosystem_energy.q1",
+     "kind": "retrieval",
+     "prompt": "Energy enters a food chain through...",
+     "options": [
+      "producers",
+      "consumers",
+      "decomposers"
+     ],
+     "answer": 0,
+     "explain": "Photosynthesis captures sunlight.",
+     "marks": 1
+    },
+    {
+     "id": "bio.ecosystem_energy.q2",
+     "kind": "exam",
+     "prompt": "About how much energy passes to the next trophic level?",
+     "options": [
+      "10%",
+      "50%",
+      "90%"
+     ],
+     "answer": 0,
+     "explain": "Most energy is lost as heat.",
+     "marks": 2
+    },
+    {
+     "id": "bio.ecosystem_energy.q3",
+     "kind": "exam",
+     "prompt": "A pyramid of biomass shows...",
+     "options": [
+      "mass at each trophic level",
+      "number of species",
+      "energy in the soil"
+     ],
+     "answer": 0,
+     "explain": "It summarises biomass per level.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "The farm's fish pond produces less each year although the farmer feeds the fish more.",
+    "conflict": "The feed sinks, the water clouds, and the laboratory finds the pond's food chain has collapsed because the plants at the bottom died.",
+    "mission": "Trace the energy flow through the pond, explain the loss at each level, and restore the producers before adding more feed.",
+    "resolution": "The water clears, the plants return, and the fish grow on less feed than before.",
+    "recall_prompt": "Energy shrinks by about nine tenths at every step.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The farm's fish pond produces less each year although the farmer feeds the fish more."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The feed sinks, the water clouds, and the laboratory finds the pond's food chain has collapsed because the plants at the bottom died."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Trace the energy flow through the pond, explain the loss at each level, and restore the producers before adding more feed."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "A food chain traces energy from producer to consumer. Only about a tenth of the energy at one level reaches the next, because most is lost as heat and in waste. That is why food chains are short and why eating lower on the chain feeds more people."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Grass → grasshopper → lizard → hawk is a four-level chain."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why a food chain rarely has more than five levels."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Where does the energy in a food chain begin?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The water clears, the plants return, and the fish grow on less feed than before."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Energy shrinks by about nine tenths at every step."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.ecological_factors",
+   "title": "Ecological Factors and Populations",
+   "section": "Ecology",
+   "objectives": [
+    "Distinguish abiotic from biotic factors",
+    "Explain how populations are limited"
+   ],
+   "key_ideas": [
+    "Abiotic factors are non-living: light, temperature, water, soil.",
+    "Biotic factors include food, predators and disease.",
+    "A population grows until limiting factors stop it."
+   ],
+   "explanation": "Every organism lives inside a web of conditions. Abiotic factors set the physical limits, while biotic factors such as competition and predation set the biological ones. A population rises until one of these factors becomes limiting, which is why growth curves level off.",
+   "formula": "none",
+   "diagram": {
+    "kind": "graph",
+    "labels": [
+     "population growth",
+     "carrying capacity",
+     "limiting factor"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A pond can support only so many fish before oxygen becomes limiting.",
+     "detail": "The carrying capacity is reached."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why a population of rabbits stops growing after a few years.",
+    "steps": [
+     "Food and space are finite.",
+     "Predators and disease increase as density rises.",
+     "Births and deaths balance at the carrying capacity."
+    ],
+    "answer": "Limiting factors reduce growth"
+   },
+   "guided": {
+    "prompt": "Is soil pH an abiotic or biotic factor?",
+    "hint": "It is non-living.",
+    "answer": "Abiotic"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Abiotic",
+      "definition": "Non-living environmental factors."
+     },
+     {
+      "term": "Biotic",
+      "definition": "Living factors such as predators."
+     },
+     {
+      "term": "Carrying capacity",
+      "definition": "The maximum sustainable population."
+     },
+     {
+      "term": "Competition",
+      "definition": "Struggle for limited resources."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.ecological_factors.q1",
+     "kind": "retrieval",
+     "prompt": "Which is an abiotic factor?",
+     "options": [
+      "Temperature",
+      "Predation",
+      "Competition"
+     ],
+     "answer": 0,
+     "explain": "Temperature is non-living.",
+     "marks": 1
+    },
+    {
+     "id": "bio.ecological_factors.q2",
+     "kind": "exam",
+     "prompt": "Carrying capacity is...",
+     "options": [
+      "the maximum population an area supports",
+      "the birth rate",
+      "the number of species"
+     ],
+     "answer": 0,
+     "explain": "It is set by limiting factors.",
+     "marks": 2
+    },
+    {
+     "id": "bio.ecological_factors.q3",
+     "kind": "exam",
+     "prompt": "A population stops growing when...",
+     "options": [
+      "limiting factors balance births and deaths",
+      "food increases",
+      "predators leave"
+     ],
+     "answer": 0,
+     "explain": "The environment can support no more.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "The farm's poultry house holds twice the birds it was built for, and disease spreads through the flock in days.",
+    "conflict": "The farmer blames the feed, the vet blames the crowding, and the laboratory measures the house conditions.",
+    "mission": "Identify the limiting factors in the house, explain the population crash, and set a stocking density the flock can survive.",
+    "resolution": "The flock thins to the safe density, disease stops spreading, and the farm's losses fall.",
+    "recall_prompt": "Physical limits and living pressures cap every population.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The farm's poultry house holds twice the birds it was built for, and disease spreads through the flock in days."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The farmer blames the feed, the vet blames the crowding, and the laboratory measures the house conditions."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Identify the limiting factors in the house, explain the population crash, and set a stocking density the flock can survive."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Every organism lives inside a web of conditions. Abiotic factors set the physical limits, while biotic factors such as competition and predation set the biological ones. A population rises until one of these factors becomes limiting, which is why growth curves level off."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "graph"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A pond can support only so many fish before oxygen becomes limiting."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why a population of rabbits stops growing after a few years."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Is soil pH an abiotic or biotic factor?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The flock thins to the safe density, disease stops spreading, and the farm's losses fall."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Physical limits and living pressures cap every population."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.nutrient_cycles",
+   "title": "Nutrient Cycles",
+   "section": "Ecology",
+   "objectives": [
+    "Describe the carbon cycle",
+    "Describe the nitrogen cycle and the role of bacteria"
+   ],
+   "key_ideas": [
+    "Carbon moves between the atmosphere, organisms and the soil.",
+    "Nitrogen is fixed by bacteria before plants can use it.",
+    "Decomposers return nutrients to the soil."
+   ],
+   "explanation": "Matter is recycled, unlike energy. Carbon dioxide is taken up by photosynthesis, passed through food chains and returned by respiration, decay and burning. Nitrogen needs bacteria to convert it into forms plants can absorb, which is why legumes and compost are so valuable.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "atmosphere",
+     "photosynthesis",
+     "consumers",
+     "decomposers",
+     "soil"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Burning fossil fuels adds carbon dioxide faster than plants remove it.",
+     "detail": "That imbalance warms the atmosphere."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain the role of decomposers in the carbon cycle.",
+    "steps": [
+     "Dead organisms contain carbon compounds.",
+     "Decomposers break them down by respiration.",
+     "Carbon dioxide returns to the atmosphere and soil nutrients are released."
+    ],
+    "answer": "They release carbon dioxide from dead matter"
+   },
+   "guided": {
+    "prompt": "Which bacteria convert ammonia to nitrates?",
+    "hint": "They are nitrifying bacteria.",
+    "answer": "Nitrifying bacteria"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Carbon cycle",
+      "definition": "The movement of carbon through ecosystems."
+     },
+     {
+      "term": "Nitrogen fixation",
+      "definition": "Conversion of nitrogen gas into usable compounds."
+     },
+     {
+      "term": "Decomposition",
+      "definition": "Breakdown of dead matter."
+     },
+     {
+      "term": "Nitrification",
+      "definition": "Conversion of ammonia to nitrates."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.nutrient_cycles.q1",
+     "kind": "retrieval",
+     "prompt": "Carbon dioxide returns to the atmosphere through...",
+     "options": [
+      "respiration and burning",
+      "photosynthesis only",
+      "nitrogen fixation"
+     ],
+     "answer": 0,
+     "explain": "Both release carbon dioxide.",
+     "marks": 1
+    },
+    {
+     "id": "bio.nutrient_cycles.q2",
+     "kind": "exam",
+     "prompt": "Nitrogen fixation is carried out by...",
+     "options": [
+      "bacteria",
+      "plants alone",
+      "fungi only"
+     ],
+     "answer": 0,
+     "explain": "Bacteria convert nitrogen gas.",
+     "marks": 2
+    },
+    {
+     "id": "bio.nutrient_cycles.q3",
+     "kind": "exam",
+     "prompt": "Decomposers return nutrients to the...",
+     "options": [
+      "soil",
+      "atmosphere only",
+      "water only"
+     ],
+     "answer": 0,
+     "explain": "They break down dead matter into soil nutrients.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "The farm burns its crop residues every year, and the soil yields less each season despite added fertiliser.",
+    "conflict": "The farmer blames the fertiliser, the seller blames the rain, and the laboratory measures soil carbon and nitrogen.",
+    "mission": "Trace the carbon and nitrogen cycles on the farm, explain what burning removes, and plan a compost system that returns it.",
+    "resolution": "The residues are composted, soil carbon rises, and the next harvest needs less fertiliser.",
+    "recall_prompt": "Energy flows, matter cycles.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The farm burns its crop residues every year, and the soil yields less each season despite added fertiliser."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The farmer blames the fertiliser, the seller blames the rain, and the laboratory measures soil carbon and nitrogen."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Trace the carbon and nitrogen cycles on the farm, explain what burning removes, and plan a compost system that returns it."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Matter is recycled, unlike energy. Carbon dioxide is taken up by photosynthesis, passed through food chains and returned by respiration, decay and burning. Nitrogen needs bacteria to convert it into forms plants can absorb, which is why legumes and compost are so valuable."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Burning fossil fuels adds carbon dioxide faster than plants remove it."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain the role of decomposers in the carbon cycle."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which bacteria convert ammonia to nitrates?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The residues are composted, soil carbon rises, and the next harvest needs less fertiliser."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Energy flows, matter cycles."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.conservation",
+   "title": "Conservation and Human Impact",
+   "section": "Ecology",
+   "objectives": [
+    "Explain the causes and effects of pollution",
+    "Describe conservation measures"
+   ],
+   "key_ideas": [
+    "Pollution damages ecosystems by adding harmful substances.",
+    "Habitat loss is the biggest threat to biodiversity.",
+    "Conservation protects habitats, species and ecosystem services."
+   ],
+   "explanation": "Human activity changes ecosystems faster than organisms can adapt. Pollution, deforestation and overfishing reduce biodiversity, and the loss of one species can ripple through a food web. Conservation works best when it protects whole habitats rather than single species in isolation.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "human activity",
+     "habitat loss",
+     "species decline",
+     "conservation"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "A river receiving untreated waste loses its fish and its drinking-water value.",
+     "detail": "Pollution has economic costs too."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why protecting a whole forest protects more species than protecting one animal.",
+    "steps": [
+     "A forest contains many interdependent species.",
+     "Protecting the habitat preserves their relationships and resources.",
+     "A single protected animal can still lose its food and shelter."
+    ],
+    "answer": "Habitats support many species"
+   },
+   "guided": {
+    "prompt": "What is the main cause of biodiversity loss?",
+    "hint": "It is the destruction of where organisms live.",
+    "answer": "Habitat loss"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Biodiversity",
+      "definition": "The variety of living things."
+     },
+     {
+      "term": "Conservation",
+      "definition": "Protecting and managing natural resources."
+     },
+     {
+      "term": "Pollution",
+      "definition": "Contamination that harms the environment."
+     },
+     {
+      "term": "Ecosystem service",
+      "definition": "A benefit nature provides to people."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.conservation.q1",
+     "kind": "retrieval",
+     "prompt": "The greatest threat to biodiversity is...",
+     "options": [
+      "habitat loss",
+      "volcanic eruptions",
+      "migration"
+     ],
+     "answer": 0,
+     "explain": "Destroying habitats removes species.",
+     "marks": 1
+    },
+    {
+     "id": "bio.conservation.q2",
+     "kind": "exam",
+     "prompt": "Conservation is most effective when it protects...",
+     "options": [
+      "whole habitats",
+      "single animals",
+      "zoos only"
+     ],
+     "answer": 0,
+     "explain": "Habitats support whole communities.",
+     "marks": 2
+    },
+    {
+     "id": "bio.conservation.q3",
+     "kind": "exam",
+     "prompt": "Untreated waste in a river is an example of...",
+     "options": [
+      "water pollution",
+      "conservation",
+      "recycling"
+     ],
+     "answer": 0,
+     "explain": "It adds harmful substances to water.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "A logging company begins clearing the hillside above the farm, and the stream that waters the fields turns brown.",
+    "conflict": "The farm's yield falls, the company claims no connection, and the laboratory records the sediment in the water.",
+    "mission": "Measure the erosion and stream damage, link it to the clearing, and propose a conservation plan the community can enforce.",
+    "resolution": "The hillside is replanted, the stream clears, and the farm's water returns within two seasons.",
+    "recall_prompt": "Protect the habitat and the species follow.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A logging company begins clearing the hillside above the farm, and the stream that waters the fields turns brown."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The farm's yield falls, the company claims no connection, and the laboratory records the sediment in the water."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Measure the erosion and stream damage, link it to the clearing, and propose a conservation plan the community can enforce."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Human activity changes ecosystems faster than organisms can adapt. Pollution, deforestation and overfishing reduce biodiversity, and the loss of one species can ripple through a food web. Conservation works best when it protects whole habitats rather than single species in isolation."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "A river receiving untreated waste loses its fish and its drinking-water value."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why protecting a whole forest protects more species than protecting one animal."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "What is the main cause of biodiversity loss?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The hillside is replanted, the stream clears, and the farm's water returns within two seasons."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Protect the habitat and the species follow."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.microorganisms",
+   "title": "Microorganisms and Disease",
+   "section": "Health and Microbiology",
+   "objectives": [
+    "Classify the main groups of microorganisms",
+    "Explain how pathogens are transmitted and controlled"
+   ],
+   "key_ideas": [
+    "Bacteria, viruses, fungi and protozoa are the main groups.",
+    "Pathogens spread by air, water, food, contact and vectors.",
+    "Hygiene, sterilisation and vectors control break transmission."
+   ],
+   "explanation": "Microorganisms are everywhere, and only a few cause disease. Bacteria are single cells that can reproduce quickly; viruses are not cells at all and must use a host to replicate. Because transmission follows routes, control works by blocking those routes: clean water, cooked food, hygiene and vector control.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "source",
+     "route",
+     "host",
+     "control"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Cholera spreads through contaminated water.",
+     "detail": "Boiling or chlorinating water blocks the route."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain how a mosquito acts as a vector of malaria.",
+    "steps": [
+     "The mosquito takes blood containing the parasite.",
+     "The parasite develops in the mosquito.",
+     "A later bite injects it into another person."
+    ],
+    "answer": "It carries the parasite between people"
+   },
+   "guided": {
+    "prompt": "Which microorganism group is not made of cells?",
+    "hint": "It needs a host to reproduce.",
+    "answer": "Viruses"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Pathogen",
+      "definition": "A microorganism causing disease."
+     },
+     {
+      "term": "Vector",
+      "definition": "An organism carrying a pathogen between hosts."
+     },
+     {
+      "term": "Sterilisation",
+      "definition": "Killing all microorganisms on an object."
+     },
+     {
+      "term": "Transmission",
+      "definition": "How a pathogen passes to a new host."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.microorganisms.q1",
+     "kind": "retrieval",
+     "prompt": "Viruses differ from bacteria because they...",
+     "options": [
+      "are not cells",
+      "are larger",
+      "reproduce independently"
+     ],
+     "answer": 0,
+     "explain": "Viruses need a host cell.",
+     "marks": 1
+    },
+    {
+     "id": "bio.microorganisms.q2",
+     "kind": "exam",
+     "prompt": "A mosquito transmitting malaria is a...",
+     "options": [
+      "vector",
+      "pathogen",
+      "host"
+     ],
+     "answer": 0,
+     "explain": "A vector carries a pathogen between hosts.",
+     "marks": 2
+    },
+    {
+     "id": "bio.microorganisms.q3",
+     "kind": "exam",
+     "prompt": "Boiling water controls disease by...",
+     "options": [
+      "killing pathogens",
+      "adding nutrients",
+      "filtering salt"
+     ],
+     "answer": 0,
+     "explain": "Heat destroys the organisms.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "Half the farm's workers fall ill with diarrhoea in the same week, and the farmer suspects the food.",
+    "conflict": "The cook is blamed, the kitchen is closed, and the illness continues because the water source is the real route.",
+    "mission": "Test the water and food, identify the transmission route, and set the treatment that stops the outbreak.",
+    "resolution": "The well is chlorinated, the illnesses stop, and the farm tests its water every month.",
+    "recall_prompt": "Find the route, then block it.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "Half the farm's workers fall ill with diarrhoea in the same week, and the farmer suspects the food."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The cook is blamed, the kitchen is closed, and the illness continues because the water source is the real route."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Test the water and food, identify the transmission route, and set the treatment that stops the outbreak."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Microorganisms are everywhere, and only a few cause disease. Bacteria are single cells that can reproduce quickly; viruses are not cells at all and must use a host to replicate. Because transmission follows routes, control works by blocking those routes: clean water, cooked food, hygiene and vector control."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Cholera spreads through contaminated water."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain how a mosquito acts as a vector of malaria."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which microorganism group is not made of cells?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The well is chlorinated, the illnesses stop, and the farm tests its water every month."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Find the route, then block it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.immunity",
+   "title": "Immunity and Vaccination",
+   "section": "Health and Microbiology",
+   "objectives": [
+    "Explain the body's defences against infection",
+    "Describe how vaccines produce immunity"
+   ],
+   "key_ideas": [
+    "The skin and mucous membranes are the first line of defence.",
+    "White blood cells engulf pathogens and produce antibodies.",
+    "A vaccine exposes the body to a harmless antigen so memory cells form."
+   ],
+   "explanation": "Immunity is the body's ability to resist a pathogen it has met before. After an infection, memory cells remain, so a second exposure is fought off quickly. A vaccine creates that memory safely by presenting an antigen without the disease.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "antigen",
+     "white blood cell",
+     "antibody",
+     "memory cells",
+     "immunity"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Measles vaccination prevents the disease by producing antibodies in advance.",
+     "detail": "Memory cells respond fast on exposure."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why a vaccinated person may still catch a cold but not measles.",
+    "steps": [
+     "A vaccine trains immunity against one pathogen's antigens.",
+     "Colds are caused by many different viruses.",
+     "The measles vaccine only protects against measles."
+    ],
+    "answer": "Vaccines are specific"
+   },
+   "guided": {
+    "prompt": "Which cells produce antibodies?",
+    "hint": "They are a type of white blood cell.",
+    "answer": "Lymphocytes"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Antigen",
+      "definition": "A marker that triggers an immune response."
+     },
+     {
+      "term": "Antibody",
+      "definition": "A protein that binds a specific antigen."
+     },
+     {
+      "term": "Vaccine",
+      "definition": "A preparation that produces immunity."
+     },
+     {
+      "term": "Memory cell",
+      "definition": "A lymphocyte that remembers a past infection."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.immunity.q1",
+     "kind": "retrieval",
+     "prompt": "Antibodies are produced by...",
+     "options": [
+      "lymphocytes",
+      "red blood cells",
+      "platelets"
+     ],
+     "answer": 0,
+     "explain": "A type of white blood cell makes antibodies.",
+     "marks": 1
+    },
+    {
+     "id": "bio.immunity.q2",
+     "kind": "exam",
+     "prompt": "A vaccine contains...",
+     "options": [
+      "antigens that trigger immunity",
+      "live pathogens only",
+      "antibiotics"
+     ],
+     "answer": 0,
+     "explain": "It presents antigens safely.",
+     "marks": 2
+    },
+    {
+     "id": "bio.immunity.q3",
+     "kind": "exam",
+     "prompt": "Memory cells make a second infection...",
+     "options": [
+      "faster to fight",
+      "slower to fight",
+      "impossible to catch"
+     ],
+     "answer": 0,
+     "explain": "They respond quickly on re-exposure.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "A measles outbreak reaches the farm, and the parents are divided over whether to vaccinate their children.",
+    "conflict": "Rumours spread faster than the clinic can answer them, and two children become seriously ill.",
+    "mission": "Explain how the vaccine works, answer the specific fears with evidence, and organise a clinic day before the outbreak widens.",
+    "resolution": "The clinic vaccinates the children whose parents agree, and no further cases appear in that group.",
+    "recall_prompt": "Antigen in, antibody made, memory kept.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "A measles outbreak reaches the farm, and the parents are divided over whether to vaccinate their children."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "Rumours spread faster than the clinic can answer them, and two children become seriously ill."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Explain how the vaccine works, answer the specific fears with evidence, and organise a clinic day before the outbreak widens."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Immunity is the body's ability to resist a pathogen it has met before. After an infection, memory cells remain, so a second exposure is fought off quickly. A vaccine creates that memory safely by presenting an antigen without the disease."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Measles vaccination prevents the disease by producing antibodies in advance."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why a vaccinated person may still catch a cold but not measles."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which cells produce antibodies?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The clinic vaccinates the children whose parents agree, and no further cases appear in that group."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Antigen in, antibody made, memory kept."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bio.biotechnology",
+   "title": "Microorganisms in Industry",
+   "section": "Health and Microbiology",
+   "objectives": [
+    "Describe fermentation in food production",
+    "Explain the use of microorganisms in medicine and agriculture"
+   ],
+   "key_ideas": [
+    "Fermentation uses microorganisms to convert sugars.",
+    "Antibiotics are produced by fungi and bacteria.",
+    "Microorganisms can be engineered to make useful products."
+   ],
+   "explanation": "Humans have used microbes for thousands of years without knowing it: yeast raises bread and ferments palm wine, while bacteria sour milk into yoghurt. Modern biotechnology harnesses the same chemistry deliberately, producing antibiotics, enzymes and improved crops.",
+   "formula": "none",
+   "diagram": {
+    "kind": "flow",
+    "labels": [
+     "sugar",
+     "microorganism",
+     "fermentation",
+     "product"
+    ]
+   },
+   "examples": [
+    {
+     "prompt": "Yeast converts sugar to ethanol and carbon dioxide in bread and wine.",
+     "detail": "The gas raises the dough."
+    }
+   ],
+   "worked_example": {
+    "prompt": "Explain why bread dough rises when yeast is added.",
+    "steps": [
+     "Yeast respires the sugar in the dough.",
+     "Anaerobic respiration produces carbon dioxide.",
+     "The gas bubbles are trapped by gluten and the dough rises."
+    ],
+    "answer": "Carbon dioxide is trapped in the dough"
+   },
+   "guided": {
+    "prompt": "Which microorganism is used in bread making?",
+    "hint": "It is a fungus.",
+    "answer": "Yeast"
+   },
+   "challenge": {
+    "kind": "recall_rush",
+    "pairs": [
+     {
+      "term": "Fermentation",
+      "definition": "Microbial conversion of sugars."
+     },
+     {
+      "term": "Culture",
+      "definition": "A population of microorganisms grown deliberately."
+     },
+     {
+      "term": "Antibiotic",
+      "definition": "A substance that kills or stops bacteria."
+     },
+     {
+      "term": "Biotechnology",
+      "definition": "Using organisms to make useful products."
+     }
+    ]
+   },
+   "quiz": [
+    {
+     "id": "bio.biotechnology.q1",
+     "kind": "retrieval",
+     "prompt": "Yeast produces which gas during fermentation?",
+     "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen"
+     ],
+     "answer": 0,
+     "explain": "The gas raises dough.",
+     "marks": 1
+    },
+    {
+     "id": "bio.biotechnology.q2",
+     "kind": "exam",
+     "prompt": "Antibiotics are commonly produced by...",
+     "options": [
+      "fungi and bacteria",
+      "viruses",
+      "protozoa"
+     ],
+     "answer": 0,
+     "explain": "Penicillin comes from a fungus.",
+     "marks": 2
+    },
+    {
+     "id": "bio.biotechnology.q3",
+     "kind": "exam",
+     "prompt": "Biotechnology uses...",
+     "options": [
+      "living organisms to make products",
+      "only chemicals",
+      "only machines"
+     ],
+     "answer": 0,
+     "explain": "It harnesses living systems.",
+     "marks": 2
+    }
+   ],
+   "episode": {
+    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
+    "hook": "The farm's new yoghurt venture fails because the milk sours unpredictably and customers return it.",
+    "conflict": "The farmer blames the milk, the supplier blames the weather, and the laboratory finds the cultures are contaminated.",
+    "mission": "Explain the fermentation the product needs, identify the contamination, and set a clean culture routine the farm can follow.",
+    "resolution": "The yoghurt becomes consistent, and the farm's first steady order leaves the following week.",
+    "recall_prompt": "Microbes do chemistry; control the culture to control the product.",
+    "beats": [
+     {
+      "id": "intro",
+      "type": "story",
+      "title": "Cold open",
+      "text": "The farm's new yoghurt venture fails because the milk sours unpredictably and customers return it."
+     },
+     {
+      "id": "conflict",
+      "type": "story",
+      "title": "What breaks",
+      "text": "The farmer blames the milk, the supplier blames the weather, and the laboratory finds the cultures are contaminated."
+     },
+     {
+      "id": "mission",
+      "type": "briefing",
+      "title": "Tonight's mission",
+      "text": "Explain the fermentation the product needs, identify the contamination, and set a clean culture routine the farm can follow."
+     },
+     {
+      "id": "concept",
+      "type": "concept",
+      "title": "The idea",
+      "text": "Humans have used microbes for thousands of years without knowing it: yeast raises bread and ferments palm wine, while bacteria sour milk into yoghurt. Modern biotechnology harnesses the same chemistry deliberately, producing antibiotics, enzymes and improved crops."
+     },
+     {
+      "id": "diagram",
+      "type": "diagram",
+      "title": "See it",
+      "text": "flow"
+     },
+     {
+      "id": "example",
+      "type": "example",
+      "title": "In the field",
+      "text": "Yeast converts sugar to ethanol and carbon dioxide in bread and wine."
+     },
+     {
+      "id": "worked",
+      "type": "worked",
+      "title": "Worked example",
+      "text": "Explain why bread dough rises when yeast is added."
+     },
+     {
+      "id": "guided",
+      "type": "guided",
+      "title": "Your turn",
+      "text": "Which microorganism is used in bread making?"
+     },
+     {
+      "id": "challenge",
+      "type": "challenge",
+      "title": "Recall rush",
+      "text": "Match each term before the meter empties."
+     },
+     {
+      "id": "quiz",
+      "type": "quiz",
+      "title": "Exam room",
+      "text": "Answer, then read why."
+     },
+     {
+      "id": "resolution",
+      "type": "story",
+      "title": "What the town keeps",
+      "text": "The yoghurt becomes consistent, and the farm's first steady order leaves the following week."
+     },
+     {
+      "id": "recall",
+      "type": "recall",
+      "title": "Recall kept",
+      "text": "Microbes do chemistry; control the culture to control the product."
+     }
+    ]
+   }
+  }
+ ]
+}

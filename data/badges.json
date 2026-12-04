@@ -1,0 +1,23 @@
+{
+  "badges": [
+    {"id": "first_light", "name": "First Light", "kind": "episodes", "threshold": 1, "note": "Finish one episode."},
+    {"id": "five_kept", "name": "Five Kept", "kind": "episodes", "threshold": 5, "note": "Finish five episodes."},
+    {"id": "twenty_kept", "name": "Archive Walker", "kind": "episodes", "threshold": 20, "note": "Finish twenty episodes."},
+    {"id": "fifty_kept", "name": "Fifty Kept", "kind": "episodes", "threshold": 50, "note": "Finish fifty episodes."},
+    {"id": "hundred_kept", "name": "Century Keeper", "kind": "episodes", "threshold": 100, "note": "Finish one hundred episodes."},
+    {"id": "streak_3", "name": "Three Nights", "kind": "streak", "threshold": 3, "note": "Study three days in a row."},
+    {"id": "streak_7", "name": "Seven Nights", "kind": "streak", "threshold": 7, "note": "Study seven days in a row."},
+    {"id": "streak_30", "name": "Thirty Nights", "kind": "streak", "threshold": 30, "note": "Study thirty days in a row."},
+    {"id": "mastered_10", "name": "Ten Sealed", "kind": "mastered", "threshold": 10, "note": "Hold ten topics at 90% or better."},
+    {"id": "mastered_30", "name": "Thirty Sealed", "kind": "mastered", "threshold": 30, "note": "Hold thirty topics at 90% or better."},
+    {"id": "recalls_25", "name": "Recall Runner", "kind": "recalls", "threshold": 25, "note": "Complete twenty-five recall reps."},
+    {"id": "recalls_100", "name": "Recall Engine", "kind": "recalls", "threshold": 100, "note": "Complete one hundred recall reps."},
+    {"id": "maths_kept", "name": "Numbers Kept", "kind": "subject_complete", "subject": "mathematics", "threshold": 1, "note": "Finish every Mathematics episode."},
+    {"id": "english_kept", "name": "Words Kept", "kind": "subject_complete", "subject": "english", "threshold": 1, "note": "Finish every English episode."},
+    {"id": "physics_kept", "name": "Forces Kept", "kind": "subject_complete", "subject": "physics", "threshold": 1, "note": "Finish every Physics episode."},
+    {"id": "biology_kept", "name": "Life Kept", "kind": "subject_complete", "subject": "biology", "threshold": 1, "note": "Finish every Biology episode."},
+    {"id": "chemistry_kept", "name": "Matter Kept", "kind": "subject_complete", "subject": "chemistry", "threshold": 1, "note": "Finish every Chemistry episode."},
+    {"id": "coop_1", "name": "First Room", "kind": "coop", "threshold": 1, "note": "Finish a cooperative round."},
+    {"id": "coop_10", "name": "Room Regular", "kind": "coop", "threshold": 10, "note": "Finish ten cooperative rounds."}
+  ]
+}
