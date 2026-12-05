@@ -1,7 +1,7 @@
 {
  "name": "PALIM",
  "tagline": "NOTHING LEARNED DISAPPEARS.",
- "version": "PALIM-WAEC-2027.1",
+ "version": "PALIM-WAEC-2027.2",
  "curriculum_year": "2026/2027",
  "generated_by": "tools/build_content.py",
  "subjects": [
@@ -144,7 +144,31 @@
     "math.probability",
     "math.vectors"
    ],
-   "topic_count": 37
+   "topic_count": 37,
+   "district": {
+    "id": "mathematics",
+    "name": "Ọjà-Ìlé",
+    "short": "Ọjà-Ìlé",
+    "codename": "THE LEDGER YARD",
+    "x": 0.24,
+    "y": 0.5,
+    "accent": "lime",
+    "art": "market",
+    "mentor": "mama_zainab",
+    "crew": "tunde",
+    "blurb": "The old town, wrapped around the covered market and the Brass Clock. Every stall settles on tallies, every union keeps a book, and the Customs Steps remember when the whole river paid tax at the bottom of them.",
+    "stakes": "If the ledger is wrong tonight, half the market goes home with somebody else’s money.",
+    "item": "brass tally",
+    "landmarks": [
+     "the Brass Clock",
+     "Customs Steps",
+     "the covered market",
+     "the tally shed"
+    ],
+    "conflict": "The stall-toll ledger was water-damaged in the last flood. Two unions now read the same smudged page and arrive at different totals.",
+    "link": "Downriver of Ìnà Ridge, upstream of Ḳgàn Creek. The Nightline’s first stop.",
+    "sound": "tally sticks, generator hum, a hawker counting in twos"
+   }
   },
   {
    "id": "english",
@@ -253,7 +277,31 @@
     "engl.consonant_sounds",
     "engl.stress_intonation"
    ],
-   "topic_count": 31
+   "topic_count": 31,
+   "district": {
+    "id": "english",
+    "name": "Ìwé Lane",
+    "short": "Ìwé Lane",
+    "codename": "THE PRESS CLUB",
+    "x": 0.52,
+    "y": 0.2,
+    "accent": "mango",
+    "art": "hall",
+    "mentor": "mr_adeyemi",
+    "crew": "amaka",
+    "blurb": "Printers, proof-readers and one radio station on the same narrow street. The Daily Compass still sets type by hand; Radio Ọ̀pṣ́ 91.1 fills the gap between the presses and the roundabout where anybody can take the microphone.",
+    "stakes": "A notice is being printed tonight that will put forty families out by morning, and the wording is doing the evicting.",
+    "item": "mic tape",
+    "landmarks": [
+     "the Daily Compass press",
+     "Radio Ọ̀pṣ́ 91.1",
+     "Speaker’s Corner",
+     "the proof room"
+    ],
+    "conflict": "A land notice uses one quiet clause to turn a repairs order into an eviction. Whoever reads it carefully can stop the presses; whoever reads it fast will print it.",
+    "link": "North mainland, uphill from the market. The presses are the only thing in the city that runs on words instead of current.",
+    "sound": "press rollers, a needle dropping, somebody testing a microphone"
+   }
   },
   {
    "id": "physics",
@@ -364,7 +412,31 @@
     "phys.radioactivity",
     "phys.photoelectric"
    ],
-   "topic_count": 32
+   "topic_count": 32,
+   "district": {
+    "id": "physics",
+    "name": "Ìnà Ridge",
+    "short": "Ìnà Ridge",
+    "codename": "THE GRID",
+    "x": 0.82,
+    "y": 0.32,
+    "accent": "sky",
+    "art": "ridge",
+    "mentor": "engr_ada",
+    "crew": "chidi",
+    "blurb": "High ground above the river: the transmission mast, the old rail workshop and the funicular that groans up the face of the ridge. From here you can see every ward that will go dark if the grid does.",
+    "stakes": "The ridge carries the city’s current and its warnings. Lose both and the creek floods with no alarm.",
+    "item": "copper wire",
+    "landmarks": [
+     "the transmission mast",
+     "the rail workshop",
+     "the funicular",
+     "substation 4"
+    ],
+    "conflict": "Cable is disappearing from the ridge at night. Every theft shifts the load onto older lines, and the wards downstream take the brownout.",
+    "link": "North-east high ground. The Ọ̀pṣ́ rises here, so every reading on the ridge reaches the creek as water.",
+    "sound": "transformer hum, rain on corrugated iron, a funicular cable tightening"
+   }
   },
   {
    "id": "biology",
@@ -487,7 +559,31 @@
     "bio.immunity",
     "bio.biotechnology"
    ],
-   "topic_count": 28
+   "topic_count": 28,
+   "district": {
+    "id": "biology",
+    "name": "Ḳgàn Creek",
+    "short": "Ḳgàn Creek",
+    "codename": "THE CREEK CLINIC",
+    "x": 0.66,
+    "y": 0.76,
+    "accent": "mint",
+    "art": "farm",
+    "mentor": "dr_ify",
+    "crew": "nneka",
+    "blurb": "Stilt houses, a mangrove boardwalk and floating farm plots where the river slows into the lagoon. The creek clinic treats people in the morning and whatever the water is doing in the afternoon.",
+    "stakes": "The fish are dying upstream of the drinking point, and nobody has told the fishermen why.",
+    "item": "seed packet",
+    "landmarks": [
+     "the boardwalk",
+     "the floating plots",
+     "the creek clinic",
+     "the fish-smoking sheds"
+    ],
+    "conflict": "A kill upstream has emptied the nets for three days. The clinic has cases and no cause; the works upstream has a discharge pipe and no comment.",
+    "link": "The delta. Everything the ridge and the works put into the Ọ̀pṣ́ arrives here first.",
+    "sound": "mangrove roots knocking, a boat paddle, the clinic generator"
+   }
   },
   {
    "id": "chemistry",
@@ -602,13 +698,39 @@
     "chem.sulphur_compounds",
     "chem.environmental"
    ],
-   "topic_count": 29
+   "topic_count": 29,
+   "district": {
+    "id": "chemistry",
+    "name": "Sábà Works",
+    "short": "Sábà Works",
+    "codename": "THE WORKS",
+    "x": 0.28,
+    "y": 0.72,
+    "accent": "violet",
+    "art": "dye",
+    "mentor": "baba_sule",
+    "crew": "sadiq",
+    "blurb": "Indigo vats, a water-treatment plant and a soap floor on the east bank, all sharing one intake pipe and one outfall. The dyers say the river remembers what you put in it; the plant manager says the river is not on the payroll.",
+    "stakes": "One wrong measure at the outfall and the creek drinks it before morning.",
+    "item": "dye sample",
+    "landmarks": [
+     "the indigo vats",
+     "the water works",
+     "the soap floor",
+     "the outfall"
+    ],
+    "conflict": "The outfall is running the wrong colour and the plant insists the intake is clean. Both can be true if somebody upstream is dosing the river.",
+    "link": "East bank, downriver of the market and upriver of the creek. The works sits exactly where the city’s waste becomes somebody else’s water.",
+    "sound": "steam, a pump changing note, cloth slapped against a slab"
+   }
   }
  ],
  "counts": {
   "subjects": 5,
   "topics": 157,
   "quiz_items": 471,
-  "episodes": 157
+  "episodes": 157,
+  "missions": 157,
+  "metaphors": 55
  }
 }

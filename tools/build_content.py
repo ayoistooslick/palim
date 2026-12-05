@@ -12,8 +12,10 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "content_src"))
 
+import world  # noqa: E402
+
 SUBJECT_MODULES = ["mathematics", "english", "physics", "biology", "chemistry"]
-CURRICULUM_VERSION = "PALIM-WAEC-2027.1"
+CURRICULUM_VERSION = "PALIM-WAEC-2027.2"
 CURRICULUM_YEAR = "2026/2027"
 
 
@@ -25,6 +27,7 @@ def main() -> int:
     for module_name in SUBJECT_MODULES:
         module = importlib.import_module(module_name)
         pack = module.build()
+        world.enrich_pack(pack)
         packs.append(pack)
         out = data_dir / f"{pack['id']}.json"
         out.write_text(json.dumps(pack, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -45,6 +48,7 @@ def main() -> int:
             "sections": pack["sections"],
             "topic_ids": ids,
             "topic_count": len(ids),
+            "district": pack.get("district", {}),
         })
 
     curriculum = {
@@ -59,12 +63,19 @@ def main() -> int:
             "topics": total,
             "quiz_items": sum(len(t["quiz"]) for p in packs for t in p["topics"]),
             "episodes": total,
+            "missions": sum(1 for p in packs for t in p["topics"] if t.get("mission")),
+            "metaphors": len(world.METAPHORS),
         },
     }
     (ROOT / "data" / "curriculum.json").write_text(
         json.dumps(curriculum, indent=1, ensure_ascii=False) + "\n", encoding="utf-8"
     )
+    world_doc = world.world_document(packs)
+    (ROOT / "data" / "world.json").write_text(
+        json.dumps(world_doc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
     print(f"curriculum.json: {len(subjects_index)} subjects, {total} topics")
+    print(f"world.json: {len(world_doc['districts'])} districts, {len(world_doc['characters'])} characters")
     return 0
 
 

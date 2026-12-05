@@ -187,7 +187,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The indigo vat is contaminated with sand and iron dust, and the first batch dyes the cloth streaky.",
     "conflict": "The dyers add more dye, the streaks darken, and the whole order is nearly lost.",
@@ -268,6 +268,119 @@
       "text": "Choose the separation by the property that differs."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. MATTER · RUN 01",
+    "name": "Matter and Separation Techniques",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R1",
+    "section": "Atomic Structure and Bonding",
+    "stakes": "The dyers add more dye, the streaks darken, and the whole order is nearly lost.",
+    "objective": "Separate the vat mixture step by step, recover the indigo, and prove the recovered dye gives an even colour.",
+    "reward": {
+     "xp": 50,
+     "item": "indicator strip"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Cloth no dey lie. Na the hand wey dye am dey talk."
+     },
+     {
+      "who": "sadiq",
+      "line": "I wrote the time down. Then I wrote it again because the first one was ugly."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Separate the vat mixture step by step, recover the indigo, and prove the recovered dye gives an even colour."
+     },
+     {
+      "who": "sadiq",
+      "line": "Good. Now the buyer can stop breathing on the gate."
+     }
+    ],
+    "decision": {
+     "prompt": "The dye vat turns the wrong colour.",
+     "options": [
+      {
+       "id": "measure",
+       "label": "Measure everything again, including the water",
+       "line": "Same recipe, different result. Then something in the room changed.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "You hear the vat. Good. Most people only hear the buyer."
+       }
+      },
+      {
+       "id": "look",
+       "label": "Look and smell before adding anything",
+       "line": "Let me see it first. Adding more is how small problems become expensive.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "It smells like the last batch. That's the problem. The last batch was also wrong."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Baba Sule what changed since morning",
+       "line": "Baba, what is different today? Not the recipe. The day.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The river is low. Same water, more of what it carries."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "sieve",
+     "name": "Separation",
+     "street": "Garri comes out of the sieve with the chaff left behind. Palm wine goes through cloth and the sediment stays. Nobody taught the sieve chemistry; it just knows that two things which behave differently can be pulled apart.",
+     "science": "Separation techniques use a difference in physical properties, not a chemical change. Filtration traps an insoluble solid on filter paper. Evaporation removes the solvent and leaves a dissolved solid. Simple distillation boils off a liquid and condenses it, which works when the boiling points are far apart. Chromatography separates substances by how far they travel up a stationary phase. A magnet separates iron from sand.",
+     "apply": {
+      "prompt": "A trader has salt mixed with sand and wants the salt back. Water is available. Which order actually works?",
+      "options": [
+       "Filter first, then evaporate the filtrate",
+       "Evaporate first, then filter the residue",
+       "Use a magnet to pull the salt out"
+      ],
+      "answer": 0,
+      "why": "Salt dissolves, sand does not. Filtering removes the sand, and evaporating the clear filtrate leaves the salt. Evaporating first just leaves a salty sandy crust, and salt is not magnetic."
+     },
+     "test": {
+      "prompt": "Two clear liquids are mixed and form one clear liquid. Distillation gives two fractions at 78 °C and 100 °C. What have you separated?",
+      "options": [
+       "A mixture of two liquids with different boiling points",
+       "A new compound formed by the mixing",
+       "A suspension of one liquid in the other"
+      ],
+      "answer": 0,
+      "why": "Two fractions at two fixed boiling points mean two liquids were present and physically separated. A new compound would not come apart at the original boiling points."
+     }
+    },
+    "debrief": {
+     "giver": "The cloth has accepted it. Hang it where the wind can see.",
+     "crew": "I'll label it. You go and pretend you weren't worried.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "indicator strip"
    }
   },
   {
@@ -377,7 +490,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "A dye's colour fades after a month, and the supplier claims the indigo is pure while the works suspects a lighter isotope blend.",
     "conflict": "The recipe book has two indigo sources with different recorded masses, and nobody can tell them apart by eye.",
@@ -458,6 +571,119 @@
       "text": "Protons name the element; the weighted average names the mass."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. MATTER · RUN 02",
+    "name": "Atomic Structure and Isotopes",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R1",
+    "section": "Atomic Structure and Bonding",
+    "stakes": "The recipe book has two indigo sources with different recorded masses, and nobody can tell them apart by eye.",
+    "objective": "Compute the relative atomic mass of each sample from its isotopic data, identify the source used, and trace the fading to it.",
+    "reward": {
+     "xp": 50,
+     "item": "glass stirrer"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Come. The vat has been breathing since dawn."
+     },
+     {
+      "who": "sadiq",
+      "line": "Colour's off. Could be the water. Could be the measure. Could be both being dramatic."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Compute the relative atomic mass of each sample from its isotopic data, identify the source used, and trace the fading to it."
+     },
+     {
+      "who": "sadiq",
+      "line": "I'll label it. You go and pretend you weren't worried."
+     }
+    ],
+    "decision": {
+     "prompt": "A reaction is too slow and the buyer is waiting at the gate.",
+     "options": [
+      {
+       "id": "heat",
+       "label": "Raise the temperature in small steps",
+       "line": "Small steps. If we rush the heat, we lose the batch.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "Yes. A reaction has a temper. Ask nicely, then ask again."
+       }
+      },
+      {
+       "id": "conc",
+       "label": "Check the concentration before changing anything",
+       "line": "Maybe it's not slow. Maybe there's too little of what should be reacting.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "I checked. Then I checked the label on what I checked."
+       }
+      },
+      {
+       "id": "record",
+       "label": "Let Sadiq keep the record while you work",
+       "line": "Sadiq, write the time and the temperature. Every change.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Already writing. My handwriting is ugly but the numbers are not."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "shell",
+     "name": "The Household",
+     "street": "Think of an atom as a household with a landlord at the centre and tenants arranged in rings outside. The number of landlords is the family name. The number of people in the house is the weight. Two houses can share a name and still carry different weights.",
+     "science": "The proton number (atomic number, Z) fixes which element an atom is. The nucleon number (mass number, A) counts protons plus neutrons. Isotopes are atoms of the same element with different numbers of neutrons, so they have the same Z and different A. Electrons occupy shells around the nucleus, and the electron arrangement explains chemical behaviour.",
+     "apply": {
+      "prompt": "Atom X has 11 protons, 12 neutrons and 11 electrons. Atom Y has 11 protons, 13 neutrons and 11 electrons. What are they?",
+      "options": [
+       "Different elements, because their masses differ",
+       "Isotopes of the same element",
+       "Ions of two different elements"
+      ],
+      "answer": 1,
+      "why": "Both have 11 protons, so both are sodium. They differ only in neutron number, which makes them isotopes. The 11 electrons also mean both are neutral, not ions."
+     },
+     "test": {
+      "prompt": "An ion has 17 protons, 18 neutrons and 18 electrons. What is its charge and its mass number?",
+      "options": [
+       "-1 and 35",
+       "+1 and 35",
+       "-1 and 36"
+      ],
+      "answer": 0,
+      "why": "Charge is protons minus electrons: 17 - 18 = -1. Mass number counts protons and neutrons only: 17 + 18 = 35. Electrons add almost no mass, so they do not change A."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Now write the measure in the book, not in your head.",
+     "crew": "Logged. Time, temperature, and the face you made when it turned.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "glass stirrer"
    }
   },
   {
@@ -568,7 +794,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The dye works switches to a cheaper caustic soda that behaves differently in the vat, and the colour comes out dull.",
     "conflict": "The supplier insists the chemical is the same, and the works cannot explain why one batch behaves like a different element.",
@@ -649,6 +875,119 @@
       "text": "Same outer shell, same chemistry."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. MATTER · RUN 03",
+    "name": "The Periodic Table and Periodicity",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R1",
+    "section": "Atomic Structure and Bonding",
+    "stakes": "The supplier insists the chemical is the same, and the works cannot explain why one batch behaves like a different element.",
+    "objective": "Compare the two samples by group and purity, explain the reactivity difference, and specify the grade the vat needs.",
+    "reward": {
+     "xp": 50,
+     "item": "dye sample"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "You see this colour? It did not arrive by prayer."
+     },
+     {
+      "who": "sadiq",
+      "line": "If it spills, don't wipe it with your hand. That's how you become part of the experiment."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Compare the two samples by group and purity, explain the reactivity difference, and specify the grade the vat needs."
+     },
+     {
+      "who": "sadiq",
+      "line": "Logged. Time, temperature, and the face you made when it turned."
+     }
+    ],
+    "decision": {
+     "prompt": "Two jars look identical. One of them is not what it says.",
+     "options": [
+      {
+       "id": "test",
+       "label": "Label both and test them properly",
+       "line": "No guessing. Label them, test them, then trust the result.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The jar that talks loudest is usually the one lying."
+       }
+      },
+      {
+       "id": "read",
+       "label": "Read the label twice, then check the seal",
+       "line": "Before the test, let's see whether somebody already answered this on the jar.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Seal's broken. That narrows it down to everything."
+       }
+      },
+      {
+       "id": "double",
+       "label": "Ask the crew to double-check with you",
+       "line": "Two of us, two jars. Nobody works alone with unknown chemicals.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Good. If it goes wrong, we can both describe the smell."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "pattern",
+     "name": "Pattern",
+     "street": "A pattern is what lets you predict the next person in a queue without asking their name. You recognise the order, then you use it.",
+     "science": "The periodic table arranges elements by increasing atomic number. Elements in the same group have the same number of outer-shell electrons and similar chemical properties. Across a period, atomic radius generally decreases and ionisation energy generally increases, with exceptions at group boundaries.",
+     "apply": {
+      "prompt": "Two elements are in the same group of the periodic table. What do they most likely share?",
+      "options": [
+       "The same number of outer-shell electrons",
+       "The same atomic mass",
+       "The same number of neutrons"
+      ],
+      "answer": 0,
+      "why": "Group members share outer-shell electron arrangements, which is why their chemical behaviour is similar. Mass and neutron number vary between elements."
+     },
+     "test": {
+      "prompt": "Going across a period from left to right, what generally happens to atomic radius?",
+      "options": [
+       "It increases",
+       "It decreases",
+       "It stays exactly the same"
+      ],
+      "answer": 1,
+      "why": "Nuclear charge increases while electrons enter the same shell, pulling them closer, so the radius generally decreases across a period."
+     }
+    },
+    "debrief": {
+     "giver": "You listened to the vat. It rewarded you.",
+     "crew": "The creek will not thank us. It will just be less angry.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "dye sample"
    }
   },
   {
@@ -757,7 +1096,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "A new salt is added to the vat to fix the dye, and it dissolves but the cloth still runs.",
     "conflict": "The works tries a second salt that will not dissolve at all, and the dyers argue about which is stronger.",
@@ -838,6 +1177,119 @@
       "text": "Transfer makes ions, sharing makes molecules, a sea makes metals."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "TWO THAT HOLD",
+    "name": "Chemical Bonding",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R1",
+    "section": "Atomic Structure and Bonding",
+    "stakes": "The works tries a second salt that will not dissolve at all, and the dyers argue about which is stronger.",
+    "objective": "Identify the bonding in each salt, explain why one dissolves and conducts in solution while the other does not, and choose the fixing salt.",
+    "reward": {
+     "xp": 50,
+     "item": "recipe card"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Sit small. A vat will not hurry because you are standing."
+     },
+     {
+      "who": "sadiq",
+      "line": "E go work. Maybe."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Identify the bonding in each salt, explain why one dissolves and conducts in solution while the other does not, and choose the fixing salt."
+     },
+     {
+      "who": "sadiq",
+      "line": "The creek will not thank us. It will just be less angry."
+     }
+    ],
+    "decision": {
+     "prompt": "The dye vat turns the wrong colour.",
+     "options": [
+      {
+       "id": "measure",
+       "label": "Measure everything again, including the water",
+       "line": "Same recipe, different result. Then something in the room changed.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "You hear the vat. Good. Most people only hear the buyer."
+       }
+      },
+      {
+       "id": "look",
+       "label": "Look and smell before adding anything",
+       "line": "Let me see it first. Adding more is how small problems become expensive.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "It smells like the last batch. That's the problem. The last batch was also wrong."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Baba Sule what changed since morning",
+       "line": "Baba, what is different today? Not the recipe. The day.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The river is low. Same water, more of what it carries."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "bond",
+     "name": "Bond",
+     "street": "A bond is what makes two people answer for each other. Some bonds share everything; some are held together by the fact that one has what the other needs.",
+     "science": "A chemical bond holds atoms together. Covalent bonds share electron pairs, usually between non-metals. Ionic bonds transfer electrons and hold oppositely charged ions in a lattice, usually between metals and non-metals. Metallic bonds involve delocalised electrons shared across metal cations.",
+     "apply": {
+      "prompt": "Sodium chloride conducts electricity when molten but not when solid. Which explanation fits?",
+      "options": [
+       "It has covalent bonds that break when heated",
+       "Its ions are fixed in the solid lattice but free to move when molten",
+       "It contains free electrons that only appear when hot"
+      ],
+      "answer": 1,
+      "why": "Sodium chloride is ionic. In the solid, ions are locked in the lattice. Melting frees them to carry charge, which is why the molten salt conducts."
+     },
+     "test": {
+      "prompt": "Two non-metal atoms each need one more electron to complete an outer shell. What kind of bond is most likely between them?",
+      "options": [
+       "Ionic, because they both need an electron",
+       "Covalent, because they can share a pair of electrons",
+       "Metallic, because non-metals delocalise electrons"
+      ],
+      "answer": 1,
+      "why": "Two non-metals generally share rather than transfer electrons, forming a covalent bond. An ionic bond needs a transfer, usually from a metal to a non-metal."
+     }
+    },
+    "debrief": {
+     "giver": "That colour will still be here when your children ask how.",
+     "crew": "It worked. I'm as surprised as the cloth.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "recipe card"
    }
   },
   {
@@ -947,7 +1399,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "A vat of dye is mixed by the bucket instead of by mass, and the shade changes with every batch.",
     "conflict": "The works loses an order, the dyers blame the indigo, and Baba Sule asks for the mixture to be measured in moles.",
@@ -1028,6 +1480,119 @@
       "text": "Moles are the bridge between grams and particles."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. MOLE · RUN 05",
+    "name": "The Mole Concept",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R2",
+    "section": "Stoichiometry and States of Matter",
+    "stakes": "The works loses an order, the dyers blame the indigo, and Baba Sule asks for the mixture to be measured in moles.",
+    "objective": "Convert each recipe amount to moles, compare the ratios, and rewrite the recipe so every batch is identical.",
+    "reward": {
+     "xp": 58,
+     "item": "indicator strip"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Two things went in. Something else came out. That is the whole matter."
+     },
+     {
+      "who": "sadiq",
+      "line": "The vat is at sixty. I checked. Twice. Baba Sule checked once and looked at me."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Convert each recipe amount to moles, compare the ratios, and rewrite the recipe so every batch is identical."
+     },
+     {
+      "who": "sadiq",
+      "line": "It worked. I'm as surprised as the cloth."
+     }
+    ],
+    "decision": {
+     "prompt": "A reaction is too slow and the buyer is waiting at the gate.",
+     "options": [
+      {
+       "id": "heat",
+       "label": "Raise the temperature in small steps",
+       "line": "Small steps. If we rush the heat, we lose the batch.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "Yes. A reaction has a temper. Ask nicely, then ask again."
+       }
+      },
+      {
+       "id": "conc",
+       "label": "Check the concentration before changing anything",
+       "line": "Maybe it's not slow. Maybe there's too little of what should be reacting.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "I checked. Then I checked the label on what I checked."
+       }
+      },
+      {
+       "id": "record",
+       "label": "Let Sadiq keep the record while you work",
+       "line": "Sadiq, write the time and the temperature. Every change.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Already writing. My handwriting is ugly but the numbers are not."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "mole",
+     "name": "The Mole",
+     "street": "The mole is how a market measures bulk without counting every grain. Nobody counts a bag of rice grain by grain; they weigh it, and everybody agrees on the unit.",
+     "science": "A mole is the amount of substance containing 6.02 × 10²³ particles, the Avogadro constant. Moles = mass / molar mass. In a balanced equation, coefficients give the mole ratio. At room temperature and pressure, one mole of any gas occupies about 24 dm³.",
+     "apply": {
+      "prompt": "How many moles are in 36 g of water? (Molar mass of water = 18 g/mol)",
+      "options": [
+       "0.5 mol",
+       "2 mol",
+       "18 mol"
+      ],
+      "answer": 1,
+      "why": "Moles = mass / molar mass = 36 / 18 = 2 mol. Dividing by the molar mass converts grams into amount of substance."
+     },
+     "test": {
+      "prompt": "2H₂ + O₂ → 2H₂O. If 4 mol of H₂ reacts completely, how many moles of water form?",
+      "options": [
+       "2 mol",
+       "4 mol",
+       "8 mol"
+      ],
+      "answer": 1,
+      "why": "The equation says 2 mol H₂ gives 2 mol H₂O, a 1:1 ratio. So 4 mol H₂ gives 4 mol water. Oxygen is not the limiting factor here."
+     }
+    },
+    "debrief": {
+     "giver": "Wash your hands. Then we eat, and then we talk about the pipe.",
+     "crew": "Good. Now the buyer can stop breathing on the gate.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "glass stirrer"
    }
   },
   {
@@ -1137,7 +1702,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The works buys indigo by weight but the recipe is written in moles, and every batch uses too little dye.",
     "conflict": "The cloth is pale, the customer rejects the order, and the dyers suspect the supplier rather than the arithmetic.",
@@ -1218,6 +1783,119 @@
       "text": "Mass to moles, ratio, moles to mass."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. MOLE · RUN 06",
+    "name": "Stoichiometry and Yield",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R2",
+    "section": "Stoichiometry and States of Matter",
+    "stakes": "The cloth is pale, the customer rejects the order, and the dyers suspect the supplier rather than the arithmetic.",
+    "objective": "Convert the recipe to masses, check the limiting reactant, and calculate the exact mass of indigo each vat needs.",
+    "reward": {
+     "xp": 58,
+     "item": "glass stirrer"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Cloth no dey lie. Na the hand wey dye am dey talk."
+     },
+     {
+      "who": "sadiq",
+      "line": "I wrote the time down. Then I wrote it again because the first one was ugly."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Convert the recipe to masses, check the limiting reactant, and calculate the exact mass of indigo each vat needs."
+     },
+     {
+      "who": "sadiq",
+      "line": "Good. Now the buyer can stop breathing on the gate."
+     }
+    ],
+    "decision": {
+     "prompt": "Two jars look identical. One of them is not what it says.",
+     "options": [
+      {
+       "id": "test",
+       "label": "Label both and test them properly",
+       "line": "No guessing. Label them, test them, then trust the result.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The jar that talks loudest is usually the one lying."
+       }
+      },
+      {
+       "id": "read",
+       "label": "Read the label twice, then check the seal",
+       "line": "Before the test, let's see whether somebody already answered this on the jar.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Seal's broken. That narrows it down to everything."
+       }
+      },
+      {
+       "id": "double",
+       "label": "Ask the crew to double-check with you",
+       "line": "Two of us, two jars. Nobody works alone with unknown chemicals.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Good. If it goes wrong, we can both describe the smell."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "mole",
+     "name": "The Mole",
+     "street": "The mole is how a market measures bulk without counting every grain. Nobody counts a bag of rice grain by grain; they weigh it, and everybody agrees on the unit.",
+     "science": "A mole is the amount of substance containing 6.02 × 10²³ particles, the Avogadro constant. Moles = mass / molar mass. In a balanced equation, coefficients give the mole ratio. At room temperature and pressure, one mole of any gas occupies about 24 dm³.",
+     "apply": {
+      "prompt": "How many moles are in 36 g of water? (Molar mass of water = 18 g/mol)",
+      "options": [
+       "0.5 mol",
+       "2 mol",
+       "18 mol"
+      ],
+      "answer": 1,
+      "why": "Moles = mass / molar mass = 36 / 18 = 2 mol. Dividing by the molar mass converts grams into amount of substance."
+     },
+     "test": {
+      "prompt": "2H₂ + O₂ → 2H₂O. If 4 mol of H₂ reacts completely, how many moles of water form?",
+      "options": [
+       "2 mol",
+       "4 mol",
+       "8 mol"
+      ],
+      "answer": 1,
+      "why": "The equation says 2 mol H₂ gives 2 mol H₂O, a 1:1 ratio. So 4 mol H₂ gives 4 mol water. Oxygen is not the limiting factor here."
+     }
+    },
+    "debrief": {
+     "giver": "The cloth has accepted it. Hang it where the wind can see.",
+     "crew": "I'll label it. You go and pretend you weren't worried.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "dye sample"
    }
   },
   {
@@ -1326,7 +2004,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The works uses a gas burner to heat the vat, and the flame is yellow and sooty on some days and blue on others.",
     "conflict": "The cloth is scorched unevenly, and the dyers cannot understand why the same burner behaves differently.",
@@ -1407,6 +2085,119 @@
       "text": "Equal volumes, equal molecules; use kelvin."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. MOLE · RUN 07",
+    "name": "Gases and Molar Volume",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R2",
+    "section": "Stoichiometry and States of Matter",
+    "stakes": "The cloth is scorched unevenly, and the dyers cannot understand why the same burner behaves differently.",
+    "objective": "Measure the gas volume and air supply, apply the gas laws and the combustion ratio, and set the burner for a clean flame.",
+    "reward": {
+     "xp": 58,
+     "item": "dye sample"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Come. The vat has been breathing since dawn."
+     },
+     {
+      "who": "sadiq",
+      "line": "Colour's off. Could be the water. Could be the measure. Could be both being dramatic."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Measure the gas volume and air supply, apply the gas laws and the combustion ratio, and set the burner for a clean flame."
+     },
+     {
+      "who": "sadiq",
+      "line": "I'll label it. You go and pretend you weren't worried."
+     }
+    ],
+    "decision": {
+     "prompt": "The dye vat turns the wrong colour.",
+     "options": [
+      {
+       "id": "measure",
+       "label": "Measure everything again, including the water",
+       "line": "Same recipe, different result. Then something in the room changed.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "You hear the vat. Good. Most people only hear the buyer."
+       }
+      },
+      {
+       "id": "look",
+       "label": "Look and smell before adding anything",
+       "line": "Let me see it first. Adding more is how small problems become expensive.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "It smells like the last batch. That's the problem. The last batch was also wrong."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Baba Sule what changed since morning",
+       "line": "Baba, what is different today? Not the recipe. The day.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The river is low. Same water, more of what it carries."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "mole",
+     "name": "The Mole",
+     "street": "The mole is how a market measures bulk without counting every grain. Nobody counts a bag of rice grain by grain; they weigh it, and everybody agrees on the unit.",
+     "science": "A mole is the amount of substance containing 6.02 × 10²³ particles, the Avogadro constant. Moles = mass / molar mass. In a balanced equation, coefficients give the mole ratio. At room temperature and pressure, one mole of any gas occupies about 24 dm³.",
+     "apply": {
+      "prompt": "How many moles are in 36 g of water? (Molar mass of water = 18 g/mol)",
+      "options": [
+       "0.5 mol",
+       "2 mol",
+       "18 mol"
+      ],
+      "answer": 1,
+      "why": "Moles = mass / molar mass = 36 / 18 = 2 mol. Dividing by the molar mass converts grams into amount of substance."
+     },
+     "test": {
+      "prompt": "2H₂ + O₂ → 2H₂O. If 4 mol of H₂ reacts completely, how many moles of water form?",
+      "options": [
+       "2 mol",
+       "4 mol",
+       "8 mol"
+      ],
+      "answer": 1,
+      "why": "The equation says 2 mol H₂ gives 2 mol H₂O, a 1:1 ratio. So 4 mol H₂ gives 4 mol water. Oxygen is not the limiting factor here."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Now write the measure in the book, not in your head.",
+     "crew": "Logged. Time, temperature, and the face you made when it turned.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "recipe card"
    }
   },
   {
@@ -1515,7 +2306,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The works recovers indigo from its waste water by boiling it down, and the recovered dye is gritty and weak.",
     "conflict": "The dyers add more waste, the crystals get worse, and the works loses money on every recovery.",
@@ -1596,6 +2387,119 @@
       "text": "Heat dissolves more solid, less gas."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. MOLE · RUN 08",
+    "name": "Solutions and Solubility",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R2",
+    "section": "Stoichiometry and States of Matter",
+    "stakes": "The dyers add more waste, the crystals get worse, and the works loses money on every recovery.",
+    "objective": "Read the solubility curve, choose cooling crystallisation instead of evaporation, and recover clean dye.",
+    "reward": {
+     "xp": 58,
+     "item": "recipe card"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "You see this colour? It did not arrive by prayer."
+     },
+     {
+      "who": "sadiq",
+      "line": "If it spills, don't wipe it with your hand. That's how you become part of the experiment."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Read the solubility curve, choose cooling crystallisation instead of evaporation, and recover clean dye."
+     },
+     {
+      "who": "sadiq",
+      "line": "Logged. Time, temperature, and the face you made when it turned."
+     }
+    ],
+    "decision": {
+     "prompt": "A reaction is too slow and the buyer is waiting at the gate.",
+     "options": [
+      {
+       "id": "heat",
+       "label": "Raise the temperature in small steps",
+       "line": "Small steps. If we rush the heat, we lose the batch.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "Yes. A reaction has a temper. Ask nicely, then ask again."
+       }
+      },
+      {
+       "id": "conc",
+       "label": "Check the concentration before changing anything",
+       "line": "Maybe it's not slow. Maybe there's too little of what should be reacting.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "I checked. Then I checked the label on what I checked."
+       }
+      },
+      {
+       "id": "record",
+       "label": "Let Sadiq keep the record while you work",
+       "line": "Sadiq, write the time and the temperature. Every change.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Already writing. My handwriting is ugly but the numbers are not."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "mixture",
+     "name": "Mixture",
+     "street": "A mixture is a room full of people who are together but not joined. You can separate them without breaking anybody.",
+     "science": "A mixture contains two or more substances not chemically combined, so each keeps its own properties. Filtration separates an insoluble solid from a liquid, distillation separates liquids by boiling point, and crystallisation recovers a dissolved solid. A solution is a homogeneous mixture of solute and solvent.",
+     "apply": {
+      "prompt": "You have muddy water and want clear water without dissolving anything new into it. Which method fits first?",
+      "options": [
+       "Filtration, because the mud is an insoluble solid",
+       "Distillation, because water must be boiled",
+       "Evaporation, because you want to keep the water"
+      ],
+      "answer": 0,
+      "why": "Filtration traps insoluble solids while the liquid passes through. Distillation would also work but is unnecessary for mud, and evaporation would lose the water you want to keep."
+     },
+     "test": {
+      "prompt": "Salt is dissolved in water. Which method recovers the solid salt?",
+      "options": [
+       "Filtration",
+       "Evaporation or crystallisation",
+       "Decantation"
+      ],
+      "answer": 1,
+      "why": "Dissolved salt passes through filter paper, so filtration will not separate it. Evaporating the water leaves the salt behind."
+     }
+    },
+    "debrief": {
+     "giver": "You listened to the vat. It rewarded you.",
+     "crew": "The creek will not thank us. It will just be less angry.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "indicator strip"
    }
   },
   {
@@ -1705,7 +2609,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The dye vat turns from blue to green after a rain shower, and the dyers add lime without measuring.",
     "conflict": "The vat swings from too acid to too alkaline, and two batches are ruined in one afternoon.",
@@ -1786,6 +2690,119 @@
       "text": "Acid plus base gives salt and water; strong means fully ionised."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. ACID · RUN 09",
+    "name": "Acids, Bases and Neutralisation",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R3",
+    "section": "Acids, Bases and Salts",
+    "stakes": "The vat swings from too acid to too alkaline, and two batches are ruined in one afternoon.",
+    "objective": "Test the vat with an indicator, calculate the neutralisation needed, and set a measured routine for adjusting it.",
+    "reward": {
+     "xp": 66,
+     "item": "indicator strip"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Sit small. A vat will not hurry because you are standing."
+     },
+     {
+      "who": "sadiq",
+      "line": "E go work. Maybe."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Test the vat with an indicator, calculate the neutralisation needed, and set a measured routine for adjusting it."
+     },
+     {
+      "who": "sadiq",
+      "line": "The creek will not thank us. It will just be less angry."
+     }
+    ],
+    "decision": {
+     "prompt": "Two jars look identical. One of them is not what it says.",
+     "options": [
+      {
+       "id": "test",
+       "label": "Label both and test them properly",
+       "line": "No guessing. Label them, test them, then trust the result.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The jar that talks loudest is usually the one lying."
+       }
+      },
+      {
+       "id": "read",
+       "label": "Read the label twice, then check the seal",
+       "line": "Before the test, let's see whether somebody already answered this on the jar.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Seal's broken. That narrows it down to everything."
+       }
+      },
+      {
+       "id": "double",
+       "label": "Ask the crew to double-check with you",
+       "line": "Two of us, two jars. Nobody works alone with unknown chemicals.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Good. If it goes wrong, we can both describe the smell."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "acid",
+     "name": "Acid",
+     "street": "Acid is the friend whose comment cuts through the whole group chat. A base is the one who calms it down. Together they cancel out, but they leave something new behind.",
+     "science": "An acid donates protons (H⁺) in aqueous solution; a base accepts them. The pH scale runs from 0 to 14, with values below 7 acidic, 7 neutral and above 7 basic. Neutralisation is the reaction of an acid with a base to form a salt and water. Titration uses a solution of known concentration to find an unknown one.",
+     "apply": {
+      "prompt": "A farmer's soil tests at pH 4.5. Which treatment is chemically appropriate?",
+      "options": [
+       "Add lime, a base, to raise the pH",
+       "Add vinegar, an acid, to lower the pH",
+       "Add pure water until the pH becomes 7"
+      ],
+      "answer": 0,
+      "why": "pH 4.5 is acidic, so a base such as lime neutralises some of the acidity and raises the pH. Adding acid would make it worse, and dilution alone would not reliably fix the soil."
+     },
+     "test": {
+      "prompt": "A solution turns universal indicator green. What is its approximate pH?",
+      "options": [
+       "About 1",
+       "About 7",
+       "About 13"
+      ],
+      "answer": 1,
+      "why": "Green on universal indicator is around pH 7, which is neutral. Red would be strongly acidic and violet strongly basic."
+     }
+    },
+    "debrief": {
+     "giver": "That colour will still be here when your children ask how.",
+     "crew": "It worked. I'm as surprised as the cloth.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "dye sample"
    }
   },
   {
@@ -1895,7 +2912,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The works needs a fixing salt that is no longer supplied, and the recipe book gives only its name and its insolubility.",
     "conflict": "The dyers try to dissolve it, fail, and conclude the recipe is wrong.",
@@ -1976,6 +2993,119 @@
       "text": "Soluble by reaction, insoluble by precipitation, measured by titration."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. ACID · RUN 10",
+    "name": "Salts and Titration",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R3",
+    "section": "Acids, Bases and Salts",
+    "stakes": "The dyers try to dissolve it, fail, and conclude the recipe is wrong.",
+    "objective": "Identify the salt's solubility, choose precipitation as the preparation method, and make a test batch that fixes the dye.",
+    "reward": {
+     "xp": 66,
+     "item": "glass stirrer"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Two things went in. Something else came out. That is the whole matter."
+     },
+     {
+      "who": "sadiq",
+      "line": "The vat is at sixty. I checked. Twice. Baba Sule checked once and looked at me."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Identify the salt's solubility, choose precipitation as the preparation method, and make a test batch that fixes the dye."
+     },
+     {
+      "who": "sadiq",
+      "line": "It worked. I'm as surprised as the cloth."
+     }
+    ],
+    "decision": {
+     "prompt": "The dye vat turns the wrong colour.",
+     "options": [
+      {
+       "id": "measure",
+       "label": "Measure everything again, including the water",
+       "line": "Same recipe, different result. Then something in the room changed.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "You hear the vat. Good. Most people only hear the buyer."
+       }
+      },
+      {
+       "id": "look",
+       "label": "Look and smell before adding anything",
+       "line": "Let me see it first. Adding more is how small problems become expensive.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "It smells like the last batch. That's the problem. The last batch was also wrong."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Baba Sule what changed since morning",
+       "line": "Baba, what is different today? Not the recipe. The day.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The river is low. Same water, more of what it carries."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "acid",
+     "name": "Acid",
+     "street": "Acid is the friend whose comment cuts through the whole group chat. A base is the one who calms it down. Together they cancel out, but they leave something new behind.",
+     "science": "An acid donates protons (H⁺) in aqueous solution; a base accepts them. The pH scale runs from 0 to 14, with values below 7 acidic, 7 neutral and above 7 basic. Neutralisation is the reaction of an acid with a base to form a salt and water. Titration uses a solution of known concentration to find an unknown one.",
+     "apply": {
+      "prompt": "A farmer's soil tests at pH 4.5. Which treatment is chemically appropriate?",
+      "options": [
+       "Add lime, a base, to raise the pH",
+       "Add vinegar, an acid, to lower the pH",
+       "Add pure water until the pH becomes 7"
+      ],
+      "answer": 0,
+      "why": "pH 4.5 is acidic, so a base such as lime neutralises some of the acidity and raises the pH. Adding acid would make it worse, and dilution alone would not reliably fix the soil."
+     },
+     "test": {
+      "prompt": "A solution turns universal indicator green. What is its approximate pH?",
+      "options": [
+       "About 1",
+       "About 7",
+       "About 13"
+      ],
+      "answer": 1,
+      "why": "Green on universal indicator is around pH 7, which is neutral. Red would be strongly acidic and violet strongly basic."
+     }
+    },
+    "debrief": {
+     "giver": "Wash your hands. Then we eat, and then we talk about the pipe.",
+     "crew": "Good. Now the buyer can stop breathing on the gate.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "recipe card"
    }
   },
   {
@@ -2084,7 +3214,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The works judges the vat by smell, and a new apprentice cannot tell acid from alkaline.",
     "conflict": "Two vats are ruined in a week, and Baba Sule decides the works needs a measurement instead of a nose.",
@@ -2165,6 +3295,119 @@
       "text": "One pH unit is a factor of ten."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. ACID · RUN 11",
+    "name": "pH and Indicators",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R3",
+    "section": "Acids, Bases and Salts",
+    "stakes": "Two vats are ruined in a week, and Baba Sule decides the works needs a measurement instead of a nose.",
+    "objective": "Test the vat with universal indicator across the process, record the pH at each stage, and post a colour chart by the vat.",
+    "reward": {
+     "xp": 66,
+     "item": "dye sample"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Cloth no dey lie. Na the hand wey dye am dey talk."
+     },
+     {
+      "who": "sadiq",
+      "line": "I wrote the time down. Then I wrote it again because the first one was ugly."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Test the vat with universal indicator across the process, record the pH at each stage, and post a colour chart by the vat."
+     },
+     {
+      "who": "sadiq",
+      "line": "Good. Now the buyer can stop breathing on the gate."
+     }
+    ],
+    "decision": {
+     "prompt": "A reaction is too slow and the buyer is waiting at the gate.",
+     "options": [
+      {
+       "id": "heat",
+       "label": "Raise the temperature in small steps",
+       "line": "Small steps. If we rush the heat, we lose the batch.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "Yes. A reaction has a temper. Ask nicely, then ask again."
+       }
+      },
+      {
+       "id": "conc",
+       "label": "Check the concentration before changing anything",
+       "line": "Maybe it's not slow. Maybe there's too little of what should be reacting.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "I checked. Then I checked the label on what I checked."
+       }
+      },
+      {
+       "id": "record",
+       "label": "Let Sadiq keep the record while you work",
+       "line": "Sadiq, write the time and the temperature. Every change.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Already writing. My handwriting is ugly but the numbers are not."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "acid",
+     "name": "Acid",
+     "street": "Acid is the friend whose comment cuts through the whole group chat. A base is the one who calms it down. Together they cancel out, but they leave something new behind.",
+     "science": "An acid donates protons (H⁺) in aqueous solution; a base accepts them. The pH scale runs from 0 to 14, with values below 7 acidic, 7 neutral and above 7 basic. Neutralisation is the reaction of an acid with a base to form a salt and water. Titration uses a solution of known concentration to find an unknown one.",
+     "apply": {
+      "prompt": "A farmer's soil tests at pH 4.5. Which treatment is chemically appropriate?",
+      "options": [
+       "Add lime, a base, to raise the pH",
+       "Add vinegar, an acid, to lower the pH",
+       "Add pure water until the pH becomes 7"
+      ],
+      "answer": 0,
+      "why": "pH 4.5 is acidic, so a base such as lime neutralises some of the acidity and raises the pH. Adding acid would make it worse, and dilution alone would not reliably fix the soil."
+     },
+     "test": {
+      "prompt": "A solution turns universal indicator green. What is its approximate pH?",
+      "options": [
+       "About 1",
+       "About 7",
+       "About 13"
+      ],
+      "answer": 1,
+      "why": "Green on universal indicator is around pH 7, which is neutral. Red would be strongly acidic and violet strongly basic."
+     }
+    },
+    "debrief": {
+     "giver": "The cloth has accepted it. Hang it where the wind can see.",
+     "crew": "I'll label it. You go and pretend you weren't worried.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "indicator strip"
    }
   },
   {
@@ -2273,7 +3516,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The works moves to a new borehole, and every vat now needs twice the soap to clean the cloth.",
     "conflict": "The dyers blame the soap supplier, the supplier blames the cloth, and the works is losing money on every wash.",
@@ -2354,6 +3597,119 @@
       "text": "Boiling fixes temporary hardness only.; ion exchange fixes both."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. ACID · RUN 12",
+    "name": "Water and Hardness",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R3",
+    "section": "Acids, Bases and Salts",
+    "stakes": "The dyers blame the soap supplier, the supplier blames the cloth, and the works is losing money on every wash.",
+    "objective": "Test the water for hardness, identify which type it is, and choose the softening method that suits the works' volume.",
+    "reward": {
+     "xp": 66,
+     "item": "recipe card"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Come. The vat has been breathing since dawn."
+     },
+     {
+      "who": "sadiq",
+      "line": "Colour's off. Could be the water. Could be the measure. Could be both being dramatic."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Test the water for hardness, identify which type it is, and choose the softening method that suits the works' volume."
+     },
+     {
+      "who": "sadiq",
+      "line": "I'll label it. You go and pretend you weren't worried."
+     }
+    ],
+    "decision": {
+     "prompt": "Two jars look identical. One of them is not what it says.",
+     "options": [
+      {
+       "id": "test",
+       "label": "Label both and test them properly",
+       "line": "No guessing. Label them, test them, then trust the result.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The jar that talks loudest is usually the one lying."
+       }
+      },
+      {
+       "id": "read",
+       "label": "Read the label twice, then check the seal",
+       "line": "Before the test, let's see whether somebody already answered this on the jar.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Seal's broken. That narrows it down to everything."
+       }
+      },
+      {
+       "id": "double",
+       "label": "Ask the crew to double-check with you",
+       "line": "Two of us, two jars. Nobody works alone with unknown chemicals.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Good. If it goes wrong, we can both describe the smell."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "mixture",
+     "name": "Mixture",
+     "street": "A mixture is a room full of people who are together but not joined. You can separate them without breaking anybody.",
+     "science": "A mixture contains two or more substances not chemically combined, so each keeps its own properties. Filtration separates an insoluble solid from a liquid, distillation separates liquids by boiling point, and crystallisation recovers a dissolved solid. A solution is a homogeneous mixture of solute and solvent.",
+     "apply": {
+      "prompt": "You have muddy water and want clear water without dissolving anything new into it. Which method fits first?",
+      "options": [
+       "Filtration, because the mud is an insoluble solid",
+       "Distillation, because water must be boiled",
+       "Evaporation, because you want to keep the water"
+      ],
+      "answer": 0,
+      "why": "Filtration traps insoluble solids while the liquid passes through. Distillation would also work but is unnecessary for mud, and evaporation would lose the water you want to keep."
+     },
+     "test": {
+      "prompt": "Salt is dissolved in water. Which method recovers the solid salt?",
+      "options": [
+       "Filtration",
+       "Evaporation or crystallisation",
+       "Decantation"
+      ],
+      "answer": 1,
+      "why": "Dissolved salt passes through filter paper, so filtration will not separate it. Evaporating the water leaves the salt behind."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Now write the measure in the book, not in your head.",
+     "crew": "Logged. Time, temperature, and the face you made when it turned.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "glass stirrer"
    }
   },
   {
@@ -2463,7 +3819,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The indigo vat works only when it is 'reduced' with a secret ingredient, and the new apprentice uses the wrong one.",
     "conflict": "The vat turns permanently blue and will not dye, and the works cannot afford another batch of indigo.",
@@ -2544,6 +3900,119 @@
       "text": "OIL RIG: oxidation is loss, reduction is gain."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. ELECTRON · RUN 13",
+    "name": "Oxidation and Reduction",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R4",
+    "section": "Redox and Electrochemistry",
+    "stakes": "The vat turns permanently blue and will not dye, and the works cannot afford another batch of indigo.",
+    "objective": "Identify which ingredient is the reducing agent, explain the electron transfer, and restore the vat's chemistry.",
+    "reward": {
+     "xp": 74,
+     "item": "indicator strip"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "You see this colour? It did not arrive by prayer."
+     },
+     {
+      "who": "sadiq",
+      "line": "If it spills, don't wipe it with your hand. That's how you become part of the experiment."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Identify which ingredient is the reducing agent, explain the electron transfer, and restore the vat's chemistry."
+     },
+     {
+      "who": "sadiq",
+      "line": "Logged. Time, temperature, and the face you made when it turned."
+     }
+    ],
+    "decision": {
+     "prompt": "The dye vat turns the wrong colour.",
+     "options": [
+      {
+       "id": "measure",
+       "label": "Measure everything again, including the water",
+       "line": "Same recipe, different result. Then something in the room changed.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "You hear the vat. Good. Most people only hear the buyer."
+       }
+      },
+      {
+       "id": "look",
+       "label": "Look and smell before adding anything",
+       "line": "Let me see it first. Adding more is how small problems become expensive.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "It smells like the last batch. That's the problem. The last batch was also wrong."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Baba Sule what changed since morning",
+       "line": "Baba, what is different today? Not the recipe. The day.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The river is low. Same water, more of what it carries."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "reaction",
+     "name": "Reaction",
+     "street": "A reaction is what happens after somebody says the thing nobody expected. The room does not stay the same; something new is in it now.",
+     "science": "A chemical reaction rearranges atoms to form new substances. Bonds in the reactants break and new bonds form in the products. Reactions can release energy (exothermic) or absorb it (endothermic), and their rate depends on temperature, concentration, surface area and catalysts.",
+     "apply": {
+      "prompt": "The dye vat is reacting too slowly and the buyer is waiting. Which change is most likely to speed up the reaction without changing the recipe?",
+      "options": [
+       "Cool the vat and leave it overnight",
+       "Raise the temperature in small, controlled steps",
+       "Add more of the product once it starts forming"
+      ],
+      "answer": 1,
+      "why": "Particles move faster at higher temperature, so collisions are more frequent and more energetic. Adding product would push the equilibrium backwards, and cooling slows it down."
+     },
+     "test": {
+      "prompt": "A reaction gives out heat to the surroundings. Which description is correct?",
+      "options": [
+       "It is endothermic, and the products have more energy than the reactants",
+       "It is exothermic, and the products have less energy than the reactants",
+       "It is neutral, because heat is not a chemical"
+      ],
+      "answer": 1,
+      "why": "Exothermic reactions release energy to the surroundings. The products end at a lower energy level than the reactants, and the difference leaves as heat."
+     }
+    },
+    "debrief": {
+     "giver": "You listened to the vat. It rewarded you.",
+     "crew": "The creek will not thank us. It will just be less angry.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "recipe card"
    }
   },
   {
@@ -2653,7 +4122,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The works tries to recover copper from its waste water by electrolysis, but the deposit is powdery and the current is wasted.",
     "conflict": "The dyers add more power, the deposit worsens, and the works asks why the same setup works in the textbook.",
@@ -2734,6 +4203,119 @@
       "text": "Cathode reduces, anode oxidises, power drives it."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. ELECTRON · RUN 14",
+    "name": "Electrolysis",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R4",
+    "section": "Redox and Electrochemistry",
+    "stakes": "The dyers add more power, the deposit worsens, and the works asks why the same setup works in the textbook.",
+    "objective": "Compare the ions in the waste with a pure solution, predict the competing discharges, and adjust the voltage and electrodes.",
+    "reward": {
+     "xp": 74,
+     "item": "glass stirrer"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Sit small. A vat will not hurry because you are standing."
+     },
+     {
+      "who": "sadiq",
+      "line": "E go work. Maybe."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Compare the ions in the waste with a pure solution, predict the competing discharges, and adjust the voltage and electrodes."
+     },
+     {
+      "who": "sadiq",
+      "line": "The creek will not thank us. It will just be less angry."
+     }
+    ],
+    "decision": {
+     "prompt": "A reaction is too slow and the buyer is waiting at the gate.",
+     "options": [
+      {
+       "id": "heat",
+       "label": "Raise the temperature in small steps",
+       "line": "Small steps. If we rush the heat, we lose the batch.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "Yes. A reaction has a temper. Ask nicely, then ask again."
+       }
+      },
+      {
+       "id": "conc",
+       "label": "Check the concentration before changing anything",
+       "line": "Maybe it's not slow. Maybe there's too little of what should be reacting.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "I checked. Then I checked the label on what I checked."
+       }
+      },
+      {
+       "id": "record",
+       "label": "Let Sadiq keep the record while you work",
+       "line": "Sadiq, write the time and the temperature. Every change.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Already writing. My handwriting is ugly but the numbers are not."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "current",
+     "name": "Current",
+     "street": "Current is the thing that makes the whole compound behave differently when it leaves. When light goes, everybody's plans change at once.",
+     "science": "Electric current is the rate at which charge flows past a point, I = Q/t, measured in amperes. In a series circuit the current is the same through every component because there is only one path. In a parallel circuit the current splits between branches, and the total current is the sum of the branch currents.",
+     "apply": {
+      "prompt": "Two bulbs are connected in series and one bulb burns out. What happens to the other bulb?",
+      "options": [
+       "It stays lit, because its own filament is fine",
+       "It goes off, because the single path is broken",
+       "It gets brighter, because it now has all the current"
+      ],
+      "answer": 1,
+      "why": "A series circuit has one path. Breaking it anywhere stops the current everywhere. In a parallel circuit the other branch would keep working."
+     },
+     "test": {
+      "prompt": "A charge of 12 C passes a point in 4 s. What is the current?",
+      "options": [
+       "3 A",
+       "48 A",
+       "0.33 A"
+      ],
+      "answer": 0,
+      "why": "I = Q/t = 12/4 = 3 A. Dividing by time is the whole idea: current is charge per second, not charge multiplied by time."
+     }
+    },
+    "debrief": {
+     "giver": "That colour will still be here when your children ask how.",
+     "crew": "It worked. I'm as surprised as the cloth.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "indicator strip"
    }
   },
   {
@@ -2843,7 +4425,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The works' backup battery dies during a night shift, and the lamps go out with the vats still hot.",
     "conflict": "The battery is replaced with a cheaper type, and the new one dies even faster.",
@@ -2924,6 +4506,119 @@
       "text": "More reactive metal gives up electrons and turns negative."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. ELECTRON · RUN 15",
+    "name": "Electrochemical Cells",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R4",
+    "section": "Redox and Electrochemistry",
+    "stakes": "The battery is replaced with a cheaper type, and the new one dies even faster.",
+    "objective": "Build a simple cell from the metals in the workshop, measure which is more reactive, and choose a battery chemistry that lasts.",
+    "reward": {
+     "xp": 74,
+     "item": "dye sample"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Two things went in. Something else came out. That is the whole matter."
+     },
+     {
+      "who": "sadiq",
+      "line": "The vat is at sixty. I checked. Twice. Baba Sule checked once and looked at me."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Build a simple cell from the metals in the workshop, measure which is more reactive, and choose a battery chemistry that lasts."
+     },
+     {
+      "who": "sadiq",
+      "line": "It worked. I'm as surprised as the cloth."
+     }
+    ],
+    "decision": {
+     "prompt": "Two jars look identical. One of them is not what it says.",
+     "options": [
+      {
+       "id": "test",
+       "label": "Label both and test them properly",
+       "line": "No guessing. Label them, test them, then trust the result.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The jar that talks loudest is usually the one lying."
+       }
+      },
+      {
+       "id": "read",
+       "label": "Read the label twice, then check the seal",
+       "line": "Before the test, let's see whether somebody already answered this on the jar.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Seal's broken. That narrows it down to everything."
+       }
+      },
+      {
+       "id": "double",
+       "label": "Ask the crew to double-check with you",
+       "line": "Two of us, two jars. Nobody works alone with unknown chemicals.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Good. If it goes wrong, we can both describe the smell."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "current",
+     "name": "Current",
+     "street": "Current is the thing that makes the whole compound behave differently when it leaves. When light goes, everybody's plans change at once.",
+     "science": "Electric current is the rate at which charge flows past a point, I = Q/t, measured in amperes. In a series circuit the current is the same through every component because there is only one path. In a parallel circuit the current splits between branches, and the total current is the sum of the branch currents.",
+     "apply": {
+      "prompt": "Two bulbs are connected in series and one bulb burns out. What happens to the other bulb?",
+      "options": [
+       "It stays lit, because its own filament is fine",
+       "It goes off, because the single path is broken",
+       "It gets brighter, because it now has all the current"
+      ],
+      "answer": 1,
+      "why": "A series circuit has one path. Breaking it anywhere stops the current everywhere. In a parallel circuit the other branch would keep working."
+     },
+     "test": {
+      "prompt": "A charge of 12 C passes a point in 4 s. What is the current?",
+      "options": [
+       "3 A",
+       "48 A",
+       "0.33 A"
+      ],
+      "answer": 0,
+      "why": "I = Q/t = 12/4 = 3 A. Dividing by time is the whole idea: current is charge per second, not charge multiplied by time."
+     }
+    },
+    "debrief": {
+     "giver": "Wash your hands. Then we eat, and then we talk about the pipe.",
+     "crew": "Good. Now the buyer can stop breathing on the gate.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "glass stirrer"
    }
   },
   {
@@ -3033,7 +4728,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The dye works heats its vats with firewood, and a new supplier delivers wood that burns with little heat.",
     "conflict": "The vats never reach dyeing temperature, the colour is weak, and the supplier insists the wood is the same species.",
@@ -3114,6 +4809,119 @@
       "text": "Bonds broken cost, bonds formed pay; the balance is the heat."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. REACTION · RUN 16",
+    "name": "Energy Changes in Reactions",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R5",
+    "section": "Energetics and Kinetics",
+    "stakes": "The vats never reach dyeing temperature, the colour is weak, and the supplier insists the wood is the same species.",
+    "objective": "Measure the heat released per kilogram of each wood by calorimetry, compare the results, and specify the fuel the works needs.",
+    "reward": {
+     "xp": 82,
+     "item": "recipe card"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Cloth no dey lie. Na the hand wey dye am dey talk."
+     },
+     {
+      "who": "sadiq",
+      "line": "I wrote the time down. Then I wrote it again because the first one was ugly."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Measure the heat released per kilogram of each wood by calorimetry, compare the results, and specify the fuel the works needs."
+     },
+     {
+      "who": "sadiq",
+      "line": "Good. Now the buyer can stop breathing on the gate."
+     }
+    ],
+    "decision": {
+     "prompt": "The dye vat turns the wrong colour.",
+     "options": [
+      {
+       "id": "measure",
+       "label": "Measure everything again, including the water",
+       "line": "Same recipe, different result. Then something in the room changed.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "You hear the vat. Good. Most people only hear the buyer."
+       }
+      },
+      {
+       "id": "look",
+       "label": "Look and smell before adding anything",
+       "line": "Let me see it first. Adding more is how small problems become expensive.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "It smells like the last batch. That's the problem. The last batch was also wrong."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Baba Sule what changed since morning",
+       "line": "Baba, what is different today? Not the recipe. The day.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The river is low. Same water, more of what it carries."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "reaction",
+     "name": "Reaction",
+     "street": "A reaction is what happens after somebody says the thing nobody expected. The room does not stay the same; something new is in it now.",
+     "science": "A chemical reaction rearranges atoms to form new substances. Bonds in the reactants break and new bonds form in the products. Reactions can release energy (exothermic) or absorb it (endothermic), and their rate depends on temperature, concentration, surface area and catalysts.",
+     "apply": {
+      "prompt": "The dye vat is reacting too slowly and the buyer is waiting. Which change is most likely to speed up the reaction without changing the recipe?",
+      "options": [
+       "Cool the vat and leave it overnight",
+       "Raise the temperature in small, controlled steps",
+       "Add more of the product once it starts forming"
+      ],
+      "answer": 1,
+      "why": "Particles move faster at higher temperature, so collisions are more frequent and more energetic. Adding product would push the equilibrium backwards, and cooling slows it down."
+     },
+     "test": {
+      "prompt": "A reaction gives out heat to the surroundings. Which description is correct?",
+      "options": [
+       "It is endothermic, and the products have more energy than the reactants",
+       "It is exothermic, and the products have less energy than the reactants",
+       "It is neutral, because heat is not a chemical"
+      ],
+      "answer": 1,
+      "why": "Exothermic reactions release energy to the surroundings. The products end at a lower energy level than the reactants, and the difference leaves as heat."
+     }
+    },
+    "debrief": {
+     "giver": "The cloth has accepted it. Hang it where the wind can see.",
+     "crew": "I'll label it. You go and pretend you weren't worried.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "recipe card"
    }
   },
   {
@@ -3223,7 +5031,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "A vat of dye takes two days to develop, and the works cannot meet an order due in three.",
     "conflict": "The dyers add more dye, the shade goes wrong, and the deadline slips closer.",
@@ -3304,6 +5112,119 @@
       "text": "More effective collisions, faster reaction."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "THE BUYER IS WAITING",
+    "name": "Rates of Reaction",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R5",
+    "section": "Energetics and Kinetics",
+    "stakes": "The dyers add more dye, the shade goes wrong, and the deadline slips closer.",
+    "objective": "Test how temperature, concentration and particle size change the development rate, then choose the fastest safe condition.",
+    "reward": {
+     "xp": 82,
+     "item": "indicator strip"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Come. The vat has been breathing since dawn."
+     },
+     {
+      "who": "sadiq",
+      "line": "Colour's off. Could be the water. Could be the measure. Could be both being dramatic."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Test how temperature, concentration and particle size change the development rate, then choose the fastest safe condition."
+     },
+     {
+      "who": "sadiq",
+      "line": "I'll label it. You go and pretend you weren't worried."
+     }
+    ],
+    "decision": {
+     "prompt": "A reaction is too slow and the buyer is waiting at the gate.",
+     "options": [
+      {
+       "id": "heat",
+       "label": "Raise the temperature in small steps",
+       "line": "Small steps. If we rush the heat, we lose the batch.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "Yes. A reaction has a temper. Ask nicely, then ask again."
+       }
+      },
+      {
+       "id": "conc",
+       "label": "Check the concentration before changing anything",
+       "line": "Maybe it's not slow. Maybe there's too little of what should be reacting.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "I checked. Then I checked the label on what I checked."
+       }
+      },
+      {
+       "id": "record",
+       "label": "Let Sadiq keep the record while you work",
+       "line": "Sadiq, write the time and the temperature. Every change.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Already writing. My handwriting is ugly but the numbers are not."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "reaction",
+     "name": "Reaction",
+     "street": "A reaction is what happens after somebody says the thing nobody expected. The room does not stay the same; something new is in it now.",
+     "science": "A chemical reaction rearranges atoms to form new substances. Bonds in the reactants break and new bonds form in the products. Reactions can release energy (exothermic) or absorb it (endothermic), and their rate depends on temperature, concentration, surface area and catalysts.",
+     "apply": {
+      "prompt": "The dye vat is reacting too slowly and the buyer is waiting. Which change is most likely to speed up the reaction without changing the recipe?",
+      "options": [
+       "Cool the vat and leave it overnight",
+       "Raise the temperature in small, controlled steps",
+       "Add more of the product once it starts forming"
+      ],
+      "answer": 1,
+      "why": "Particles move faster at higher temperature, so collisions are more frequent and more energetic. Adding product would push the equilibrium backwards, and cooling slows it down."
+     },
+     "test": {
+      "prompt": "A reaction gives out heat to the surroundings. Which description is correct?",
+      "options": [
+       "It is endothermic, and the products have more energy than the reactants",
+       "It is exothermic, and the products have less energy than the reactants",
+       "It is neutral, because heat is not a chemical"
+      ],
+      "answer": 1,
+      "why": "Exothermic reactions release energy to the surroundings. The products end at a lower energy level than the reactants, and the difference leaves as heat."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Now write the measure in the book, not in your head.",
+     "crew": "Logged. Time, temperature, and the face you made when it turned.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "indicator strip"
    }
   },
   {
@@ -3412,7 +5333,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The works makes its own ammonia for the dye bath, and the yield falls whenever the compressor runs slow.",
     "conflict": "The dyers add more nitrogen, the yield hardly moves, and the ammonia cost climbs.",
@@ -3493,6 +5414,119 @@
       "text": "Equilibrium is balanced rates, not a stopped reaction."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "THE VAT THAT WOULD NOT SETTLE",
+    "name": "Chemical Equilibrium",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R5",
+    "section": "Energetics and Kinetics",
+    "stakes": "The dyers add more nitrogen, the yield hardly moves, and the ammonia cost climbs.",
+    "objective": "Apply Le Chatelier's principle to the reactor conditions, identify the effective change, and set the pressure and temperature that raise the yield.",
+    "reward": {
+     "xp": 82,
+     "item": "glass stirrer"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "You see this colour? It did not arrive by prayer."
+     },
+     {
+      "who": "sadiq",
+      "line": "If it spills, don't wipe it with your hand. That's how you become part of the experiment."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Apply Le Chatelier's principle to the reactor conditions, identify the effective change, and set the pressure and temperature that raise the yield."
+     },
+     {
+      "who": "sadiq",
+      "line": "Logged. Time, temperature, and the face you made when it turned."
+     }
+    ],
+    "decision": {
+     "prompt": "Two jars look identical. One of them is not what it says.",
+     "options": [
+      {
+       "id": "test",
+       "label": "Label both and test them properly",
+       "line": "No guessing. Label them, test them, then trust the result.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The jar that talks loudest is usually the one lying."
+       }
+      },
+      {
+       "id": "read",
+       "label": "Read the label twice, then check the seal",
+       "line": "Before the test, let's see whether somebody already answered this on the jar.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Seal's broken. That narrows it down to everything."
+       }
+      },
+      {
+       "id": "double",
+       "label": "Ask the crew to double-check with you",
+       "line": "Two of us, two jars. Nobody works alone with unknown chemicals.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Good. If it goes wrong, we can both describe the smell."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "reaction",
+     "name": "Reaction",
+     "street": "A reaction is what happens after somebody says the thing nobody expected. The room does not stay the same; something new is in it now.",
+     "science": "A chemical reaction rearranges atoms to form new substances. Bonds in the reactants break and new bonds form in the products. Reactions can release energy (exothermic) or absorb it (endothermic), and their rate depends on temperature, concentration, surface area and catalysts.",
+     "apply": {
+      "prompt": "The dye vat is reacting too slowly and the buyer is waiting. Which change is most likely to speed up the reaction without changing the recipe?",
+      "options": [
+       "Cool the vat and leave it overnight",
+       "Raise the temperature in small, controlled steps",
+       "Add more of the product once it starts forming"
+      ],
+      "answer": 1,
+      "why": "Particles move faster at higher temperature, so collisions are more frequent and more energetic. Adding product would push the equilibrium backwards, and cooling slows it down."
+     },
+     "test": {
+      "prompt": "A reaction gives out heat to the surroundings. Which description is correct?",
+      "options": [
+       "It is endothermic, and the products have more energy than the reactants",
+       "It is exothermic, and the products have less energy than the reactants",
+       "It is neutral, because heat is not a chemical"
+      ],
+      "answer": 1,
+      "why": "Exothermic reactions release energy to the surroundings. The products end at a lower energy level than the reactants, and the difference leaves as heat."
+     }
+    },
+    "debrief": {
+     "giver": "You listened to the vat. It rewarded you.",
+     "crew": "The creek will not thank us. It will just be less angry.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "glass stirrer"
    }
   },
   {
@@ -3601,7 +5635,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "A delivery of kerosene for the dye works lamp smells wrong and smokes heavily.",
     "conflict": "The lamp blackens the cloth, the supplier claims the fuel is standard, and the works cannot prove otherwise.",
@@ -3682,6 +5716,119 @@
       "text": "Single bonds, maximum hydrogen, substitution in light."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. CARBON · RUN 19",
+    "name": "Alkanes",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R6",
+    "section": "Organic Chemistry",
+    "stakes": "The lamp blackens the cloth, the supplier claims the fuel is standard, and the works cannot prove otherwise.",
+    "objective": "Compare the combustion of the alkane fractions, test for incomplete combustion, and reject the contaminated fuel.",
+    "reward": {
+     "xp": 90,
+     "item": "dye sample"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Sit small. A vat will not hurry because you are standing."
+     },
+     {
+      "who": "sadiq",
+      "line": "E go work. Maybe."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Compare the combustion of the alkane fractions, test for incomplete combustion, and reject the contaminated fuel."
+     },
+     {
+      "who": "sadiq",
+      "line": "The creek will not thank us. It will just be less angry."
+     }
+    ],
+    "decision": {
+     "prompt": "The dye vat turns the wrong colour.",
+     "options": [
+      {
+       "id": "measure",
+       "label": "Measure everything again, including the water",
+       "line": "Same recipe, different result. Then something in the room changed.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "You hear the vat. Good. Most people only hear the buyer."
+       }
+      },
+      {
+       "id": "look",
+       "label": "Look and smell before adding anything",
+       "line": "Let me see it first. Adding more is how small problems become expensive.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "It smells like the last batch. That's the problem. The last batch was also wrong."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Baba Sule what changed since morning",
+       "line": "Baba, what is different today? Not the recipe. The day.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The river is low. Same water, more of what it carries."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "chain",
+     "name": "Chain",
+     "street": "A chain is a group of friends who keep the same shape while the ones at the end change the mood of the whole group.",
+     "science": "Organic chemistry studies carbon compounds. Alkanes are saturated hydrocarbons with single bonds; alkenes contain a C=C double bond and are unsaturated. Alcohols contain an –OH group, carboxylic acids contain –COOH, and esters form from an alcohol plus a carboxylic acid. Polymers are long chains built from repeating monomers.",
+     "apply": {
+      "prompt": "A compound decolourises bromine water quickly. What does that suggest about it?",
+      "options": [
+       "It is a saturated alkane",
+       "It contains a C=C double bond",
+       "It is a carboxylic acid"
+      ],
+      "answer": 1,
+      "why": "Alkenes decolourise bromine water by addition across the double bond. Alkanes do not react this way in the dark, and acidity alone does not explain the observation."
+     },
+     "test": {
+      "prompt": "Which pair can react to form an ester?",
+      "options": [
+       "An alcohol and a carboxylic acid",
+       "An alkane and water",
+       "A metal and an alkene"
+      ],
+      "answer": 0,
+      "why": "Esterification joins an alcohol and a carboxylic acid, usually with an acid catalyst, releasing water. The other pairs do not form esters."
+     }
+    },
+    "debrief": {
+     "giver": "That colour will still be here when your children ask how.",
+     "crew": "It worked. I'm as surprised as the cloth.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "recipe card"
    }
   },
   {
@@ -3790,7 +5937,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The works buys a cheaper lamp oil that will not burn properly, and the seller claims it is the same as before.",
     "conflict": "The flame is smoky, the cloth is spotted, and the works needs a quick chemical test at the gate.",
@@ -3871,6 +6018,119 @@
       "text": "Double bond adds; bromine water turns colourless."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. CARBON · RUN 20",
+    "name": "Alkenes",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R6",
+    "section": "Organic Chemistry",
+    "stakes": "The flame is smoky, the cloth is spotted, and the works needs a quick chemical test at the gate.",
+    "objective": "Test the oil with bromine water, interpret the result, and reject the batch that is unsaturated.",
+    "reward": {
+     "xp": 90,
+     "item": "recipe card"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Two things went in. Something else came out. That is the whole matter."
+     },
+     {
+      "who": "sadiq",
+      "line": "The vat is at sixty. I checked. Twice. Baba Sule checked once and looked at me."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Test the oil with bromine water, interpret the result, and reject the batch that is unsaturated."
+     },
+     {
+      "who": "sadiq",
+      "line": "It worked. I'm as surprised as the cloth."
+     }
+    ],
+    "decision": {
+     "prompt": "A reaction is too slow and the buyer is waiting at the gate.",
+     "options": [
+      {
+       "id": "heat",
+       "label": "Raise the temperature in small steps",
+       "line": "Small steps. If we rush the heat, we lose the batch.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "Yes. A reaction has a temper. Ask nicely, then ask again."
+       }
+      },
+      {
+       "id": "conc",
+       "label": "Check the concentration before changing anything",
+       "line": "Maybe it's not slow. Maybe there's too little of what should be reacting.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "I checked. Then I checked the label on what I checked."
+       }
+      },
+      {
+       "id": "record",
+       "label": "Let Sadiq keep the record while you work",
+       "line": "Sadiq, write the time and the temperature. Every change.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Already writing. My handwriting is ugly but the numbers are not."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "chain",
+     "name": "Chain",
+     "street": "A chain is a group of friends who keep the same shape while the ones at the end change the mood of the whole group.",
+     "science": "Organic chemistry studies carbon compounds. Alkanes are saturated hydrocarbons with single bonds; alkenes contain a C=C double bond and are unsaturated. Alcohols contain an –OH group, carboxylic acids contain –COOH, and esters form from an alcohol plus a carboxylic acid. Polymers are long chains built from repeating monomers.",
+     "apply": {
+      "prompt": "A compound decolourises bromine water quickly. What does that suggest about it?",
+      "options": [
+       "It is a saturated alkane",
+       "It contains a C=C double bond",
+       "It is a carboxylic acid"
+      ],
+      "answer": 1,
+      "why": "Alkenes decolourise bromine water by addition across the double bond. Alkanes do not react this way in the dark, and acidity alone does not explain the observation."
+     },
+     "test": {
+      "prompt": "Which pair can react to form an ester?",
+      "options": [
+       "An alcohol and a carboxylic acid",
+       "An alkane and water",
+       "A metal and an alkene"
+      ],
+      "answer": 0,
+      "why": "Esterification joins an alcohol and a carboxylic acid, usually with an acid catalyst, releasing water. The other pairs do not form esters."
+     }
+    },
+    "debrief": {
+     "giver": "Wash your hands. Then we eat, and then we talk about the pipe.",
+     "crew": "Good. Now the buyer can stop breathing on the gate.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "indicator strip"
    }
   },
   {
@@ -3980,7 +6240,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "A drum of ethanol bought for the works' varnish turns sour within a week and ruins a batch of dyed cloth.",
     "conflict": "The supplier blames the storage, and the works cannot tell whether the drum was pure on arrival.",
@@ -4061,6 +6321,119 @@
       "text": "Alcohol has −OH; oxidation makes acid."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. CARBON · RUN 21",
+    "name": "Alkanols",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R6",
+    "section": "Organic Chemistry",
+    "stakes": "The supplier blames the storage, and the works cannot tell whether the drum was pure on arrival.",
+    "objective": "Test the drum for oxidation products, explain how ethanol turns to ethanoic acid, and set the storage that prevents it.",
+    "reward": {
+     "xp": 90,
+     "item": "indicator strip"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Cloth no dey lie. Na the hand wey dye am dey talk."
+     },
+     {
+      "who": "sadiq",
+      "line": "I wrote the time down. Then I wrote it again because the first one was ugly."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Test the drum for oxidation products, explain how ethanol turns to ethanoic acid, and set the storage that prevents it."
+     },
+     {
+      "who": "sadiq",
+      "line": "Good. Now the buyer can stop breathing on the gate."
+     }
+    ],
+    "decision": {
+     "prompt": "Two jars look identical. One of them is not what it says.",
+     "options": [
+      {
+       "id": "test",
+       "label": "Label both and test them properly",
+       "line": "No guessing. Label them, test them, then trust the result.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The jar that talks loudest is usually the one lying."
+       }
+      },
+      {
+       "id": "read",
+       "label": "Read the label twice, then check the seal",
+       "line": "Before the test, let's see whether somebody already answered this on the jar.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Seal's broken. That narrows it down to everything."
+       }
+      },
+      {
+       "id": "double",
+       "label": "Ask the crew to double-check with you",
+       "line": "Two of us, two jars. Nobody works alone with unknown chemicals.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Good. If it goes wrong, we can both describe the smell."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "chain",
+     "name": "Chain",
+     "street": "A chain is a group of friends who keep the same shape while the ones at the end change the mood of the whole group.",
+     "science": "Organic chemistry studies carbon compounds. Alkanes are saturated hydrocarbons with single bonds; alkenes contain a C=C double bond and are unsaturated. Alcohols contain an –OH group, carboxylic acids contain –COOH, and esters form from an alcohol plus a carboxylic acid. Polymers are long chains built from repeating monomers.",
+     "apply": {
+      "prompt": "A compound decolourises bromine water quickly. What does that suggest about it?",
+      "options": [
+       "It is a saturated alkane",
+       "It contains a C=C double bond",
+       "It is a carboxylic acid"
+      ],
+      "answer": 1,
+      "why": "Alkenes decolourise bromine water by addition across the double bond. Alkanes do not react this way in the dark, and acidity alone does not explain the observation."
+     },
+     "test": {
+      "prompt": "Which pair can react to form an ester?",
+      "options": [
+       "An alcohol and a carboxylic acid",
+       "An alkane and water",
+       "A metal and an alkene"
+      ],
+      "answer": 0,
+      "why": "Esterification joins an alcohol and a carboxylic acid, usually with an acid catalyst, releasing water. The other pairs do not form esters."
+     }
+    },
+    "debrief": {
+     "giver": "The cloth has accepted it. Hang it where the wind can see.",
+     "crew": "I'll label it. You go and pretend you weren't worried.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "glass stirrer"
    }
   },
   {
@@ -4170,7 +6543,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The works wants a fruity scent for its dyed cloth and buys a cheap ester that smells of nail polish instead.",
     "conflict": "The customer rejects the order, the supplier refuses a refund, and the works needs to identify the compound.",
@@ -4251,6 +6624,119 @@
       "text": "Acid plus alcohol makes an ester and water."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. CARBON · RUN 22",
+    "name": "Alkanoic Acids and Esters",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R6",
+    "section": "Organic Chemistry",
+    "stakes": "The customer rejects the order, the supplier refuses a refund, and the works needs to identify the compound.",
+    "objective": "Test the sample, identify the ester from its acid and alcohol parts, and order the correct one by name.",
+    "reward": {
+     "xp": 90,
+     "item": "glass stirrer"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Come. The vat has been breathing since dawn."
+     },
+     {
+      "who": "sadiq",
+      "line": "Colour's off. Could be the water. Could be the measure. Could be both being dramatic."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Test the sample, identify the ester from its acid and alcohol parts, and order the correct one by name."
+     },
+     {
+      "who": "sadiq",
+      "line": "I'll label it. You go and pretend you weren't worried."
+     }
+    ],
+    "decision": {
+     "prompt": "The dye vat turns the wrong colour.",
+     "options": [
+      {
+       "id": "measure",
+       "label": "Measure everything again, including the water",
+       "line": "Same recipe, different result. Then something in the room changed.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "You hear the vat. Good. Most people only hear the buyer."
+       }
+      },
+      {
+       "id": "look",
+       "label": "Look and smell before adding anything",
+       "line": "Let me see it first. Adding more is how small problems become expensive.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "It smells like the last batch. That's the problem. The last batch was also wrong."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Baba Sule what changed since morning",
+       "line": "Baba, what is different today? Not the recipe. The day.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The river is low. Same water, more of what it carries."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "chain",
+     "name": "Chain",
+     "street": "A chain is a group of friends who keep the same shape while the ones at the end change the mood of the whole group.",
+     "science": "Organic chemistry studies carbon compounds. Alkanes are saturated hydrocarbons with single bonds; alkenes contain a C=C double bond and are unsaturated. Alcohols contain an –OH group, carboxylic acids contain –COOH, and esters form from an alcohol plus a carboxylic acid. Polymers are long chains built from repeating monomers.",
+     "apply": {
+      "prompt": "A compound decolourises bromine water quickly. What does that suggest about it?",
+      "options": [
+       "It is a saturated alkane",
+       "It contains a C=C double bond",
+       "It is a carboxylic acid"
+      ],
+      "answer": 1,
+      "why": "Alkenes decolourise bromine water by addition across the double bond. Alkanes do not react this way in the dark, and acidity alone does not explain the observation."
+     },
+     "test": {
+      "prompt": "Which pair can react to form an ester?",
+      "options": [
+       "An alcohol and a carboxylic acid",
+       "An alkane and water",
+       "A metal and an alkene"
+      ],
+      "answer": 0,
+      "why": "Esterification joins an alcohol and a carboxylic acid, usually with an acid catalyst, releasing water. The other pairs do not form esters."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Now write the measure in the book, not in your head.",
+     "crew": "Logged. Time, temperature, and the face you made when it turned.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "dye sample"
    }
   },
   {
@@ -4360,7 +6846,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The works switches its washing to a cheaper soap and the cloth comes out greasy and streaked.",
     "conflict": "The dyers blame the river water, the soap seller blames the cloth, and the orders pile up unfinished.",
@@ -4441,6 +6927,119 @@
       "text": "A soap molecule has two ends, one for water and one for grease."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. CARBON · RUN 23",
+    "name": "Soaps and Detergents",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R6",
+    "section": "Organic Chemistry",
+    "stakes": "The dyers blame the river water, the soap seller blames the cloth, and the orders pile up unfinished.",
+    "objective": "Test whether the soap is true soap or a filler, compare its action in the local water, and choose a washing agent that works.",
+    "reward": {
+     "xp": 90,
+     "item": "dye sample"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "You see this colour? It did not arrive by prayer."
+     },
+     {
+      "who": "sadiq",
+      "line": "If it spills, don't wipe it with your hand. That's how you become part of the experiment."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Test whether the soap is true soap or a filler, compare its action in the local water, and choose a washing agent that works."
+     },
+     {
+      "who": "sadiq",
+      "line": "Logged. Time, temperature, and the face you made when it turned."
+     }
+    ],
+    "decision": {
+     "prompt": "A reaction is too slow and the buyer is waiting at the gate.",
+     "options": [
+      {
+       "id": "heat",
+       "label": "Raise the temperature in small steps",
+       "line": "Small steps. If we rush the heat, we lose the batch.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "Yes. A reaction has a temper. Ask nicely, then ask again."
+       }
+      },
+      {
+       "id": "conc",
+       "label": "Check the concentration before changing anything",
+       "line": "Maybe it's not slow. Maybe there's too little of what should be reacting.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "I checked. Then I checked the label on what I checked."
+       }
+      },
+      {
+       "id": "record",
+       "label": "Let Sadiq keep the record while you work",
+       "line": "Sadiq, write the time and the temperature. Every change.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Already writing. My handwriting is ugly but the numbers are not."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "chain",
+     "name": "Chain",
+     "street": "A chain is a group of friends who keep the same shape while the ones at the end change the mood of the whole group.",
+     "science": "Organic chemistry studies carbon compounds. Alkanes are saturated hydrocarbons with single bonds; alkenes contain a C=C double bond and are unsaturated. Alcohols contain an –OH group, carboxylic acids contain –COOH, and esters form from an alcohol plus a carboxylic acid. Polymers are long chains built from repeating monomers.",
+     "apply": {
+      "prompt": "A compound decolourises bromine water quickly. What does that suggest about it?",
+      "options": [
+       "It is a saturated alkane",
+       "It contains a C=C double bond",
+       "It is a carboxylic acid"
+      ],
+      "answer": 1,
+      "why": "Alkenes decolourise bromine water by addition across the double bond. Alkanes do not react this way in the dark, and acidity alone does not explain the observation."
+     },
+     "test": {
+      "prompt": "Which pair can react to form an ester?",
+      "options": [
+       "An alcohol and a carboxylic acid",
+       "An alkane and water",
+       "A metal and an alkene"
+      ],
+      "answer": 0,
+      "why": "Esterification joins an alcohol and a carboxylic acid, usually with an acid catalyst, releasing water. The other pairs do not form esters."
+     }
+    },
+    "debrief": {
+     "giver": "You listened to the vat. It rewarded you.",
+     "crew": "The creek will not thank us. It will just be less angry.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "recipe card"
    }
   },
   {
@@ -4550,7 +7149,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The works wraps its cloth in cheap plastic that tears in the rain and leaves flakes on the dye.",
     "conflict": "The customer returns the order, and the works cannot tell which plastic will survive the journey.",
@@ -4631,6 +7230,119 @@
       "text": "Addition keeps every atom; condensation loses a small one."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. CARBON · RUN 24",
+    "name": "Polymers",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R6",
+    "section": "Organic Chemistry",
+    "stakes": "The customer returns the order, and the works cannot tell which plastic will survive the journey.",
+    "objective": "Compare addition and condensation polymers, test the films for strength and water resistance, and choose the right wrap.",
+    "reward": {
+     "xp": 90,
+     "item": "recipe card"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Sit small. A vat will not hurry because you are standing."
+     },
+     {
+      "who": "sadiq",
+      "line": "E go work. Maybe."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Compare addition and condensation polymers, test the films for strength and water resistance, and choose the right wrap."
+     },
+     {
+      "who": "sadiq",
+      "line": "The creek will not thank us. It will just be less angry."
+     }
+    ],
+    "decision": {
+     "prompt": "Two jars look identical. One of them is not what it says.",
+     "options": [
+      {
+       "id": "test",
+       "label": "Label both and test them properly",
+       "line": "No guessing. Label them, test them, then trust the result.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The jar that talks loudest is usually the one lying."
+       }
+      },
+      {
+       "id": "read",
+       "label": "Read the label twice, then check the seal",
+       "line": "Before the test, let's see whether somebody already answered this on the jar.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Seal's broken. That narrows it down to everything."
+       }
+      },
+      {
+       "id": "double",
+       "label": "Ask the crew to double-check with you",
+       "line": "Two of us, two jars. Nobody works alone with unknown chemicals.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Good. If it goes wrong, we can both describe the smell."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "chain",
+     "name": "Chain",
+     "street": "A chain is a group of friends who keep the same shape while the ones at the end change the mood of the whole group.",
+     "science": "Organic chemistry studies carbon compounds. Alkanes are saturated hydrocarbons with single bonds; alkenes contain a C=C double bond and are unsaturated. Alcohols contain an –OH group, carboxylic acids contain –COOH, and esters form from an alcohol plus a carboxylic acid. Polymers are long chains built from repeating monomers.",
+     "apply": {
+      "prompt": "A compound decolourises bromine water quickly. What does that suggest about it?",
+      "options": [
+       "It is a saturated alkane",
+       "It contains a C=C double bond",
+       "It is a carboxylic acid"
+      ],
+      "answer": 1,
+      "why": "Alkenes decolourise bromine water by addition across the double bond. Alkanes do not react this way in the dark, and acidity alone does not explain the observation."
+     },
+     "test": {
+      "prompt": "Which pair can react to form an ester?",
+      "options": [
+       "An alcohol and a carboxylic acid",
+       "An alkane and water",
+       "A metal and an alkene"
+      ],
+      "answer": 0,
+      "why": "Esterification joins an alcohol and a carboxylic acid, usually with an acid catalyst, releasing water. The other pairs do not form esters."
+     }
+    },
+    "debrief": {
+     "giver": "That colour will still be here when your children ask how.",
+     "crew": "It worked. I'm as surprised as the cloth.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "indicator strip"
    }
   },
   {
@@ -4741,7 +7453,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The works' iron vat supports corrode through in one season, and the supplier offers a cheaper metal that fails faster.",
     "conflict": "The vats leak dye into the river, the works is fined, and the choice of metal becomes urgent.",
@@ -4822,6 +7534,119 @@
       "text": "Reactivity decides: electrolysis, carbon, or nothing at all."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. METAL · RUN 25",
+    "name": "Extraction of Metals",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R7",
+    "section": "Metals and Environmental Chemistry",
+    "stakes": "The vats leak dye into the river, the works is fined, and the choice of metal becomes urgent.",
+    "objective": "Compare the reactivity and extraction of the candidate metals, explain why the cheap one corrodes, and specify a metal that survives.",
+    "reward": {
+     "xp": 50,
+     "item": "indicator strip"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Two things went in. Something else came out. That is the whole matter."
+     },
+     {
+      "who": "sadiq",
+      "line": "The vat is at sixty. I checked. Twice. Baba Sule checked once and looked at me."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Compare the reactivity and extraction of the candidate metals, explain why the cheap one corrodes, and specify a metal that survives."
+     },
+     {
+      "who": "sadiq",
+      "line": "It worked. I'm as surprised as the cloth."
+     }
+    ],
+    "decision": {
+     "prompt": "The dye vat turns the wrong colour.",
+     "options": [
+      {
+       "id": "measure",
+       "label": "Measure everything again, including the water",
+       "line": "Same recipe, different result. Then something in the room changed.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "You hear the vat. Good. Most people only hear the buyer."
+       }
+      },
+      {
+       "id": "look",
+       "label": "Look and smell before adding anything",
+       "line": "Let me see it first. Adding more is how small problems become expensive.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "It smells like the last batch. That's the problem. The last batch was also wrong."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Baba Sule what changed since morning",
+       "line": "Baba, what is different today? Not the recipe. The day.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The river is low. Same water, more of what it carries."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "metal",
+     "name": "Metal",
+     "street": "Metal is the friend who can take heat without complaining, but leave them outside in the rain and they will quietly change on you.",
+     "science": "Metals are malleable, ductile and good conductors. Reactivity determines extraction: very reactive metals are obtained by electrolysis, while less reactive ones can be reduced with carbon. Alloys mix metals to improve properties. Corrosion, such as rusting, is an oxidation process; barrier methods and sacrificial protection slow it.",
+     "apply": {
+      "prompt": "An iron gate is rusting near the road. Which method protects it while still letting it be painted later?",
+      "options": [
+       "Coat it with oil and leave it uncovered",
+       "Paint or galvanise it to keep oxygen and water away",
+       "Store it in water overnight"
+      ],
+      "answer": 1,
+      "why": "Rusting needs oxygen and water. Painting or galvanising forms a barrier; galvanising also provides sacrificial protection if the coating is scratched. Water accelerates rusting."
+     },
+     "test": {
+      "prompt": "Why is aluminium extracted by electrolysis rather than by heating with carbon?",
+      "options": [
+       "Aluminium is too reactive for carbon reduction",
+       "Aluminium is a non-metal",
+       "Carbon reacts with aluminium to make a stronger metal"
+      ],
+      "answer": 0,
+      "why": "Aluminium is high in the reactivity series, so carbon cannot reduce its oxide effectively. Electrolysis of molten aluminium oxide supplies the needed energy."
+     }
+    },
+    "debrief": {
+     "giver": "Wash your hands. Then we eat, and then we talk about the pipe.",
+     "crew": "Good. Now the buyer can stop breathing on the gate.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "dye sample"
    }
   },
   {
@@ -4931,7 +7756,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The works' iron drying racks rust within weeks of the rainy season, staining every batch of cloth.",
     "conflict": "The dyers paint the racks, the paint flakes, and the rust returns before the next order.",
@@ -5012,6 +7837,119 @@
       "text": "No water or no oxygen means no rust."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. METAL · RUN 26",
+    "name": "Alloys and Corrosion",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R7",
+    "section": "Metals and Environmental Chemistry",
+    "stakes": "The dyers paint the racks, the paint flakes, and the rust returns before the next order.",
+    "objective": "Test the corrosion conditions, choose a protection method that survives the humidity, and treat the racks properly.",
+    "reward": {
+     "xp": 50,
+     "item": "glass stirrer"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Cloth no dey lie. Na the hand wey dye am dey talk."
+     },
+     {
+      "who": "sadiq",
+      "line": "I wrote the time down. Then I wrote it again because the first one was ugly."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Test the corrosion conditions, choose a protection method that survives the humidity, and treat the racks properly."
+     },
+     {
+      "who": "sadiq",
+      "line": "Good. Now the buyer can stop breathing on the gate."
+     }
+    ],
+    "decision": {
+     "prompt": "A reaction is too slow and the buyer is waiting at the gate.",
+     "options": [
+      {
+       "id": "heat",
+       "label": "Raise the temperature in small steps",
+       "line": "Small steps. If we rush the heat, we lose the batch.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "Yes. A reaction has a temper. Ask nicely, then ask again."
+       }
+      },
+      {
+       "id": "conc",
+       "label": "Check the concentration before changing anything",
+       "line": "Maybe it's not slow. Maybe there's too little of what should be reacting.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "I checked. Then I checked the label on what I checked."
+       }
+      },
+      {
+       "id": "record",
+       "label": "Let Sadiq keep the record while you work",
+       "line": "Sadiq, write the time and the temperature. Every change.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Already writing. My handwriting is ugly but the numbers are not."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "metal",
+     "name": "Metal",
+     "street": "Metal is the friend who can take heat without complaining, but leave them outside in the rain and they will quietly change on you.",
+     "science": "Metals are malleable, ductile and good conductors. Reactivity determines extraction: very reactive metals are obtained by electrolysis, while less reactive ones can be reduced with carbon. Alloys mix metals to improve properties. Corrosion, such as rusting, is an oxidation process; barrier methods and sacrificial protection slow it.",
+     "apply": {
+      "prompt": "An iron gate is rusting near the road. Which method protects it while still letting it be painted later?",
+      "options": [
+       "Coat it with oil and leave it uncovered",
+       "Paint or galvanise it to keep oxygen and water away",
+       "Store it in water overnight"
+      ],
+      "answer": 1,
+      "why": "Rusting needs oxygen and water. Painting or galvanising forms a barrier; galvanising also provides sacrificial protection if the coating is scratched. Water accelerates rusting."
+     },
+     "test": {
+      "prompt": "Why is aluminium extracted by electrolysis rather than by heating with carbon?",
+      "options": [
+       "Aluminium is too reactive for carbon reduction",
+       "Aluminium is a non-metal",
+       "Carbon reacts with aluminium to make a stronger metal"
+      ],
+      "answer": 0,
+      "why": "Aluminium is high in the reactivity series, so carbon cannot reduce its oxide effectively. Electrolysis of molten aluminium oxide supplies the needed energy."
+     }
+    },
+    "debrief": {
+     "giver": "The cloth has accepted it. Hang it where the wind can see.",
+     "crew": "I'll label it. You go and pretend you weren't worried.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "recipe card"
    }
   },
   {
@@ -5122,7 +8060,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The river beside the dye works turns green each dry season, and the fish begin to die.",
     "conflict": "The dyers blame the upstream farm, the farmer blames the works, and the cause cannot be proved.",
@@ -5203,6 +8141,119 @@
       "text": "Fix nitrogen, make ammonia, feed crops, watch the water."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. METAL · RUN 27",
+    "name": "Nitrogen and Its Compounds",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R7",
+    "section": "Metals and Environmental Chemistry",
+    "stakes": "The dyers blame the upstream farm, the farmer blames the works, and the cause cannot be proved.",
+    "objective": "Test the river for nitrate, trace it to fertiliser runoff, and agree a buffer strip with the farm.",
+    "reward": {
+     "xp": 50,
+     "item": "dye sample"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Come. The vat has been breathing since dawn."
+     },
+     {
+      "who": "sadiq",
+      "line": "Colour's off. Could be the water. Could be the measure. Could be both being dramatic."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Test the river for nitrate, trace it to fertiliser runoff, and agree a buffer strip with the farm."
+     },
+     {
+      "who": "sadiq",
+      "line": "I'll label it. You go and pretend you weren't worried."
+     }
+    ],
+    "decision": {
+     "prompt": "Two jars look identical. One of them is not what it says.",
+     "options": [
+      {
+       "id": "test",
+       "label": "Label both and test them properly",
+       "line": "No guessing. Label them, test them, then trust the result.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The jar that talks loudest is usually the one lying."
+       }
+      },
+      {
+       "id": "read",
+       "label": "Read the label twice, then check the seal",
+       "line": "Before the test, let's see whether somebody already answered this on the jar.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Seal's broken. That narrows it down to everything."
+       }
+      },
+      {
+       "id": "double",
+       "label": "Ask the crew to double-check with you",
+       "line": "Two of us, two jars. Nobody works alone with unknown chemicals.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Good. If it goes wrong, we can both describe the smell."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "works",
+     "name": "The Works",
+     "street": "At Sábà Works nothing is wasted and nothing is free: what leaves one pipe is the input of the next. Nitrogen is the quiet worker who will not join in unless pushed. Sulphur is the one that leaves a smell you cannot argue with, and the outfall is where the whole ward finds out what the shift did.",
+     "science": "Nitrogen is unreactive because of its strong triple bond; the Haber process pushes it to react with hydrogen over an iron catalyst at high pressure to make ammonia, which becomes fertiliser. Sulphur burns to sulphur dioxide, which the Contact process oxidises to sulphur trioxide for sulphuric acid. Both oxides are acidic and contribute to acid rain, so effluent must be treated and monitored.",
+     "apply": {
+      "prompt": "A plant releases sulphur dioxide into damp air near the creek. Which change is expected?",
+      "options": [
+       "The gas dissolves and forms acidic rain that lowers the water pH",
+       "The gas becomes harmless because water neutralises it",
+       "The gas settles as solid sulphur and disappears"
+      ],
+      "answer": 0,
+      "why": "Sulphur dioxide is an acidic oxide. In damp air it forms sulphurous and then sulphuric acid, lowering the pH of rain and the creek. Water does not neutralise an acidic oxide; it helps it dissolve."
+     },
+     "test": {
+      "prompt": "Why does the Haber process use high pressure and an iron catalyst?",
+      "options": [
+       "Pressure favours the smaller-volume ammonia side and iron speeds the rate",
+       "Pressure makes nitrogen unreactive and iron removes impurities",
+       "Both are needed to make the reaction release heat"
+      ],
+      "answer": 0,
+      "why": "Four gas molecules form two, so high pressure shifts equilibrium towards ammonia. Iron is a catalyst, so it raises the rate without being used up. A catalyst does not change the equilibrium position."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Now write the measure in the book, not in your head.",
+     "crew": "Logged. Time, temperature, and the face you made when it turned.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "indicator strip"
    }
   },
   {
@@ -5312,7 +8363,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The dye works' roof and gutters corrode within two years, and the metal supplier refuses to replace them.",
     "conflict": "The corrosion is blamed on the river air, and the works cannot prove what is eating the metal.",
@@ -5393,6 +8444,119 @@
       "text": "Burn sulphur, oxidise it, dissolve it; watch the rain."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. METAL · RUN 28",
+    "name": "Sulphur and Its Compounds",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R7",
+    "section": "Metals and Environmental Chemistry",
+    "stakes": "The corrosion is blamed on the river air, and the works cannot prove what is eating the metal.",
+    "objective": "Test the rainwater for acidity and sulfate, identify the nearby source, and propose a scrubber for the furnace.",
+    "reward": {
+     "xp": 50,
+     "item": "recipe card"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "You see this colour? It did not arrive by prayer."
+     },
+     {
+      "who": "sadiq",
+      "line": "If it spills, don't wipe it with your hand. That's how you become part of the experiment."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Test the rainwater for acidity and sulfate, identify the nearby source, and propose a scrubber for the furnace."
+     },
+     {
+      "who": "sadiq",
+      "line": "Logged. Time, temperature, and the face you made when it turned."
+     }
+    ],
+    "decision": {
+     "prompt": "The dye vat turns the wrong colour.",
+     "options": [
+      {
+       "id": "measure",
+       "label": "Measure everything again, including the water",
+       "line": "Same recipe, different result. Then something in the room changed.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "You hear the vat. Good. Most people only hear the buyer."
+       }
+      },
+      {
+       "id": "look",
+       "label": "Look and smell before adding anything",
+       "line": "Let me see it first. Adding more is how small problems become expensive.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "It smells like the last batch. That's the problem. The last batch was also wrong."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Baba Sule what changed since morning",
+       "line": "Baba, what is different today? Not the recipe. The day.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "The river is low. Same water, more of what it carries."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "works",
+     "name": "The Works",
+     "street": "At Sábà Works nothing is wasted and nothing is free: what leaves one pipe is the input of the next. Nitrogen is the quiet worker who will not join in unless pushed. Sulphur is the one that leaves a smell you cannot argue with, and the outfall is where the whole ward finds out what the shift did.",
+     "science": "Nitrogen is unreactive because of its strong triple bond; the Haber process pushes it to react with hydrogen over an iron catalyst at high pressure to make ammonia, which becomes fertiliser. Sulphur burns to sulphur dioxide, which the Contact process oxidises to sulphur trioxide for sulphuric acid. Both oxides are acidic and contribute to acid rain, so effluent must be treated and monitored.",
+     "apply": {
+      "prompt": "A plant releases sulphur dioxide into damp air near the creek. Which change is expected?",
+      "options": [
+       "The gas dissolves and forms acidic rain that lowers the water pH",
+       "The gas becomes harmless because water neutralises it",
+       "The gas settles as solid sulphur and disappears"
+      ],
+      "answer": 0,
+      "why": "Sulphur dioxide is an acidic oxide. In damp air it forms sulphurous and then sulphuric acid, lowering the pH of rain and the creek. Water does not neutralise an acidic oxide; it helps it dissolve."
+     },
+     "test": {
+      "prompt": "Why does the Haber process use high pressure and an iron catalyst?",
+      "options": [
+       "Pressure favours the smaller-volume ammonia side and iron speeds the rate",
+       "Pressure makes nitrogen unreactive and iron removes impurities",
+       "Both are needed to make the reaction release heat"
+      ],
+      "answer": 0,
+      "why": "Four gas molecules form two, so high pressure shifts equilibrium towards ammonia. Iron is a catalyst, so it raises the rate without being used up. A catalyst does not change the equilibrium position."
+     }
+    },
+    "debrief": {
+     "giver": "You listened to the vat. It rewarded you.",
+     "crew": "The creek will not thank us. It will just be less angry.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "glass stirrer"
    }
   },
   {
@@ -5503,7 +8667,7 @@
     }
    ],
    "episode": {
-    "world": "the dye works at Abeokuta, where indigo vats steam beside the river",
+    "world": "the dye works at Sábà Works, where indigo vats steam beside the river",
     "mentor": "Baba Sule, the master dyer who keeps the works' recipe book",
     "hook": "The dye works discharges hot, coloured water into the river, and the downstream village complains its fish have gone.",
     "conflict": "The works denies responsibility, the village blocks the road, and the dispute reaches the local council.",
@@ -5584,7 +8748,144 @@
       "text": "Clean what you release, and release less."
      }
     ]
+   },
+   "subject": "chemistry",
+   "mission": {
+    "codename": "OP. METAL · RUN 29",
+    "name": "Environmental Chemistry",
+    "district": "chemistry",
+    "giver": "baba_sule",
+    "crew": "sadiq",
+    "rank": "R7",
+    "section": "Metals and Environmental Chemistry",
+    "stakes": "The works denies responsibility, the village blocks the road, and the dispute reaches the local council.",
+    "objective": "Test the effluent for colour, heat and oxygen demand, design a settling and cooling stage, and agree a discharge standard.",
+    "reward": {
+     "xp": 50,
+     "item": "indicator strip"
+    },
+    "dialogue": [
+     {
+      "who": "baba_sule",
+      "line": "Sit small. A vat will not hurry because you are standing."
+     },
+     {
+      "who": "sadiq",
+      "line": "E go work. Maybe."
+     },
+     {
+      "who": "baba_sule",
+      "line": "Tonight's job: Test the effluent for colour, heat and oxygen demand, design a settling and cooling stage, and agree a discharge standard."
+     },
+     {
+      "who": "sadiq",
+      "line": "The creek will not thank us. It will just be less angry."
+     }
+    ],
+    "decision": {
+     "prompt": "A reaction is too slow and the buyer is waiting at the gate.",
+     "options": [
+      {
+       "id": "heat",
+       "label": "Raise the temperature in small steps",
+       "line": "Small steps. If we rush the heat, we lose the batch.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "baba_sule",
+        "line": "Yes. A reaction has a temper. Ask nicely, then ask again."
+       }
+      },
+      {
+       "id": "conc",
+       "label": "Check the concentration before changing anything",
+       "line": "Maybe it's not slow. Maybe there's too little of what should be reacting.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "I checked. Then I checked the label on what I checked."
+       }
+      },
+      {
+       "id": "record",
+       "label": "Let Sadiq keep the record while you work",
+       "line": "Sadiq, write the time and the temperature. Every change.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "sadiq",
+        "line": "Already writing. My handwriting is ugly but the numbers are not."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "works",
+     "name": "The Works",
+     "street": "At Sábà Works nothing is wasted and nothing is free: what leaves one pipe is the input of the next. Nitrogen is the quiet worker who will not join in unless pushed. Sulphur is the one that leaves a smell you cannot argue with, and the outfall is where the whole ward finds out what the shift did.",
+     "science": "Nitrogen is unreactive because of its strong triple bond; the Haber process pushes it to react with hydrogen over an iron catalyst at high pressure to make ammonia, which becomes fertiliser. Sulphur burns to sulphur dioxide, which the Contact process oxidises to sulphur trioxide for sulphuric acid. Both oxides are acidic and contribute to acid rain, so effluent must be treated and monitored.",
+     "apply": {
+      "prompt": "A plant releases sulphur dioxide into damp air near the creek. Which change is expected?",
+      "options": [
+       "The gas dissolves and forms acidic rain that lowers the water pH",
+       "The gas becomes harmless because water neutralises it",
+       "The gas settles as solid sulphur and disappears"
+      ],
+      "answer": 0,
+      "why": "Sulphur dioxide is an acidic oxide. In damp air it forms sulphurous and then sulphuric acid, lowering the pH of rain and the creek. Water does not neutralise an acidic oxide; it helps it dissolve."
+     },
+     "test": {
+      "prompt": "Why does the Haber process use high pressure and an iron catalyst?",
+      "options": [
+       "Pressure favours the smaller-volume ammonia side and iron speeds the rate",
+       "Pressure makes nitrogen unreactive and iron removes impurities",
+       "Both are needed to make the reaction release heat"
+      ],
+      "answer": 0,
+      "why": "Four gas molecules form two, so high pressure shifts equilibrium towards ammonia. Iron is a catalyst, so it raises the rate without being used up. A catalyst does not change the equilibrium position."
+     }
+    },
+    "debrief": {
+     "giver": "That colour will still be here when your children ask how.",
+     "crew": "It worked. I'm as surprised as the cloth.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "dye sample"
    }
   }
- ]
+ ],
+ "district": {
+  "id": "chemistry",
+  "name": "Sábà Works",
+  "short": "Sábà Works",
+  "codename": "THE WORKS",
+  "x": 0.28,
+  "y": 0.72,
+  "accent": "violet",
+  "art": "dye",
+  "mentor": "baba_sule",
+  "crew": "sadiq",
+  "blurb": "Indigo vats, a water-treatment plant and a soap floor on the east bank, all sharing one intake pipe and one outfall. The dyers say the river remembers what you put in it; the plant manager says the river is not on the payroll.",
+  "stakes": "One wrong measure at the outfall and the creek drinks it before morning.",
+  "item": "dye sample",
+  "landmarks": [
+   "the indigo vats",
+   "the water works",
+   "the soap floor",
+   "the outfall"
+  ],
+  "conflict": "The outfall is running the wrong colour and the plant insists the intake is clean. Both can be true if somebody upstream is dosing the river.",
+  "link": "East bank, downriver of the market and upriver of the creek. The works sits exactly where the city’s waste becomes somebody else’s water.",
+  "sound": "steam, a pump changing note, cloth slapped against a slab"
+ }
 }

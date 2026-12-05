@@ -65,17 +65,24 @@ Each topic compiles to:
 | `challenge.pairs[4]` | recall rush |
 | `quiz[]` (`id`, `kind`, `prompt`, `options`, `answer`, `explain`, `marks`) | quiz beat, mastery |
 | `episode.world/mentor/hook/conflict/mission/resolution/recall_prompt` | story beats |
-| `episode.beats[12]` | the player's beat sheet |
+| `episode.beats[12]` | the authored story sheet |
+| `mission` | the player-facing 15-beat mission: title, codename, stakes, objective, giver, crew, decision, dialogue, metaphor, debrief and reward |
 
-## The twelve beats
+## The twelve authored beats
 
-The builder emits the beat list in a fixed order; the player never invents a beat:
+The builder emits the authored story beats in a fixed order; the player never invents one:
 
 `intro → conflict → mission → concept → diagram → example → worked → guided → challenge → quiz →
 resolution → recall`
 
+`tools/build_content.py` then wraps this script in a `mission` block for the 15-beat runner. The
+authored beats remain the source of truth for the explanation, worked example, quiz and pairs; the
+mission block adds the place, cast, choice, five-step metaphor, field note and debrief. A mission
+without both is rejected.
+
 The validator rejects a topic whose beat ids/order differ, whose quiz item ids are not
 `<topic>.q<n>`, or whose text is too thin to teach (an explanation under eight words, for example).
+It also rejects a mission with a missing or malformed metaphor, decision, dialogue or debrief.
 
 ## Ids
 

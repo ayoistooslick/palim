@@ -208,9 +208,9 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
-    "hook": "The chalk board at Kwoi market is wiped clean the night before the harvest tally, and the only surviving note reads 101101 in a hand nobody recognises.",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
+    "hook": "The chalk board at Ọjà-Ìlé market is wiped clean the night before the harvest tally, and the only surviving note reads 101101 in a hand nobody recognises.",
     "conflict": "Three families claim the same crate of yams, and each one counts in a different base, so every answer sounds correct.",
     "mission": "Rebuild the tally in base ten, then carry the total back into each family's own base so all three boards agree.",
     "resolution": "By dawn the boards match, and Mama Zainab writes one rule above the gate: a number without a base is only a rumour.",
@@ -220,7 +220,7 @@
       "id": "intro",
       "type": "story",
       "title": "Cold open",
-      "text": "The chalk board at Kwoi market is wiped clean the night before the harvest tally, and the only surviving note reads 101101 in a hand nobody recognises."
+      "text": "The chalk board at Ọjà-Ìlé market is wiped clean the night before the harvest tally, and the only surviving note reads 101101 in a hand nobody recognises."
      },
      {
       "id": "conflict",
@@ -289,6 +289,119 @@
       "text": "A numeral is only meaningful once its base is named."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "THE BOARD THAT LIED",
+    "name": "Number Bases",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R1",
+    "section": "Number and Numeration",
+    "stakes": "Three families claim the same crate of yams, and each one counts in a different base, so every answer sounds correct.",
+    "objective": "Rebuild the tally in base ten, then carry the total back into each family's own base so all three boards agree.",
+    "reward": {
+     "xp": 50,
+     "item": "chalk stub"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Sit. The board is blank and the market is not."
+     },
+     {
+      "who": "tunde",
+      "line": "No be so? We solve this one, we chop tonight."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Rebuild the tally in base ten, then carry the total back into each family's own base so all three boards agree."
+     },
+     {
+      "who": "tunde",
+      "line": "Chairman, if WAEC see this one, dem go ask you question."
+     }
+    ],
+    "decision": {
+     "prompt": "The traders are arguing loud enough to wake the goats. What is your move?",
+     "options": [
+      {
+       "id": "check",
+       "label": "Take the ledger and check every line yourself",
+       "line": "Make I check am myself. If the number no balance, I go talk.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Good. A number you did not check is just somebody's opinion."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Mama Zainab to walk you through her count",
+       "line": "Mama, show me how you counted am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Watch my hand, not my mouth. The hand is where the mistake hides."
+       }
+      },
+      {
+       "id": "delegate",
+       "label": "Let Tunde hold the crowd while you work",
+       "line": "Tunde, hold them. I dey come.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chairman, I dey hold. But make e no reach fight o."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "base",
+     "name": "Base",
+     "street": "One trader counts the same money as two hundred notes, five tens and no ones. Another counts it in market bundles of five. Same money, different writing. If nobody says which bundle, the figures start lying.",
+     "science": "A base is how many different digits a positional system uses before it carries into the next place. Base ten uses 0-9; base two uses 0 and 1. The same quantity has different numerals in different bases, so a numeral without its base is ambiguous. Each place is worth the base raised to its position from the right.",
+     "apply": {
+      "prompt": "Mama Zainab's board reads 101101. She reads it as one hundred and one thousand, one hundred and one. Tunde says it is forty-five. Which reading can be defended?",
+      "options": [
+       "Tunde's, if the board is base two: 32 + 8 + 4 + 1 = 45",
+       "Mama Zainab's, because digits always mean what they look like",
+       "Neither; 101101 is not a valid numeral"
+      ],
+      "answer": 0,
+      "why": "Without a base, 101101 is only symbols. In base two it is 32 + 8 + 4 + 1 = 45; in base ten it is one hundred and one thousand, one hundred and one. The base is part of the claim, not a detail added later."
+     },
+     "test": {
+      "prompt": "A customer converts 45 to base two and writes 101101. A friend reads 101101 in base ten and gets a different number. What does that show?",
+      "options": [
+       "One of them must be wrong because a number has one true form",
+       "Both can be right: the base changes the value of the same digits",
+       "The friend used a faulty calculator"
+      ],
+      "answer": 1,
+      "why": "45 in base two is 101101. The same digits in base ten are a much larger quantity. Conversion preserves the amount, not the digit string, so the base has to travel with the numeral."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Write it where the next person can check it without trusting you.",
+     "crew": "We move. Next stop na food, and this time I dey pay.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "chalk stub"
    }
   },
   {
@@ -402,9 +515,9 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
-    "hook": "Kwoi's market rotates through five villages, but the rotation list is lost and the fifth village has not traded for weeks.",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
+    "hook": "Ọjà-Ìlé's market rotates through five villages, but the rotation list is lost and the fifth village has not traded for weeks.",
     "conflict": "Traders arrive on the wrong days, yams rot in the sun, and two villages both claim the same market morning.",
     "mission": "Work out the market-day cycle modulo five and name which village trades on the tenth market morning.",
     "resolution": "The rotation is restored, and the gate chalk now reads the day number modulo five so nobody can lose count again.",
@@ -414,7 +527,7 @@
       "id": "intro",
       "type": "story",
       "title": "Cold open",
-      "text": "Kwoi's market rotates through five villages, but the rotation list is lost and the fifth village has not traded for weeks."
+      "text": "Ọjà-Ìlé's market rotates through five villages, but the rotation list is lost and the fifth village has not traded for weeks."
      },
      {
       "id": "conflict",
@@ -483,6 +596,119 @@
       "text": "Modulo keeps the remainder and throws the quotient away."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. LEDGER · RUN 02",
+    "name": "Modular Arithmetic",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R1",
+    "section": "Number and Numeration",
+    "stakes": "Traders arrive on the wrong days, yams rot in the sun, and two villages both claim the same market morning.",
+    "objective": "Work out the market-day cycle modulo five and name which village trades on the tenth market morning.",
+    "reward": {
+     "xp": 50,
+     "item": "brass tally"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "You came. Good. Sit where I can see your hand."
+     },
+     {
+      "who": "tunde",
+      "line": "Relax. If the answer no show, we go trek. Simple."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Work out the market-day cycle modulo five and name which village trades on the tenth market morning."
+     },
+     {
+      "who": "tunde",
+      "line": "We move. Next stop na food, and this time I dey pay."
+     }
+    ],
+    "decision": {
+     "prompt": "The market closes in twenty minutes and the answer is still moving. Pick a lane.",
+     "options": [
+      {
+       "id": "small",
+       "label": "Start from the smallest number and build up",
+       "line": "Start small. Big numbers hide their mistakes in the middle.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Yes. Start where you can see your own hand."
+       }
+      },
+      {
+       "id": "board",
+       "label": "Draw the whole thing on the board first",
+       "line": "Give me chalk. If I can see am, I can catch am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chalk dey. Make sure say your handwriting no confuse the witness."
+       }
+      },
+      {
+       "id": "split",
+       "label": "Split the work with Tunde",
+       "line": "You take the top half. I take the bottom. We meet in the middle.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Deal. If we disagree, we count again. No shouting."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "cycle",
+     "name": "Cycle",
+     "street": "The danfo clock on the wall has no thirteen. Eight plus nine hours later reads five, not seventeen. The wall keeps a cycle of twelve and throws the full turns away.",
+     "science": "Modular arithmetic works on a fixed cycle of size n. Two integers are congruent mod n when their difference is a multiple of n, and the remainder is the position on that cycle. In mod 12, 8 + 9 = 17, which is congruent to 5 because one full turn of 12 has passed.",
+     "apply": {
+      "prompt": "A bus leaves every 7 minutes, starting at 6:00. It is 6:45. How long until the next bus, and what are you calculating?",
+      "options": [
+       "4 minutes: 45 leaves remainder 3, so 4 minutes remain in the cycle",
+       "3 minutes: the remainder is the waiting time",
+       "7 minutes: every cycle starts again from zero"
+      ],
+      "answer": 0,
+      "why": "Buses at 6:42 and 6:49. 45 mod 7 = 3, meaning 3 minutes have passed since the last bus, so 7 - 3 = 4 minutes remain. The remainder is the position on the cycle, not always the waiting time."
+     },
+     "test": {
+      "prompt": "It is 10:00 on a 12-hour clock. What time is it 27 hours later?",
+      "options": [
+       "1:00",
+       "2:00",
+       "3:00"
+      ],
+      "answer": 0,
+      "why": "27 mod 12 = 3, so the clock moves three hours on from 10:00 to 1:00. The two full turns of twelve disappear because the clock only keeps the remainder."
+     }
+    },
+    "debrief": {
+     "giver": "The board agrees with itself now. That is all I asked for.",
+     "crew": "You see? Pressure no kill person, but e dey charge extra.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "brass tally"
    }
   },
   {
@@ -591,8 +817,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A rice seller measures with a tin that holds three quarters of a cup, and the price list is written in decimals.",
     "conflict": "A customer orders two and a half cups, the seller rounds to three, and the argument lasts until the market closes.",
     "mission": "Settle the sale exactly in fractions, then show the same amount as a decimal rounded to two significant figures.",
@@ -672,6 +898,119 @@
       "text": "Fractions are exact; decimals are usually rounded."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. LEDGER · RUN 03",
+    "name": "Fractions, Decimals and Approximations",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R1",
+    "section": "Number and Numeration",
+    "stakes": "A customer orders two and a half cups, the seller rounds to three, and the argument lasts until the market closes.",
+    "objective": "Settle the sale exactly in fractions, then show the same amount as a decimal rounded to two significant figures.",
+    "reward": {
+     "xp": 50,
+     "item": "ledger pen"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Twenty-one years I counted this yard. Tonight it counted back wrong."
+     },
+     {
+      "who": "tunde",
+      "line": "I don tell them say you dey come. Make me no look like liar."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Settle the sale exactly in fractions, then show the same amount as a decimal rounded to two significant figures."
+     },
+     {
+      "who": "tunde",
+      "line": "You see? Pressure no kill person, but e dey charge extra."
+     }
+    ],
+    "decision": {
+     "prompt": "Two answers agree and one refuses. Who do you trust?",
+     "options": [
+      {
+       "id": "fresh",
+       "label": "Test the odd answer against a fresh case",
+       "line": "Leave am. Let me test this one with a different number.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "A rule that only works once is not a rule. It is luck."
+       }
+      },
+      {
+       "id": "elder",
+       "label": "Ask the oldest trader what she remembers",
+       "line": "Mama, before this year, how did the board look?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Now you are asking properly. Memory is a witness, not a judge."
+       }
+      },
+      {
+       "id": "crew",
+       "label": "Call the crew to check it together",
+       "line": "Make all of us look. Four eyes better than one lie.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "I dey look. But if I find am first, you owe me suya."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "cut",
+     "name": "The Same Loaf",
+     "street": "Half a loaf is not a smaller bread. It is the same bread, cut, and the cut can be said three ways: one half, 0.5, fifty per cent. An approximation is when you round the price to the nearest naira because nobody carries kobo in the rain.",
+     "science": "A fraction, a decimal and a percentage are three numerals for one rational value. Converting is exact: divide numerator by denominator, or multiply by 100 for a percentage. Approximating means replacing a value with a nearby one to a stated degree of accuracy, and the error is the difference between them. Rounding rules decide the last digit kept.",
+     "apply": {
+      "prompt": "A stall sells 3/8 of a bag of rice to one customer and 0.25 of the same bag to another. How much is left?",
+      "options": [
+       "3/8",
+       "1/2",
+       "5/8"
+      ],
+      "answer": 0,
+      "why": "3/8 = 0.375 and 0.25 = 2/8, so 5/8 is sold and 3/8 remains. Converting both to eighths is what makes the comparison possible."
+     },
+     "test": {
+      "prompt": "A fare of ₦1,247 is shared equally by 8 riders, rounded to the nearest naira. What does each rider pay, and what is the rounding error?",
+      "options": [
+       "₦156, error ₦1",
+       "₦156, error ₦0.13",
+       "₦155, error ₦7"
+      ],
+      "answer": 0,
+      "why": "1247/8 = 155.875, which rounds to 156. The error is 156 - 155.875 = 0.125, about 13 kobo, not one naira. Check the arithmetic before choosing the error."
+     }
+    },
+    "debrief": {
+     "giver": "You did not just get the answer. You can defend it. Different thing.",
+     "crew": "Okay, okay. I admit it. You were right and I was loud.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "ledger pen"
    }
   },
   {
@@ -780,8 +1119,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "The grain store receipt shows a yield written as 3^7 sacks, and the clerk insists that is a typo for 37.",
     "conflict": "At that scale nobody can tell a surplus from a shortage, and the whole levy is calculated on the wrong figure.",
     "mission": "Rewrite the yield in standard form, then work out how many sacks a tenth of it would be using the laws of indices.",
@@ -861,6 +1200,119 @@
       "text": "Same base: multiply adds, divide subtracts."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. LEDGER · RUN 04",
+    "name": "Indices and Standard Form",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R1",
+    "section": "Number and Numeration",
+    "stakes": "At that scale nobody can tell a surplus from a shortage, and the whole levy is calculated on the wrong figure.",
+    "objective": "Rewrite the yield in standard form, then work out how many sacks a tenth of it would be using the laws of indices.",
+    "reward": {
+     "xp": 50,
+     "item": "market ruler"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Leave the bag. In here we weigh first and argue after."
+     },
+     {
+      "who": "tunde",
+      "line": "Chairman! You reach. I was about to start counting without you."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Rewrite the yield in standard form, then work out how many sacks a tenth of it would be using the laws of indices."
+     },
+     {
+      "who": "tunde",
+      "line": "Okay, okay. I admit it. You were right and I was loud."
+     }
+    ],
+    "decision": {
+     "prompt": "The traders are arguing loud enough to wake the goats. What is your move?",
+     "options": [
+      {
+       "id": "check",
+       "label": "Take the ledger and check every line yourself",
+       "line": "Make I check am myself. If the number no balance, I go talk.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Good. A number you did not check is just somebody's opinion."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Mama Zainab to walk you through her count",
+       "line": "Mama, show me how you counted am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Watch my hand, not my mouth. The hand is where the mistake hides."
+       }
+      },
+      {
+       "id": "delegate",
+       "label": "Let Tunde hold the crowd while you work",
+       "line": "Tunde, hold them. I dey come.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chairman, I dey hold. But make e no reach fight o."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "stack",
+     "name": "Stack",
+     "street": "Crates outside the market stack in doubling layers: 1, 2, 4, 8. Ask how tall after five layers and you multiply. Ask how many layers to reach 32 and you are running the same relationship backwards.",
+     "science": "An index records repeated multiplication: a^n means n factors of a. A logarithm asks the inverse question: log_a b is the exponent to which a must be raised to give b. They are two directions of one relationship, so a logarithm does not divide and an index does not add.",
+     "apply": {
+      "prompt": "A rumour doubles every hour. At 6 pm, 8 people know. How many know at 9 pm?",
+      "options": [
+       "64, because 8 x 2^3",
+       "24, because 8 x 3",
+       "512, because 8^3"
+      ],
+      "answer": 0,
+      "why": "Three hours pass, and each hour doubles the reach: 8 x 2 x 2 x 2 = 64. Multiplying by 3 treats doubling as adding, and 8^3 cubes the starting number instead of applying three doublings."
+     },
+     "test": {
+      "prompt": "2^k = 32. What is k, and which operation answers that question?",
+      "options": [
+       "k = 5, found with a logarithm",
+       "k = 16, found by division",
+       "k = 6, found by adding"
+      ],
+      "answer": 0,
+      "why": "2^5 = 32, so k = 5. A logarithm asks for the exponent that produces a value. Dividing 32 by 2 gives 16, which is one step of halving, not the number of factors."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the tally. A number you can prove outlives the person who shouted it.",
+     "crew": "Ah! You too sabi. Give me the pen before I forget the sweet part.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "market ruler"
    }
   },
   {
@@ -969,8 +1421,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A trader multiplies a chain of prices by hand and arrives at a total with eleven digits, then loses the paper.",
     "conflict": "Two clerks repeat the sum and get different answers, and the market refuses to open until the total is proved.",
     "mission": "Break the long product into logarithms, add them, and bring the answer back with an antilogarithm.",
@@ -1050,6 +1502,119 @@
       "text": "Logs turn multiplication into addition."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "ELEVEN DIGITS",
+    "name": "Logarithms",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R1",
+    "section": "Number and Numeration",
+    "stakes": "Two clerks repeat the sum and get different answers, and the market refuses to open until the total is proved.",
+    "objective": "Break the long product into logarithms, add them, and bring the answer back with an antilogarithm.",
+    "reward": {
+     "xp": 50,
+     "item": "chalk stub"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Come closer. What I am about to show you fits in one palm."
+     },
+     {
+      "who": "tunde",
+      "line": "See this crowd? Every single person owes me a fare and none of them agree."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Break the long product into logarithms, add them, and bring the answer back with an antilogarithm."
+     },
+     {
+      "who": "tunde",
+      "line": "Ah! You too sabi. Give me the pen before I forget the sweet part."
+     }
+    ],
+    "decision": {
+     "prompt": "The market closes in twenty minutes and the answer is still moving. Pick a lane.",
+     "options": [
+      {
+       "id": "small",
+       "label": "Start from the smallest number and build up",
+       "line": "Start small. Big numbers hide their mistakes in the middle.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Yes. Start where you can see your own hand."
+       }
+      },
+      {
+       "id": "board",
+       "label": "Draw the whole thing on the board first",
+       "line": "Give me chalk. If I can see am, I can catch am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chalk dey. Make sure say your handwriting no confuse the witness."
+       }
+      },
+      {
+       "id": "split",
+       "label": "Split the work with Tunde",
+       "line": "You take the top half. I take the bottom. We meet in the middle.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Deal. If we disagree, we count again. No shouting."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "stack",
+     "name": "Stack",
+     "street": "Crates outside the market stack in doubling layers: 1, 2, 4, 8. Ask how tall after five layers and you multiply. Ask how many layers to reach 32 and you are running the same relationship backwards.",
+     "science": "An index records repeated multiplication: a^n means n factors of a. A logarithm asks the inverse question: log_a b is the exponent to which a must be raised to give b. They are two directions of one relationship, so a logarithm does not divide and an index does not add.",
+     "apply": {
+      "prompt": "A rumour doubles every hour. At 6 pm, 8 people know. How many know at 9 pm?",
+      "options": [
+       "64, because 8 x 2^3",
+       "24, because 8 x 3",
+       "512, because 8^3"
+      ],
+      "answer": 0,
+      "why": "Three hours pass, and each hour doubles the reach: 8 x 2 x 2 x 2 = 64. Multiplying by 3 treats doubling as adding, and 8^3 cubes the starting number instead of applying three doublings."
+     },
+     "test": {
+      "prompt": "2^k = 32. What is k, and which operation answers that question?",
+      "options": [
+       "k = 5, found with a logarithm",
+       "k = 16, found by division",
+       "k = 6, found by adding"
+      ],
+      "answer": 0,
+      "why": "2^5 = 32, so k = 5. A logarithm asks for the exponent that produces a value. Dividing 32 by 2 gives 16, which is one step of halving, not the number of factors."
+     }
+    },
+    "debrief": {
+     "giver": "Go and eat. Even a ledger keeper knows when counting is finished.",
+     "crew": "Chairman, if WAEC see this one, dem go ask you question.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "chalk stub"
    }
   },
   {
@@ -1159,8 +1724,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "The market's savings club adds the same amount each week, but the record of who paid what has torn in half.",
     "conflict": "The treasurer can see only the first three entries and the last total, and the members want their money tonight.",
     "mission": "Rebuild the nth-term rule, then use the sum formula to prove the total the treasurer announced.",
@@ -1240,6 +1805,119 @@
       "text": "AP adds, GP multiplies, and both start from the first term."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. LEDGER · RUN 06",
+    "name": "Sequences and Series",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R1",
+    "section": "Number and Numeration",
+    "stakes": "The treasurer can see only the first three entries and the last total, and the members want their money tonight.",
+    "objective": "Rebuild the nth-term rule, then use the sum formula to prove the total the treasurer announced.",
+    "reward": {
+     "xp": 50,
+     "item": "brass tally"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Sit. The board is blank and the market is not."
+     },
+     {
+      "who": "tunde",
+      "line": "No be so? We solve this one, we chop tonight."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Rebuild the nth-term rule, then use the sum formula to prove the total the treasurer announced."
+     },
+     {
+      "who": "tunde",
+      "line": "Chairman, if WAEC see this one, dem go ask you question."
+     }
+    ],
+    "decision": {
+     "prompt": "Two answers agree and one refuses. Who do you trust?",
+     "options": [
+      {
+       "id": "fresh",
+       "label": "Test the odd answer against a fresh case",
+       "line": "Leave am. Let me test this one with a different number.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "A rule that only works once is not a rule. It is luck."
+       }
+      },
+      {
+       "id": "elder",
+       "label": "Ask the oldest trader what she remembers",
+       "line": "Mama, before this year, how did the board look?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Now you are asking properly. Memory is a witness, not a judge."
+       }
+      },
+      {
+       "id": "crew",
+       "label": "Call the crew to check it together",
+       "line": "Make all of us look. Four eyes better than one lie.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "I dey look. But if I find am first, you owe me suya."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "queue",
+     "name": "The Queue Rule",
+     "street": "The Nightline queue moves by a rule: two people join, then four, then six. Once you can state the rule, you can tell me who is standing at position twenty without counting twenty heads. The sum of the whole queue is a different question from the person at the end.",
+     "science": "A sequence is an ordered list generated by a rule; a series is the sum of its terms. In an arithmetic progression the difference between consecutive terms is constant, so the nth term is a + (n-1)d and the sum of n terms is n/2[2a + (n-1)d]. In a geometric progression each term is multiplied by a constant ratio r, so the nth term is ar^(n-1).",
+     "apply": {
+      "prompt": "A queue starts with 3 people and gains 4 more at each stage. How many people are in the queue at stage 10?",
+      "options": [
+       "39",
+       "43",
+       "40"
+      ],
+      "answer": 0,
+      "why": "a = 3, d = 4, so the 10th term is 3 + (10-1)4 = 3 + 36 = 39. The number of jumps is one fewer than the stage number, which is where most errors happen."
+     },
+     "test": {
+      "prompt": "A savings scheme pays ₦500 in week 1 and increases by ₦200 each week. What is the total after 6 weeks?",
+      "options": [
+       "₦6,000",
+       "₦3,600",
+       "₦5,400"
+      ],
+      "answer": 0,
+      "why": "This is an arithmetic series with a = 500, d = 200, n = 6: S = 6/2[2(500) + 5(200)] = 3(1000 + 1000) = ₦6,000. The series sum is not the same as the sixth week's payment."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Write it where the next person can check it without trusting you.",
+     "crew": "We move. Next stop na food, and this time I dey pay.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "brass tally"
    }
   },
   {
@@ -1349,8 +2027,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "Two market associations both claim the same ninety registered traders, and the register lists people twice under different spellings.",
     "conflict": "Each association wants the full levy from every name it holds, and the traders refuse to pay twice.",
     "mission": "Draw the overlap, count each trader once, and show both associations the number they may truly levy.",
@@ -1430,6 +2108,119 @@
       "text": "Fill the overlap first, then subtract outwards."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. LEDGER · RUN 07",
+    "name": "Sets and Venn Diagrams",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R1",
+    "section": "Number and Numeration",
+    "stakes": "Each association wants the full levy from every name it holds, and the traders refuse to pay twice.",
+    "objective": "Draw the overlap, count each trader once, and show both associations the number they may truly levy.",
+    "reward": {
+     "xp": 50,
+     "item": "ledger pen"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "You came. Good. Sit where I can see your hand."
+     },
+     {
+      "who": "tunde",
+      "line": "Relax. If the answer no show, we go trek. Simple."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Draw the overlap, count each trader once, and show both associations the number they may truly levy."
+     },
+     {
+      "who": "tunde",
+      "line": "We move. Next stop na food, and this time I dey pay."
+     }
+    ],
+    "decision": {
+     "prompt": "The traders are arguing loud enough to wake the goats. What is your move?",
+     "options": [
+      {
+       "id": "check",
+       "label": "Take the ledger and check every line yourself",
+       "line": "Make I check am myself. If the number no balance, I go talk.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Good. A number you did not check is just somebody's opinion."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Mama Zainab to walk you through her count",
+       "line": "Mama, show me how you counted am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Watch my hand, not my mouth. The hand is where the mistake hides."
+       }
+      },
+      {
+       "id": "delegate",
+       "label": "Let Tunde hold the crowd while you work",
+       "line": "Tunde, hold them. I dey come.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chairman, I dey hold. But make e no reach fight o."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "set",
+     "name": "Set",
+     "street": "A crew list is a set: names in, names out, and nobody counted twice. If Tunde rides with two crews, he is still one person; the overlap is where the two lists meet.",
+     "science": "A set is a collection of distinct objects. The union joins the members of both sets, the intersection keeps only the members they share, and the complement is everything outside the set. Listing a member twice does not change membership.",
+     "apply": {
+      "prompt": "Crew A = {Tunde, Zainab, Ifeoma}. Crew B = {Tunde, Sani}. Who is in the intersection, and what does it mean for the run?",
+      "options": [
+       "Tunde; the only rider on both crews",
+       "Tunde, Zainab, Ifeoma and Sani; everybody on either list",
+       "Nobody; two crews cannot share a rider"
+      ],
+      "answer": 0,
+      "why": "The intersection keeps shared members only, which is Tunde. Everyone on either list is the union, and shared membership is allowed, so the other two options misread the operation."
+     },
+     "test": {
+      "prompt": "A = {1, 2, 3} and B = {3, 4}. What is A union B?",
+      "options": [
+       "{1, 2, 3, 4}",
+       "{3}",
+       "{1, 2, 4}"
+      ],
+      "answer": 0,
+      "why": "The union gathers every distinct member: 1, 2, 3 and 4. The 3 is shared, so it is written once. {3} is the intersection, and the last option drops the shared member."
+     }
+    },
+    "debrief": {
+     "giver": "The board agrees with itself now. That is all I asked for.",
+     "crew": "You see? Pressure no kill person, but e dey charge extra.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "ledger pen"
    }
   },
   {
@@ -1538,8 +2329,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A carpenter needs the diagonal of a square door frame and refuses to trust a decimal that keeps changing.",
     "conflict": "His tape gives 1.414 for the diagonal of a unit square, but the frame is 3 units wide and the decimals drift.",
     "mission": "Keep the answer as a surd, simplify it, and give the carpenter a length he can mark exactly.",
@@ -1619,6 +2410,119 @@
       "text": "Find the biggest square inside the root, then simplify."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. LEDGER · RUN 08",
+    "name": "Surds",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R1",
+    "section": "Number and Numeration",
+    "stakes": "His tape gives 1.414 for the diagonal of a unit square, but the frame is 3 units wide and the decimals drift.",
+    "objective": "Keep the answer as a surd, simplify it, and give the carpenter a length he can mark exactly.",
+    "reward": {
+     "xp": 50,
+     "item": "market ruler"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Twenty-one years I counted this yard. Tonight it counted back wrong."
+     },
+     {
+      "who": "tunde",
+      "line": "I don tell them say you dey come. Make me no look like liar."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Keep the answer as a surd, simplify it, and give the carpenter a length he can mark exactly."
+     },
+     {
+      "who": "tunde",
+      "line": "You see? Pressure no kill person, but e dey charge extra."
+     }
+    ],
+    "decision": {
+     "prompt": "The market closes in twenty minutes and the answer is still moving. Pick a lane.",
+     "options": [
+      {
+       "id": "small",
+       "label": "Start from the smallest number and build up",
+       "line": "Start small. Big numbers hide their mistakes in the middle.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Yes. Start where you can see your own hand."
+       }
+      },
+      {
+       "id": "board",
+       "label": "Draw the whole thing on the board first",
+       "line": "Give me chalk. If I can see am, I can catch am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chalk dey. Make sure say your handwriting no confuse the witness."
+       }
+      },
+      {
+       "id": "split",
+       "label": "Split the work with Tunde",
+       "line": "You take the top half. I take the bottom. We meet in the middle.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Deal. If we disagree, we count again. No shouting."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "exact",
+     "name": "The Tile Diagonal",
+     "street": "Measure a square tile across the middle and the tape never lands on a tidy number. 1.414 is a guess that keeps going. √2 is the exact name of the length, and the exact name is what survives when the tape is put away.",
+     "science": "A surd is an irrational root, such as √2 or √3, that cannot be written as a finite fraction of integers. Its decimal expansion never terminates or repeats, so any decimal you write is an approximation. Surds are simplified by factoring out perfect squares, and expressions are rationalised by multiplying by a conjugate so the denominator becomes rational.",
+     "apply": {
+      "prompt": "Simplify √50.",
+      "options": [
+       "5√2",
+       "25√2",
+       "2√5"
+      ],
+      "answer": 0,
+      "why": "√50 = √(25 × 2) = √25 × √2 = 5√2. You take the root of the perfect square out, not the square itself."
+     },
+     "test": {
+      "prompt": "Why is 1.4142 not exactly √2?",
+      "options": [
+       "Because √2 is irrational, so no finite decimal equals it",
+       "Because 1.4142 is too small to be a square root",
+       "Because √2 is a fraction with a large denominator"
+      ],
+      "answer": 0,
+      "why": "If √2 were a finite decimal it would be rational, but squaring shows √2 cannot be a fraction of integers. So 1.4142 is a useful approximation with a small error, not the value itself."
+     }
+    },
+    "debrief": {
+     "giver": "You did not just get the answer. You can defend it. Different thing.",
+     "crew": "Okay, okay. I admit it. You were right and I was loud.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "market ruler"
    }
   },
   {
@@ -1727,8 +2631,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "Three farmers bring yams of different sizes to one stall and argue about how the money should be split.",
     "conflict": "One wants equal shares, another wants shares by baskets, and the buyer wants a single fair price for the lot.",
     "mission": "Convert every basket to the same unit, share the money by the corrected ratio, and show each farmer the working.",
@@ -1808,6 +2712,119 @@
       "text": "Ratios need the same unit before they can be shared."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. LEDGER · RUN 09",
+    "name": "Ratio, Proportion and Rates",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R1",
+    "section": "Number and Numeration",
+    "stakes": "One wants equal shares, another wants shares by baskets, and the buyer wants a single fair price for the lot.",
+    "objective": "Convert every basket to the same unit, share the money by the corrected ratio, and show each farmer the working.",
+    "reward": {
+     "xp": 50,
+     "item": "chalk stub"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Leave the bag. In here we weigh first and argue after."
+     },
+     {
+      "who": "tunde",
+      "line": "Chairman! You reach. I was about to start counting without you."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Convert every basket to the same unit, share the money by the corrected ratio, and show each farmer the working."
+     },
+     {
+      "who": "tunde",
+      "line": "Okay, okay. I admit it. You were right and I was loud."
+     }
+    ],
+    "decision": {
+     "prompt": "Two answers agree and one refuses. Who do you trust?",
+     "options": [
+      {
+       "id": "fresh",
+       "label": "Test the odd answer against a fresh case",
+       "line": "Leave am. Let me test this one with a different number.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "A rule that only works once is not a rule. It is luck."
+       }
+      },
+      {
+       "id": "elder",
+       "label": "Ask the oldest trader what she remembers",
+       "line": "Mama, before this year, how did the board look?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Now you are asking properly. Memory is a witness, not a judge."
+       }
+      },
+      {
+       "id": "crew",
+       "label": "Call the crew to check it together",
+       "line": "Make all of us look. Four eyes better than one lie.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "I dey look. But if I find am first, you owe me suya."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "trend",
+     "name": "Trend",
+     "street": "A trend is the direction a thing is going when you stop looking at one bad day and look at the whole month.",
+     "science": "On a graph, the gradient measures how fast the dependent variable changes with the independent variable. Differentiation gives the instantaneous rate of change, while integration accumulates small changes into a total. A straight line has constant gradient; a curve's gradient changes from point to point.",
+     "apply": {
+      "prompt": "A bus's distance-time graph is a straight line that gets steeper. What does the increasing steepness mean?",
+      "options": [
+       "The bus is accelerating",
+       "The bus is moving at constant speed",
+       "The bus has stopped"
+      ],
+      "answer": 0,
+      "why": "The gradient of a distance-time graph is speed. If the gradient is increasing, the speed is increasing, which is acceleration. A straight line with constant slope would mean constant speed."
+     },
+     "test": {
+      "prompt": "A function's graph is flat at a particular point. What is the gradient there?",
+      "options": [
+       "Zero",
+       "Undefined",
+       "Equal to the y-value"
+      ],
+      "answer": 0,
+      "why": "A flat tangent is horizontal, and a horizontal line has zero gradient. That is also where a smooth function can have a turning point."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the tally. A number you can prove outlives the person who shouted it.",
+     "crew": "Ah! You too sabi. Give me the pen before I forget the sweet part.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "chalk stub"
    }
   },
   {
@@ -1921,8 +2938,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A stall prices yams at x naira each and adds a fixed 200 naira for wrapping, but the receipt is written as one long unreadable line.",
     "conflict": "Customers cannot check the bill, and the stall cannot tell whether a day made a profit.",
     "mission": "Turn the receipt line into a clean expression, expand it, and factorise the profit formula so the fixed cost shows plainly.",
@@ -2002,6 +3019,119 @@
       "text": "Expand to check a factorisation, always."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. ALGEBRA · RUN 10",
+    "name": "Algebraic Expressions",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R2",
+    "section": "Algebraic Processes",
+    "stakes": "Customers cannot check the bill, and the stall cannot tell whether a day made a profit.",
+    "objective": "Turn the receipt line into a clean expression, expand it, and factorise the profit formula so the fixed cost shows plainly.",
+    "reward": {
+     "xp": 58,
+     "item": "brass tally"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Come closer. What I am about to show you fits in one palm."
+     },
+     {
+      "who": "tunde",
+      "line": "See this crowd? Every single person owes me a fare and none of them agree."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Turn the receipt line into a clean expression, expand it, and factorise the profit formula so the fixed cost shows plainly."
+     },
+     {
+      "who": "tunde",
+      "line": "Ah! You too sabi. Give me the pen before I forget the sweet part."
+     }
+    ],
+    "decision": {
+     "prompt": "The traders are arguing loud enough to wake the goats. What is your move?",
+     "options": [
+      {
+       "id": "check",
+       "label": "Take the ledger and check every line yourself",
+       "line": "Make I check am myself. If the number no balance, I go talk.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Good. A number you did not check is just somebody's opinion."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Mama Zainab to walk you through her count",
+       "line": "Mama, show me how you counted am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Watch my hand, not my mouth. The hand is where the mistake hides."
+       }
+      },
+      {
+       "id": "delegate",
+       "label": "Let Tunde hold the crowd while you work",
+       "line": "Tunde, hold them. I dey come.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chairman, I dey hold. But make e no reach fight o."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "proof",
+     "name": "Proof",
+     "street": "Proof is the difference between 'I think say' and 'I can show you'. One is a feeling; the other survives being questioned.",
+     "science": "In mathematics, a proof is a chain of valid steps from accepted facts to a conclusion. Each step must follow from the previous ones. Substituting a value back into an equation checks a candidate answer, but a general proof must hold for every value in the stated domain.",
+     "apply": {
+      "prompt": "You solve 2x + 3 = 11 and get x = 4. What is the strongest way to check it?",
+      "options": [
+       "Ask somebody else if 4 looks right",
+       "Substitute x = 4 back into the original equation",
+       "Try x = 5 and see whether it also works"
+      ],
+      "answer": 1,
+      "why": "Substitution tests the actual claim: 2(4) + 3 = 11. Trying another value does not verify the solution, and asking somebody is not a mathematical check."
+     },
+     "test": {
+      "prompt": "A student says: 'x² = 16, so x = 4.' What is missing from that reasoning?",
+      "options": [
+       "Nothing, because 4² is 16",
+       "The negative root, x = −4",
+       "A graph of the equation"
+      ],
+      "answer": 1,
+      "why": "Both 4 and −4 square to 16. Ignoring the negative root loses a valid solution, which matters for equations but not for a length."
+     }
+    },
+    "debrief": {
+     "giver": "Go and eat. Even a ledger keeper knows when counting is finished.",
+     "crew": "Chairman, if WAEC see this one, dem go ask you question.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "ledger pen"
    }
   },
   {
@@ -2111,8 +3241,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A tailor prices a job with a formula that hides the cloth cost inside it, and every customer is quoted a different total for the same work.",
     "conflict": "The apprentice cannot explain the price, so the stall loses trust and two orders are cancelled.",
     "mission": "Make the cloth cost the subject of the pricing formula, then solve for one customer's order to prove the rate.",
@@ -2192,6 +3322,119 @@
       "text": "Do the same to both sides, and undo in reverse."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. ALGEBRA · RUN 11",
+    "name": "Simple Equations and Change of Subject",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R2",
+    "section": "Algebraic Processes",
+    "stakes": "The apprentice cannot explain the price, so the stall loses trust and two orders are cancelled.",
+    "objective": "Make the cloth cost the subject of the pricing formula, then solve for one customer's order to prove the rate.",
+    "reward": {
+     "xp": 58,
+     "item": "ledger pen"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Sit. The board is blank and the market is not."
+     },
+     {
+      "who": "tunde",
+      "line": "No be so? We solve this one, we chop tonight."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Make the cloth cost the subject of the pricing formula, then solve for one customer's order to prove the rate."
+     },
+     {
+      "who": "tunde",
+      "line": "Chairman, if WAEC see this one, dem go ask you question."
+     }
+    ],
+    "decision": {
+     "prompt": "The market closes in twenty minutes and the answer is still moving. Pick a lane.",
+     "options": [
+      {
+       "id": "small",
+       "label": "Start from the smallest number and build up",
+       "line": "Start small. Big numbers hide their mistakes in the middle.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Yes. Start where you can see your own hand."
+       }
+      },
+      {
+       "id": "board",
+       "label": "Draw the whole thing on the board first",
+       "line": "Give me chalk. If I can see am, I can catch am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chalk dey. Make sure say your handwriting no confuse the witness."
+       }
+      },
+      {
+       "id": "split",
+       "label": "Split the work with Tunde",
+       "line": "You take the top half. I take the bottom. We meet in the middle.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Deal. If we disagree, we count again. No shouting."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "balance",
+     "name": "Balance",
+     "street": "Balance is not standing still. It is two pressures meeting and cancelling out while everything underneath keeps working.",
+     "science": "In chemistry, dynamic equilibrium is reached when the forward and reverse reactions happen at equal rates, so concentrations stay constant even though both reactions continue. For moments, balance means total clockwise moment equals total anticlockwise moment about a pivot.",
+     "apply": {
+      "prompt": "A stall has a heavy sack on one side and a lighter sack further out on the other. It stays level. What must be true?",
+      "options": [
+       "The two weights are equal",
+       "The moments on both sides of the pivot are equal",
+       "The heavier sack is closer to the ground"
+      ],
+      "answer": 1,
+      "why": "Moment is force times perpendicular distance from the pivot. A smaller weight further out can balance a larger weight closer in when the moments match."
+     },
+     "test": {
+      "prompt": "At equilibrium, the forward and reverse reactions have equal rates. What happens to the concentrations of reactants and products?",
+      "options": [
+       "They become equal to each other",
+       "They stay constant, though not necessarily equal",
+       "They fall to zero as the reaction stops"
+      ],
+      "answer": 1,
+      "why": "Dynamic equilibrium means constant concentrations, not equal ones, and both reactions continue. The reaction has not stopped."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Write it where the next person can check it without trusting you.",
+     "crew": "We move. Next stop na food, and this time I dey pay.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "market ruler"
    }
   },
   {
@@ -2300,8 +3543,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "Two traders buy the same two goods at the same prices but pay different totals because their receipts mix the lines up.",
     "conflict": "Nobody can recover the unit price of salt or of oil, so the cooperative cannot set a fair price for either.",
     "mission": "Write both receipts as equations, eliminate one price, and recover each unit price exactly.",
@@ -2381,6 +3624,119 @@
       "text": "Two unknowns need two facts; cancel one letter at a time."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. ALGEBRA · RUN 12",
+    "name": "Simultaneous Equations",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R2",
+    "section": "Algebraic Processes",
+    "stakes": "Nobody can recover the unit price of salt or of oil, so the cooperative cannot set a fair price for either.",
+    "objective": "Write both receipts as equations, eliminate one price, and recover each unit price exactly.",
+    "reward": {
+     "xp": 58,
+     "item": "market ruler"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "You came. Good. Sit where I can see your hand."
+     },
+     {
+      "who": "tunde",
+      "line": "Relax. If the answer no show, we go trek. Simple."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Write both receipts as equations, eliminate one price, and recover each unit price exactly."
+     },
+     {
+      "who": "tunde",
+      "line": "We move. Next stop na food, and this time I dey pay."
+     }
+    ],
+    "decision": {
+     "prompt": "Two answers agree and one refuses. Who do you trust?",
+     "options": [
+      {
+       "id": "fresh",
+       "label": "Test the odd answer against a fresh case",
+       "line": "Leave am. Let me test this one with a different number.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "A rule that only works once is not a rule. It is luck."
+       }
+      },
+      {
+       "id": "elder",
+       "label": "Ask the oldest trader what she remembers",
+       "line": "Mama, before this year, how did the board look?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Now you are asking properly. Memory is a witness, not a judge."
+       }
+      },
+      {
+       "id": "crew",
+       "label": "Call the crew to check it together",
+       "line": "Make all of us look. Four eyes better than one lie.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "I dey look. But if I find am first, you owe me suya."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "balance",
+     "name": "Balance",
+     "street": "Balance is not standing still. It is two pressures meeting and cancelling out while everything underneath keeps working.",
+     "science": "In chemistry, dynamic equilibrium is reached when the forward and reverse reactions happen at equal rates, so concentrations stay constant even though both reactions continue. For moments, balance means total clockwise moment equals total anticlockwise moment about a pivot.",
+     "apply": {
+      "prompt": "A stall has a heavy sack on one side and a lighter sack further out on the other. It stays level. What must be true?",
+      "options": [
+       "The two weights are equal",
+       "The moments on both sides of the pivot are equal",
+       "The heavier sack is closer to the ground"
+      ],
+      "answer": 1,
+      "why": "Moment is force times perpendicular distance from the pivot. A smaller weight further out can balance a larger weight closer in when the moments match."
+     },
+     "test": {
+      "prompt": "At equilibrium, the forward and reverse reactions have equal rates. What happens to the concentrations of reactants and products?",
+      "options": [
+       "They become equal to each other",
+       "They stay constant, though not necessarily equal",
+       "They fall to zero as the reaction stops"
+      ],
+      "answer": 1,
+      "why": "Dynamic equilibrium means constant concentrations, not equal ones, and both reactions continue. The reaction has not stopped."
+     }
+    },
+    "debrief": {
+     "giver": "The board agrees with itself now. That is all I asked for.",
+     "crew": "You see? Pressure no kill person, but e dey charge extra.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "chalk stub"
    }
   },
   {
@@ -2489,8 +3845,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A plot of land is twice as long as it is wide plus three metres, and its area must be exactly forty metres squared.",
     "conflict": "The surveyor guesses a width, the buyer guesses another, and the boundary dispute reaches the market elder.",
     "mission": "Model the plot as a quadratic, solve it, and give the one width that is physically possible.",
@@ -2570,6 +3926,119 @@
       "text": "Factorise first; the discriminant tells you the story."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. ALGEBRA · RUN 13",
+    "name": "Quadratic Equations",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R2",
+    "section": "Algebraic Processes",
+    "stakes": "The surveyor guesses a width, the buyer guesses another, and the boundary dispute reaches the market elder.",
+    "objective": "Model the plot as a quadratic, solve it, and give the one width that is physically possible.",
+    "reward": {
+     "xp": 58,
+     "item": "chalk stub"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Twenty-one years I counted this yard. Tonight it counted back wrong."
+     },
+     {
+      "who": "tunde",
+      "line": "I don tell them say you dey come. Make me no look like liar."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Model the plot as a quadratic, solve it, and give the one width that is physically possible."
+     },
+     {
+      "who": "tunde",
+      "line": "You see? Pressure no kill person, but e dey charge extra."
+     }
+    ],
+    "decision": {
+     "prompt": "The traders are arguing loud enough to wake the goats. What is your move?",
+     "options": [
+      {
+       "id": "check",
+       "label": "Take the ledger and check every line yourself",
+       "line": "Make I check am myself. If the number no balance, I go talk.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Good. A number you did not check is just somebody's opinion."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Mama Zainab to walk you through her count",
+       "line": "Mama, show me how you counted am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Watch my hand, not my mouth. The hand is where the mistake hides."
+       }
+      },
+      {
+       "id": "delegate",
+       "label": "Let Tunde hold the crowd while you work",
+       "line": "Tunde, hold them. I dey come.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chairman, I dey hold. But make e no reach fight o."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "proof",
+     "name": "Proof",
+     "street": "Proof is the difference between 'I think say' and 'I can show you'. One is a feeling; the other survives being questioned.",
+     "science": "In mathematics, a proof is a chain of valid steps from accepted facts to a conclusion. Each step must follow from the previous ones. Substituting a value back into an equation checks a candidate answer, but a general proof must hold for every value in the stated domain.",
+     "apply": {
+      "prompt": "You solve 2x + 3 = 11 and get x = 4. What is the strongest way to check it?",
+      "options": [
+       "Ask somebody else if 4 looks right",
+       "Substitute x = 4 back into the original equation",
+       "Try x = 5 and see whether it also works"
+      ],
+      "answer": 1,
+      "why": "Substitution tests the actual claim: 2(4) + 3 = 11. Trying another value does not verify the solution, and asking somebody is not a mathematical check."
+     },
+     "test": {
+      "prompt": "A student says: 'x² = 16, so x = 4.' What is missing from that reasoning?",
+      "options": [
+       "Nothing, because 4² is 16",
+       "The negative root, x = −4",
+       "A graph of the equation"
+      ],
+      "answer": 1,
+      "why": "Both 4 and −4 square to 16. Ignoring the negative root loses a valid solution, which matters for equations but not for a length."
+     }
+    },
+    "debrief": {
+     "giver": "You did not just get the answer. You can defend it. Different thing.",
+     "crew": "Okay, okay. I admit it. You were right and I was loud.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "brass tally"
    }
   },
   {
@@ -2679,8 +4148,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A bus operator is told the load must stay under a weight limit, but the ticket clerk sells seats without checking luggage.",
     "conflict": "On market day the bus is overloaded, the axle cracks, and the operator blames the passengers instead of the arithmetic.",
     "mission": "Write the load limit as an inequality, solve for the number of bags allowed, and post the safe number at the door.",
@@ -2760,6 +4229,119 @@
       "text": "Multiply by a negative and the arrow turns around."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. ALGEBRA · RUN 14",
+    "name": "Inequalities",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R2",
+    "section": "Algebraic Processes",
+    "stakes": "On market day the bus is overloaded, the axle cracks, and the operator blames the passengers instead of the arithmetic.",
+    "objective": "Write the load limit as an inequality, solve for the number of bags allowed, and post the safe number at the door.",
+    "reward": {
+     "xp": 58,
+     "item": "brass tally"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Leave the bag. In here we weigh first and argue after."
+     },
+     {
+      "who": "tunde",
+      "line": "Chairman! You reach. I was about to start counting without you."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Write the load limit as an inequality, solve for the number of bags allowed, and post the safe number at the door."
+     },
+     {
+      "who": "tunde",
+      "line": "Okay, okay. I admit it. You were right and I was loud."
+     }
+    ],
+    "decision": {
+     "prompt": "The market closes in twenty minutes and the answer is still moving. Pick a lane.",
+     "options": [
+      {
+       "id": "small",
+       "label": "Start from the smallest number and build up",
+       "line": "Start small. Big numbers hide their mistakes in the middle.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Yes. Start where you can see your own hand."
+       }
+      },
+      {
+       "id": "board",
+       "label": "Draw the whole thing on the board first",
+       "line": "Give me chalk. If I can see am, I can catch am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chalk dey. Make sure say your handwriting no confuse the witness."
+       }
+      },
+      {
+       "id": "split",
+       "label": "Split the work with Tunde",
+       "line": "You take the top half. I take the bottom. We meet in the middle.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Deal. If we disagree, we count again. No shouting."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "balance",
+     "name": "Balance",
+     "street": "Balance is not standing still. It is two pressures meeting and cancelling out while everything underneath keeps working.",
+     "science": "In chemistry, dynamic equilibrium is reached when the forward and reverse reactions happen at equal rates, so concentrations stay constant even though both reactions continue. For moments, balance means total clockwise moment equals total anticlockwise moment about a pivot.",
+     "apply": {
+      "prompt": "A stall has a heavy sack on one side and a lighter sack further out on the other. It stays level. What must be true?",
+      "options": [
+       "The two weights are equal",
+       "The moments on both sides of the pivot are equal",
+       "The heavier sack is closer to the ground"
+      ],
+      "answer": 1,
+      "why": "Moment is force times perpendicular distance from the pivot. A smaller weight further out can balance a larger weight closer in when the moments match."
+     },
+     "test": {
+      "prompt": "At equilibrium, the forward and reverse reactions have equal rates. What happens to the concentrations of reactants and products?",
+      "options": [
+       "They become equal to each other",
+       "They stay constant, though not necessarily equal",
+       "They fall to zero as the reaction stops"
+      ],
+      "answer": 1,
+      "why": "Dynamic equilibrium means constant concentrations, not equal ones, and both reactions continue. The reaction has not stopped."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the tally. A number you can prove outlives the person who shouted it.",
+     "crew": "Ah! You too sabi. Give me the pen before I forget the sweet part.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "ledger pen"
    }
   },
   {
@@ -2868,8 +4450,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "The market's water tank empties faster on busy days, and the caretaker cannot tell how many buckets a new pump will fill.",
     "conflict": "He buys a pump that fills twice as fast but mounts it beside a leaking pipe, and the tank still runs dry by noon.",
     "mission": "Write the filling time as a variation of pump rate and leak rate, find the constants, and predict the real filling time.",
@@ -2949,6 +4531,119 @@
       "text": "Find k first; everything else is substitution."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. ALGEBRA · RUN 15",
+    "name": "Variation",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R2",
+    "section": "Algebraic Processes",
+    "stakes": "He buys a pump that fills twice as fast but mounts it beside a leaking pipe, and the tank still runs dry by noon.",
+    "objective": "Write the filling time as a variation of pump rate and leak rate, find the constants, and predict the real filling time.",
+    "reward": {
+     "xp": 58,
+     "item": "ledger pen"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Come closer. What I am about to show you fits in one palm."
+     },
+     {
+      "who": "tunde",
+      "line": "See this crowd? Every single person owes me a fare and none of them agree."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Write the filling time as a variation of pump rate and leak rate, find the constants, and predict the real filling time."
+     },
+     {
+      "who": "tunde",
+      "line": "Ah! You too sabi. Give me the pen before I forget the sweet part."
+     }
+    ],
+    "decision": {
+     "prompt": "Two answers agree and one refuses. Who do you trust?",
+     "options": [
+      {
+       "id": "fresh",
+       "label": "Test the odd answer against a fresh case",
+       "line": "Leave am. Let me test this one with a different number.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "A rule that only works once is not a rule. It is luck."
+       }
+      },
+      {
+       "id": "elder",
+       "label": "Ask the oldest trader what she remembers",
+       "line": "Mama, before this year, how did the board look?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Now you are asking properly. Memory is a witness, not a judge."
+       }
+      },
+      {
+       "id": "crew",
+       "label": "Call the crew to check it together",
+       "line": "Make all of us look. Four eyes better than one lie.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "I dey look. But if I find am first, you owe me suya."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "balance",
+     "name": "Balance",
+     "street": "Balance is not standing still. It is two pressures meeting and cancelling out while everything underneath keeps working.",
+     "science": "In chemistry, dynamic equilibrium is reached when the forward and reverse reactions happen at equal rates, so concentrations stay constant even though both reactions continue. For moments, balance means total clockwise moment equals total anticlockwise moment about a pivot.",
+     "apply": {
+      "prompt": "A stall has a heavy sack on one side and a lighter sack further out on the other. It stays level. What must be true?",
+      "options": [
+       "The two weights are equal",
+       "The moments on both sides of the pivot are equal",
+       "The heavier sack is closer to the ground"
+      ],
+      "answer": 1,
+      "why": "Moment is force times perpendicular distance from the pivot. A smaller weight further out can balance a larger weight closer in when the moments match."
+     },
+     "test": {
+      "prompt": "At equilibrium, the forward and reverse reactions have equal rates. What happens to the concentrations of reactants and products?",
+      "options": [
+       "They become equal to each other",
+       "They stay constant, though not necessarily equal",
+       "They fall to zero as the reaction stops"
+      ],
+      "answer": 1,
+      "why": "Dynamic equilibrium means constant concentrations, not equal ones, and both reactions continue. The reaction has not stopped."
+     }
+    },
+    "debrief": {
+     "giver": "Go and eat. Even a ledger keeper knows when counting is finished.",
+     "crew": "Chairman, if WAEC see this one, dem go ask you question.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "market ruler"
    }
   },
   {
@@ -3058,8 +4753,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A granary's volume is modelled by a polynomial, and the builder needs to know whether a beam of a given length will fit exactly.",
     "conflict": "He divides the expression by hand twice, gets two different remainders, and refuses to cut the beam.",
     "mission": "Use the remainder theorem to check the length in one substitution, then test the factor to confirm the fit.",
@@ -3139,6 +4834,119 @@
       "text": "Substitute the root: the value you get is the remainder."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. ALGEBRA · RUN 16",
+    "name": "Polynomials and the Remainder Theorem",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R2",
+    "section": "Algebraic Processes",
+    "stakes": "He divides the expression by hand twice, gets two different remainders, and refuses to cut the beam.",
+    "objective": "Use the remainder theorem to check the length in one substitution, then test the factor to confirm the fit.",
+    "reward": {
+     "xp": 58,
+     "item": "market ruler"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Sit. The board is blank and the market is not."
+     },
+     {
+      "who": "tunde",
+      "line": "No be so? We solve this one, we chop tonight."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Use the remainder theorem to check the length in one substitution, then test the factor to confirm the fit."
+     },
+     {
+      "who": "tunde",
+      "line": "Chairman, if WAEC see this one, dem go ask you question."
+     }
+    ],
+    "decision": {
+     "prompt": "The traders are arguing loud enough to wake the goats. What is your move?",
+     "options": [
+      {
+       "id": "check",
+       "label": "Take the ledger and check every line yourself",
+       "line": "Make I check am myself. If the number no balance, I go talk.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Good. A number you did not check is just somebody's opinion."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Mama Zainab to walk you through her count",
+       "line": "Mama, show me how you counted am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Watch my hand, not my mouth. The hand is where the mistake hides."
+       }
+      },
+      {
+       "id": "delegate",
+       "label": "Let Tunde hold the crowd while you work",
+       "line": "Tunde, hold them. I dey come.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chairman, I dey hold. But make e no reach fight o."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "proof",
+     "name": "Proof",
+     "street": "Proof is the difference between 'I think say' and 'I can show you'. One is a feeling; the other survives being questioned.",
+     "science": "In mathematics, a proof is a chain of valid steps from accepted facts to a conclusion. Each step must follow from the previous ones. Substituting a value back into an equation checks a candidate answer, but a general proof must hold for every value in the stated domain.",
+     "apply": {
+      "prompt": "You solve 2x + 3 = 11 and get x = 4. What is the strongest way to check it?",
+      "options": [
+       "Ask somebody else if 4 looks right",
+       "Substitute x = 4 back into the original equation",
+       "Try x = 5 and see whether it also works"
+      ],
+      "answer": 1,
+      "why": "Substitution tests the actual claim: 2(4) + 3 = 11. Trying another value does not verify the solution, and asking somebody is not a mathematical check."
+     },
+     "test": {
+      "prompt": "A student says: 'x² = 16, so x = 4.' What is missing from that reasoning?",
+      "options": [
+       "Nothing, because 4² is 16",
+       "The negative root, x = −4",
+       "A graph of the equation"
+      ],
+      "answer": 1,
+      "why": "Both 4 and −4 square to 16. Ignoring the negative root loses a valid solution, which matters for equations but not for a length."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Write it where the next person can check it without trusting you.",
+     "crew": "We move. Next stop na food, and this time I dey pay.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "chalk stub"
    }
   },
   {
@@ -3247,8 +5055,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A trader plots daily sales on a scrap of paper but joins the dots with a ruler even when the pattern curves.",
     "conflict": "The straight line predicts a loss that never arrives, so the trader nearly closes a stall that is actually recovering.",
     "mission": "Draw both a straight line and a curve from the data, read the turning point, and show which model the sales actually follow.",
@@ -3328,6 +5136,119 @@
       "text": "Two points fix a line; intercepts and vertex fix a parabola."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. ALGEBRA · RUN 17",
+    "name": "Graphs of Functions",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R2",
+    "section": "Algebraic Processes",
+    "stakes": "The straight line predicts a loss that never arrives, so the trader nearly closes a stall that is actually recovering.",
+    "objective": "Draw both a straight line and a curve from the data, read the turning point, and show which model the sales actually follow.",
+    "reward": {
+     "xp": 58,
+     "item": "chalk stub"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "You came. Good. Sit where I can see your hand."
+     },
+     {
+      "who": "tunde",
+      "line": "Relax. If the answer no show, we go trek. Simple."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Draw both a straight line and a curve from the data, read the turning point, and show which model the sales actually follow."
+     },
+     {
+      "who": "tunde",
+      "line": "We move. Next stop na food, and this time I dey pay."
+     }
+    ],
+    "decision": {
+     "prompt": "The market closes in twenty minutes and the answer is still moving. Pick a lane.",
+     "options": [
+      {
+       "id": "small",
+       "label": "Start from the smallest number and build up",
+       "line": "Start small. Big numbers hide their mistakes in the middle.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Yes. Start where you can see your own hand."
+       }
+      },
+      {
+       "id": "board",
+       "label": "Draw the whole thing on the board first",
+       "line": "Give me chalk. If I can see am, I can catch am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chalk dey. Make sure say your handwriting no confuse the witness."
+       }
+      },
+      {
+       "id": "split",
+       "label": "Split the work with Tunde",
+       "line": "You take the top half. I take the bottom. We meet in the middle.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Deal. If we disagree, we count again. No shouting."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "trend",
+     "name": "Trend",
+     "street": "A trend is the direction a thing is going when you stop looking at one bad day and look at the whole month.",
+     "science": "On a graph, the gradient measures how fast the dependent variable changes with the independent variable. Differentiation gives the instantaneous rate of change, while integration accumulates small changes into a total. A straight line has constant gradient; a curve's gradient changes from point to point.",
+     "apply": {
+      "prompt": "A bus's distance-time graph is a straight line that gets steeper. What does the increasing steepness mean?",
+      "options": [
+       "The bus is accelerating",
+       "The bus is moving at constant speed",
+       "The bus has stopped"
+      ],
+      "answer": 0,
+      "why": "The gradient of a distance-time graph is speed. If the gradient is increasing, the speed is increasing, which is acceleration. A straight line with constant slope would mean constant speed."
+     },
+     "test": {
+      "prompt": "A function's graph is flat at a particular point. What is the gradient there?",
+      "options": [
+       "Zero",
+       "Undefined",
+       "Equal to the y-value"
+      ],
+      "answer": 0,
+      "why": "A flat tangent is horizontal, and a horizontal line has zero gradient. That is also where a smooth function can have a turning point."
+     }
+    },
+    "debrief": {
+     "giver": "The board agrees with itself now. That is all I asked for.",
+     "crew": "You see? Pressure no kill person, but e dey charge extra.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "brass tally"
    }
   },
   {
@@ -3438,8 +5359,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "Two market levies depend on the same two rates, and the clerk writes them as two long equations that keep getting swapped.",
     "conflict": "The levy total is wrong twice in one week, and both associations accuse the other of hiding a rate.",
     "mission": "Write the two rates as a matrix system, find the determinant, and solve for each rate without swapping a line.",
@@ -3519,6 +5440,119 @@
       "text": "Row times column, and the determinant decides solvability."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. ALGEBRA · RUN 18",
+    "name": "Matrices and Determinants",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R2",
+    "section": "Algebraic Processes",
+    "stakes": "The levy total is wrong twice in one week, and both associations accuse the other of hiding a rate.",
+    "objective": "Write the two rates as a matrix system, find the determinant, and solve for each rate without swapping a line.",
+    "reward": {
+     "xp": 58,
+     "item": "brass tally"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Twenty-one years I counted this yard. Tonight it counted back wrong."
+     },
+     {
+      "who": "tunde",
+      "line": "I don tell them say you dey come. Make me no look like liar."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Write the two rates as a matrix system, find the determinant, and solve for each rate without swapping a line."
+     },
+     {
+      "who": "tunde",
+      "line": "You see? Pressure no kill person, but e dey charge extra."
+     }
+    ],
+    "decision": {
+     "prompt": "Two answers agree and one refuses. Who do you trust?",
+     "options": [
+      {
+       "id": "fresh",
+       "label": "Test the odd answer against a fresh case",
+       "line": "Leave am. Let me test this one with a different number.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "A rule that only works once is not a rule. It is luck."
+       }
+      },
+      {
+       "id": "elder",
+       "label": "Ask the oldest trader what she remembers",
+       "line": "Mama, before this year, how did the board look?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Now you are asking properly. Memory is a witness, not a judge."
+       }
+      },
+      {
+       "id": "crew",
+       "label": "Call the crew to check it together",
+       "line": "Make all of us look. Four eyes better than one lie.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "I dey look. But if I find am first, you owe me suya."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grid",
+     "name": "Grid",
+     "street": "A grid is how a bus park works: every position has two numbers, and you cannot describe where you are with only one.",
+     "science": "Coordinates locate a point using ordered numbers, usually (x, y). Vectors have magnitude and direction and can be added component by component. A matrix is a rectangular array of numbers that can represent a transformation, and matrix multiplication combines transformations in order.",
+     "apply": {
+      "prompt": "A point moves from (2, 3) to (6, 9). What is the midpoint of its path?",
+      "options": [
+       "(4, 6)",
+       "(8, 12)",
+       "(2, 3)"
+      ],
+      "answer": 0,
+      "why": "The midpoint averages the coordinates: ((2+6)/2, (3+9)/2) = (4, 6). Adding without dividing gives the far endpoint of a doubled journey."
+     },
+     "test": {
+      "prompt": "Vector a = (3, 1) and vector b = (−1, 4). What is a + b?",
+      "options": [
+       "(2, 5)",
+       "(4, −3)",
+       "(3, 4)"
+      ],
+      "answer": 0,
+      "why": "Add corresponding components: 3 + (−1) = 2 and 1 + 4 = 5. Vectors combine by component, not by multiplying the pairs."
+     }
+    },
+    "debrief": {
+     "giver": "You did not just get the answer. You can defend it. Different thing.",
+     "crew": "Okay, okay. I admit it. You were right and I was loud.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "ledger pen"
    }
   },
   {
@@ -3627,8 +5661,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "The market's new stall block is an odd shape, and the carpenter quotes for a rectangle that does not fit the ground.",
     "conflict": "He buys timber for the rectangle, the roof overhangs one corner and leaves another open, and the first rain floods the yam stall.",
     "mission": "Measure the plot as a composite of a rectangle and a triangle, then compute the exact area and the exact timber run.",
@@ -3708,6 +5742,119 @@
       "text": "Split the shape, then add the pieces once."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. MEASURE · RUN 19",
+    "name": "Area and Perimeter of Plane Shapes",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R3",
+    "section": "Mensuration",
+    "stakes": "He buys timber for the rectangle, the roof overhangs one corner and leaves another open, and the first rain floods the yam stall.",
+    "objective": "Measure the plot as a composite of a rectangle and a triangle, then compute the exact area and the exact timber run.",
+    "reward": {
+     "xp": 66,
+     "item": "ledger pen"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Leave the bag. In here we weigh first and argue after."
+     },
+     {
+      "who": "tunde",
+      "line": "Chairman! You reach. I was about to start counting without you."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Measure the plot as a composite of a rectangle and a triangle, then compute the exact area and the exact timber run."
+     },
+     {
+      "who": "tunde",
+      "line": "Okay, okay. I admit it. You were right and I was loud."
+     }
+    ],
+    "decision": {
+     "prompt": "The traders are arguing loud enough to wake the goats. What is your move?",
+     "options": [
+      {
+       "id": "check",
+       "label": "Take the ledger and check every line yourself",
+       "line": "Make I check am myself. If the number no balance, I go talk.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Good. A number you did not check is just somebody's opinion."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Mama Zainab to walk you through her count",
+       "line": "Mama, show me how you counted am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Watch my hand, not my mouth. The hand is where the mistake hides."
+       }
+      },
+      {
+       "id": "delegate",
+       "label": "Let Tunde hold the crowd while you work",
+       "line": "Tunde, hold them. I dey come.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chairman, I dey hold. But make e no reach fight o."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "scale",
+     "name": "Scale",
+     "street": "Scale is why a small paper map can carry a whole town. Change the size, keep the proportions, and the thing still tells the truth.",
+     "science": "Scale compares a drawing or model to the real object using a ratio. In similar shapes, corresponding lengths are in the same ratio, areas are in the square of that ratio, and volumes are in its cube. Measurement is only meaningful when the unit is stated.",
+     "apply": {
+      "prompt": "A market map uses a scale of 1 cm to 5 m. Two stalls are 4 cm apart on the map. How far apart are they in the market?",
+      "options": [
+       "9 m",
+       "20 m",
+       "2 m"
+      ],
+      "answer": 1,
+      "why": "Each centimetre represents 5 m, so 4 cm represents 4 × 5 = 20 m. Adding the numbers instead of multiplying would treat the scale as a difference."
+     },
+     "test": {
+      "prompt": "Two similar rectangles have corresponding sides in the ratio 1:3. What is the ratio of their areas?",
+      "options": [
+       "1:3",
+       "1:6",
+       "1:9"
+      ],
+      "answer": 2,
+      "why": "Area scales with the square of the length ratio: (1:3)² = 1:9. The volume ratio of similar solids would be 1:27."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the tally. A number you can prove outlives the person who shouted it.",
+     "crew": "Ah! You too sabi. Give me the pen before I forget the sweet part.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "chalk stub"
    }
   },
   {
@@ -3817,8 +5964,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A fan maker cuts blades from a circle of tin, and each blade is a sector he marks by eye.",
     "conflict": "Two blades come out short, the fan wobbles, and the customer demands his money back on market day.",
     "mission": "Compute the exact arc length and sector area for the blade angle, then mark a tin template instead of guessing.",
@@ -3898,6 +6045,119 @@
       "text": "Angle over 360 is the fraction of the whole circle."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. MEASURE · RUN 20",
+    "name": "Arcs and Sectors",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R3",
+    "section": "Mensuration",
+    "stakes": "Two blades come out short, the fan wobbles, and the customer demands his money back on market day.",
+    "objective": "Compute the exact arc length and sector area for the blade angle, then mark a tin template instead of guessing.",
+    "reward": {
+     "xp": 66,
+     "item": "market ruler"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Come closer. What I am about to show you fits in one palm."
+     },
+     {
+      "who": "tunde",
+      "line": "See this crowd? Every single person owes me a fare and none of them agree."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Compute the exact arc length and sector area for the blade angle, then mark a tin template instead of guessing."
+     },
+     {
+      "who": "tunde",
+      "line": "Ah! You too sabi. Give me the pen before I forget the sweet part."
+     }
+    ],
+    "decision": {
+     "prompt": "The market closes in twenty minutes and the answer is still moving. Pick a lane.",
+     "options": [
+      {
+       "id": "small",
+       "label": "Start from the smallest number and build up",
+       "line": "Start small. Big numbers hide their mistakes in the middle.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Yes. Start where you can see your own hand."
+       }
+      },
+      {
+       "id": "board",
+       "label": "Draw the whole thing on the board first",
+       "line": "Give me chalk. If I can see am, I can catch am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chalk dey. Make sure say your handwriting no confuse the witness."
+       }
+      },
+      {
+       "id": "split",
+       "label": "Split the work with Tunde",
+       "line": "You take the top half. I take the bottom. We meet in the middle.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Deal. If we disagree, we count again. No shouting."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "scale",
+     "name": "Scale",
+     "street": "Scale is why a small paper map can carry a whole town. Change the size, keep the proportions, and the thing still tells the truth.",
+     "science": "Scale compares a drawing or model to the real object using a ratio. In similar shapes, corresponding lengths are in the same ratio, areas are in the square of that ratio, and volumes are in its cube. Measurement is only meaningful when the unit is stated.",
+     "apply": {
+      "prompt": "A market map uses a scale of 1 cm to 5 m. Two stalls are 4 cm apart on the map. How far apart are they in the market?",
+      "options": [
+       "9 m",
+       "20 m",
+       "2 m"
+      ],
+      "answer": 1,
+      "why": "Each centimetre represents 5 m, so 4 cm represents 4 × 5 = 20 m. Adding the numbers instead of multiplying would treat the scale as a difference."
+     },
+     "test": {
+      "prompt": "Two similar rectangles have corresponding sides in the ratio 1:3. What is the ratio of their areas?",
+      "options": [
+       "1:3",
+       "1:6",
+       "1:9"
+      ],
+      "answer": 2,
+      "why": "Area scales with the square of the length ratio: (1:3)² = 1:9. The volume ratio of similar solids would be 1:27."
+     }
+    },
+    "debrief": {
+     "giver": "Go and eat. Even a ledger keeper knows when counting is finished.",
+     "crew": "Chairman, if WAEC see this one, dem go ask you question.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "brass tally"
    }
   },
   {
@@ -4008,8 +6268,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A water seller buys a cylindrical drum but stores it on its side, and the volume he quotes is for an upright drum.",
     "conflict": "He overfills every customer's jerry can, runs dry before noon, and cannot understand where the water went.",
     "mission": "Compute the true volume of the drum, then work out how many litres each customer can safely receive.",
@@ -4089,6 +6349,119 @@
       "text": "Base area times height for prisms; a third of it for cones."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. MEASURE · RUN 21",
+    "name": "Surface Area and Volume of Solids",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R3",
+    "section": "Mensuration",
+    "stakes": "He overfills every customer's jerry can, runs dry before noon, and cannot understand where the water went.",
+    "objective": "Compute the true volume of the drum, then work out how many litres each customer can safely receive.",
+    "reward": {
+     "xp": 66,
+     "item": "chalk stub"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Sit. The board is blank and the market is not."
+     },
+     {
+      "who": "tunde",
+      "line": "No be so? We solve this one, we chop tonight."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Compute the true volume of the drum, then work out how many litres each customer can safely receive."
+     },
+     {
+      "who": "tunde",
+      "line": "Chairman, if WAEC see this one, dem go ask you question."
+     }
+    ],
+    "decision": {
+     "prompt": "Two answers agree and one refuses. Who do you trust?",
+     "options": [
+      {
+       "id": "fresh",
+       "label": "Test the odd answer against a fresh case",
+       "line": "Leave am. Let me test this one with a different number.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "A rule that only works once is not a rule. It is luck."
+       }
+      },
+      {
+       "id": "elder",
+       "label": "Ask the oldest trader what she remembers",
+       "line": "Mama, before this year, how did the board look?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Now you are asking properly. Memory is a witness, not a judge."
+       }
+      },
+      {
+       "id": "crew",
+       "label": "Call the crew to check it together",
+       "line": "Make all of us look. Four eyes better than one lie.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "I dey look. But if I find am first, you owe me suya."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "scale",
+     "name": "Scale",
+     "street": "Scale is why a small paper map can carry a whole town. Change the size, keep the proportions, and the thing still tells the truth.",
+     "science": "Scale compares a drawing or model to the real object using a ratio. In similar shapes, corresponding lengths are in the same ratio, areas are in the square of that ratio, and volumes are in its cube. Measurement is only meaningful when the unit is stated.",
+     "apply": {
+      "prompt": "A market map uses a scale of 1 cm to 5 m. Two stalls are 4 cm apart on the map. How far apart are they in the market?",
+      "options": [
+       "9 m",
+       "20 m",
+       "2 m"
+      ],
+      "answer": 1,
+      "why": "Each centimetre represents 5 m, so 4 cm represents 4 × 5 = 20 m. Adding the numbers instead of multiplying would treat the scale as a difference."
+     },
+     "test": {
+      "prompt": "Two similar rectangles have corresponding sides in the ratio 1:3. What is the ratio of their areas?",
+      "options": [
+       "1:3",
+       "1:6",
+       "1:9"
+      ],
+      "answer": 2,
+      "why": "Area scales with the square of the length ratio: (1:3)² = 1:9. The volume ratio of similar solids would be 1:27."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Write it where the next person can check it without trusting you.",
+     "crew": "We move. Next stop na food, and this time I dey pay.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "ledger pen"
    }
   },
   {
@@ -4197,8 +6570,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A bricklayer lays a hexagonal grain store by eye, and the last wall does not meet the first.",
     "conflict": "The gap grows with every course, and by the fourth row the roof beams will not sit.",
     "mission": "Compute the true interior angle of a regular hexagon, then set a mitre guide to that angle for every corner.",
@@ -4278,6 +6651,119 @@
       "text": "Turns add to 360; polygon interiors add (n − 2)×180."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. ANGLES · RUN 22",
+    "name": "Angles and Polygons",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R4",
+    "section": "Plane Geometry",
+    "stakes": "The gap grows with every course, and by the fourth row the roof beams will not sit.",
+    "objective": "Compute the true interior angle of a regular hexagon, then set a mitre guide to that angle for every corner.",
+    "reward": {
+     "xp": 74,
+     "item": "brass tally"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "You came. Good. Sit where I can see your hand."
+     },
+     {
+      "who": "tunde",
+      "line": "Relax. If the answer no show, we go trek. Simple."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Compute the true interior angle of a regular hexagon, then set a mitre guide to that angle for every corner."
+     },
+     {
+      "who": "tunde",
+      "line": "We move. Next stop na food, and this time I dey pay."
+     }
+    ],
+    "decision": {
+     "prompt": "The traders are arguing loud enough to wake the goats. What is your move?",
+     "options": [
+      {
+       "id": "check",
+       "label": "Take the ledger and check every line yourself",
+       "line": "Make I check am myself. If the number no balance, I go talk.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Good. A number you did not check is just somebody's opinion."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Mama Zainab to walk you through her count",
+       "line": "Mama, show me how you counted am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Watch my hand, not my mouth. The hand is where the mistake hides."
+       }
+      },
+      {
+       "id": "delegate",
+       "label": "Let Tunde hold the crowd while you work",
+       "line": "Tunde, hold them. I dey come.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chairman, I dey hold. But make e no reach fight o."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "angle",
+     "name": "Angle",
+     "street": "An angle is how much somebody has turned, not how far they have travelled. Two people can walk the same distance and end up facing completely different directions.",
+     "science": "An angle measures the turn between two lines meeting at a point, in degrees or radians. Angles on a straight line add to 180°, angles at a point add to 360°, and the interior angles of a triangle add to 180°. Bearings are measured clockwise from north.",
+     "apply": {
+      "prompt": "A mast stands 20 m from you and rises vertically. You look up at its top. Which trigonometric ratio connects the height, the distance and the angle of elevation?",
+      "options": [
+       "Sine, because it uses the hypotenuse",
+       "Tangent, because it compares opposite and adjacent sides",
+       "Cosine, because it compares adjacent and hypotenuse"
+      ],
+      "answer": 1,
+      "why": "The height is opposite the angle and the ground distance is adjacent, so tan θ = opposite/adjacent. Sine would need the sloping line of sight."
+     },
+     "test": {
+      "prompt": "A triangle has angles of 48° and 67°. What is the third angle?",
+      "options": [
+       "65°",
+       "75°",
+       "115°"
+      ],
+      "answer": 0,
+      "why": "Angles in a triangle add to 180°. 180 − 48 − 67 = 65°. Subtracting from 360 would be for angles at a point."
+     }
+    },
+    "debrief": {
+     "giver": "The board agrees with itself now. That is all I asked for.",
+     "crew": "You see? Pressure no kill person, but e dey charge extra.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "chalk stub"
    }
   },
   {
@@ -4387,8 +6873,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A well digger builds a circular wall and needs to know where a straight support beam will meet it safely.",
     "conflict": "He sets the beam at an angle that looks square, but the wall cracks at the contact point and the well is condemned.",
     "mission": "Use the tangent-radius theorem to find the true right angle, then mark the contact points before cutting the beam.",
@@ -4468,6 +6954,119 @@
       "text": "Centre angle doubles the rim; opposite cyclic angles sum to 180."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. ANGLES · RUN 23",
+    "name": "Circle Theorems",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R4",
+    "section": "Plane Geometry",
+    "stakes": "He sets the beam at an angle that looks square, but the wall cracks at the contact point and the well is condemned.",
+    "objective": "Use the tangent-radius theorem to find the true right angle, then mark the contact points before cutting the beam.",
+    "reward": {
+     "xp": 74,
+     "item": "ledger pen"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Twenty-one years I counted this yard. Tonight it counted back wrong."
+     },
+     {
+      "who": "tunde",
+      "line": "I don tell them say you dey come. Make me no look like liar."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Use the tangent-radius theorem to find the true right angle, then mark the contact points before cutting the beam."
+     },
+     {
+      "who": "tunde",
+      "line": "You see? Pressure no kill person, but e dey charge extra."
+     }
+    ],
+    "decision": {
+     "prompt": "The market closes in twenty minutes and the answer is still moving. Pick a lane.",
+     "options": [
+      {
+       "id": "small",
+       "label": "Start from the smallest number and build up",
+       "line": "Start small. Big numbers hide their mistakes in the middle.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Yes. Start where you can see your own hand."
+       }
+      },
+      {
+       "id": "board",
+       "label": "Draw the whole thing on the board first",
+       "line": "Give me chalk. If I can see am, I can catch am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chalk dey. Make sure say your handwriting no confuse the witness."
+       }
+      },
+      {
+       "id": "split",
+       "label": "Split the work with Tunde",
+       "line": "You take the top half. I take the bottom. We meet in the middle.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Deal. If we disagree, we count again. No shouting."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "angle",
+     "name": "Angle",
+     "street": "An angle is how much somebody has turned, not how far they have travelled. Two people can walk the same distance and end up facing completely different directions.",
+     "science": "An angle measures the turn between two lines meeting at a point, in degrees or radians. Angles on a straight line add to 180°, angles at a point add to 360°, and the interior angles of a triangle add to 180°. Bearings are measured clockwise from north.",
+     "apply": {
+      "prompt": "A mast stands 20 m from you and rises vertically. You look up at its top. Which trigonometric ratio connects the height, the distance and the angle of elevation?",
+      "options": [
+       "Sine, because it uses the hypotenuse",
+       "Tangent, because it compares opposite and adjacent sides",
+       "Cosine, because it compares adjacent and hypotenuse"
+      ],
+      "answer": 1,
+      "why": "The height is opposite the angle and the ground distance is adjacent, so tan θ = opposite/adjacent. Sine would need the sloping line of sight."
+     },
+     "test": {
+      "prompt": "A triangle has angles of 48° and 67°. What is the third angle?",
+      "options": [
+       "65°",
+       "75°",
+       "115°"
+      ],
+      "answer": 0,
+      "why": "Angles in a triangle add to 180°. 180 − 48 − 67 = 65°. Subtracting from 360 would be for angles at a point."
+     }
+    },
+    "debrief": {
+     "giver": "You did not just get the answer. You can defend it. Different thing.",
+     "crew": "Okay, okay. I admit it. You were right and I was loud.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "brass tally"
    }
   },
   {
@@ -4577,8 +7176,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A surveyor cannot reach the far bank of the river, so he cannot measure the width of the land he must value.",
     "conflict": "He paces out guesses, his two valuations differ by half, and the landowner refuses to sign.",
     "mission": "Set two similar triangles on the near bank, measure the shadow lengths, and compute the unreachable distance exactly.",
@@ -4658,6 +7257,119 @@
       "text": "Lengths scale by k; areas scale by k squared."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. ANGLES · RUN 24",
+    "name": "Similarity and Congruence",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R4",
+    "section": "Plane Geometry",
+    "stakes": "He paces out guesses, his two valuations differ by half, and the landowner refuses to sign.",
+    "objective": "Set two similar triangles on the near bank, measure the shadow lengths, and compute the unreachable distance exactly.",
+    "reward": {
+     "xp": 74,
+     "item": "market ruler"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Leave the bag. In here we weigh first and argue after."
+     },
+     {
+      "who": "tunde",
+      "line": "Chairman! You reach. I was about to start counting without you."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Set two similar triangles on the near bank, measure the shadow lengths, and compute the unreachable distance exactly."
+     },
+     {
+      "who": "tunde",
+      "line": "Okay, okay. I admit it. You were right and I was loud."
+     }
+    ],
+    "decision": {
+     "prompt": "Two answers agree and one refuses. Who do you trust?",
+     "options": [
+      {
+       "id": "fresh",
+       "label": "Test the odd answer against a fresh case",
+       "line": "Leave am. Let me test this one with a different number.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "A rule that only works once is not a rule. It is luck."
+       }
+      },
+      {
+       "id": "elder",
+       "label": "Ask the oldest trader what she remembers",
+       "line": "Mama, before this year, how did the board look?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Now you are asking properly. Memory is a witness, not a judge."
+       }
+      },
+      {
+       "id": "crew",
+       "label": "Call the crew to check it together",
+       "line": "Make all of us look. Four eyes better than one lie.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "I dey look. But if I find am first, you owe me suya."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "scale",
+     "name": "Scale",
+     "street": "Scale is why a small paper map can carry a whole town. Change the size, keep the proportions, and the thing still tells the truth.",
+     "science": "Scale compares a drawing or model to the real object using a ratio. In similar shapes, corresponding lengths are in the same ratio, areas are in the square of that ratio, and volumes are in its cube. Measurement is only meaningful when the unit is stated.",
+     "apply": {
+      "prompt": "A market map uses a scale of 1 cm to 5 m. Two stalls are 4 cm apart on the map. How far apart are they in the market?",
+      "options": [
+       "9 m",
+       "20 m",
+       "2 m"
+      ],
+      "answer": 1,
+      "why": "Each centimetre represents 5 m, so 4 cm represents 4 × 5 = 20 m. Adding the numbers instead of multiplying would treat the scale as a difference."
+     },
+     "test": {
+      "prompt": "Two similar rectangles have corresponding sides in the ratio 1:3. What is the ratio of their areas?",
+      "options": [
+       "1:3",
+       "1:6",
+       "1:9"
+      ],
+      "answer": 2,
+      "why": "Area scales with the square of the length ratio: (1:3)² = 1:9. The volume ratio of similar solids would be 1:27."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the tally. A number you can prove outlives the person who shouted it.",
+     "crew": "Ah! You too sabi. Give me the pen before I forget the sweet part.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "ledger pen"
    }
   },
   {
@@ -4767,8 +7479,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A new market road must run square to the existing highway, but the surveyor marks it by sight and the junction is skewed.",
     "conflict": "Carts catch at the corner, and the road engineer refuses to tarmac a junction that is not perpendicular.",
     "mission": "Find the highway's gradient from two pegs, compute the perpendicular gradient, and set the new road at the true right angle.",
@@ -4848,6 +7560,119 @@
       "text": "Perpendicular gradients are negative reciprocals."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. GRID · RUN 25",
+    "name": "Coordinate Geometry of Straight Lines",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R5",
+    "section": "Coordinate Geometry",
+    "stakes": "Carts catch at the corner, and the road engineer refuses to tarmac a junction that is not perpendicular.",
+    "objective": "Find the highway's gradient from two pegs, compute the perpendicular gradient, and set the new road at the true right angle.",
+    "reward": {
+     "xp": 82,
+     "item": "chalk stub"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Come closer. What I am about to show you fits in one palm."
+     },
+     {
+      "who": "tunde",
+      "line": "See this crowd? Every single person owes me a fare and none of them agree."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Find the highway's gradient from two pegs, compute the perpendicular gradient, and set the new road at the true right angle."
+     },
+     {
+      "who": "tunde",
+      "line": "Ah! You too sabi. Give me the pen before I forget the sweet part."
+     }
+    ],
+    "decision": {
+     "prompt": "The traders are arguing loud enough to wake the goats. What is your move?",
+     "options": [
+      {
+       "id": "check",
+       "label": "Take the ledger and check every line yourself",
+       "line": "Make I check am myself. If the number no balance, I go talk.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Good. A number you did not check is just somebody's opinion."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Mama Zainab to walk you through her count",
+       "line": "Mama, show me how you counted am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Watch my hand, not my mouth. The hand is where the mistake hides."
+       }
+      },
+      {
+       "id": "delegate",
+       "label": "Let Tunde hold the crowd while you work",
+       "line": "Tunde, hold them. I dey come.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chairman, I dey hold. But make e no reach fight o."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grid",
+     "name": "Grid",
+     "street": "A grid is how a bus park works: every position has two numbers, and you cannot describe where you are with only one.",
+     "science": "Coordinates locate a point using ordered numbers, usually (x, y). Vectors have magnitude and direction and can be added component by component. A matrix is a rectangular array of numbers that can represent a transformation, and matrix multiplication combines transformations in order.",
+     "apply": {
+      "prompt": "A point moves from (2, 3) to (6, 9). What is the midpoint of its path?",
+      "options": [
+       "(4, 6)",
+       "(8, 12)",
+       "(2, 3)"
+      ],
+      "answer": 0,
+      "why": "The midpoint averages the coordinates: ((2+6)/2, (3+9)/2) = (4, 6). Adding without dividing gives the far endpoint of a doubled journey."
+     },
+     "test": {
+      "prompt": "Vector a = (3, 1) and vector b = (−1, 4). What is a + b?",
+      "options": [
+       "(2, 5)",
+       "(4, −3)",
+       "(3, 4)"
+      ],
+      "answer": 0,
+      "why": "Add corresponding components: 3 + (−1) = 2 and 1 + 4 = 5. Vectors combine by component, not by multiplying the pairs."
+     }
+    },
+    "debrief": {
+     "giver": "Go and eat. Even a ledger keeper knows when counting is finished.",
+     "crew": "Chairman, if WAEC see this one, dem go ask you question.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "chalk stub"
    }
   },
   {
@@ -4956,8 +7781,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A courier is paid by distance but measures with a ruler laid along the axes, so every delivery is overstated.",
     "conflict": "The market committee catches the inflated bills but cannot prove the correct distances without a map.",
     "mission": "Mark the stalls as coordinates, compute true straight-line distances, and show the courier the corrected invoices.",
@@ -5037,6 +7862,119 @@
       "text": "Gaps become a right triangle; average for the middle."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. GRID · RUN 26",
+    "name": "Distance and Midpoint",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R5",
+    "section": "Coordinate Geometry",
+    "stakes": "The market committee catches the inflated bills but cannot prove the correct distances without a map.",
+    "objective": "Mark the stalls as coordinates, compute true straight-line distances, and show the courier the corrected invoices.",
+    "reward": {
+     "xp": 82,
+     "item": "brass tally"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Sit. The board is blank and the market is not."
+     },
+     {
+      "who": "tunde",
+      "line": "No be so? We solve this one, we chop tonight."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Mark the stalls as coordinates, compute true straight-line distances, and show the courier the corrected invoices."
+     },
+     {
+      "who": "tunde",
+      "line": "Chairman, if WAEC see this one, dem go ask you question."
+     }
+    ],
+    "decision": {
+     "prompt": "The market closes in twenty minutes and the answer is still moving. Pick a lane.",
+     "options": [
+      {
+       "id": "small",
+       "label": "Start from the smallest number and build up",
+       "line": "Start small. Big numbers hide their mistakes in the middle.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Yes. Start where you can see your own hand."
+       }
+      },
+      {
+       "id": "board",
+       "label": "Draw the whole thing on the board first",
+       "line": "Give me chalk. If I can see am, I can catch am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chalk dey. Make sure say your handwriting no confuse the witness."
+       }
+      },
+      {
+       "id": "split",
+       "label": "Split the work with Tunde",
+       "line": "You take the top half. I take the bottom. We meet in the middle.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Deal. If we disagree, we count again. No shouting."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grid",
+     "name": "Grid",
+     "street": "A grid is how a bus park works: every position has two numbers, and you cannot describe where you are with only one.",
+     "science": "Coordinates locate a point using ordered numbers, usually (x, y). Vectors have magnitude and direction and can be added component by component. A matrix is a rectangular array of numbers that can represent a transformation, and matrix multiplication combines transformations in order.",
+     "apply": {
+      "prompt": "A point moves from (2, 3) to (6, 9). What is the midpoint of its path?",
+      "options": [
+       "(4, 6)",
+       "(8, 12)",
+       "(2, 3)"
+      ],
+      "answer": 0,
+      "why": "The midpoint averages the coordinates: ((2+6)/2, (3+9)/2) = (4, 6). Adding without dividing gives the far endpoint of a doubled journey."
+     },
+     "test": {
+      "prompt": "Vector a = (3, 1) and vector b = (−1, 4). What is a + b?",
+      "options": [
+       "(2, 5)",
+       "(4, −3)",
+       "(3, 4)"
+      ],
+      "answer": 0,
+      "why": "Add corresponding components: 3 + (−1) = 2 and 1 + 4 = 5. Vectors combine by component, not by multiplying the pairs."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Write it where the next person can check it without trusting you.",
+     "crew": "We move. Next stop na food, and this time I dey pay.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "brass tally"
    }
   },
   {
@@ -5146,8 +8084,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A radio mast on the ridge needs a guy wire, and the fitter has a wire cut for the wrong angle.",
     "conflict": "The first wire is too short, the second too long, and the mast leans while the station is off air.",
     "mission": "Use the mast height and the angle at the ground to compute the exact wire length, then cut once.",
@@ -5227,6 +8165,119 @@
       "text": "SOH CAH TOA picks the ratio; the angle picks the shape."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. BEARING · RUN 27",
+    "name": "Trigonometric Ratios",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R6",
+    "section": "Trigonometry",
+    "stakes": "The first wire is too short, the second too long, and the mast leans while the station is off air.",
+    "objective": "Use the mast height and the angle at the ground to compute the exact wire length, then cut once.",
+    "reward": {
+     "xp": 90,
+     "item": "ledger pen"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "You came. Good. Sit where I can see your hand."
+     },
+     {
+      "who": "tunde",
+      "line": "Relax. If the answer no show, we go trek. Simple."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Use the mast height and the angle at the ground to compute the exact wire length, then cut once."
+     },
+     {
+      "who": "tunde",
+      "line": "We move. Next stop na food, and this time I dey pay."
+     }
+    ],
+    "decision": {
+     "prompt": "Two answers agree and one refuses. Who do you trust?",
+     "options": [
+      {
+       "id": "fresh",
+       "label": "Test the odd answer against a fresh case",
+       "line": "Leave am. Let me test this one with a different number.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "A rule that only works once is not a rule. It is luck."
+       }
+      },
+      {
+       "id": "elder",
+       "label": "Ask the oldest trader what she remembers",
+       "line": "Mama, before this year, how did the board look?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Now you are asking properly. Memory is a witness, not a judge."
+       }
+      },
+      {
+       "id": "crew",
+       "label": "Call the crew to check it together",
+       "line": "Make all of us look. Four eyes better than one lie.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "I dey look. But if I find am first, you owe me suya."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "angle",
+     "name": "Angle",
+     "street": "An angle is how much somebody has turned, not how far they have travelled. Two people can walk the same distance and end up facing completely different directions.",
+     "science": "An angle measures the turn between two lines meeting at a point, in degrees or radians. Angles on a straight line add to 180°, angles at a point add to 360°, and the interior angles of a triangle add to 180°. Bearings are measured clockwise from north.",
+     "apply": {
+      "prompt": "A mast stands 20 m from you and rises vertically. You look up at its top. Which trigonometric ratio connects the height, the distance and the angle of elevation?",
+      "options": [
+       "Sine, because it uses the hypotenuse",
+       "Tangent, because it compares opposite and adjacent sides",
+       "Cosine, because it compares adjacent and hypotenuse"
+      ],
+      "answer": 1,
+      "why": "The height is opposite the angle and the ground distance is adjacent, so tan θ = opposite/adjacent. Sine would need the sloping line of sight."
+     },
+     "test": {
+      "prompt": "A triangle has angles of 48° and 67°. What is the third angle?",
+      "options": [
+       "65°",
+       "75°",
+       "115°"
+      ],
+      "answer": 0,
+      "why": "Angles in a triangle add to 180°. 180 − 48 − 67 = 65°. Subtracting from 360 would be for angles at a point."
+     }
+    },
+    "debrief": {
+     "giver": "The board agrees with itself now. That is all I asked for.",
+     "crew": "You see? Pressure no kill person, but e dey charge extra.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "market ruler"
    }
   },
   {
@@ -5338,8 +8389,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "Two roads leave the market at an angle nobody measured, and the distance between two villages on those roads is disputed.",
     "conflict": "Each village paces the distance along the roads, adds the numbers, and claims a total that is too large.",
     "mission": "Measure the two road lengths and the included angle, then use the cosine rule to find the true straight-line distance.",
@@ -5419,6 +8470,119 @@
       "text": "Sine needs a matching pair; cosine needs the angle between."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. BEARING · RUN 28",
+    "name": "Sine and Cosine Rules",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R6",
+    "section": "Trigonometry",
+    "stakes": "Each village paces the distance along the roads, adds the numbers, and claims a total that is too large.",
+    "objective": "Measure the two road lengths and the included angle, then use the cosine rule to find the true straight-line distance.",
+    "reward": {
+     "xp": 90,
+     "item": "market ruler"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Twenty-one years I counted this yard. Tonight it counted back wrong."
+     },
+     {
+      "who": "tunde",
+      "line": "I don tell them say you dey come. Make me no look like liar."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Measure the two road lengths and the included angle, then use the cosine rule to find the true straight-line distance."
+     },
+     {
+      "who": "tunde",
+      "line": "You see? Pressure no kill person, but e dey charge extra."
+     }
+    ],
+    "decision": {
+     "prompt": "The traders are arguing loud enough to wake the goats. What is your move?",
+     "options": [
+      {
+       "id": "check",
+       "label": "Take the ledger and check every line yourself",
+       "line": "Make I check am myself. If the number no balance, I go talk.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Good. A number you did not check is just somebody's opinion."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Mama Zainab to walk you through her count",
+       "line": "Mama, show me how you counted am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Watch my hand, not my mouth. The hand is where the mistake hides."
+       }
+      },
+      {
+       "id": "delegate",
+       "label": "Let Tunde hold the crowd while you work",
+       "line": "Tunde, hold them. I dey come.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chairman, I dey hold. But make e no reach fight o."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "angle",
+     "name": "Angle",
+     "street": "An angle is how much somebody has turned, not how far they have travelled. Two people can walk the same distance and end up facing completely different directions.",
+     "science": "An angle measures the turn between two lines meeting at a point, in degrees or radians. Angles on a straight line add to 180°, angles at a point add to 360°, and the interior angles of a triangle add to 180°. Bearings are measured clockwise from north.",
+     "apply": {
+      "prompt": "A mast stands 20 m from you and rises vertically. You look up at its top. Which trigonometric ratio connects the height, the distance and the angle of elevation?",
+      "options": [
+       "Sine, because it uses the hypotenuse",
+       "Tangent, because it compares opposite and adjacent sides",
+       "Cosine, because it compares adjacent and hypotenuse"
+      ],
+      "answer": 1,
+      "why": "The height is opposite the angle and the ground distance is adjacent, so tan θ = opposite/adjacent. Sine would need the sloping line of sight."
+     },
+     "test": {
+      "prompt": "A triangle has angles of 48° and 67°. What is the third angle?",
+      "options": [
+       "65°",
+       "75°",
+       "115°"
+      ],
+      "answer": 0,
+      "why": "Angles in a triangle add to 180°. 180 − 48 − 67 = 65°. Subtracting from 360 would be for angles at a point."
+     }
+    },
+    "debrief": {
+     "giver": "You did not just get the answer. You can defend it. Different thing.",
+     "crew": "Okay, okay. I admit it. You were right and I was loud.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "chalk stub"
    }
   },
   {
@@ -5528,8 +8692,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A new water tank must be tall enough to feed the market taps, but nobody can climb it to measure.",
     "conflict": "The plumber guesses, installs a tank that is too low, and half the taps run dry at the busiest hour.",
     "mission": "Stand a measured distance away, read the angle of elevation to the tank top, and compute the true height.",
@@ -5609,6 +8773,119 @@
       "text": "Draw the horizontal first; the rest is a right triangle."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. BEARING · RUN 29",
+    "name": "Angles of Elevation and Depression",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R6",
+    "section": "Trigonometry",
+    "stakes": "The plumber guesses, installs a tank that is too low, and half the taps run dry at the busiest hour.",
+    "objective": "Stand a measured distance away, read the angle of elevation to the tank top, and compute the true height.",
+    "reward": {
+     "xp": 90,
+     "item": "chalk stub"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Leave the bag. In here we weigh first and argue after."
+     },
+     {
+      "who": "tunde",
+      "line": "Chairman! You reach. I was about to start counting without you."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Stand a measured distance away, read the angle of elevation to the tank top, and compute the true height."
+     },
+     {
+      "who": "tunde",
+      "line": "Okay, okay. I admit it. You were right and I was loud."
+     }
+    ],
+    "decision": {
+     "prompt": "The market closes in twenty minutes and the answer is still moving. Pick a lane.",
+     "options": [
+      {
+       "id": "small",
+       "label": "Start from the smallest number and build up",
+       "line": "Start small. Big numbers hide their mistakes in the middle.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Yes. Start where you can see your own hand."
+       }
+      },
+      {
+       "id": "board",
+       "label": "Draw the whole thing on the board first",
+       "line": "Give me chalk. If I can see am, I can catch am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chalk dey. Make sure say your handwriting no confuse the witness."
+       }
+      },
+      {
+       "id": "split",
+       "label": "Split the work with Tunde",
+       "line": "You take the top half. I take the bottom. We meet in the middle.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Deal. If we disagree, we count again. No shouting."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "angle",
+     "name": "Angle",
+     "street": "An angle is how much somebody has turned, not how far they have travelled. Two people can walk the same distance and end up facing completely different directions.",
+     "science": "An angle measures the turn between two lines meeting at a point, in degrees or radians. Angles on a straight line add to 180°, angles at a point add to 360°, and the interior angles of a triangle add to 180°. Bearings are measured clockwise from north.",
+     "apply": {
+      "prompt": "A mast stands 20 m from you and rises vertically. You look up at its top. Which trigonometric ratio connects the height, the distance and the angle of elevation?",
+      "options": [
+       "Sine, because it uses the hypotenuse",
+       "Tangent, because it compares opposite and adjacent sides",
+       "Cosine, because it compares adjacent and hypotenuse"
+      ],
+      "answer": 1,
+      "why": "The height is opposite the angle and the ground distance is adjacent, so tan θ = opposite/adjacent. Sine would need the sloping line of sight."
+     },
+     "test": {
+      "prompt": "A triangle has angles of 48° and 67°. What is the third angle?",
+      "options": [
+       "65°",
+       "75°",
+       "115°"
+      ],
+      "answer": 0,
+      "why": "Angles in a triangle add to 180°. 180 − 48 − 67 = 65°. Subtracting from 360 would be for angles at a point."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the tally. A number you can prove outlives the person who shouted it.",
+     "crew": "Ah! You too sabi. Give me the pen before I forget the sweet part.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "brass tally"
    }
   },
   {
@@ -5719,8 +8996,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A fisherman follows a compass bearing to a new fishing ground but returns by the same bearing instead of the back bearing.",
     "conflict": "He ends up further from home each trip, burns fuel, and blames the compass.",
     "mission": "Plot his two legs on a sketch, compute the back bearing, and show him the route that actually brings him home.",
@@ -5800,6 +9077,119 @@
       "text": "Clockwise from north, three figures, and back bearing adds 180."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. BEARING · RUN 30",
+    "name": "Bearings",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R6",
+    "section": "Trigonometry",
+    "stakes": "He ends up further from home each trip, burns fuel, and blames the compass.",
+    "objective": "Plot his two legs on a sketch, compute the back bearing, and show him the route that actually brings him home.",
+    "reward": {
+     "xp": 90,
+     "item": "brass tally"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Come closer. What I am about to show you fits in one palm."
+     },
+     {
+      "who": "tunde",
+      "line": "See this crowd? Every single person owes me a fare and none of them agree."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Plot his two legs on a sketch, compute the back bearing, and show him the route that actually brings him home."
+     },
+     {
+      "who": "tunde",
+      "line": "Ah! You too sabi. Give me the pen before I forget the sweet part."
+     }
+    ],
+    "decision": {
+     "prompt": "Two answers agree and one refuses. Who do you trust?",
+     "options": [
+      {
+       "id": "fresh",
+       "label": "Test the odd answer against a fresh case",
+       "line": "Leave am. Let me test this one with a different number.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "A rule that only works once is not a rule. It is luck."
+       }
+      },
+      {
+       "id": "elder",
+       "label": "Ask the oldest trader what she remembers",
+       "line": "Mama, before this year, how did the board look?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Now you are asking properly. Memory is a witness, not a judge."
+       }
+      },
+      {
+       "id": "crew",
+       "label": "Call the crew to check it together",
+       "line": "Make all of us look. Four eyes better than one lie.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "I dey look. But if I find am first, you owe me suya."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "angle",
+     "name": "Angle",
+     "street": "An angle is how much somebody has turned, not how far they have travelled. Two people can walk the same distance and end up facing completely different directions.",
+     "science": "An angle measures the turn between two lines meeting at a point, in degrees or radians. Angles on a straight line add to 180°, angles at a point add to 360°, and the interior angles of a triangle add to 180°. Bearings are measured clockwise from north.",
+     "apply": {
+      "prompt": "A mast stands 20 m from you and rises vertically. You look up at its top. Which trigonometric ratio connects the height, the distance and the angle of elevation?",
+      "options": [
+       "Sine, because it uses the hypotenuse",
+       "Tangent, because it compares opposite and adjacent sides",
+       "Cosine, because it compares adjacent and hypotenuse"
+      ],
+      "answer": 1,
+      "why": "The height is opposite the angle and the ground distance is adjacent, so tan θ = opposite/adjacent. Sine would need the sloping line of sight."
+     },
+     "test": {
+      "prompt": "A triangle has angles of 48° and 67°. What is the third angle?",
+      "options": [
+       "65°",
+       "75°",
+       "115°"
+      ],
+      "answer": 0,
+      "why": "Angles in a triangle add to 180°. 180 − 48 − 67 = 65°. Subtracting from 360 would be for angles at a point."
+     }
+    },
+    "debrief": {
+     "giver": "Go and eat. Even a ledger keeper knows when counting is finished.",
+     "crew": "Chairman, if WAEC see this one, dem go ask you question.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "ledger pen"
    }
   },
   {
@@ -5908,8 +9298,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A trader wants to know the best price for a sack of garri, but the profit curve has a peak nobody can see in the table.",
     "conflict": "He raises the price and loses customers, lowers it and loses money, and settles on a number that is merely average.",
     "mission": "Model profit as a curve, differentiate, and find the price where the gradient is zero.",
@@ -5989,6 +9379,119 @@
       "text": "Power down, reduce by one; zero gradient means a turning point."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. RATE · RUN 31",
+    "name": "Differentiation",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R7",
+    "section": "Introductory Calculus",
+    "stakes": "He raises the price and loses customers, lowers it and loses money, and settles on a number that is merely average.",
+    "objective": "Model profit as a curve, differentiate, and find the price where the gradient is zero.",
+    "reward": {
+     "xp": 50,
+     "item": "ledger pen"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Sit. The board is blank and the market is not."
+     },
+     {
+      "who": "tunde",
+      "line": "No be so? We solve this one, we chop tonight."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Model profit as a curve, differentiate, and find the price where the gradient is zero."
+     },
+     {
+      "who": "tunde",
+      "line": "Chairman, if WAEC see this one, dem go ask you question."
+     }
+    ],
+    "decision": {
+     "prompt": "The traders are arguing loud enough to wake the goats. What is your move?",
+     "options": [
+      {
+       "id": "check",
+       "label": "Take the ledger and check every line yourself",
+       "line": "Make I check am myself. If the number no balance, I go talk.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Good. A number you did not check is just somebody's opinion."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Mama Zainab to walk you through her count",
+       "line": "Mama, show me how you counted am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Watch my hand, not my mouth. The hand is where the mistake hides."
+       }
+      },
+      {
+       "id": "delegate",
+       "label": "Let Tunde hold the crowd while you work",
+       "line": "Tunde, hold them. I dey come.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chairman, I dey hold. But make e no reach fight o."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "trend",
+     "name": "Trend",
+     "street": "A trend is the direction a thing is going when you stop looking at one bad day and look at the whole month.",
+     "science": "On a graph, the gradient measures how fast the dependent variable changes with the independent variable. Differentiation gives the instantaneous rate of change, while integration accumulates small changes into a total. A straight line has constant gradient; a curve's gradient changes from point to point.",
+     "apply": {
+      "prompt": "A bus's distance-time graph is a straight line that gets steeper. What does the increasing steepness mean?",
+      "options": [
+       "The bus is accelerating",
+       "The bus is moving at constant speed",
+       "The bus has stopped"
+      ],
+      "answer": 0,
+      "why": "The gradient of a distance-time graph is speed. If the gradient is increasing, the speed is increasing, which is acceleration. A straight line with constant slope would mean constant speed."
+     },
+     "test": {
+      "prompt": "A function's graph is flat at a particular point. What is the gradient there?",
+      "options": [
+       "Zero",
+       "Undefined",
+       "Equal to the y-value"
+      ],
+      "answer": 0,
+      "why": "A flat tangent is horizontal, and a horizontal line has zero gradient. That is also where a smooth function can have a turning point."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Write it where the next person can check it without trusting you.",
+     "crew": "We move. Next stop na food, and this time I dey pay.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "chalk stub"
    }
   },
   {
@@ -6098,8 +9601,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A plot of land has one curved boundary along the river, and the assessor prices it as a rectangle.",
     "conflict": "The owner is overcharged on one side and underpaid on the other, and the dispute goes to the local council.",
     "mission": "Model the boundary as a curve, integrate between the measured limits, and compute the true area of the plot.",
@@ -6179,6 +9682,119 @@
       "text": "Raise the power, divide by the new power, add C."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. RATE · RUN 32",
+    "name": "Integration",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R7",
+    "section": "Introductory Calculus",
+    "stakes": "The owner is overcharged on one side and underpaid on the other, and the dispute goes to the local council.",
+    "objective": "Model the boundary as a curve, integrate between the measured limits, and compute the true area of the plot.",
+    "reward": {
+     "xp": 50,
+     "item": "market ruler"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "You came. Good. Sit where I can see your hand."
+     },
+     {
+      "who": "tunde",
+      "line": "Relax. If the answer no show, we go trek. Simple."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Model the boundary as a curve, integrate between the measured limits, and compute the true area of the plot."
+     },
+     {
+      "who": "tunde",
+      "line": "We move. Next stop na food, and this time I dey pay."
+     }
+    ],
+    "decision": {
+     "prompt": "The market closes in twenty minutes and the answer is still moving. Pick a lane.",
+     "options": [
+      {
+       "id": "small",
+       "label": "Start from the smallest number and build up",
+       "line": "Start small. Big numbers hide their mistakes in the middle.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Yes. Start where you can see your own hand."
+       }
+      },
+      {
+       "id": "board",
+       "label": "Draw the whole thing on the board first",
+       "line": "Give me chalk. If I can see am, I can catch am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chalk dey. Make sure say your handwriting no confuse the witness."
+       }
+      },
+      {
+       "id": "split",
+       "label": "Split the work with Tunde",
+       "line": "You take the top half. I take the bottom. We meet in the middle.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Deal. If we disagree, we count again. No shouting."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "trend",
+     "name": "Trend",
+     "street": "A trend is the direction a thing is going when you stop looking at one bad day and look at the whole month.",
+     "science": "On a graph, the gradient measures how fast the dependent variable changes with the independent variable. Differentiation gives the instantaneous rate of change, while integration accumulates small changes into a total. A straight line has constant gradient; a curve's gradient changes from point to point.",
+     "apply": {
+      "prompt": "A bus's distance-time graph is a straight line that gets steeper. What does the increasing steepness mean?",
+      "options": [
+       "The bus is accelerating",
+       "The bus is moving at constant speed",
+       "The bus has stopped"
+      ],
+      "answer": 0,
+      "why": "The gradient of a distance-time graph is speed. If the gradient is increasing, the speed is increasing, which is acceleration. A straight line with constant slope would mean constant speed."
+     },
+     "test": {
+      "prompt": "A function's graph is flat at a particular point. What is the gradient there?",
+      "options": [
+       "Zero",
+       "Undefined",
+       "Equal to the y-value"
+      ],
+      "answer": 0,
+      "why": "A flat tangent is horizontal, and a horizontal line has zero gradient. That is also where a smooth function can have a turning point."
+     }
+    },
+    "debrief": {
+     "giver": "The board agrees with itself now. That is all I asked for.",
+     "crew": "You see? Pressure no kill person, but e dey charge extra.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "brass tally"
    }
   },
   {
@@ -6287,8 +9903,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "The market committee argues about which stall attracts the most buyers, and each trader remembers only his own best day.",
     "conflict": "Three different charts are drawn from memory, none agrees, and the committee cannot decide where to build the new gate.",
     "mission": "Collect a week of counts, build one frequency table, and draw the chart that answers the gate question.",
@@ -6368,6 +9984,119 @@
       "text": "Organise first; every chart is a picture of the frequency table."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. DATA · RUN 33",
+    "name": "Data Presentation",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R8",
+    "section": "Statistics and Probability",
+    "stakes": "Three different charts are drawn from memory, none agrees, and the committee cannot decide where to build the new gate.",
+    "objective": "Collect a week of counts, build one frequency table, and draw the chart that answers the gate question.",
+    "reward": {
+     "xp": 58,
+     "item": "chalk stub"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Twenty-one years I counted this yard. Tonight it counted back wrong."
+     },
+     {
+      "who": "tunde",
+      "line": "I don tell them say you dey come. Make me no look like liar."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Collect a week of counts, build one frequency table, and draw the chart that answers the gate question."
+     },
+     {
+      "who": "tunde",
+      "line": "You see? Pressure no kill person, but e dey charge extra."
+     }
+    ],
+    "decision": {
+     "prompt": "Two answers agree and one refuses. Who do you trust?",
+     "options": [
+      {
+       "id": "fresh",
+       "label": "Test the odd answer against a fresh case",
+       "line": "Leave am. Let me test this one with a different number.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "A rule that only works once is not a rule. It is luck."
+       }
+      },
+      {
+       "id": "elder",
+       "label": "Ask the oldest trader what she remembers",
+       "line": "Mama, before this year, how did the board look?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Now you are asking properly. Memory is a witness, not a judge."
+       }
+      },
+      {
+       "id": "crew",
+       "label": "Call the crew to check it together",
+       "line": "Make all of us look. Four eyes better than one lie.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "I dey look. But if I find am first, you owe me suya."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "chance",
+     "name": "Chance",
+     "street": "Chance is what you say when you know the possibilities but not the outcome. 'E fit happen' is not a plan; probability is how you put a number on it.",
+     "science": "Probability measures how likely an event is, from 0 to 1, as favourable outcomes divided by equally likely outcomes. For independent events, multiply the probabilities. For mutually exclusive events, add them. Averages describe the centre of data, while dispersion describes how spread out it is.",
+     "apply": {
+      "prompt": "You toss two fair coins. What is the probability both land heads?",
+      "options": [
+       "1/2",
+       "1/4",
+       "1/3"
+      ],
+      "answer": 1,
+      "why": "The coins are independent, so multiply: 1/2 × 1/2 = 1/4. There are four equally likely outcomes: HH, HT, TH, TT."
+     },
+     "test": {
+      "prompt": "A bag has 3 red and 2 blue balls. One ball is taken at random. What is the probability it is blue?",
+      "options": [
+       "2/5",
+       "2/3",
+       "1/2"
+      ],
+      "answer": 0,
+      "why": "There are 5 equally likely balls and 2 are blue, so the probability is 2/5. Dividing blue by red would compare the wrong things."
+     }
+    },
+    "debrief": {
+     "giver": "You did not just get the answer. You can defend it. Different thing.",
+     "crew": "Okay, okay. I admit it. You were right and I was loud.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "market ruler"
    }
   },
   {
@@ -6476,8 +10205,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A cooperative wants to set one levy for all traders, but the incomes range from a few hundred naira to tens of thousands.",
     "conflict": "A levy based on the mean bankrupts the smallest traders, and a levy based on the mode starves the fund.",
     "mission": "Compute all three averages, compare what each one hides, and recommend the fairest basis with the numbers to prove it.",
@@ -6557,6 +10286,119 @@
       "text": "Mean shares, median sits in the middle, mode repeats."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. DATA · RUN 34",
+    "name": "Measures of Central Tendency",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R8",
+    "section": "Statistics and Probability",
+    "stakes": "A levy based on the mean bankrupts the smallest traders, and a levy based on the mode starves the fund.",
+    "objective": "Compute all three averages, compare what each one hides, and recommend the fairest basis with the numbers to prove it.",
+    "reward": {
+     "xp": 58,
+     "item": "brass tally"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Leave the bag. In here we weigh first and argue after."
+     },
+     {
+      "who": "tunde",
+      "line": "Chairman! You reach. I was about to start counting without you."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Compute all three averages, compare what each one hides, and recommend the fairest basis with the numbers to prove it."
+     },
+     {
+      "who": "tunde",
+      "line": "Okay, okay. I admit it. You were right and I was loud."
+     }
+    ],
+    "decision": {
+     "prompt": "The traders are arguing loud enough to wake the goats. What is your move?",
+     "options": [
+      {
+       "id": "check",
+       "label": "Take the ledger and check every line yourself",
+       "line": "Make I check am myself. If the number no balance, I go talk.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Good. A number you did not check is just somebody's opinion."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Mama Zainab to walk you through her count",
+       "line": "Mama, show me how you counted am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Watch my hand, not my mouth. The hand is where the mistake hides."
+       }
+      },
+      {
+       "id": "delegate",
+       "label": "Let Tunde hold the crowd while you work",
+       "line": "Tunde, hold them. I dey come.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chairman, I dey hold. But make e no reach fight o."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "chance",
+     "name": "Chance",
+     "street": "Chance is what you say when you know the possibilities but not the outcome. 'E fit happen' is not a plan; probability is how you put a number on it.",
+     "science": "Probability measures how likely an event is, from 0 to 1, as favourable outcomes divided by equally likely outcomes. For independent events, multiply the probabilities. For mutually exclusive events, add them. Averages describe the centre of data, while dispersion describes how spread out it is.",
+     "apply": {
+      "prompt": "You toss two fair coins. What is the probability both land heads?",
+      "options": [
+       "1/2",
+       "1/4",
+       "1/3"
+      ],
+      "answer": 1,
+      "why": "The coins are independent, so multiply: 1/2 × 1/2 = 1/4. There are four equally likely outcomes: HH, HT, TH, TT."
+     },
+     "test": {
+      "prompt": "A bag has 3 red and 2 blue balls. One ball is taken at random. What is the probability it is blue?",
+      "options": [
+       "2/5",
+       "2/3",
+       "1/2"
+      ],
+      "answer": 0,
+      "why": "There are 5 equally likely balls and 2 are blue, so the probability is 2/5. Dividing blue by red would compare the wrong things."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the tally. A number you can prove outlives the person who shouted it.",
+     "crew": "Ah! You too sabi. Give me the pen before I forget the sweet part.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "chalk stub"
    }
   },
   {
@@ -6665,8 +10507,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "Two rice sellers report the same average daily sale, so the cooperative gives them the same loan.",
     "conflict": "One seller's sales swing wildly and he defaults, while the other repays easily, and the fund blames the average.",
     "mission": "Compute the spread of both sellers' daily sales and show why the same mean can hide very different risk.",
@@ -6746,6 +10588,119 @@
       "text": "Same mean, different life: always look at the spread."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. DATA · RUN 35",
+    "name": "Measures of Dispersion",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R8",
+    "section": "Statistics and Probability",
+    "stakes": "One seller's sales swing wildly and he defaults, while the other repays easily, and the fund blames the average.",
+    "objective": "Compute the spread of both sellers' daily sales and show why the same mean can hide very different risk.",
+    "reward": {
+     "xp": 58,
+     "item": "ledger pen"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Come closer. What I am about to show you fits in one palm."
+     },
+     {
+      "who": "tunde",
+      "line": "See this crowd? Every single person owes me a fare and none of them agree."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Compute the spread of both sellers' daily sales and show why the same mean can hide very different risk."
+     },
+     {
+      "who": "tunde",
+      "line": "Ah! You too sabi. Give me the pen before I forget the sweet part."
+     }
+    ],
+    "decision": {
+     "prompt": "The market closes in twenty minutes and the answer is still moving. Pick a lane.",
+     "options": [
+      {
+       "id": "small",
+       "label": "Start from the smallest number and build up",
+       "line": "Start small. Big numbers hide their mistakes in the middle.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Yes. Start where you can see your own hand."
+       }
+      },
+      {
+       "id": "board",
+       "label": "Draw the whole thing on the board first",
+       "line": "Give me chalk. If I can see am, I can catch am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chalk dey. Make sure say your handwriting no confuse the witness."
+       }
+      },
+      {
+       "id": "split",
+       "label": "Split the work with Tunde",
+       "line": "You take the top half. I take the bottom. We meet in the middle.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Deal. If we disagree, we count again. No shouting."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "chance",
+     "name": "Chance",
+     "street": "Chance is what you say when you know the possibilities but not the outcome. 'E fit happen' is not a plan; probability is how you put a number on it.",
+     "science": "Probability measures how likely an event is, from 0 to 1, as favourable outcomes divided by equally likely outcomes. For independent events, multiply the probabilities. For mutually exclusive events, add them. Averages describe the centre of data, while dispersion describes how spread out it is.",
+     "apply": {
+      "prompt": "You toss two fair coins. What is the probability both land heads?",
+      "options": [
+       "1/2",
+       "1/4",
+       "1/3"
+      ],
+      "answer": 1,
+      "why": "The coins are independent, so multiply: 1/2 × 1/2 = 1/4. There are four equally likely outcomes: HH, HT, TH, TT."
+     },
+     "test": {
+      "prompt": "A bag has 3 red and 2 blue balls. One ball is taken at random. What is the probability it is blue?",
+      "options": [
+       "2/5",
+       "2/3",
+       "1/2"
+      ],
+      "answer": 0,
+      "why": "There are 5 equally likely balls and 2 are blue, so the probability is 2/5. Dividing blue by red would compare the wrong things."
+     }
+    },
+    "debrief": {
+     "giver": "Go and eat. Even a ledger keeper knows when counting is finished.",
+     "crew": "Chairman, if WAEC see this one, dem go ask you question.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "brass tally"
    }
   },
   {
@@ -6854,8 +10809,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "The market's raffle drum is supposed to be fair, but the same three traders keep winning and the crowd suspects a trick.",
     "conflict": "The organiser insists the draw is honest, and nobody can prove otherwise without counting the tickets.",
     "mission": "Count the tickets, compute each trader's true chance, and compare it with the results of the last ten draws.",
@@ -6935,6 +10890,119 @@
       "text": "Count the outcomes; add exclusive, multiply independent."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "ODDS AT THE PARK",
+    "name": "Probability",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R8",
+    "section": "Statistics and Probability",
+    "stakes": "The organiser insists the draw is honest, and nobody can prove otherwise without counting the tickets.",
+    "objective": "Count the tickets, compute each trader's true chance, and compare it with the results of the last ten draws.",
+    "reward": {
+     "xp": 58,
+     "item": "market ruler"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "Sit. The board is blank and the market is not."
+     },
+     {
+      "who": "tunde",
+      "line": "No be so? We solve this one, we chop tonight."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Count the tickets, compute each trader's true chance, and compare it with the results of the last ten draws."
+     },
+     {
+      "who": "tunde",
+      "line": "Chairman, if WAEC see this one, dem go ask you question."
+     }
+    ],
+    "decision": {
+     "prompt": "Two answers agree and one refuses. Who do you trust?",
+     "options": [
+      {
+       "id": "fresh",
+       "label": "Test the odd answer against a fresh case",
+       "line": "Leave am. Let me test this one with a different number.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "A rule that only works once is not a rule. It is luck."
+       }
+      },
+      {
+       "id": "elder",
+       "label": "Ask the oldest trader what she remembers",
+       "line": "Mama, before this year, how did the board look?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Now you are asking properly. Memory is a witness, not a judge."
+       }
+      },
+      {
+       "id": "crew",
+       "label": "Call the crew to check it together",
+       "line": "Make all of us look. Four eyes better than one lie.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "I dey look. But if I find am first, you owe me suya."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "chance",
+     "name": "Chance",
+     "street": "Chance is what you say when you know the possibilities but not the outcome. 'E fit happen' is not a plan; probability is how you put a number on it.",
+     "science": "Probability measures how likely an event is, from 0 to 1, as favourable outcomes divided by equally likely outcomes. For independent events, multiply the probabilities. For mutually exclusive events, add them. Averages describe the centre of data, while dispersion describes how spread out it is.",
+     "apply": {
+      "prompt": "You toss two fair coins. What is the probability both land heads?",
+      "options": [
+       "1/2",
+       "1/4",
+       "1/3"
+      ],
+      "answer": 1,
+      "why": "The coins are independent, so multiply: 1/2 × 1/2 = 1/4. There are four equally likely outcomes: HH, HT, TH, TT."
+     },
+     "test": {
+      "prompt": "A bag has 3 red and 2 blue balls. One ball is taken at random. What is the probability it is blue?",
+      "options": [
+       "2/5",
+       "2/3",
+       "1/2"
+      ],
+      "answer": 0,
+      "why": "There are 5 equally likely balls and 2 are blue, so the probability is 2/5. Dividing blue by red would compare the wrong things."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Write it where the next person can check it without trusting you.",
+     "crew": "We move. Next stop na food, and this time I dey pay.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "ledger pen"
    }
   },
   {
@@ -7044,8 +11112,8 @@
     }
    ],
    "episode": {
-    "world": "Kwoi market, where every stall is settled with tallies chalked on a board",
-    "mentor": "Mama Zainab, ledger keeper of Kwoi",
+    "world": "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board",
+    "mentor": "Mama Zainab, ledger keeper of Ọjà-Ìlé",
     "hook": "A boatman crosses a river while the current pushes him sideways, and his straight-line plan puts him far downstream.",
     "conflict": "He blames the engine, then the current, and never reaches the landing on market days.",
     "mission": "Write the boat's velocity and the current as vectors, add them, and find the heading that lands him at the jetty.",
@@ -7125,7 +11193,144 @@
       "text": "Add components; magnitude is Pythagoras."
      }
     ]
+   },
+   "subject": "mathematics",
+   "mission": {
+    "codename": "OP. VECTOR · RUN 37",
+    "name": "Vectors",
+    "district": "mathematics",
+    "giver": "mama_zainab",
+    "crew": "tunde",
+    "rank": "R9",
+    "section": "Vectors and Transformation",
+    "stakes": "He blames the engine, then the current, and never reaches the landing on market days.",
+    "objective": "Write the boat's velocity and the current as vectors, add them, and find the heading that lands him at the jetty.",
+    "reward": {
+     "xp": 66,
+     "item": "chalk stub"
+    },
+    "dialogue": [
+     {
+      "who": "mama_zainab",
+      "line": "You came. Good. Sit where I can see your hand."
+     },
+     {
+      "who": "tunde",
+      "line": "Relax. If the answer no show, we go trek. Simple."
+     },
+     {
+      "who": "mama_zainab",
+      "line": "Tonight's job: Write the boat's velocity and the current as vectors, add them, and find the heading that lands him at the jetty."
+     },
+     {
+      "who": "tunde",
+      "line": "We move. Next stop na food, and this time I dey pay."
+     }
+    ],
+    "decision": {
+     "prompt": "The traders are arguing loud enough to wake the goats. What is your move?",
+     "options": [
+      {
+       "id": "check",
+       "label": "Take the ledger and check every line yourself",
+       "line": "Make I check am myself. If the number no balance, I go talk.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Good. A number you did not check is just somebody's opinion."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Mama Zainab to walk you through her count",
+       "line": "Mama, show me how you counted am.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mama_zainab",
+        "line": "Watch my hand, not my mouth. The hand is where the mistake hides."
+       }
+      },
+      {
+       "id": "delegate",
+       "label": "Let Tunde hold the crowd while you work",
+       "line": "Tunde, hold them. I dey come.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "tunde",
+        "line": "Chairman, I dey hold. But make e no reach fight o."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "arrow",
+     "name": "The Direction",
+     "street": "‘The party is far’ is a scalar: it tells you a size and leaves you walking. ‘Two streets past the Brass Clock, towards the creek’ is a vector: size with a direction, and now you can actually arrive.",
+     "science": "A scalar has magnitude only, such as distance, speed, mass and energy. A vector has magnitude and direction, such as displacement, velocity, acceleration and force. Vectors add by resolving into perpendicular components and combining those, not by adding their sizes. Two 3 N forces at right angles give a resultant of 5 N, not 6 N.",
+     "apply": {
+      "prompt": "A rider walks 3 km east, then 4 km north. What is the displacement from the start?",
+      "options": [
+       "5 km on a bearing north-east",
+       "7 km east",
+       "1 km north"
+      ],
+      "answer": 0,
+      "why": "The two legs are perpendicular, so the resultant is √(3² + 4²) = 5 km. Adding 3 + 4 treats vectors as scalars and ignores direction."
+     },
+     "test": {
+      "prompt": "Two forces of 3 N and 4 N act at right angles on the same point. What single force is equivalent?",
+      "options": [
+       "5 N at an angle between them",
+       "7 N along the larger force",
+       "1 N opposite the larger force"
+      ],
+      "answer": 0,
+      "why": "Perpendicular vectors combine by Pythagoras: √(9 + 16) = 5 N, directed between the two. 7 N would only be right if they acted along the same line."
+     }
+    },
+    "debrief": {
+     "giver": "The board agrees with itself now. That is all I asked for.",
+     "crew": "You see? Pressure no kill person, but e dey charge extra.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "chalk stub"
    }
   }
- ]
+ ],
+ "district": {
+  "id": "mathematics",
+  "name": "Ọjà-Ìlé",
+  "short": "Ọjà-Ìlé",
+  "codename": "THE LEDGER YARD",
+  "x": 0.24,
+  "y": 0.5,
+  "accent": "lime",
+  "art": "market",
+  "mentor": "mama_zainab",
+  "crew": "tunde",
+  "blurb": "The old town, wrapped around the covered market and the Brass Clock. Every stall settles on tallies, every union keeps a book, and the Customs Steps remember when the whole river paid tax at the bottom of them.",
+  "stakes": "If the ledger is wrong tonight, half the market goes home with somebody else’s money.",
+  "item": "brass tally",
+  "landmarks": [
+   "the Brass Clock",
+   "Customs Steps",
+   "the covered market",
+   "the tally shed"
+  ],
+  "conflict": "The stall-toll ledger was water-damaged in the last flood. Two unions now read the same smudged page and arrive at different totals.",
+  "link": "Downriver of Ìnà Ridge, upstream of Ḳgàn Creek. The Nightline’s first stop.",
+  "sound": "tally sticks, generator hum, a hawker counting in twos"
+ }
 }

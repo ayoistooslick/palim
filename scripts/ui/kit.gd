@@ -1,17 +1,22 @@
 class_name PalimKit
 extends RefCounted
-## PALIM visual language: one palette, two typefaces, chunky touch targets.
-## Everything is built with StyleBoxFlat + fonts so the app ships no UI raster art.
+## PALIM visual language: night city, warm paper, chunky touch targets.
+## Everything is drawn from styles, fonts and primitives so the app ships no
+## UI raster art and stays crisp on every Android density.
 
-static var INK: Color = Color("111217")
-static var INK_2: Color = Color("1A1C24")
-static var INK_3: Color = Color("232732")
-static var INK_4: Color = Color("2E3340")
-static var PAPER: Color = Color("F2EFE8")
-static var MUTED: Color = Color("777780")
-static var LIME: Color = Color("D5F36B")
-static var VIOLET: Color = Color("6158A6")
-static var CLAY: Color = Color("E98C69")
+static var INK: Color = Color("080A12")
+static var INK_2: Color = Color("10131F")
+static var INK_3: Color = Color("191D2C")
+static var INK_4: Color = Color("2A3145")
+static var PAPER: Color = Color("F6F1E4")
+static var MUTED: Color = Color("8D93A8")
+static var LIME: Color = Color("C9F75B")
+static var VIOLET: Color = Color("8B7CF6")
+static var CLAY: Color = Color("FF7A5C")
+static var MANGO: Color = Color("FFB347")
+static var SKY: Color = Color("7CC7FF")
+static var MINT: Color = Color("6EE7B7")
+static var ROSE: Color = Color("FF9EC4")
 
 const UI_FONT: String = "res://assets/fonts/Inter.ttf"
 const DISPLAY_FONT: String = "res://assets/fonts/Fraunces.ttf"
@@ -20,14 +25,14 @@ static var _font_cache: Dictionary = {}
 
 
 static func ui_font(weight: int = 450) -> Font:
-	return _variation(UI_FONT, weight, 0)
+	return _variation(UI_FONT, weight)
 
 
 static func display_font(weight: int = 620) -> Font:
-	return _variation(DISPLAY_FONT, weight, 0)
+	return _variation(DISPLAY_FONT, weight)
 
 
-static func _variation(path: String, weight: int, _spacing: int) -> Font:
+static func _variation(path: String, weight: int) -> Font:
 	var key: String = "%s#%d" % [path, weight]
 	if _font_cache.has(key):
 		return _font_cache[key]
@@ -43,26 +48,44 @@ static func _variation(path: String, weight: int, _spacing: int) -> Font:
 	return fv
 
 
+static func accent_color(name: String) -> Color:
+	match name:
+		"mango":
+			return MANGO
+		"sky":
+			return SKY
+		"violet":
+			return VIOLET.lightened(0.15)
+		"mint":
+			return MINT
+		"clay":
+			return CLAY
+		"rose":
+			return ROSE
+		"paper":
+			return PAPER
+		_:
+			return LIME
+
+
 static func theme() -> Theme:
 	var t := Theme.new()
 	t.default_font = ui_font(450)
 	t.default_font_size = 18
 	var bg := StyleBoxFlat.new()
-	bg.bg_color = INK
+	bg.bg_color = Color(0, 0, 0, 0)
 	t.set_stylebox("panel", "PanelContainer", bg)
 	t.set_stylebox("panel", "Panel", bg)
-	var empty := StyleBoxEmpty.new()
-	t.set_stylebox("focus", "Button", empty)
-	# Line edit (room code, name)
+	t.set_stylebox("focus", "Button", StyleBoxEmpty.new())
 	var le := StyleBoxFlat.new()
 	le.bg_color = INK_3
 	le.border_color = INK_4
 	le.set_border_width_all(1)
-	le.set_corner_radius_all(14)
-	le.content_margin_left = 16
-	le.content_margin_right = 16
-	le.content_margin_top = 14
-	le.content_margin_bottom = 14
+	le.set_corner_radius_all(16)
+	le.content_margin_left = 18
+	le.content_margin_right = 18
+	le.content_margin_top = 16
+	le.content_margin_bottom = 16
 	t.set_stylebox("normal", "LineEdit", le)
 	t.set_color("font_color", "LineEdit", PAPER)
 	t.set_color("font_placeholder_color", "LineEdit", MUTED)
@@ -83,23 +106,25 @@ static func txt(text: String, size: int = 18, color: Color = PAPER, weight: int 
 	l.add_theme_font_override("font", ui_font(weight))
 	l.add_theme_font_size_override("font_size", size)
 	l.add_theme_color_override("font_color", color)
-	l.add_theme_constant_override("line_spacing", 6)
+	l.add_theme_constant_override("line_spacing", 7)
+	l.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	return l
 
 
-static func display(text: String, size: int = 40, color: Color = PAPER, weight: int = 620) -> Label:
+static func display(text: String, size: int = 40, color: Color = PAPER, weight: int = 640) -> Label:
 	var l := Label.new()
 	l.text = text
 	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	l.add_theme_font_override("font", display_font(weight))
 	l.add_theme_font_size_override("font_size", size)
 	l.add_theme_color_override("font_color", color)
-	l.add_theme_constant_override("line_spacing", 2)
+	l.add_theme_constant_override("line_spacing", 3)
+	l.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	return l
 
 
 static func eyebrow(text: String, color: Color = LIME) -> Label:
-	var l := txt(text.to_upper(), 12, color, 700)
+	var l := txt(text.to_upper(), 11, color, 750)
 	l.add_theme_constant_override("outline_size", 0)
 	return l
 
@@ -150,7 +175,17 @@ static func divider(color: Color = INK_4) -> ColorRect:
 	return r
 
 
-static func card(bg: Color = INK_2, pad: int = 20, radius: int = 22) -> PanelContainer:
+static func dot(color: Color, size: int = 8) -> PanelContainer:
+	var p := PanelContainer.new()
+	var sb := StyleBoxFlat.new()
+	sb.bg_color = color
+	sb.set_corner_radius_all(99)
+	p.add_theme_stylebox_override("panel", sb)
+	p.custom_minimum_size = Vector2(size, size)
+	return p
+
+
+static func card(bg: Color = INK_2, pad: int = 20, radius: int = 24) -> PanelContainer:
 	var p := PanelContainer.new()
 	var sb := StyleBoxFlat.new()
 	sb.bg_color = bg
@@ -172,6 +207,17 @@ static func card_outlined(border: Color = INK_4, pad: int = 20) -> PanelContaine
 	return p
 
 
+static func glass(accent: Color = LIME, pad: int = 18) -> PanelContainer:
+	var p := card(Color("141827"), pad)
+	var sb: StyleBoxFlat = p.get_theme_stylebox("panel")
+	sb.border_color = Color(accent.r, accent.g, accent.b, 0.35)
+	sb.set_border_width_all(1)
+	sb.shadow_color = Color(0, 0, 0, 0.35)
+	sb.shadow_size = 10
+	sb.shadow_offset = Vector2(0, 6)
+	return p
+
+
 static func _box(bg: Color, radius: int = 16) -> StyleBoxFlat:
 	var sb := StyleBoxFlat.new()
 	sb.bg_color = bg
@@ -186,9 +232,9 @@ static func _box(bg: Color, radius: int = 16) -> StyleBoxFlat:
 static func button(text: String, kind: String = "primary") -> Button:
 	var b := Button.new()
 	b.text = text
-	b.custom_minimum_size = Vector2(0, 56)
+	b.custom_minimum_size = Vector2(0, 58)
 	b.focus_mode = Control.FOCUS_NONE
-	b.add_theme_font_override("font", ui_font(600))
+	b.add_theme_font_override("font", ui_font(700))
 	b.add_theme_font_size_override("font_size", 17)
 	var bg: Color = LIME
 	var fg: Color = INK
@@ -208,22 +254,25 @@ static func button(text: String, kind: String = "primary") -> Button:
 		"clay":
 			bg = CLAY
 			fg = INK
+		"mango":
+			bg = MANGO
+			fg = INK
 		_:
 			bg = LIME
 			fg = INK
-	var normal := _box(bg)
+	var normal := _box(bg, 18)
 	if kind == "outline":
 		normal.border_color = INK_4
 		normal.set_border_width_all(1)
-	var hover := _box(bg.lightened(0.08))
+	var hover := _box(bg.lightened(0.08), 18)
 	if kind == "outline":
 		hover.border_color = LIME
 		hover.set_border_width_all(1)
-	var pressed := _box(bg.darkened(0.12))
+	var pressed := _box(bg.darkened(0.14), 18)
 	b.add_theme_stylebox_override("normal", normal)
 	b.add_theme_stylebox_override("hover", hover)
 	b.add_theme_stylebox_override("pressed", pressed)
-	b.add_theme_stylebox_override("disabled", _box(INK_4))
+	b.add_theme_stylebox_override("disabled", _box(INK_4, 18))
 	b.add_theme_stylebox_override("focus", StyleBoxEmpty.new())
 	for k in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color"]:
 		b.add_theme_color_override(k, fg)
@@ -233,13 +282,20 @@ static func button(text: String, kind: String = "primary") -> Button:
 
 static func small_button(text: String, kind: String = "quiet") -> Button:
 	var b := button(text, kind)
-	b.custom_minimum_size = Vector2(0, 44)
-	b.add_theme_font_size_override("font_size", 15)
+	b.custom_minimum_size = Vector2(0, 46)
+	b.add_theme_font_size_override("font_size", 14)
 	var sb: StyleBoxFlat = b.get_theme_stylebox("normal")
 	sb.content_margin_left = 14
 	sb.content_margin_right = 14
 	sb.content_margin_top = 8
 	sb.content_margin_bottom = 8
+	return b
+
+
+static func icon_button(glyph: String, kind: String = "quiet") -> Button:
+	var b := button(glyph, kind)
+	b.custom_minimum_size = Vector2(52, 52)
+	b.add_theme_font_size_override("font_size", 22)
 	return b
 
 
@@ -254,7 +310,30 @@ static func chip(text: String, color: Color = LIME, text_color: Color = INK) -> 
 	sb.content_margin_bottom = 5
 	p.add_theme_stylebox_override("panel", sb)
 	p.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
-	p.add_child(txt(text, 12, text_color, 700))
+	var label := txt(text, 11, text_color, 750)
+	label.autowrap_mode = TextServer.AUTOWRAP_OFF
+	label.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+	p.add_child(label)
+	return p
+
+
+static func tag(text: String, color: Color = LIME) -> PanelContainer:
+	var p := PanelContainer.new()
+	var sb := StyleBoxFlat.new()
+	sb.bg_color = Color(color.r, color.g, color.b, 0.14)
+	sb.border_color = Color(color.r, color.g, color.b, 0.45)
+	sb.set_border_width_all(1)
+	sb.set_corner_radius_all(999)
+	sb.content_margin_left = 10
+	sb.content_margin_right = 10
+	sb.content_margin_top = 4
+	sb.content_margin_bottom = 4
+	p.add_theme_stylebox_override("panel", sb)
+	p.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+	var label := txt(text.to_upper(), 10, color, 750)
+	label.autowrap_mode = TextServer.AUTOWRAP_OFF
+	label.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+	p.add_child(label)
 	return p
 
 
@@ -267,7 +346,7 @@ static func meter(value: float, color: Color = LIME, height: int = 8) -> Progres
 	bar.custom_minimum_size = Vector2(0, height)
 	bar.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	var back := StyleBoxFlat.new()
-	back.bg_color = INK_4
+	back.bg_color = Color(1, 1, 1, 0.09)
 	back.set_corner_radius_all(99)
 	var fill := StyleBoxFlat.new()
 	fill.bg_color = color
@@ -275,6 +354,13 @@ static func meter(value: float, color: Color = LIME, height: int = 8) -> Progres
 	bar.add_theme_stylebox_override("background", back)
 	bar.add_theme_stylebox_override("fill", fill)
 	return bar
+
+
+static func stat(label: String, value: String, color: Color = PAPER) -> Control:
+	var col := stack(2)
+	col.add_child(eyebrow(label, MUTED))
+	col.add_child(display(value, 26, color, 660))
+	return col
 
 
 static func scroll() -> ScrollContainer:
@@ -300,13 +386,13 @@ static func subject_color(subject_id: String) -> Color:
 		"mathematics":
 			return LIME
 		"english":
-			return CLAY
+			return MANGO
 		"physics":
-			return Color("8FB8FF")
+			return SKY
 		"biology":
-			return Color("9BE8B8")
+			return MINT
 		"chemistry":
-			return VIOLET.lightened(0.35)
+			return VIOLET.lightened(0.2)
 		_:
 			return LIME
 

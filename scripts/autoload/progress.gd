@@ -8,7 +8,7 @@ signal badge_unlocked(badge: Dictionary)
 signal streak_updated(days: int)
 
 const PROFILE_PATH: String = "user://profile.json"
-const SCHEMA: int = 2
+const SCHEMA: int = 3
 const DAY_SECONDS: int = 86400
 const MASTERED_AT: int = 80
 const DAILY_GOAL: int = 8
@@ -66,6 +66,10 @@ func create_profile(display_name: String = "") -> void:
 		"daily": {"day": today(), "reviewed": 0, "episodes": 0},
 		"coop": {"rooms": 0, "rounds": 0, "wins": 0},
 		"settings": {"reminder": true, "reduce_motion": false},
+		"look": {"accent": "lime", "fit": "jacket"},
+		"crew": {},
+		"mission_log": {},
+		"inventory": [],
 	}
 	_unlocked.clear()
 	save()
@@ -95,6 +99,16 @@ func _migrate() -> void:
 			profile["coop"] = {"rooms": 0, "rounds": 0, "wins": 0}
 		if not profile.has("settings"):
 			profile["settings"] = {"reminder": true, "reduce_motion": false}
+		profile["schema"] = SCHEMA
+	if version < 3:
+		if not profile.has("look"):
+			profile["look"] = {"accent": "lime", "fit": "jacket"}
+		if not profile.has("crew"):
+			profile["crew"] = {}
+		if not profile.has("mission_log"):
+			profile["mission_log"] = {}
+		if not profile.has("inventory"):
+			profile["inventory"] = []
 		profile["schema"] = SCHEMA
 	for key in ["topics", "recall", "daily", "streak"]:
 		if not profile.has(key):
@@ -241,6 +255,138 @@ func add_xp(amount: int) -> void:
 
 
 # --------------------------------------------------------------------------
+# Runner look, crew and abilities
+# --------------------------------------------------------------------------
+
+func look() -> Dictionary:
+	var doc: Dictionary = profile.get("look", {})
+	if doc.is_empty():
+		return {"accent": "lime", "fit": "jacket"}
+	return doc
+
+
+func accent_name() -> String:
+	return str(look().get("accent", "lime"))
+
+
+func accent() -> Color:
+	return PalimKit.accent_color(accent_name())
+
+
+func fit_id() -> String:
+	return str(look().get("fit", "jacket"))
+
+
+func set_accent(name: String) -> bool:
+	if not _look_unlocked("accents", name):
+		return false
+	var doc: Dictionary = look()
+	doc["accent"] = name
+	profile["look"] = doc
+	save()
+	changed.emit()
+	return true
+
+
+func set_fit(fit: String) -> bool:
+	if not _look_unlocked("fits", fit):
+		return false
+	var doc: Dictionary = look()
+	doc["fit"] = fit
+	profile["look"] = doc
+	save()
+	changed.emit()
+	return true
+
+
+func _look_unlocked(group: String, id: String) -> bool:
+	for raw in Content.looks().get(group, []):
+		var item: Dictionary = raw
+		if str(item.get("id", "")) == id:
+			return level() >= int(item.get("level", 1))
+	return false
+
+
+func bond(crew_id: String) -> int:
+	return int(profile.get("crew", {}).get(crew_id, 0))
+
+
+func add_bond(crew_id: String, amount: int = 1) -> void:
+	if crew_id.is_empty() or amount <= 0:
+		return
+	var crew: Dictionary = profile.get("crew", {})
+	crew[crew_id] = bond(crew_id) + amount
+	profile["crew"] = crew
+	save()
+	changed.emit()
+
+
+func mission_choice(topic_id: String) -> String:
+	return str(profile.get("mission_log", {}).get(topic_id, {}).get("choice", ""))
+
+
+func inventory() -> Array[String]:
+	var out: Array[String] = []
+	for raw in profile.get("inventory", []):
+		out.append(str(raw))
+	return out
+
+
+func skill_unlocked(skill_id: String) -> bool:
+	for raw in Content.skills():
+		var skill: Dictionary = raw
+		if str(skill.get("id", "")) == skill_id:
+			return level() >= int(skill.get("level", 99))
+	return false
+
+
+func skill_sheet() -> Array[Dictionary]:
+	var out: Array[Dictionary] = []
+	for raw in Content.skills():
+		var skill: Dictionary = (raw as Dictionary).duplicate(true)
+		skill["unlocked"] = level() >= int(skill.get("level", 99))
+		out.append(skill)
+	return out
+
+
+func district_progress(district_id: String) -> Dictionary:
+	var list: Array[Dictionary] = Content.topics_for(district_id)
+	var done: int = 0
+	var seen: int = 0
+	for topic in list:
+		var state: Dictionary = topic_state(str(topic.get("id", "")))
+		if bool(state.get("episode_done", false)):
+			done += 1
+		if bool(state.get("seen", false)):
+			seen += 1
+	return {
+		"mastery": subject_mastery(district_id),
+		"done": done,
+		"started": seen,
+		"total": list.size(),
+	}
+
+
+func recommended_district() -> String:
+	var best_id: String = ""
+	var best_score: float = -1.0
+	for district in Content.districts():
+		var id: String = str(district.get("id", ""))
+		var progress: Dictionary = district_progress(id)
+		var total: int = maxi(int(progress["total"]), 1)
+		var remaining: int = total - int(progress["done"])
+		if remaining <= 0:
+			continue
+		var score: float = float(progress["mastery"]) - float(progress["done"]) * 2.0
+		if best_id.is_empty() or score > best_score:
+			best_id = id
+			best_score = score
+	if best_id.is_empty() and not Content.districts().is_empty():
+		best_id = str(Content.districts()[0].get("id", ""))
+	return best_id
+
+
+# --------------------------------------------------------------------------
 # Streak
 # --------------------------------------------------------------------------
 
@@ -275,7 +421,8 @@ func best_streak() -> int:
 # --------------------------------------------------------------------------
 
 ## Called when an episode is finished. accuracy is 0..1 over the exam questions.
-func record_episode(topic_id: String, accuracy: float, guided_ok: bool, challenge_ok: bool) -> Dictionary:
+func record_episode(topic_id: String, accuracy: float, guided_ok: bool, challenge_ok: bool,
+		bonus_xp: int = 0, choice_id: String = "") -> Dictionary:
 	var state: Dictionary = topic_state(topic_id)
 	var before: int = int(state.get("mastery", 0))
 	var performance: float = 42.0 + 43.0 * clampf(accuracy, 0.0, 1.0)
@@ -308,7 +455,24 @@ func record_episode(topic_id: String, accuracy: float, guided_ok: bool, challeng
 	daily["episodes"] = int(daily.get("episodes", 0)) + 1
 
 	var xp_gain: int = 24 + int(round(accuracy * 40.0)) + (12 if challenge_ok else 0) + (8 if guided_ok else 0)
+	xp_gain += maxi(bonus_xp, 0)
+	if skill_unlocked("street_cred"):
+		xp_gain = int(round(float(xp_gain) * 1.1))
 	profile["xp"] = xp() + xp_gain
+	var reward: Dictionary = Content.mission(topic_id).get("reward", {})
+	var item: String = str(reward.get("item", ""))
+	if not item.is_empty():
+		var inventory: Array = profile.get("inventory", [])
+		if not inventory.has(item):
+			inventory.append(item)
+		profile["inventory"] = inventory
+	if not choice_id.is_empty():
+		var log: Dictionary = profile.get("mission_log", {})
+		var prior: Dictionary = log.get(topic_id, {})
+		prior["choice"] = choice_id
+		prior["runs"] = int(prior.get("runs", 0)) + 1
+		log[topic_id] = prior
+		profile["mission_log"] = log
 	schedule(topic_id, 2 if accuracy >= 0.7 else 1)
 	save()
 	_evaluate_badges()

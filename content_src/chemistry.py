@@ -5,13 +5,13 @@ bonding, stoichiometry and states of matter, acids/bases/salts, redox and
 electrochemistry, energetics and kinetics, organic chemistry, metals and the
 environment.
 
-Campaign frame: the dye works at Abeokuta, where a bad batch of indigo has
+Campaign frame: the dye works at Sábà Works, where a bad batch of indigo has
 turned the river blue and the dyers cannot agree on the cause.
 """
 from model import T, subject
 
 SID = "chemistry"
-WORLD = "the dye works at Abeokuta, where indigo vats steam beside the river"
+WORLD = "the dye works at Sábà Works, where indigo vats steam beside the river"
 MENTOR = "Baba Sule, the master dyer who keeps the works' recipe book"
 
 SECTIONS = [

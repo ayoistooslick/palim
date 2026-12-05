@@ -3,13 +3,13 @@
 Sections follow the published WAEC Physics outline: Mechanics, Thermal Physics,
 Waves, Electricity and Magnetism, Modern Physics.
 
-Campaign frame: the radio station on Okigwe ridge, where the transmitter keeps
+Campaign frame: the transmission station on Ìnà Ridge, Ìsọ̀kan, where the mast keeps
 failing and the town depends on the evening news.
 """
 from model import T, subject
 
 SID = "physics"
-WORLD = "the radio station on Okigwe ridge, where the transmitter hums over the valley"
+WORLD = "the transmission station on Ìnà Ridge, where the mast hums over the valley"
 MENTOR = "Engr. Ada Nwosu, the station's chief engineer"
 
 SECTIONS = [

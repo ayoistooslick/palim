@@ -180,7 +180,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The school notice board announces a harvest sale, but it is written in words borrowed from a law court.",
     "conflict": "Parents arrive expecting an auction of land, traders bring bid forms, and the actual yam sale is nearly cancelled.",
@@ -261,6 +261,119 @@
       "text": "Learn the word with the field, not from a dictionary alone."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. WORD · RUN 01",
+    "name": "Vocabulary of Everyday Fields",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R1",
+    "section": "Lexis",
+    "stakes": "Parents arrive expecting an auction of land, traders bring bid forms, and the actual yam sale is nearly cancelled.",
+    "objective": "Replace each borrowed word with the word the field actually uses, then rewrite the notice in plain school English.",
+    "reward": {
+     "xp": 50,
+     "item": "mic tape"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Come in. The press is running and the front page is still a rumour."
+     },
+     {
+      "who": "amaka",
+      "line": "You're on in five. Please don't say 'basically'."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Replace each borrowed word with the word the field actually uses, then rewrite the notice in plain school English."
+     },
+     {
+      "who": "amaka",
+      "line": "See? Plain words. Nobody had to decode you."
+     }
+    ],
+    "decision": {
+     "prompt": "The debate is about to start and the microphone is live.",
+     "options": [
+      {
+       "id": "rehearse",
+       "label": "Read your opening line once more, quietly",
+       "line": "One minute. I want to hear how it sounds before the room hears it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Good. A sentence rehearsed is a sentence that knows its job."
+       }
+      },
+      {
+       "id": "audience",
+       "label": "Watch the audience, not your paper",
+       "line": "I'll start with them, not with my notes.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Then you have already begun. Read the room before you read the page."
+       }
+      },
+      {
+       "id": "handoff",
+       "label": "Hand Amaka the counter-argument",
+       "line": "Amaka, you take the reply. I'll set it up for you.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Okay. Just don't leave me a sentence that ends in the middle."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "word",
+     "name": "Word",
+     "street": "A word is not just a sound. It carries a whole attitude into the room with it. 'Thrifty' and 'stingy' can describe the same behaviour and still start different fights.",
+     "science": "Word meaning has denotation, the literal dictionary sense, and connotation, the associations a word carries. Synonyms share a core meaning but often differ in register, intensity or connotation. Idioms are fixed expressions whose meaning is not built from the literal words alone.",
+     "apply": {
+      "prompt": "A notice says a student is 'thrifty'. Another says the same student is 'stingy'. What is the main difference?",
+      "options": [
+       "Their denotation is completely different",
+       "Their connotation and attitude differ",
+       "One is a verb and one is a noun"
+      ],
+      "answer": 1,
+      "why": "Both describe careful spending, but 'thrifty' is approving and 'stingy' is critical. The connotation changes how the reader feels about the same fact."
+     },
+     "test": {
+      "prompt": "'The room was a zoo.' Which statement is accurate?",
+      "options": [
+       "It is literal: animals were present",
+       "It is metaphorical: the room was chaotic",
+       "It is an idiom that means the room was empty"
+      ],
+      "answer": 1,
+      "why": "The comparison is figurative, not literal. The word 'zoo' carries the idea of noise and disorder into the description of the room."
+     }
+    },
+    "debrief": {
+     "giver": "Now the sentence belongs to the reader, not to your nerves.",
+     "crew": "Okay, that was steeze. Controlled steeze, not the loud kind.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "mic tape"
    }
   },
   {
@@ -370,7 +483,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "Two prefects write rival notices about the same lost bell, one calling it 'mislaid' and the other 'stolen'.",
     "conflict": "The accused porter is nearly punished because a synonym was chosen with too much force.",
@@ -451,6 +564,119 @@
       "text": "Closest meaning, same tone: check both."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. WORD · RUN 02",
+    "name": "Synonyms and Antonyms",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R1",
+    "section": "Lexis",
+    "stakes": "The accused porter is nearly punished because a synonym was chosen with too much force.",
+    "objective": "Match each word to its true strength, replace the accusation with the word the evidence supports, and post one notice.",
+    "reward": {
+     "xp": 50,
+     "item": "debate card"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "You are late, which is useful: the first edition is always the honest one."
+     },
+     {
+      "who": "amaka",
+      "line": "This is the part where everybody suddenly remembers they have a voice."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Match each word to its true strength, replace the accusation with the word the evidence supports, and post one notice."
+     },
+     {
+      "who": "amaka",
+      "line": "Okay, that was steeze. Controlled steeze, not the loud kind."
+     }
+    ],
+    "decision": {
+     "prompt": "A sentence lands wrong and the hall laughs. Not the good laugh.",
+     "options": [
+      {
+       "id": "name",
+       "label": "Name the error out loud and fix it",
+       "line": "That came out wrong. Let me say exactly what I meant.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Courage. The room respects a speaker who can hear themselves."
+       }
+      },
+      {
+       "id": "slow",
+       "label": "Slow down and say it plainly",
+       "line": "One more time. Plain words, no decoration.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Yes. Plain. Like you're telling somebody which bus to enter."
+       }
+      },
+      {
+       "id": "pass",
+       "label": "Let Amaka take the next point",
+       "line": "Amaka, take it. I'll come back with the evidence.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "I've got it. Go and find the part that actually matters."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "word",
+     "name": "Word",
+     "street": "A word is not just a sound. It carries a whole attitude into the room with it. 'Thrifty' and 'stingy' can describe the same behaviour and still start different fights.",
+     "science": "Word meaning has denotation, the literal dictionary sense, and connotation, the associations a word carries. Synonyms share a core meaning but often differ in register, intensity or connotation. Idioms are fixed expressions whose meaning is not built from the literal words alone.",
+     "apply": {
+      "prompt": "A notice says a student is 'thrifty'. Another says the same student is 'stingy'. What is the main difference?",
+      "options": [
+       "Their denotation is completely different",
+       "Their connotation and attitude differ",
+       "One is a verb and one is a noun"
+      ],
+      "answer": 1,
+      "why": "Both describe careful spending, but 'thrifty' is approving and 'stingy' is critical. The connotation changes how the reader feels about the same fact."
+     },
+     "test": {
+      "prompt": "'The room was a zoo.' Which statement is accurate?",
+      "options": [
+       "It is literal: animals were present",
+       "It is metaphorical: the room was chaotic",
+       "It is an idiom that means the room was empty"
+      ],
+      "answer": 1,
+      "why": "The comparison is figurative, not literal. The word 'zoo' carries the idea of noise and disorder into the description of the room."
+     }
+    },
+    "debrief": {
+     "giver": "That is the work. The applause is a different department.",
+     "crew": "I'm stealing that line for the notice board. You'll get credit, probably.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "debate card"
    }
   },
   {
@@ -559,7 +785,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "A visiting inspector says the school must 'pull up its socks', and the whole assembly begins tugging at their socks.",
     "conflict": "The misunderstanding spreads until the inspector's report is read as a comment on uniform.",
@@ -640,6 +866,119 @@
       "text": "Idioms are learned whole; the words do not add up."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. WORD · RUN 03",
+    "name": "Idioms and Collocations",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R1",
+    "section": "Lexis",
+    "stakes": "The misunderstanding spreads until the inspector's report is read as a comment on uniform.",
+    "objective": "Explain idiom by idiom what the report actually demands, then rewrite it in literal language the assembly can act on.",
+    "reward": {
+     "xp": 50,
+     "item": "printed lyric sheet"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Read this notice aloud. No — exactly as written. That is the test."
+     },
+     {
+      "who": "amaka",
+      "line": "I'm not nervous. I'm just aware of the microphone in a very calm way."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Explain idiom by idiom what the report actually demands, then rewrite it in literal language the assembly can act on."
+     },
+     {
+      "who": "amaka",
+      "line": "I'm stealing that line for the notice board. You'll get credit, probably."
+     }
+    ],
+    "decision": {
+     "prompt": "Two words mean almost the same thing. Almost.",
+     "options": [
+      {
+       "id": "sentence",
+       "label": "Put both words in a sentence and compare",
+       "line": "Let me test them. A word shows its true face in a sentence.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Exactly. Dictionaries list words. Sentences employ them."
+       }
+      },
+      {
+       "id": "register",
+       "label": "Check which one fits the register of the room",
+       "line": "Which one belongs in this hall, with these people, tonight?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Register first. A correct word in the wrong room still sounds wrong."
+       }
+      },
+      {
+       "id": "sound",
+       "label": "Ask the crew which one sounds like you",
+       "line": "Which one sounds like something I would actually say?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "The second one. The first one sounds like a form you're filling."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "word",
+     "name": "Word",
+     "street": "A word is not just a sound. It carries a whole attitude into the room with it. 'Thrifty' and 'stingy' can describe the same behaviour and still start different fights.",
+     "science": "Word meaning has denotation, the literal dictionary sense, and connotation, the associations a word carries. Synonyms share a core meaning but often differ in register, intensity or connotation. Idioms are fixed expressions whose meaning is not built from the literal words alone.",
+     "apply": {
+      "prompt": "A notice says a student is 'thrifty'. Another says the same student is 'stingy'. What is the main difference?",
+      "options": [
+       "Their denotation is completely different",
+       "Their connotation and attitude differ",
+       "One is a verb and one is a noun"
+      ],
+      "answer": 1,
+      "why": "Both describe careful spending, but 'thrifty' is approving and 'stingy' is critical. The connotation changes how the reader feels about the same fact."
+     },
+     "test": {
+      "prompt": "'The room was a zoo.' Which statement is accurate?",
+      "options": [
+       "It is literal: animals were present",
+       "It is metaphorical: the room was chaotic",
+       "It is an idiom that means the room was empty"
+      ],
+      "answer": 1,
+      "why": "The comparison is figurative, not literal. The word 'zoo' carries the idea of noise and disorder into the description of the room."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the line. Use it the next time somebody tries to talk over you.",
+     "crew": "We should go before Adeyemi starts a second debate about the first one.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "printed lyric sheet"
    }
   },
   {
@@ -749,7 +1088,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "A visiting poet describes the school's broken bell as 'a cracked voice in the courtyard', and the caretaker orders a new bell.",
     "conflict": "The headmaster thinks the poet has insulted the school, and the poem is nearly banned from the prize day programme.",
@@ -830,6 +1169,119 @@
       "text": "Name the figure, then say what image it creates."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "TALK SWEET",
+    "name": "Figurative Language",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R1",
+    "section": "Lexis",
+    "stakes": "The headmaster thinks the poet has insulted the school, and the poem is nearly banned from the prize day programme.",
+    "objective": "Separate the literal claim from the image, explain what the figure suggests, and show that no insult was intended.",
+    "reward": {
+     "xp": 50,
+     "item": "red pen"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Sit. Tonight the comma is the most dangerous object on this street."
+     },
+     {
+      "who": "amaka",
+      "line": "Okay. Quick one. The mic is live and the street is already murmuring."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Separate the literal claim from the image, explain what the figure suggests, and show that no insult was intended."
+     },
+     {
+      "who": "amaka",
+      "line": "We should go before Adeyemi starts a second debate about the first one."
+     }
+    ],
+    "decision": {
+     "prompt": "The debate is about to start and the microphone is live.",
+     "options": [
+      {
+       "id": "rehearse",
+       "label": "Read your opening line once more, quietly",
+       "line": "One minute. I want to hear how it sounds before the room hears it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Good. A sentence rehearsed is a sentence that knows its job."
+       }
+      },
+      {
+       "id": "audience",
+       "label": "Watch the audience, not your paper",
+       "line": "I'll start with them, not with my notes.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Then you have already begun. Read the room before you read the page."
+       }
+      },
+      {
+       "id": "handoff",
+       "label": "Hand Amaka the counter-argument",
+       "line": "Amaka, you take the reply. I'll set it up for you.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Okay. Just don't leave me a sentence that ends in the middle."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "word",
+     "name": "Word",
+     "street": "A word is not just a sound. It carries a whole attitude into the room with it. 'Thrifty' and 'stingy' can describe the same behaviour and still start different fights.",
+     "science": "Word meaning has denotation, the literal dictionary sense, and connotation, the associations a word carries. Synonyms share a core meaning but often differ in register, intensity or connotation. Idioms are fixed expressions whose meaning is not built from the literal words alone.",
+     "apply": {
+      "prompt": "A notice says a student is 'thrifty'. Another says the same student is 'stingy'. What is the main difference?",
+      "options": [
+       "Their denotation is completely different",
+       "Their connotation and attitude differ",
+       "One is a verb and one is a noun"
+      ],
+      "answer": 1,
+      "why": "Both describe careful spending, but 'thrifty' is approving and 'stingy' is critical. The connotation changes how the reader feels about the same fact."
+     },
+     "test": {
+      "prompt": "'The room was a zoo.' Which statement is accurate?",
+      "options": [
+       "It is literal: animals were present",
+       "It is metaphorical: the room was chaotic",
+       "It is an idiom that means the room was empty"
+      ],
+      "answer": 1,
+      "why": "The comparison is figurative, not literal. The word 'zoo' carries the idea of noise and disorder into the description of the room."
+     }
+    },
+    "debrief": {
+     "giver": "You found the word, and you found the reason it was hiding.",
+     "crew": "That landed. I'm not even going to pretend I expected it to land that well.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "red pen"
    }
   },
   {
@@ -939,7 +1391,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The school's speech-day programme prints 'The headmaster will speech to the parents', and the printers refuse to redo it free.",
     "conflict": "Parents read the error as a joke at the school's expense, and the headmaster refuses to speak at all.",
@@ -1020,6 +1472,119 @@
       "text": "Decide the word class the sentence needs, then build the form."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. WORD · RUN 05",
+    "name": "Word Formation",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R1",
+    "section": "Lexis",
+    "stakes": "Parents read the error as a joke at the school's expense, and the headmaster refuses to speak at all.",
+    "objective": "Rebuild each wrong word from its root, agree the right word class for every slot, and correct the programme by hand.",
+    "reward": {
+     "xp": 50,
+     "item": "mic tape"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "The microphone is live. That is not a warning, it is an invitation."
+     },
+     {
+      "who": "amaka",
+      "line": "I read your line twice. The second time it sounded like somebody else wrote it."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Rebuild each wrong word from its root, agree the right word class for every slot, and correct the programme by hand."
+     },
+     {
+      "who": "amaka",
+      "line": "That landed. I'm not even going to pretend I expected it to land that well."
+     }
+    ],
+    "decision": {
+     "prompt": "A sentence lands wrong and the hall laughs. Not the good laugh.",
+     "options": [
+      {
+       "id": "name",
+       "label": "Name the error out loud and fix it",
+       "line": "That came out wrong. Let me say exactly what I meant.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Courage. The room respects a speaker who can hear themselves."
+       }
+      },
+      {
+       "id": "slow",
+       "label": "Slow down and say it plainly",
+       "line": "One more time. Plain words, no decoration.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Yes. Plain. Like you're telling somebody which bus to enter."
+       }
+      },
+      {
+       "id": "pass",
+       "label": "Let Amaka take the next point",
+       "line": "Amaka, take it. I'll come back with the evidence.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "I've got it. Go and find the part that actually matters."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "word",
+     "name": "Word",
+     "street": "A word is not just a sound. It carries a whole attitude into the room with it. 'Thrifty' and 'stingy' can describe the same behaviour and still start different fights.",
+     "science": "Word meaning has denotation, the literal dictionary sense, and connotation, the associations a word carries. Synonyms share a core meaning but often differ in register, intensity or connotation. Idioms are fixed expressions whose meaning is not built from the literal words alone.",
+     "apply": {
+      "prompt": "A notice says a student is 'thrifty'. Another says the same student is 'stingy'. What is the main difference?",
+      "options": [
+       "Their denotation is completely different",
+       "Their connotation and attitude differ",
+       "One is a verb and one is a noun"
+      ],
+      "answer": 1,
+      "why": "Both describe careful spending, but 'thrifty' is approving and 'stingy' is critical. The connotation changes how the reader feels about the same fact."
+     },
+     "test": {
+      "prompt": "'The room was a zoo.' Which statement is accurate?",
+      "options": [
+       "It is literal: animals were present",
+       "It is metaphorical: the room was chaotic",
+       "It is an idiom that means the room was empty"
+      ],
+      "answer": 1,
+      "why": "The comparison is figurative, not literal. The word 'zoo' carries the idea of noise and disorder into the description of the room."
+     }
+    },
+    "debrief": {
+     "giver": "Hold the front page. Then hold your pen steady and rewrite it better.",
+     "crew": "See? Plain words. Nobody had to decode you.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "mic tape"
    }
   },
   {
@@ -1129,7 +1694,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The prize list reads 'Each of the winners must collect their certificate from the office', and the office cannot decide who should come.",
     "conflict": "Every winner sends a friend, the certificates are handed to the wrong people, and the list is suspended.",
@@ -1210,6 +1775,119 @@
       "text": "A pronoun must agree with the noun it replaces."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. STRUCTURE · RUN 06",
+    "name": "Nouns and Pronouns",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R2",
+    "section": "Structure",
+    "stakes": "Every winner sends a friend, the certificates are handed to the wrong people, and the list is suspended.",
+    "objective": "Repair every pronoun and agreement slip, then rewrite the instruction so each winner knows exactly what to do.",
+    "reward": {
+     "xp": 58,
+     "item": "debate card"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Come in. The press is running and the front page is still a rumour."
+     },
+     {
+      "who": "amaka",
+      "line": "You're on in five. Please don't say 'basically'."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Repair every pronoun and agreement slip, then rewrite the instruction so each winner knows exactly what to do."
+     },
+     {
+      "who": "amaka",
+      "line": "See? Plain words. Nobody had to decode you."
+     }
+    ],
+    "decision": {
+     "prompt": "Two words mean almost the same thing. Almost.",
+     "options": [
+      {
+       "id": "sentence",
+       "label": "Put both words in a sentence and compare",
+       "line": "Let me test them. A word shows its true face in a sentence.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Exactly. Dictionaries list words. Sentences employ them."
+       }
+      },
+      {
+       "id": "register",
+       "label": "Check which one fits the register of the room",
+       "line": "Which one belongs in this hall, with these people, tonight?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Register first. A correct word in the wrong room still sounds wrong."
+       }
+      },
+      {
+       "id": "sound",
+       "label": "Ask the crew which one sounds like you",
+       "line": "Which one sounds like something I would actually say?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "The second one. The first one sounds like a form you're filling."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grammar",
+     "name": "Structure",
+     "street": "Structure is the way a sentence carries its own weight. Move one word and the whole thing leans the wrong way.",
+     "science": "Grammar describes how words combine into phrases, clauses and sentences. Concord means subjects and verbs agree in number and person. Tense locates an action in time, while aspect shows whether it is complete or continuing. Punctuation marks boundaries and relationships that speech carries with pauses and stress.",
+     "apply": {
+      "prompt": "Which sentence is grammatically correct?",
+      "options": [
+       "The list of names were on the board.",
+       "The list of names was on the board.",
+       "The list of names been on the board."
+      ],
+      "answer": 1,
+      "why": "The subject is 'list', which is singular, so the verb is 'was'. 'Names' is inside a prepositional phrase and does not control the verb."
+     },
+     "test": {
+      "prompt": "'She said she ___ coming.' Which option correctly reports a present intention?",
+      "options": [
+       "is",
+       "was",
+       "were"
+      ],
+      "answer": 1,
+      "why": "In reported speech, a present tense usually shifts back: 'I am coming' becomes 'she said she was coming'. Keeping 'is' is possible only when the situation is still true and the speaker chooses to emphasise that."
+     }
+    },
+    "debrief": {
+     "giver": "Now the sentence belongs to the reader, not to your nerves.",
+     "crew": "Okay, that was steeze. Controlled steeze, not the loud kind.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "printed lyric sheet"
    }
   },
   {
@@ -1319,7 +1997,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The school logbook mixes its tenses, so the same fire is recorded as happening, having happened and about to happen.",
     "conflict": "The education officer cannot tell which events are finished, and the school's grant is held back pending a clear history.",
@@ -1400,6 +2078,119 @@
       "text": "Find the time marker first; it chooses the tense."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. STRUCTURE · RUN 07",
+    "name": "Verbs and Tenses",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R2",
+    "section": "Structure",
+    "stakes": "The education officer cannot tell which events are finished, and the school's grant is held back pending a clear history.",
+    "objective": "Place every entry on a timeline, correct the tenses, and rewrite the log so past, present and future are unmistakable.",
+    "reward": {
+     "xp": 58,
+     "item": "printed lyric sheet"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "You are late, which is useful: the first edition is always the honest one."
+     },
+     {
+      "who": "amaka",
+      "line": "This is the part where everybody suddenly remembers they have a voice."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Place every entry on a timeline, correct the tenses, and rewrite the log so past, present and future are unmistakable."
+     },
+     {
+      "who": "amaka",
+      "line": "Okay, that was steeze. Controlled steeze, not the loud kind."
+     }
+    ],
+    "decision": {
+     "prompt": "The debate is about to start and the microphone is live.",
+     "options": [
+      {
+       "id": "rehearse",
+       "label": "Read your opening line once more, quietly",
+       "line": "One minute. I want to hear how it sounds before the room hears it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Good. A sentence rehearsed is a sentence that knows its job."
+       }
+      },
+      {
+       "id": "audience",
+       "label": "Watch the audience, not your paper",
+       "line": "I'll start with them, not with my notes.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Then you have already begun. Read the room before you read the page."
+       }
+      },
+      {
+       "id": "handoff",
+       "label": "Hand Amaka the counter-argument",
+       "line": "Amaka, you take the reply. I'll set it up for you.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Okay. Just don't leave me a sentence that ends in the middle."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grammar",
+     "name": "Structure",
+     "street": "Structure is the way a sentence carries its own weight. Move one word and the whole thing leans the wrong way.",
+     "science": "Grammar describes how words combine into phrases, clauses and sentences. Concord means subjects and verbs agree in number and person. Tense locates an action in time, while aspect shows whether it is complete or continuing. Punctuation marks boundaries and relationships that speech carries with pauses and stress.",
+     "apply": {
+      "prompt": "Which sentence is grammatically correct?",
+      "options": [
+       "The list of names were on the board.",
+       "The list of names was on the board.",
+       "The list of names been on the board."
+      ],
+      "answer": 1,
+      "why": "The subject is 'list', which is singular, so the verb is 'was'. 'Names' is inside a prepositional phrase and does not control the verb."
+     },
+     "test": {
+      "prompt": "'She said she ___ coming.' Which option correctly reports a present intention?",
+      "options": [
+       "is",
+       "was",
+       "were"
+      ],
+      "answer": 1,
+      "why": "In reported speech, a present tense usually shifts back: 'I am coming' becomes 'she said she was coming'. Keeping 'is' is possible only when the situation is still true and the speaker chooses to emphasise that."
+     }
+    },
+    "debrief": {
+     "giver": "That is the work. The applause is a different department.",
+     "crew": "I'm stealing that line for the notice board. You'll get credit, probably.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "red pen"
    }
   },
   {
@@ -1509,7 +2300,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The school's new rulebook says 'The committee have agreed to meet', and the committee insists it never agreed to anything.",
     "conflict": "The minutes are challenged, the meeting is cancelled twice, and the prefects are blamed for the confusion.",
@@ -1590,6 +2381,119 @@
       "text": "Find the true subject, ignore the phrase between."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "WHO DEY FOLLOW WHO",
+    "name": "Concord",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R2",
+    "section": "Structure",
+    "stakes": "The minutes are challenged, the meeting is cancelled twice, and the prefects are blamed for the confusion.",
+    "objective": "Read each sentence down to its true subject, repair the concord, and rewrite the minutes so the decision is clear.",
+    "reward": {
+     "xp": 58,
+     "item": "red pen"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Read this notice aloud. No — exactly as written. That is the test."
+     },
+     {
+      "who": "amaka",
+      "line": "I'm not nervous. I'm just aware of the microphone in a very calm way."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Read each sentence down to its true subject, repair the concord, and rewrite the minutes so the decision is clear."
+     },
+     {
+      "who": "amaka",
+      "line": "I'm stealing that line for the notice board. You'll get credit, probably."
+     }
+    ],
+    "decision": {
+     "prompt": "A sentence lands wrong and the hall laughs. Not the good laugh.",
+     "options": [
+      {
+       "id": "name",
+       "label": "Name the error out loud and fix it",
+       "line": "That came out wrong. Let me say exactly what I meant.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Courage. The room respects a speaker who can hear themselves."
+       }
+      },
+      {
+       "id": "slow",
+       "label": "Slow down and say it plainly",
+       "line": "One more time. Plain words, no decoration.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Yes. Plain. Like you're telling somebody which bus to enter."
+       }
+      },
+      {
+       "id": "pass",
+       "label": "Let Amaka take the next point",
+       "line": "Amaka, take it. I'll come back with the evidence.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "I've got it. Go and find the part that actually matters."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grammar",
+     "name": "Structure",
+     "street": "Structure is the way a sentence carries its own weight. Move one word and the whole thing leans the wrong way.",
+     "science": "Grammar describes how words combine into phrases, clauses and sentences. Concord means subjects and verbs agree in number and person. Tense locates an action in time, while aspect shows whether it is complete or continuing. Punctuation marks boundaries and relationships that speech carries with pauses and stress.",
+     "apply": {
+      "prompt": "Which sentence is grammatically correct?",
+      "options": [
+       "The list of names were on the board.",
+       "The list of names was on the board.",
+       "The list of names been on the board."
+      ],
+      "answer": 1,
+      "why": "The subject is 'list', which is singular, so the verb is 'was'. 'Names' is inside a prepositional phrase and does not control the verb."
+     },
+     "test": {
+      "prompt": "'She said she ___ coming.' Which option correctly reports a present intention?",
+      "options": [
+       "is",
+       "was",
+       "were"
+      ],
+      "answer": 1,
+      "why": "In reported speech, a present tense usually shifts back: 'I am coming' becomes 'she said she was coming'. Keeping 'is' is possible only when the situation is still true and the speaker chooses to emphasise that."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the line. Use it the next time somebody tries to talk over you.",
+     "crew": "We should go before Adeyemi starts a second debate about the first one.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "mic tape"
    }
   },
   {
@@ -1698,7 +2602,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The inter-house sports programme calls one runner 'the most fastest' and another 'more taller than the champion'.",
     "conflict": "The results are disputed, and the trophy is withheld because the programme contradicts itself.",
@@ -1779,6 +2683,119 @@
       "text": "One comparison at a time: never 'more better'."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. STRUCTURE · RUN 09",
+    "name": "Adjectives and Adverbs",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R2",
+    "section": "Structure",
+    "stakes": "The results are disputed, and the trophy is withheld because the programme contradicts itself.",
+    "objective": "Repair every comparison, decide the true ranking, and reissue a programme that a referee can defend.",
+    "reward": {
+     "xp": 58,
+     "item": "mic tape"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Sit. Tonight the comma is the most dangerous object on this street."
+     },
+     {
+      "who": "amaka",
+      "line": "Okay. Quick one. The mic is live and the street is already murmuring."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Repair every comparison, decide the true ranking, and reissue a programme that a referee can defend."
+     },
+     {
+      "who": "amaka",
+      "line": "We should go before Adeyemi starts a second debate about the first one."
+     }
+    ],
+    "decision": {
+     "prompt": "Two words mean almost the same thing. Almost.",
+     "options": [
+      {
+       "id": "sentence",
+       "label": "Put both words in a sentence and compare",
+       "line": "Let me test them. A word shows its true face in a sentence.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Exactly. Dictionaries list words. Sentences employ them."
+       }
+      },
+      {
+       "id": "register",
+       "label": "Check which one fits the register of the room",
+       "line": "Which one belongs in this hall, with these people, tonight?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Register first. A correct word in the wrong room still sounds wrong."
+       }
+      },
+      {
+       "id": "sound",
+       "label": "Ask the crew which one sounds like you",
+       "line": "Which one sounds like something I would actually say?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "The second one. The first one sounds like a form you're filling."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grammar",
+     "name": "Structure",
+     "street": "Structure is the way a sentence carries its own weight. Move one word and the whole thing leans the wrong way.",
+     "science": "Grammar describes how words combine into phrases, clauses and sentences. Concord means subjects and verbs agree in number and person. Tense locates an action in time, while aspect shows whether it is complete or continuing. Punctuation marks boundaries and relationships that speech carries with pauses and stress.",
+     "apply": {
+      "prompt": "Which sentence is grammatically correct?",
+      "options": [
+       "The list of names were on the board.",
+       "The list of names was on the board.",
+       "The list of names been on the board."
+      ],
+      "answer": 1,
+      "why": "The subject is 'list', which is singular, so the verb is 'was'. 'Names' is inside a prepositional phrase and does not control the verb."
+     },
+     "test": {
+      "prompt": "'She said she ___ coming.' Which option correctly reports a present intention?",
+      "options": [
+       "is",
+       "was",
+       "were"
+      ],
+      "answer": 1,
+      "why": "In reported speech, a present tense usually shifts back: 'I am coming' becomes 'she said she was coming'. Keeping 'is' is possible only when the situation is still true and the speaker chooses to emphasise that."
+     }
+    },
+    "debrief": {
+     "giver": "You found the word, and you found the reason it was hiding.",
+     "crew": "That landed. I'm not even going to pretend I expected it to land that well.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "debate card"
    }
   },
   {
@@ -1887,9 +2904,9 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
-    "hook": "A transfer letter says a teacher is 'posted in Ilesha at September', and the teacher reports to the wrong office on the wrong day.",
+    "hook": "A transfer letter says a teacher is 'posted in Ìwé Lane at September', and the teacher reports to the wrong office on the wrong day.",
     "conflict": "The school loses a week of lessons, and the education office blames the teacher for misreading a clear letter.",
     "mission": "Correct every preposition of place and time, then rewrite the posting so no one can arrive at the wrong office.",
     "resolution": "The letter is reissued and the teacher arrives on the right day, at the right school, in the right month.",
@@ -1899,7 +2916,7 @@
       "id": "intro",
       "type": "story",
       "title": "Cold open",
-      "text": "A transfer letter says a teacher is 'posted in Ilesha at September', and the teacher reports to the wrong office on the wrong day."
+      "text": "A transfer letter says a teacher is 'posted in Ìwé Lane at September', and the teacher reports to the wrong office on the wrong day."
      },
      {
       "id": "conflict",
@@ -1968,6 +2985,119 @@
       "text": "Learn the verb and its preposition together."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. STRUCTURE · RUN 10",
+    "name": "Prepositions",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R2",
+    "section": "Structure",
+    "stakes": "The school loses a week of lessons, and the education office blames the teacher for misreading a clear letter.",
+    "objective": "Correct every preposition of place and time, then rewrite the posting so no one can arrive at the wrong office.",
+    "reward": {
+     "xp": 58,
+     "item": "debate card"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "The microphone is live. That is not a warning, it is an invitation."
+     },
+     {
+      "who": "amaka",
+      "line": "I read your line twice. The second time it sounded like somebody else wrote it."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Correct every preposition of place and time, then rewrite the posting so no one can arrive at the wrong office."
+     },
+     {
+      "who": "amaka",
+      "line": "That landed. I'm not even going to pretend I expected it to land that well."
+     }
+    ],
+    "decision": {
+     "prompt": "The debate is about to start and the microphone is live.",
+     "options": [
+      {
+       "id": "rehearse",
+       "label": "Read your opening line once more, quietly",
+       "line": "One minute. I want to hear how it sounds before the room hears it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Good. A sentence rehearsed is a sentence that knows its job."
+       }
+      },
+      {
+       "id": "audience",
+       "label": "Watch the audience, not your paper",
+       "line": "I'll start with them, not with my notes.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Then you have already begun. Read the room before you read the page."
+       }
+      },
+      {
+       "id": "handoff",
+       "label": "Hand Amaka the counter-argument",
+       "line": "Amaka, you take the reply. I'll set it up for you.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Okay. Just don't leave me a sentence that ends in the middle."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grammar",
+     "name": "Structure",
+     "street": "Structure is the way a sentence carries its own weight. Move one word and the whole thing leans the wrong way.",
+     "science": "Grammar describes how words combine into phrases, clauses and sentences. Concord means subjects and verbs agree in number and person. Tense locates an action in time, while aspect shows whether it is complete or continuing. Punctuation marks boundaries and relationships that speech carries with pauses and stress.",
+     "apply": {
+      "prompt": "Which sentence is grammatically correct?",
+      "options": [
+       "The list of names were on the board.",
+       "The list of names was on the board.",
+       "The list of names been on the board."
+      ],
+      "answer": 1,
+      "why": "The subject is 'list', which is singular, so the verb is 'was'. 'Names' is inside a prepositional phrase and does not control the verb."
+     },
+     "test": {
+      "prompt": "'She said she ___ coming.' Which option correctly reports a present intention?",
+      "options": [
+       "is",
+       "was",
+       "were"
+      ],
+      "answer": 1,
+      "why": "In reported speech, a present tense usually shifts back: 'I am coming' becomes 'she said she was coming'. Keeping 'is' is possible only when the situation is still true and the speaker chooses to emphasise that."
+     }
+    },
+    "debrief": {
+     "giver": "Hold the front page. Then hold your pen steady and rewrite it better.",
+     "crew": "See? Plain words. Nobody had to decode you.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "printed lyric sheet"
    }
   },
   {
@@ -2077,7 +3207,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The school's assembly notice says 'Because the hall is closed, the assembly holds in the hall', and nobody can act on it.",
     "conflict": "Prefects send pupils in two directions at once, and the first bell is missed entirely.",
@@ -2158,6 +3288,119 @@
       "text": "The connector must state the true relationship."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. STRUCTURE · RUN 11",
+    "name": "Conjunctions and Connectors",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R2",
+    "section": "Structure",
+    "stakes": "Prefects send pupils in two directions at once, and the first bell is missed entirely.",
+    "objective": "Repair each connector so the cause, contrast and condition are true, then post a notice with no contradiction.",
+    "reward": {
+     "xp": 58,
+     "item": "printed lyric sheet"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Come in. The press is running and the front page is still a rumour."
+     },
+     {
+      "who": "amaka",
+      "line": "You're on in five. Please don't say 'basically'."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Repair each connector so the cause, contrast and condition are true, then post a notice with no contradiction."
+     },
+     {
+      "who": "amaka",
+      "line": "See? Plain words. Nobody had to decode you."
+     }
+    ],
+    "decision": {
+     "prompt": "A sentence lands wrong and the hall laughs. Not the good laugh.",
+     "options": [
+      {
+       "id": "name",
+       "label": "Name the error out loud and fix it",
+       "line": "That came out wrong. Let me say exactly what I meant.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Courage. The room respects a speaker who can hear themselves."
+       }
+      },
+      {
+       "id": "slow",
+       "label": "Slow down and say it plainly",
+       "line": "One more time. Plain words, no decoration.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Yes. Plain. Like you're telling somebody which bus to enter."
+       }
+      },
+      {
+       "id": "pass",
+       "label": "Let Amaka take the next point",
+       "line": "Amaka, take it. I'll come back with the evidence.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "I've got it. Go and find the part that actually matters."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grammar",
+     "name": "Structure",
+     "street": "Structure is the way a sentence carries its own weight. Move one word and the whole thing leans the wrong way.",
+     "science": "Grammar describes how words combine into phrases, clauses and sentences. Concord means subjects and verbs agree in number and person. Tense locates an action in time, while aspect shows whether it is complete or continuing. Punctuation marks boundaries and relationships that speech carries with pauses and stress.",
+     "apply": {
+      "prompt": "Which sentence is grammatically correct?",
+      "options": [
+       "The list of names were on the board.",
+       "The list of names was on the board.",
+       "The list of names been on the board."
+      ],
+      "answer": 1,
+      "why": "The subject is 'list', which is singular, so the verb is 'was'. 'Names' is inside a prepositional phrase and does not control the verb."
+     },
+     "test": {
+      "prompt": "'She said she ___ coming.' Which option correctly reports a present intention?",
+      "options": [
+       "is",
+       "was",
+       "were"
+      ],
+      "answer": 1,
+      "why": "In reported speech, a present tense usually shifts back: 'I am coming' becomes 'she said she was coming'. Keeping 'is' is possible only when the situation is still true and the speaker chooses to emphasise that."
+     }
+    },
+    "debrief": {
+     "giver": "Now the sentence belongs to the reader, not to your nerves.",
+     "crew": "Okay, that was steeze. Controlled steeze, not the loud kind.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "red pen"
    }
   },
   {
@@ -2267,7 +3510,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The school's admission notice reads 'A university requires an uniform and the identification card', and the tailor makes the wrong uniforms.",
     "conflict": "Parents buy the wrong colour, the tailor is not paid, and the notice is torn down in protest.",
@@ -2348,6 +3591,119 @@
       "text": "Articles follow sound, not spelling."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. STRUCTURE · RUN 12",
+    "name": "Articles and Determiners",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R2",
+    "section": "Structure",
+    "stakes": "Parents buy the wrong colour, the tailor is not paid, and the notice is torn down in protest.",
+    "objective": "Correct every article by sound and by whether the thing is already known, then reissue the notice with a clear list.",
+    "reward": {
+     "xp": 58,
+     "item": "red pen"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "You are late, which is useful: the first edition is always the honest one."
+     },
+     {
+      "who": "amaka",
+      "line": "This is the part where everybody suddenly remembers they have a voice."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Correct every article by sound and by whether the thing is already known, then reissue the notice with a clear list."
+     },
+     {
+      "who": "amaka",
+      "line": "Okay, that was steeze. Controlled steeze, not the loud kind."
+     }
+    ],
+    "decision": {
+     "prompt": "Two words mean almost the same thing. Almost.",
+     "options": [
+      {
+       "id": "sentence",
+       "label": "Put both words in a sentence and compare",
+       "line": "Let me test them. A word shows its true face in a sentence.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Exactly. Dictionaries list words. Sentences employ them."
+       }
+      },
+      {
+       "id": "register",
+       "label": "Check which one fits the register of the room",
+       "line": "Which one belongs in this hall, with these people, tonight?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Register first. A correct word in the wrong room still sounds wrong."
+       }
+      },
+      {
+       "id": "sound",
+       "label": "Ask the crew which one sounds like you",
+       "line": "Which one sounds like something I would actually say?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "The second one. The first one sounds like a form you're filling."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grammar",
+     "name": "Structure",
+     "street": "Structure is the way a sentence carries its own weight. Move one word and the whole thing leans the wrong way.",
+     "science": "Grammar describes how words combine into phrases, clauses and sentences. Concord means subjects and verbs agree in number and person. Tense locates an action in time, while aspect shows whether it is complete or continuing. Punctuation marks boundaries and relationships that speech carries with pauses and stress.",
+     "apply": {
+      "prompt": "Which sentence is grammatically correct?",
+      "options": [
+       "The list of names were on the board.",
+       "The list of names was on the board.",
+       "The list of names been on the board."
+      ],
+      "answer": 1,
+      "why": "The subject is 'list', which is singular, so the verb is 'was'. 'Names' is inside a prepositional phrase and does not control the verb."
+     },
+     "test": {
+      "prompt": "'She said she ___ coming.' Which option correctly reports a present intention?",
+      "options": [
+       "is",
+       "was",
+       "were"
+      ],
+      "answer": 1,
+      "why": "In reported speech, a present tense usually shifts back: 'I am coming' becomes 'she said she was coming'. Keeping 'is' is possible only when the situation is still true and the speaker chooses to emphasise that."
+     }
+    },
+    "debrief": {
+     "giver": "That is the work. The applause is a different department.",
+     "crew": "I'm stealing that line for the notice board. You'll get credit, probably.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "mic tape"
    }
   },
   {
@@ -2457,7 +3813,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "A scholarship form asks for 'the reason for your absence when you were ill', and every applicant writes something different.",
     "conflict": "The forms are rejected as unclear, and the scholarship is delayed by a whole term.",
@@ -2538,6 +3894,119 @@
       "text": "Subject plus finite verb makes a clause."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. STRUCTURE · RUN 13",
+    "name": "Phrases and Clauses",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R2",
+    "section": "Structure",
+    "stakes": "The forms are rejected as unclear, and the scholarship is delayed by a whole term.",
+    "objective": "Separate the phrase from the clause in the question, rewrite it as one clear instruction, and show applicants how to answer it.",
+    "reward": {
+     "xp": 58,
+     "item": "mic tape"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Read this notice aloud. No — exactly as written. That is the test."
+     },
+     {
+      "who": "amaka",
+      "line": "I'm not nervous. I'm just aware of the microphone in a very calm way."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Separate the phrase from the clause in the question, rewrite it as one clear instruction, and show applicants how to answer it."
+     },
+     {
+      "who": "amaka",
+      "line": "I'm stealing that line for the notice board. You'll get credit, probably."
+     }
+    ],
+    "decision": {
+     "prompt": "The debate is about to start and the microphone is live.",
+     "options": [
+      {
+       "id": "rehearse",
+       "label": "Read your opening line once more, quietly",
+       "line": "One minute. I want to hear how it sounds before the room hears it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Good. A sentence rehearsed is a sentence that knows its job."
+       }
+      },
+      {
+       "id": "audience",
+       "label": "Watch the audience, not your paper",
+       "line": "I'll start with them, not with my notes.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Then you have already begun. Read the room before you read the page."
+       }
+      },
+      {
+       "id": "handoff",
+       "label": "Hand Amaka the counter-argument",
+       "line": "Amaka, you take the reply. I'll set it up for you.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Okay. Just don't leave me a sentence that ends in the middle."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grammar",
+     "name": "Structure",
+     "street": "Structure is the way a sentence carries its own weight. Move one word and the whole thing leans the wrong way.",
+     "science": "Grammar describes how words combine into phrases, clauses and sentences. Concord means subjects and verbs agree in number and person. Tense locates an action in time, while aspect shows whether it is complete or continuing. Punctuation marks boundaries and relationships that speech carries with pauses and stress.",
+     "apply": {
+      "prompt": "Which sentence is grammatically correct?",
+      "options": [
+       "The list of names were on the board.",
+       "The list of names was on the board.",
+       "The list of names been on the board."
+      ],
+      "answer": 1,
+      "why": "The subject is 'list', which is singular, so the verb is 'was'. 'Names' is inside a prepositional phrase and does not control the verb."
+     },
+     "test": {
+      "prompt": "'She said she ___ coming.' Which option correctly reports a present intention?",
+      "options": [
+       "is",
+       "was",
+       "were"
+      ],
+      "answer": 1,
+      "why": "In reported speech, a present tense usually shifts back: 'I am coming' becomes 'she said she was coming'. Keeping 'is' is possible only when the situation is still true and the speaker chooses to emphasise that."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the line. Use it the next time somebody tries to talk over you.",
+     "crew": "We should go before Adeyemi starts a second debate about the first one.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "debate card"
    }
   },
   {
@@ -2649,7 +4118,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The school's emergency drill instruction is one sentence of forty words with no full stop, and the prefects cannot follow it.",
     "conflict": "Pupils run in three directions, the drill is declared a failure, and the inspector demands a rewrite.",
@@ -2730,6 +4199,119 @@
       "text": "Count the clauses, then name the structure."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. STRUCTURE · RUN 14",
+    "name": "Sentence Types and Structures",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R2",
+    "section": "Structure",
+    "stakes": "Pupils run in three directions, the drill is declared a failure, and the inspector demands a rewrite.",
+    "objective": "Break the instruction into simple, compound and complex sentences in the right order, then read it aloud as a drill.",
+    "reward": {
+     "xp": 58,
+     "item": "debate card"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Sit. Tonight the comma is the most dangerous object on this street."
+     },
+     {
+      "who": "amaka",
+      "line": "Okay. Quick one. The mic is live and the street is already murmuring."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Break the instruction into simple, compound and complex sentences in the right order, then read it aloud as a drill."
+     },
+     {
+      "who": "amaka",
+      "line": "We should go before Adeyemi starts a second debate about the first one."
+     }
+    ],
+    "decision": {
+     "prompt": "A sentence lands wrong and the hall laughs. Not the good laugh.",
+     "options": [
+      {
+       "id": "name",
+       "label": "Name the error out loud and fix it",
+       "line": "That came out wrong. Let me say exactly what I meant.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Courage. The room respects a speaker who can hear themselves."
+       }
+      },
+      {
+       "id": "slow",
+       "label": "Slow down and say it plainly",
+       "line": "One more time. Plain words, no decoration.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Yes. Plain. Like you're telling somebody which bus to enter."
+       }
+      },
+      {
+       "id": "pass",
+       "label": "Let Amaka take the next point",
+       "line": "Amaka, take it. I'll come back with the evidence.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "I've got it. Go and find the part that actually matters."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grammar",
+     "name": "Structure",
+     "street": "Structure is the way a sentence carries its own weight. Move one word and the whole thing leans the wrong way.",
+     "science": "Grammar describes how words combine into phrases, clauses and sentences. Concord means subjects and verbs agree in number and person. Tense locates an action in time, while aspect shows whether it is complete or continuing. Punctuation marks boundaries and relationships that speech carries with pauses and stress.",
+     "apply": {
+      "prompt": "Which sentence is grammatically correct?",
+      "options": [
+       "The list of names were on the board.",
+       "The list of names was on the board.",
+       "The list of names been on the board."
+      ],
+      "answer": 1,
+      "why": "The subject is 'list', which is singular, so the verb is 'was'. 'Names' is inside a prepositional phrase and does not control the verb."
+     },
+     "test": {
+      "prompt": "'She said she ___ coming.' Which option correctly reports a present intention?",
+      "options": [
+       "is",
+       "was",
+       "were"
+      ],
+      "answer": 1,
+      "why": "In reported speech, a present tense usually shifts back: 'I am coming' becomes 'she said she was coming'. Keeping 'is' is possible only when the situation is still true and the speaker chooses to emphasise that."
+     }
+    },
+    "debrief": {
+     "giver": "You found the word, and you found the reason it was hiding.",
+     "crew": "That landed. I'm not even going to pretend I expected it to land that well.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "printed lyric sheet"
    }
   },
   {
@@ -2839,7 +4421,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The head prefect ends every announcement with 'isn't it', whatever the statement, and the assembly stops trusting the notices.",
     "conflict": "A fire-drill announcement is mistaken for a joke because the tag invites the wrong answer.",
@@ -2920,6 +4502,119 @@
       "text": "Flip the polarity, copy the auxiliary."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. STRUCTURE · RUN 15",
+    "name": "Question Tags",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R2",
+    "section": "Structure",
+    "stakes": "A fire-drill announcement is mistaken for a joke because the tag invites the wrong answer.",
+    "objective": "Match every tag to its statement's auxiliary and polarity, then deliver the announcements so the school responds correctly.",
+    "reward": {
+     "xp": 58,
+     "item": "printed lyric sheet"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "The microphone is live. That is not a warning, it is an invitation."
+     },
+     {
+      "who": "amaka",
+      "line": "I read your line twice. The second time it sounded like somebody else wrote it."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Match every tag to its statement's auxiliary and polarity, then deliver the announcements so the school responds correctly."
+     },
+     {
+      "who": "amaka",
+      "line": "That landed. I'm not even going to pretend I expected it to land that well."
+     }
+    ],
+    "decision": {
+     "prompt": "Two words mean almost the same thing. Almost.",
+     "options": [
+      {
+       "id": "sentence",
+       "label": "Put both words in a sentence and compare",
+       "line": "Let me test them. A word shows its true face in a sentence.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Exactly. Dictionaries list words. Sentences employ them."
+       }
+      },
+      {
+       "id": "register",
+       "label": "Check which one fits the register of the room",
+       "line": "Which one belongs in this hall, with these people, tonight?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Register first. A correct word in the wrong room still sounds wrong."
+       }
+      },
+      {
+       "id": "sound",
+       "label": "Ask the crew which one sounds like you",
+       "line": "Which one sounds like something I would actually say?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "The second one. The first one sounds like a form you're filling."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grammar",
+     "name": "Structure",
+     "street": "Structure is the way a sentence carries its own weight. Move one word and the whole thing leans the wrong way.",
+     "science": "Grammar describes how words combine into phrases, clauses and sentences. Concord means subjects and verbs agree in number and person. Tense locates an action in time, while aspect shows whether it is complete or continuing. Punctuation marks boundaries and relationships that speech carries with pauses and stress.",
+     "apply": {
+      "prompt": "Which sentence is grammatically correct?",
+      "options": [
+       "The list of names were on the board.",
+       "The list of names was on the board.",
+       "The list of names been on the board."
+      ],
+      "answer": 1,
+      "why": "The subject is 'list', which is singular, so the verb is 'was'. 'Names' is inside a prepositional phrase and does not control the verb."
+     },
+     "test": {
+      "prompt": "'She said she ___ coming.' Which option correctly reports a present intention?",
+      "options": [
+       "is",
+       "was",
+       "were"
+      ],
+      "answer": 1,
+      "why": "In reported speech, a present tense usually shifts back: 'I am coming' becomes 'she said she was coming'. Keeping 'is' is possible only when the situation is still true and the speaker chooses to emphasise that."
+     }
+    },
+    "debrief": {
+     "giver": "Hold the front page. Then hold your pen steady and rewrite it better.",
+     "crew": "See? Plain words. Nobody had to decode you.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "red pen"
    }
   },
   {
@@ -3029,7 +4724,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "A prefect reports the headmaster's speech as 'he said we should all go home immediately', and the school empties before lunch.",
     "conflict": "The headmaster meant the opposite, the parents are furious, and the prefect swears he repeated the words faithfully.",
@@ -3110,6 +4805,119 @@
       "text": "Report the meaning, then shift the tense and pronouns."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. STRUCTURE · RUN 16",
+    "name": "Direct and Indirect Speech",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R2",
+    "section": "Structure",
+    "stakes": "The headmaster meant the opposite, the parents are furious, and the prefect swears he repeated the words faithfully.",
+    "objective": "Rebuild the direct quotation, shift the tense and pronouns correctly, and show where the meaning turned around.",
+    "reward": {
+     "xp": 58,
+     "item": "red pen"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Come in. The press is running and the front page is still a rumour."
+     },
+     {
+      "who": "amaka",
+      "line": "You're on in five. Please don't say 'basically'."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Rebuild the direct quotation, shift the tense and pronouns correctly, and show where the meaning turned around."
+     },
+     {
+      "who": "amaka",
+      "line": "See? Plain words. Nobody had to decode you."
+     }
+    ],
+    "decision": {
+     "prompt": "The debate is about to start and the microphone is live.",
+     "options": [
+      {
+       "id": "rehearse",
+       "label": "Read your opening line once more, quietly",
+       "line": "One minute. I want to hear how it sounds before the room hears it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Good. A sentence rehearsed is a sentence that knows its job."
+       }
+      },
+      {
+       "id": "audience",
+       "label": "Watch the audience, not your paper",
+       "line": "I'll start with them, not with my notes.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Then you have already begun. Read the room before you read the page."
+       }
+      },
+      {
+       "id": "handoff",
+       "label": "Hand Amaka the counter-argument",
+       "line": "Amaka, you take the reply. I'll set it up for you.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Okay. Just don't leave me a sentence that ends in the middle."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grammar",
+     "name": "Structure",
+     "street": "Structure is the way a sentence carries its own weight. Move one word and the whole thing leans the wrong way.",
+     "science": "Grammar describes how words combine into phrases, clauses and sentences. Concord means subjects and verbs agree in number and person. Tense locates an action in time, while aspect shows whether it is complete or continuing. Punctuation marks boundaries and relationships that speech carries with pauses and stress.",
+     "apply": {
+      "prompt": "Which sentence is grammatically correct?",
+      "options": [
+       "The list of names were on the board.",
+       "The list of names was on the board.",
+       "The list of names been on the board."
+      ],
+      "answer": 1,
+      "why": "The subject is 'list', which is singular, so the verb is 'was'. 'Names' is inside a prepositional phrase and does not control the verb."
+     },
+     "test": {
+      "prompt": "'She said she ___ coming.' Which option correctly reports a present intention?",
+      "options": [
+       "is",
+       "was",
+       "were"
+      ],
+      "answer": 1,
+      "why": "In reported speech, a present tense usually shifts back: 'I am coming' becomes 'she said she was coming'. Keeping 'is' is possible only when the situation is still true and the speaker chooses to emphasise that."
+     }
+    },
+    "debrief": {
+     "giver": "Now the sentence belongs to the reader, not to your nerves.",
+     "crew": "Okay, that was steeze. Controlled steeze, not the loud kind.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "mic tape"
    }
   },
   {
@@ -3219,7 +5027,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "A theft report says 'someone stole the trophy', so the investigation stalls because nobody is named.",
     "conflict": "The trophy is never found, and the innocent caretaker is blamed by rumour instead of evidence.",
@@ -3300,6 +5108,119 @@
       "text": "Passive puts the receiver first and the doer last."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. STRUCTURE · RUN 17",
+    "name": "Active and Passive Voice",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R2",
+    "section": "Structure",
+    "stakes": "The trophy is never found, and the innocent caretaker is blamed by rumour instead of evidence.",
+    "objective": "Rewrite the report in the active voice where a doer is known and the passive where it is not, then state plainly what is unknown.",
+    "reward": {
+     "xp": 58,
+     "item": "mic tape"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "You are late, which is useful: the first edition is always the honest one."
+     },
+     {
+      "who": "amaka",
+      "line": "This is the part where everybody suddenly remembers they have a voice."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Rewrite the report in the active voice where a doer is known and the passive where it is not, then state plainly what is unknown."
+     },
+     {
+      "who": "amaka",
+      "line": "Okay, that was steeze. Controlled steeze, not the loud kind."
+     }
+    ],
+    "decision": {
+     "prompt": "A sentence lands wrong and the hall laughs. Not the good laugh.",
+     "options": [
+      {
+       "id": "name",
+       "label": "Name the error out loud and fix it",
+       "line": "That came out wrong. Let me say exactly what I meant.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Courage. The room respects a speaker who can hear themselves."
+       }
+      },
+      {
+       "id": "slow",
+       "label": "Slow down and say it plainly",
+       "line": "One more time. Plain words, no decoration.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Yes. Plain. Like you're telling somebody which bus to enter."
+       }
+      },
+      {
+       "id": "pass",
+       "label": "Let Amaka take the next point",
+       "line": "Amaka, take it. I'll come back with the evidence.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "I've got it. Go and find the part that actually matters."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grammar",
+     "name": "Structure",
+     "street": "Structure is the way a sentence carries its own weight. Move one word and the whole thing leans the wrong way.",
+     "science": "Grammar describes how words combine into phrases, clauses and sentences. Concord means subjects and verbs agree in number and person. Tense locates an action in time, while aspect shows whether it is complete or continuing. Punctuation marks boundaries and relationships that speech carries with pauses and stress.",
+     "apply": {
+      "prompt": "Which sentence is grammatically correct?",
+      "options": [
+       "The list of names were on the board.",
+       "The list of names was on the board.",
+       "The list of names been on the board."
+      ],
+      "answer": 1,
+      "why": "The subject is 'list', which is singular, so the verb is 'was'. 'Names' is inside a prepositional phrase and does not control the verb."
+     },
+     "test": {
+      "prompt": "'She said she ___ coming.' Which option correctly reports a present intention?",
+      "options": [
+       "is",
+       "was",
+       "were"
+      ],
+      "answer": 1,
+      "why": "In reported speech, a present tense usually shifts back: 'I am coming' becomes 'she said she was coming'. Keeping 'is' is possible only when the situation is still true and the speaker chooses to emphasise that."
+     }
+    },
+    "debrief": {
+     "giver": "That is the work. The applause is a different department.",
+     "crew": "I'm stealing that line for the notice board. You'll get credit, probably.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "debate card"
    }
   },
   {
@@ -3409,7 +5330,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The school's fire notice says 'If there is a fire, run to the hall and lock the doors', and the hall is where the fire starts.",
     "conflict": "The drill sends pupils into the danger, and the inspector closes the school until the notice is rewritten.",
@@ -3490,6 +5411,119 @@
       "text": "Present for real, past for imaginary, past perfect for regret."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. STRUCTURE · RUN 18",
+    "name": "Conditionals",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R2",
+    "section": "Structure",
+    "stakes": "The drill sends pupils into the danger, and the inspector closes the school until the notice is rewritten.",
+    "objective": "Correct the conditional logic, decide the real action for each condition, and post a notice that saves rather than traps.",
+    "reward": {
+     "xp": 58,
+     "item": "debate card"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Read this notice aloud. No — exactly as written. That is the test."
+     },
+     {
+      "who": "amaka",
+      "line": "I'm not nervous. I'm just aware of the microphone in a very calm way."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Correct the conditional logic, decide the real action for each condition, and post a notice that saves rather than traps."
+     },
+     {
+      "who": "amaka",
+      "line": "I'm stealing that line for the notice board. You'll get credit, probably."
+     }
+    ],
+    "decision": {
+     "prompt": "Two words mean almost the same thing. Almost.",
+     "options": [
+      {
+       "id": "sentence",
+       "label": "Put both words in a sentence and compare",
+       "line": "Let me test them. A word shows its true face in a sentence.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Exactly. Dictionaries list words. Sentences employ them."
+       }
+      },
+      {
+       "id": "register",
+       "label": "Check which one fits the register of the room",
+       "line": "Which one belongs in this hall, with these people, tonight?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Register first. A correct word in the wrong room still sounds wrong."
+       }
+      },
+      {
+       "id": "sound",
+       "label": "Ask the crew which one sounds like you",
+       "line": "Which one sounds like something I would actually say?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "The second one. The first one sounds like a form you're filling."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grammar",
+     "name": "Structure",
+     "street": "Structure is the way a sentence carries its own weight. Move one word and the whole thing leans the wrong way.",
+     "science": "Grammar describes how words combine into phrases, clauses and sentences. Concord means subjects and verbs agree in number and person. Tense locates an action in time, while aspect shows whether it is complete or continuing. Punctuation marks boundaries and relationships that speech carries with pauses and stress.",
+     "apply": {
+      "prompt": "Which sentence is grammatically correct?",
+      "options": [
+       "The list of names were on the board.",
+       "The list of names was on the board.",
+       "The list of names been on the board."
+      ],
+      "answer": 1,
+      "why": "The subject is 'list', which is singular, so the verb is 'was'. 'Names' is inside a prepositional phrase and does not control the verb."
+     },
+     "test": {
+      "prompt": "'She said she ___ coming.' Which option correctly reports a present intention?",
+      "options": [
+       "is",
+       "was",
+       "were"
+      ],
+      "answer": 1,
+      "why": "In reported speech, a present tense usually shifts back: 'I am coming' becomes 'she said she was coming'. Keeping 'is' is possible only when the situation is still true and the speaker chooses to emphasise that."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the line. Use it the next time somebody tries to talk over you.",
+     "crew": "We should go before Adeyemi starts a second debate about the first one.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "printed lyric sheet"
    }
   },
   {
@@ -3599,7 +5633,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The school gate notice changes from 'Visitors may report at the office' to 'Visitors must report', and the office is overwhelmed.",
     "conflict": "Traders, parents and inspectors all queue for passes, and lessons stop for two days.",
@@ -3680,6 +5714,119 @@
       "text": "Must is a rule, should is advice, may is permission."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. STRUCTURE · RUN 19",
+    "name": "Modal Auxiliaries",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R2",
+    "section": "Structure",
+    "stakes": "Traders, parents and inspectors all queue for passes, and lessons stop for two days.",
+    "objective": "Restore each modal to the strength the rule actually intends, then post separate notices for visitors and staff.",
+    "reward": {
+     "xp": 58,
+     "item": "printed lyric sheet"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Sit. Tonight the comma is the most dangerous object on this street."
+     },
+     {
+      "who": "amaka",
+      "line": "Okay. Quick one. The mic is live and the street is already murmuring."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Restore each modal to the strength the rule actually intends, then post separate notices for visitors and staff."
+     },
+     {
+      "who": "amaka",
+      "line": "We should go before Adeyemi starts a second debate about the first one."
+     }
+    ],
+    "decision": {
+     "prompt": "The debate is about to start and the microphone is live.",
+     "options": [
+      {
+       "id": "rehearse",
+       "label": "Read your opening line once more, quietly",
+       "line": "One minute. I want to hear how it sounds before the room hears it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Good. A sentence rehearsed is a sentence that knows its job."
+       }
+      },
+      {
+       "id": "audience",
+       "label": "Watch the audience, not your paper",
+       "line": "I'll start with them, not with my notes.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Then you have already begun. Read the room before you read the page."
+       }
+      },
+      {
+       "id": "handoff",
+       "label": "Hand Amaka the counter-argument",
+       "line": "Amaka, you take the reply. I'll set it up for you.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Okay. Just don't leave me a sentence that ends in the middle."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grammar",
+     "name": "Structure",
+     "street": "Structure is the way a sentence carries its own weight. Move one word and the whole thing leans the wrong way.",
+     "science": "Grammar describes how words combine into phrases, clauses and sentences. Concord means subjects and verbs agree in number and person. Tense locates an action in time, while aspect shows whether it is complete or continuing. Punctuation marks boundaries and relationships that speech carries with pauses and stress.",
+     "apply": {
+      "prompt": "Which sentence is grammatically correct?",
+      "options": [
+       "The list of names were on the board.",
+       "The list of names was on the board.",
+       "The list of names been on the board."
+      ],
+      "answer": 1,
+      "why": "The subject is 'list', which is singular, so the verb is 'was'. 'Names' is inside a prepositional phrase and does not control the verb."
+     },
+     "test": {
+      "prompt": "'She said she ___ coming.' Which option correctly reports a present intention?",
+      "options": [
+       "is",
+       "was",
+       "were"
+      ],
+      "answer": 1,
+      "why": "In reported speech, a present tense usually shifts back: 'I am coming' becomes 'she said she was coming'. Keeping 'is' is possible only when the situation is still true and the speaker chooses to emphasise that."
+     }
+    },
+    "debrief": {
+     "giver": "You found the word, and you found the reason it was hiding.",
+     "crew": "That landed. I'm not even going to pretend I expected it to land that well.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "red pen"
    }
   },
   {
@@ -3789,7 +5936,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The school's inter-house notice reads 'No pupils are allowed to use the field the prefects will lock it', and nobody knows whether the field is open.",
     "conflict": "Half the school arrives for practice, the gate is locked, and two windows are broken in the crush.",
@@ -3870,6 +6017,119 @@
       "text": "Punctuation is the rhythm and the joints of the sentence."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. STRUCTURE · RUN 20",
+    "name": "Punctuation",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R2",
+    "section": "Structure",
+    "stakes": "Half the school arrives for practice, the gate is locked, and two windows are broken in the crush.",
+    "objective": "Punctuate the notice into two clear sentences, mark the ownership in the equipment list, and repost it before practice.",
+    "reward": {
+     "xp": 58,
+     "item": "red pen"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "The microphone is live. That is not a warning, it is an invitation."
+     },
+     {
+      "who": "amaka",
+      "line": "I read your line twice. The second time it sounded like somebody else wrote it."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Punctuate the notice into two clear sentences, mark the ownership in the equipment list, and repost it before practice."
+     },
+     {
+      "who": "amaka",
+      "line": "That landed. I'm not even going to pretend I expected it to land that well."
+     }
+    ],
+    "decision": {
+     "prompt": "A sentence lands wrong and the hall laughs. Not the good laugh.",
+     "options": [
+      {
+       "id": "name",
+       "label": "Name the error out loud and fix it",
+       "line": "That came out wrong. Let me say exactly what I meant.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Courage. The room respects a speaker who can hear themselves."
+       }
+      },
+      {
+       "id": "slow",
+       "label": "Slow down and say it plainly",
+       "line": "One more time. Plain words, no decoration.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Yes. Plain. Like you're telling somebody which bus to enter."
+       }
+      },
+      {
+       "id": "pass",
+       "label": "Let Amaka take the next point",
+       "line": "Amaka, take it. I'll come back with the evidence.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "I've got it. Go and find the part that actually matters."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "grammar",
+     "name": "Structure",
+     "street": "Structure is the way a sentence carries its own weight. Move one word and the whole thing leans the wrong way.",
+     "science": "Grammar describes how words combine into phrases, clauses and sentences. Concord means subjects and verbs agree in number and person. Tense locates an action in time, while aspect shows whether it is complete or continuing. Punctuation marks boundaries and relationships that speech carries with pauses and stress.",
+     "apply": {
+      "prompt": "Which sentence is grammatically correct?",
+      "options": [
+       "The list of names were on the board.",
+       "The list of names was on the board.",
+       "The list of names been on the board."
+      ],
+      "answer": 1,
+      "why": "The subject is 'list', which is singular, so the verb is 'was'. 'Names' is inside a prepositional phrase and does not control the verb."
+     },
+     "test": {
+      "prompt": "'She said she ___ coming.' Which option correctly reports a present intention?",
+      "options": [
+       "is",
+       "was",
+       "were"
+      ],
+      "answer": 1,
+      "why": "In reported speech, a present tense usually shifts back: 'I am coming' becomes 'she said she was coming'. Keeping 'is' is possible only when the situation is still true and the speaker chooses to emphasise that."
+     }
+    },
+    "debrief": {
+     "giver": "Hold the front page. Then hold your pen steady and rewrite it better.",
+     "crew": "See? Plain words. Nobody had to decode you.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "mic tape"
    }
   },
   {
@@ -3979,7 +6239,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The school receives a letter from the ministry that nobody understands, and each teacher reads a different instruction from it.",
     "conflict": "Three departments prepare three different reports, and the ministry returns all of them unread.",
@@ -4060,6 +6320,119 @@
       "text": "Find the fact, work out the inference, restate in your words."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. READ · RUN 21",
+    "name": "Comprehension Strategies",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R3",
+    "section": "Comprehension and Summary",
+    "stakes": "Three departments prepare three different reports, and the ministry returns all of them unread.",
+    "objective": "Read the letter for its facts, its inferences and its tone, then write one answer in plain school English that everyone can sign.",
+    "reward": {
+     "xp": 66,
+     "item": "mic tape"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Come in. The press is running and the front page is still a rumour."
+     },
+     {
+      "who": "amaka",
+      "line": "You're on in five. Please don't say 'basically'."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Read the letter for its facts, its inferences and its tone, then write one answer in plain school English that everyone can sign."
+     },
+     {
+      "who": "amaka",
+      "line": "See? Plain words. Nobody had to decode you."
+     }
+    ],
+    "decision": {
+     "prompt": "Two words mean almost the same thing. Almost.",
+     "options": [
+      {
+       "id": "sentence",
+       "label": "Put both words in a sentence and compare",
+       "line": "Let me test them. A word shows its true face in a sentence.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Exactly. Dictionaries list words. Sentences employ them."
+       }
+      },
+      {
+       "id": "register",
+       "label": "Check which one fits the register of the room",
+       "line": "Which one belongs in this hall, with these people, tonight?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Register first. A correct word in the wrong room still sounds wrong."
+       }
+      },
+      {
+       "id": "sound",
+       "label": "Ask the crew which one sounds like you",
+       "line": "Which one sounds like something I would actually say?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "The second one. The first one sounds like a form you're filling."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "read",
+     "name": "Read",
+     "street": "Reading is not moving your eyes across the page. It is working out what the writer is doing, and what they are hoping you will not notice.",
+     "science": "Comprehension means extracting stated and implied meaning from a text. A summary states the main ideas in your own words, in the required number of sentences, leaving out examples and repetition. Register is the level of formality appropriate to the audience and purpose.",
+     "apply": {
+      "prompt": "A passage describes a long queue, a broken generator and a crowd that keeps checking the time. Which summary sentence is best?",
+      "options": [
+       "People were waiting and there was a generator.",
+       "A delayed departure left passengers frustrated in the heat.",
+       "The writer uses many details about the queue and the time."
+      ],
+      "answer": 1,
+      "why": "A summary names the main idea rather than listing details or commenting on technique. The details exist to support the point about delay and frustration."
+     },
+     "test": {
+      "prompt": "A writer says 'some people might argue' before presenting their own view. What is this move doing?",
+      "options": [
+       "It reports a fact without evaluation",
+       "It distances the writer from a view before answering it",
+       "It proves that the opposite view is correct"
+      ],
+      "answer": 1,
+      "why": "The phrase signals a counter-argument the writer intends to address. Recognising that structure matters more than memorising the sentence."
+     }
+    },
+    "debrief": {
+     "giver": "Now the sentence belongs to the reader, not to your nerves.",
+     "crew": "Okay, that was steeze. Controlled steeze, not the loud kind.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "printed lyric sheet"
    }
   },
   {
@@ -4169,7 +6542,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The headmaster must send the ministry a one-page report on why attendance fell, but the staff submit four pages of complaints.",
     "conflict": "The ministry returns the report for being too long, and the school's funding decision is delayed.",
@@ -4250,6 +6623,119 @@
       "text": "Answer the question, not the passage."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "CUT THE NOISE",
+    "name": "Summary Writing",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R3",
+    "section": "Comprehension and Summary",
+    "stakes": "The ministry returns the report for being too long, and the school's funding decision is delayed.",
+    "objective": "Extract only the causes of falling attendance, compress each to one sentence, and produce the page the ministry asked for.",
+    "reward": {
+     "xp": 66,
+     "item": "debate card"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "You are late, which is useful: the first edition is always the honest one."
+     },
+     {
+      "who": "amaka",
+      "line": "This is the part where everybody suddenly remembers they have a voice."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Extract only the causes of falling attendance, compress each to one sentence, and produce the page the ministry asked for."
+     },
+     {
+      "who": "amaka",
+      "line": "Okay, that was steeze. Controlled steeze, not the loud kind."
+     }
+    ],
+    "decision": {
+     "prompt": "The debate is about to start and the microphone is live.",
+     "options": [
+      {
+       "id": "rehearse",
+       "label": "Read your opening line once more, quietly",
+       "line": "One minute. I want to hear how it sounds before the room hears it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Good. A sentence rehearsed is a sentence that knows its job."
+       }
+      },
+      {
+       "id": "audience",
+       "label": "Watch the audience, not your paper",
+       "line": "I'll start with them, not with my notes.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Then you have already begun. Read the room before you read the page."
+       }
+      },
+      {
+       "id": "handoff",
+       "label": "Hand Amaka the counter-argument",
+       "line": "Amaka, you take the reply. I'll set it up for you.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Okay. Just don't leave me a sentence that ends in the middle."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "read",
+     "name": "Read",
+     "street": "Reading is not moving your eyes across the page. It is working out what the writer is doing, and what they are hoping you will not notice.",
+     "science": "Comprehension means extracting stated and implied meaning from a text. A summary states the main ideas in your own words, in the required number of sentences, leaving out examples and repetition. Register is the level of formality appropriate to the audience and purpose.",
+     "apply": {
+      "prompt": "A passage describes a long queue, a broken generator and a crowd that keeps checking the time. Which summary sentence is best?",
+      "options": [
+       "People were waiting and there was a generator.",
+       "A delayed departure left passengers frustrated in the heat.",
+       "The writer uses many details about the queue and the time."
+      ],
+      "answer": 1,
+      "why": "A summary names the main idea rather than listing details or commenting on technique. The details exist to support the point about delay and frustration."
+     },
+     "test": {
+      "prompt": "A writer says 'some people might argue' before presenting their own view. What is this move doing?",
+      "options": [
+       "It reports a fact without evaluation",
+       "It distances the writer from a view before answering it",
+       "It proves that the opposite view is correct"
+      ],
+      "answer": 1,
+      "why": "The phrase signals a counter-argument the writer intends to address. Recognising that structure matters more than memorising the sentence."
+     }
+    },
+    "debrief": {
+     "giver": "That is the work. The applause is a different department.",
+     "crew": "I'm stealing that line for the notice board. You'll get credit, probably.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "red pen"
    }
   },
   {
@@ -4359,7 +6845,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "A prize-day essay competition asks for a story called 'The Silence', and every entry begins with the same dictionary definition of silence.",
     "conflict": "The judges cannot choose a winner because no entry actually tells a story, and the prize is almost withdrawn.",
@@ -4440,6 +6926,119 @@
       "text": "Begin where the trouble begins, end where something changes."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. WRITE · RUN 23",
+    "name": "Narrative Writing",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R4",
+    "section": "Continuous Writing",
+    "stakes": "The judges cannot choose a winner because no entry actually tells a story, and the prize is almost withdrawn.",
+    "objective": "Write a story that opens inside a scene, carries one complication, and earns its ending through a choice.",
+    "reward": {
+     "xp": 74,
+     "item": "printed lyric sheet"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Read this notice aloud. No — exactly as written. That is the test."
+     },
+     {
+      "who": "amaka",
+      "line": "I'm not nervous. I'm just aware of the microphone in a very calm way."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Write a story that opens inside a scene, carries one complication, and earns its ending through a choice."
+     },
+     {
+      "who": "amaka",
+      "line": "I'm stealing that line for the notice board. You'll get credit, probably."
+     }
+    ],
+    "decision": {
+     "prompt": "A sentence lands wrong and the hall laughs. Not the good laugh.",
+     "options": [
+      {
+       "id": "name",
+       "label": "Name the error out loud and fix it",
+       "line": "That came out wrong. Let me say exactly what I meant.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Courage. The room respects a speaker who can hear themselves."
+       }
+      },
+      {
+       "id": "slow",
+       "label": "Slow down and say it plainly",
+       "line": "One more time. Plain words, no decoration.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Yes. Plain. Like you're telling somebody which bus to enter."
+       }
+      },
+      {
+       "id": "pass",
+       "label": "Let Amaka take the next point",
+       "line": "Amaka, take it. I'll come back with the evidence.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "I've got it. Go and find the part that actually matters."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "story",
+     "name": "Story",
+     "street": "A story is not a list of things that happened. It is a person wanting something, something standing in the way, and what it costs them to keep going.",
+     "science": "A narrative is organised around a situation, a complication and a resolution, with a consistent point of view and tense. An argument presents a thesis, supports it with reasons and evidence, and answers a counter-argument. Formal letters follow a fixed layout and a formal register; informal letters allow a personal tone.",
+     "apply": {
+      "prompt": "You are writing a letter to a bus company about a lost bag. Which opening is most appropriate?",
+      "options": [
+       "Hey guys, so my bag disappeared lol",
+       "Dear Sir/Madam, I am writing to report a lost bag on your Lagos route.",
+       "Listen, this company has been cheating people for years."
+      ],
+      "answer": 1,
+      "why": "A formal complaint uses a formal address, states the purpose clearly, and stays calm. The other openings are either too casual or hostile before the facts are established."
+     },
+     "test": {
+      "prompt": "A narrative describes a character who wants to win a debate but freezes on stage. Which part is the complication?",
+      "options": [
+       "The character wanting to win",
+       "The moment the character freezes",
+       "The description of the hall"
+      ],
+      "answer": 1,
+      "why": "The complication is the obstacle that disrupts the desire. The freeze creates the tension the rest of the story must resolve."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the line. Use it the next time somebody tries to talk over you.",
+     "crew": "We should go before Adeyemi starts a second debate about the first one.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "debate card"
    }
   },
   {
@@ -4550,7 +7149,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The school debate final collapses when both sides spend their time insulting each other and never answer a point.",
     "conflict": "The trophy is withheld, the audience leaves confused, and the principal cancels debates for the term.",
@@ -4631,6 +7230,119 @@
       "text": "One position, ordered reasons, a real rebuttal."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. WRITE · RUN 24",
+    "name": "Argumentative Writing",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R4",
+    "section": "Continuous Writing",
+    "stakes": "The trophy is withheld, the audience leaves confused, and the principal cancels debates for the term.",
+    "objective": "Rebuild both speeches with a clear position, ordered reasons and a real rebuttal, then stage the final again.",
+    "reward": {
+     "xp": 74,
+     "item": "red pen"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Sit. Tonight the comma is the most dangerous object on this street."
+     },
+     {
+      "who": "amaka",
+      "line": "Okay. Quick one. The mic is live and the street is already murmuring."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Rebuild both speeches with a clear position, ordered reasons and a real rebuttal, then stage the final again."
+     },
+     {
+      "who": "amaka",
+      "line": "We should go before Adeyemi starts a second debate about the first one."
+     }
+    ],
+    "decision": {
+     "prompt": "Two words mean almost the same thing. Almost.",
+     "options": [
+      {
+       "id": "sentence",
+       "label": "Put both words in a sentence and compare",
+       "line": "Let me test them. A word shows its true face in a sentence.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Exactly. Dictionaries list words. Sentences employ them."
+       }
+      },
+      {
+       "id": "register",
+       "label": "Check which one fits the register of the room",
+       "line": "Which one belongs in this hall, with these people, tonight?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Register first. A correct word in the wrong room still sounds wrong."
+       }
+      },
+      {
+       "id": "sound",
+       "label": "Ask the crew which one sounds like you",
+       "line": "Which one sounds like something I would actually say?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "The second one. The first one sounds like a form you're filling."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "story",
+     "name": "Story",
+     "street": "A story is not a list of things that happened. It is a person wanting something, something standing in the way, and what it costs them to keep going.",
+     "science": "A narrative is organised around a situation, a complication and a resolution, with a consistent point of view and tense. An argument presents a thesis, supports it with reasons and evidence, and answers a counter-argument. Formal letters follow a fixed layout and a formal register; informal letters allow a personal tone.",
+     "apply": {
+      "prompt": "You are writing a letter to a bus company about a lost bag. Which opening is most appropriate?",
+      "options": [
+       "Hey guys, so my bag disappeared lol",
+       "Dear Sir/Madam, I am writing to report a lost bag on your Lagos route.",
+       "Listen, this company has been cheating people for years."
+      ],
+      "answer": 1,
+      "why": "A formal complaint uses a formal address, states the purpose clearly, and stays calm. The other openings are either too casual or hostile before the facts are established."
+     },
+     "test": {
+      "prompt": "A narrative describes a character who wants to win a debate but freezes on stage. Which part is the complication?",
+      "options": [
+       "The character wanting to win",
+       "The moment the character freezes",
+       "The description of the hall"
+      ],
+      "answer": 1,
+      "why": "The complication is the obstacle that disrupts the desire. The freeze creates the tension the rest of the story must resolve."
+     }
+    },
+    "debrief": {
+     "giver": "You found the word, and you found the reason it was hiding.",
+     "crew": "That landed. I'm not even going to pretend I expected it to land that well.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "printed lyric sheet"
    }
   },
   {
@@ -4740,7 +7452,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The school clinic asks for a one-page explanation of how to treat a sprained ankle, and receives a story about a football match instead.",
     "conflict": "Pupils follow the story, wrap the ankle wrongly, and the clinic treats three avoidable injuries in a week.",
@@ -4821,6 +7533,119 @@
       "text": "Define, then explain in order, then show an example."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. WRITE · RUN 25",
+    "name": "Expository Writing",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R4",
+    "section": "Continuous Writing",
+    "stakes": "Pupils follow the story, wrap the ankle wrongly, and the clinic treats three avoidable injuries in a week.",
+    "objective": "Write the explanation in ordered steps with a definition and a warning, and post it where the games are played.",
+    "reward": {
+     "xp": 74,
+     "item": "mic tape"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "The microphone is live. That is not a warning, it is an invitation."
+     },
+     {
+      "who": "amaka",
+      "line": "I read your line twice. The second time it sounded like somebody else wrote it."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Write the explanation in ordered steps with a definition and a warning, and post it where the games are played."
+     },
+     {
+      "who": "amaka",
+      "line": "That landed. I'm not even going to pretend I expected it to land that well."
+     }
+    ],
+    "decision": {
+     "prompt": "The debate is about to start and the microphone is live.",
+     "options": [
+      {
+       "id": "rehearse",
+       "label": "Read your opening line once more, quietly",
+       "line": "One minute. I want to hear how it sounds before the room hears it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Good. A sentence rehearsed is a sentence that knows its job."
+       }
+      },
+      {
+       "id": "audience",
+       "label": "Watch the audience, not your paper",
+       "line": "I'll start with them, not with my notes.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Then you have already begun. Read the room before you read the page."
+       }
+      },
+      {
+       "id": "handoff",
+       "label": "Hand Amaka the counter-argument",
+       "line": "Amaka, you take the reply. I'll set it up for you.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Okay. Just don't leave me a sentence that ends in the middle."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "story",
+     "name": "Story",
+     "street": "A story is not a list of things that happened. It is a person wanting something, something standing in the way, and what it costs them to keep going.",
+     "science": "A narrative is organised around a situation, a complication and a resolution, with a consistent point of view and tense. An argument presents a thesis, supports it with reasons and evidence, and answers a counter-argument. Formal letters follow a fixed layout and a formal register; informal letters allow a personal tone.",
+     "apply": {
+      "prompt": "You are writing a letter to a bus company about a lost bag. Which opening is most appropriate?",
+      "options": [
+       "Hey guys, so my bag disappeared lol",
+       "Dear Sir/Madam, I am writing to report a lost bag on your Lagos route.",
+       "Listen, this company has been cheating people for years."
+      ],
+      "answer": 1,
+      "why": "A formal complaint uses a formal address, states the purpose clearly, and stays calm. The other openings are either too casual or hostile before the facts are established."
+     },
+     "test": {
+      "prompt": "A narrative describes a character who wants to win a debate but freezes on stage. Which part is the complication?",
+      "options": [
+       "The character wanting to win",
+       "The moment the character freezes",
+       "The description of the hall"
+      ],
+      "answer": 1,
+      "why": "The complication is the obstacle that disrupts the desire. The freeze creates the tension the rest of the story must resolve."
+     }
+    },
+    "debrief": {
+     "giver": "Hold the front page. Then hold your pen steady and rewrite it better.",
+     "crew": "See? Plain words. Nobody had to decode you.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "red pen"
    }
   },
   {
@@ -4932,7 +7757,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "A parent writes to the school about a bursary but addresses it 'Dear School', includes three unrelated complaints, and forgets the date.",
     "conflict": "The letter is filed without action, the bursary deadline passes, and the child loses the place.",
@@ -5013,6 +7838,119 @@
       "text": "Two addresses, a date, a heading, one purpose, a formal close."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. WRITE · RUN 26",
+    "name": "Formal Letters and Applications",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R4",
+    "section": "Continuous Writing",
+    "stakes": "The letter is filed without action, the bursary deadline passes, and the child loses the place.",
+    "objective": "Rewrite the letter with proper layout, one purpose and a formal tone, then submit it before the deadline.",
+    "reward": {
+     "xp": 74,
+     "item": "debate card"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Come in. The press is running and the front page is still a rumour."
+     },
+     {
+      "who": "amaka",
+      "line": "You're on in five. Please don't say 'basically'."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Rewrite the letter with proper layout, one purpose and a formal tone, then submit it before the deadline."
+     },
+     {
+      "who": "amaka",
+      "line": "See? Plain words. Nobody had to decode you."
+     }
+    ],
+    "decision": {
+     "prompt": "A sentence lands wrong and the hall laughs. Not the good laugh.",
+     "options": [
+      {
+       "id": "name",
+       "label": "Name the error out loud and fix it",
+       "line": "That came out wrong. Let me say exactly what I meant.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Courage. The room respects a speaker who can hear themselves."
+       }
+      },
+      {
+       "id": "slow",
+       "label": "Slow down and say it plainly",
+       "line": "One more time. Plain words, no decoration.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Yes. Plain. Like you're telling somebody which bus to enter."
+       }
+      },
+      {
+       "id": "pass",
+       "label": "Let Amaka take the next point",
+       "line": "Amaka, take it. I'll come back with the evidence.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "I've got it. Go and find the part that actually matters."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "story",
+     "name": "Story",
+     "street": "A story is not a list of things that happened. It is a person wanting something, something standing in the way, and what it costs them to keep going.",
+     "science": "A narrative is organised around a situation, a complication and a resolution, with a consistent point of view and tense. An argument presents a thesis, supports it with reasons and evidence, and answers a counter-argument. Formal letters follow a fixed layout and a formal register; informal letters allow a personal tone.",
+     "apply": {
+      "prompt": "You are writing a letter to a bus company about a lost bag. Which opening is most appropriate?",
+      "options": [
+       "Hey guys, so my bag disappeared lol",
+       "Dear Sir/Madam, I am writing to report a lost bag on your Lagos route.",
+       "Listen, this company has been cheating people for years."
+      ],
+      "answer": 1,
+      "why": "A formal complaint uses a formal address, states the purpose clearly, and stays calm. The other openings are either too casual or hostile before the facts are established."
+     },
+     "test": {
+      "prompt": "A narrative describes a character who wants to win a debate but freezes on stage. Which part is the complication?",
+      "options": [
+       "The character wanting to win",
+       "The moment the character freezes",
+       "The description of the hall"
+      ],
+      "answer": 1,
+      "why": "The complication is the obstacle that disrupts the desire. The freeze creates the tension the rest of the story must resolve."
+     }
+    },
+    "debrief": {
+     "giver": "Now the sentence belongs to the reader, not to your nerves.",
+     "crew": "Okay, that was steeze. Controlled steeze, not the loud kind.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "mic tape"
    }
   },
   {
@@ -5122,7 +8060,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "A pupil writes home about the new school but lists complaints for two pages and forgets to mention the scholarship he won.",
     "conflict": "His parents arrive ready to withdraw him, and the headmaster has to explain the award himself.",
@@ -5203,6 +8141,119 @@
       "text": "Warm tone, clear paragraphs, one address."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. WRITE · RUN 27",
+    "name": "Informal Letters",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R4",
+    "section": "Continuous Writing",
+    "stakes": "His parents arrive ready to withdraw him, and the headmaster has to explain the award himself.",
+    "objective": "Rewrite the letter with the news in order, the good and the difficult, and one clear request for the visit.",
+    "reward": {
+     "xp": 74,
+     "item": "printed lyric sheet"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "You are late, which is useful: the first edition is always the honest one."
+     },
+     {
+      "who": "amaka",
+      "line": "This is the part where everybody suddenly remembers they have a voice."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Rewrite the letter with the news in order, the good and the difficult, and one clear request for the visit."
+     },
+     {
+      "who": "amaka",
+      "line": "Okay, that was steeze. Controlled steeze, not the loud kind."
+     }
+    ],
+    "decision": {
+     "prompt": "Two words mean almost the same thing. Almost.",
+     "options": [
+      {
+       "id": "sentence",
+       "label": "Put both words in a sentence and compare",
+       "line": "Let me test them. A word shows its true face in a sentence.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Exactly. Dictionaries list words. Sentences employ them."
+       }
+      },
+      {
+       "id": "register",
+       "label": "Check which one fits the register of the room",
+       "line": "Which one belongs in this hall, with these people, tonight?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Register first. A correct word in the wrong room still sounds wrong."
+       }
+      },
+      {
+       "id": "sound",
+       "label": "Ask the crew which one sounds like you",
+       "line": "Which one sounds like something I would actually say?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "The second one. The first one sounds like a form you're filling."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "story",
+     "name": "Story",
+     "street": "A story is not a list of things that happened. It is a person wanting something, something standing in the way, and what it costs them to keep going.",
+     "science": "A narrative is organised around a situation, a complication and a resolution, with a consistent point of view and tense. An argument presents a thesis, supports it with reasons and evidence, and answers a counter-argument. Formal letters follow a fixed layout and a formal register; informal letters allow a personal tone.",
+     "apply": {
+      "prompt": "You are writing a letter to a bus company about a lost bag. Which opening is most appropriate?",
+      "options": [
+       "Hey guys, so my bag disappeared lol",
+       "Dear Sir/Madam, I am writing to report a lost bag on your Lagos route.",
+       "Listen, this company has been cheating people for years."
+      ],
+      "answer": 1,
+      "why": "A formal complaint uses a formal address, states the purpose clearly, and stays calm. The other openings are either too casual or hostile before the facts are established."
+     },
+     "test": {
+      "prompt": "A narrative describes a character who wants to win a debate but freezes on stage. Which part is the complication?",
+      "options": [
+       "The character wanting to win",
+       "The moment the character freezes",
+       "The description of the hall"
+      ],
+      "answer": 1,
+      "why": "The complication is the obstacle that disrupts the desire. The freeze creates the tension the rest of the story must resolve."
+     }
+    },
+    "debrief": {
+     "giver": "That is the work. The applause is a different department.",
+     "crew": "I'm stealing that line for the notice board. You'll get credit, probably.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "debate card"
    }
   },
   {
@@ -5312,7 +8363,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The school's circular to parents begins 'Hey guys, no school tomorrow!', and half the parents treat it as a joke.",
     "conflict": "Attendance is chaotic, the ministry asks for an explanation, and the circular is quoted in the staff meeting.",
@@ -5393,6 +8444,119 @@
       "text": "Same news, different audience, different register."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. WRITE · RUN 28",
+    "name": "Register and Tone",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R4",
+    "section": "Continuous Writing",
+    "stakes": "Attendance is chaotic, the ministry asks for an explanation, and the circular is quoted in the staff meeting.",
+    "objective": "Rewrite the circular in the register its readers require, then write a second version for pupils without losing the facts.",
+    "reward": {
+     "xp": 74,
+     "item": "red pen"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Read this notice aloud. No — exactly as written. That is the test."
+     },
+     {
+      "who": "amaka",
+      "line": "I'm not nervous. I'm just aware of the microphone in a very calm way."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Rewrite the circular in the register its readers require, then write a second version for pupils without losing the facts."
+     },
+     {
+      "who": "amaka",
+      "line": "I'm stealing that line for the notice board. You'll get credit, probably."
+     }
+    ],
+    "decision": {
+     "prompt": "The debate is about to start and the microphone is live.",
+     "options": [
+      {
+       "id": "rehearse",
+       "label": "Read your opening line once more, quietly",
+       "line": "One minute. I want to hear how it sounds before the room hears it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Good. A sentence rehearsed is a sentence that knows its job."
+       }
+      },
+      {
+       "id": "audience",
+       "label": "Watch the audience, not your paper",
+       "line": "I'll start with them, not with my notes.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Then you have already begun. Read the room before you read the page."
+       }
+      },
+      {
+       "id": "handoff",
+       "label": "Hand Amaka the counter-argument",
+       "line": "Amaka, you take the reply. I'll set it up for you.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Okay. Just don't leave me a sentence that ends in the middle."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "read",
+     "name": "Read",
+     "street": "Reading is not moving your eyes across the page. It is working out what the writer is doing, and what they are hoping you will not notice.",
+     "science": "Comprehension means extracting stated and implied meaning from a text. A summary states the main ideas in your own words, in the required number of sentences, leaving out examples and repetition. Register is the level of formality appropriate to the audience and purpose.",
+     "apply": {
+      "prompt": "A passage describes a long queue, a broken generator and a crowd that keeps checking the time. Which summary sentence is best?",
+      "options": [
+       "People were waiting and there was a generator.",
+       "A delayed departure left passengers frustrated in the heat.",
+       "The writer uses many details about the queue and the time."
+      ],
+      "answer": 1,
+      "why": "A summary names the main idea rather than listing details or commenting on technique. The details exist to support the point about delay and frustration."
+     },
+     "test": {
+      "prompt": "A writer says 'some people might argue' before presenting their own view. What is this move doing?",
+      "options": [
+       "It reports a fact without evaluation",
+       "It distances the writer from a view before answering it",
+       "It proves that the opposite view is correct"
+      ],
+      "answer": 1,
+      "why": "The phrase signals a counter-argument the writer intends to address. Recognising that structure matters more than memorising the sentence."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the line. Use it the next time somebody tries to talk over you.",
+     "crew": "We should go before Adeyemi starts a second debate about the first one.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "printed lyric sheet"
    }
   },
   {
@@ -5502,7 +8666,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "A visiting examiner asks a pupil to read 'I live here' and hears 'I leave here', and the whole hall laughs.",
     "conflict": "The pupil is marked down not for grammar but for a vowel, and he insists the spelling is the same.",
@@ -5583,6 +8747,119 @@
       "text": "Hear the sound, not the spelling."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. SOUND · RUN 29",
+    "name": "Vowel Sounds",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R5",
+    "section": "Oral English",
+    "stakes": "The pupil is marked down not for grammar but for a vowel, and he insists the spelling is the same.",
+    "objective": "Practise the short and long pairs, hear the difference, and read the sentence so the examiner hears the right word.",
+    "reward": {
+     "xp": 82,
+     "item": "mic tape"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Sit. Tonight the comma is the most dangerous object on this street."
+     },
+     {
+      "who": "amaka",
+      "line": "Okay. Quick one. The mic is live and the street is already murmuring."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Practise the short and long pairs, hear the difference, and read the sentence so the examiner hears the right word."
+     },
+     {
+      "who": "amaka",
+      "line": "We should go before Adeyemi starts a second debate about the first one."
+     }
+    ],
+    "decision": {
+     "prompt": "A sentence lands wrong and the hall laughs. Not the good laugh.",
+     "options": [
+      {
+       "id": "name",
+       "label": "Name the error out loud and fix it",
+       "line": "That came out wrong. Let me say exactly what I meant.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Courage. The room respects a speaker who can hear themselves."
+       }
+      },
+      {
+       "id": "slow",
+       "label": "Slow down and say it plainly",
+       "line": "One more time. Plain words, no decoration.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Yes. Plain. Like you're telling somebody which bus to enter."
+       }
+      },
+      {
+       "id": "pass",
+       "label": "Let Amaka take the next point",
+       "line": "Amaka, take it. I'll come back with the evidence.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "I've got it. Go and find the part that actually matters."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "sound",
+     "name": "Sound",
+     "street": "Stress is what tells people which part of your sentence they should care about. Say the same words flat and the meaning goes missing.",
+     "science": "English vowels are distinguished by tongue height, tongue position and lip shape. Consonants are classified by place and manner of articulation and by voicing. Stress is the relative emphasis on a syllable, and intonation is the pattern of pitch across an utterance; both can change meaning.",
+     "apply": {
+      "prompt": "You say 'I did not take your book' with strong stress on 'your'. What are you emphasising?",
+      "options": [
+       "That you did not take it at all",
+       "That the book belongs to the other person, not to you",
+       "That the action happened in the past"
+      ],
+      "answer": 1,
+      "why": "Stress narrows the contrast. Emphasising 'your' contrasts ownership; emphasising 'not' would deny the action, and 'did' would insist on the past tense."
+     },
+     "test": {
+      "prompt": "Which pair differs only by a single vowel sound in standard English?",
+      "options": [
+       "ship / sheep",
+       "ship / shop",
+       "ship / chip"
+      ],
+      "answer": 0,
+      "why": "'Ship' and 'sheep' differ in one vowel sound, /ɪ/ versus /iː/. 'Chip' differs in the initial consonant, and 'shop' in the vowel, but 'ship/sheep' is the classic minimal pair."
+     }
+    },
+    "debrief": {
+     "giver": "You found the word, and you found the reason it was hiding.",
+     "crew": "That landed. I'm not even going to pretend I expected it to land that well.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "mic tape"
    }
   },
   {
@@ -5692,7 +8969,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "The school choir sings 'we will rise' but half the voices sing 'we will rice', and the harmony collapses.",
     "conflict": "The conductor blames the altos, the altos blame the tenors, and the competition entry is nearly withdrawn.",
@@ -5773,6 +9050,119 @@
       "text": "Voiced sounds vibrate; voiceless ones do not."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. SOUND · RUN 30",
+    "name": "Consonant Sounds",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R5",
+    "section": "Oral English",
+    "stakes": "The conductor blames the altos, the altos blame the tenors, and the competition entry is nearly withdrawn.",
+    "objective": "Drill the consonant pairs that caused the slip, then rehearse the line until every voice lands on the same sound.",
+    "reward": {
+     "xp": 82,
+     "item": "debate card"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "The microphone is live. That is not a warning, it is an invitation."
+     },
+     {
+      "who": "amaka",
+      "line": "I read your line twice. The second time it sounded like somebody else wrote it."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Drill the consonant pairs that caused the slip, then rehearse the line until every voice lands on the same sound."
+     },
+     {
+      "who": "amaka",
+      "line": "That landed. I'm not even going to pretend I expected it to land that well."
+     }
+    ],
+    "decision": {
+     "prompt": "Two words mean almost the same thing. Almost.",
+     "options": [
+      {
+       "id": "sentence",
+       "label": "Put both words in a sentence and compare",
+       "line": "Let me test them. A word shows its true face in a sentence.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Exactly. Dictionaries list words. Sentences employ them."
+       }
+      },
+      {
+       "id": "register",
+       "label": "Check which one fits the register of the room",
+       "line": "Which one belongs in this hall, with these people, tonight?",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Register first. A correct word in the wrong room still sounds wrong."
+       }
+      },
+      {
+       "id": "sound",
+       "label": "Ask the crew which one sounds like you",
+       "line": "Which one sounds like something I would actually say?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "The second one. The first one sounds like a form you're filling."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "sound",
+     "name": "Sound",
+     "street": "Stress is what tells people which part of your sentence they should care about. Say the same words flat and the meaning goes missing.",
+     "science": "English vowels are distinguished by tongue height, tongue position and lip shape. Consonants are classified by place and manner of articulation and by voicing. Stress is the relative emphasis on a syllable, and intonation is the pattern of pitch across an utterance; both can change meaning.",
+     "apply": {
+      "prompt": "You say 'I did not take your book' with strong stress on 'your'. What are you emphasising?",
+      "options": [
+       "That you did not take it at all",
+       "That the book belongs to the other person, not to you",
+       "That the action happened in the past"
+      ],
+      "answer": 1,
+      "why": "Stress narrows the contrast. Emphasising 'your' contrasts ownership; emphasising 'not' would deny the action, and 'did' would insist on the past tense."
+     },
+     "test": {
+      "prompt": "Which pair differs only by a single vowel sound in standard English?",
+      "options": [
+       "ship / sheep",
+       "ship / shop",
+       "ship / chip"
+      ],
+      "answer": 0,
+      "why": "'Ship' and 'sheep' differ in one vowel sound, /ɪ/ versus /iː/. 'Chip' differs in the initial consonant, and 'shop' in the vowel, but 'ship/sheep' is the classic minimal pair."
+     }
+    },
+    "debrief": {
+     "giver": "Hold the front page. Then hold your pen steady and rewrite it better.",
+     "crew": "See? Plain words. Nobody had to decode you.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "debate card"
    }
   },
   {
@@ -5882,7 +9272,7 @@
     }
    ],
    "episode": {
-    "world": "the debate hall of Government Secondary School, Ilesha",
+    "world": "the press room on Ìwé Lane, where the night edition is still being set",
     "mentor": "Mr Adeyemi, the wordsmith who keeps the school's notice board",
     "hook": "A pupil says 'I did not STEAL the book' and the prefect hears an admission, because the stress landed on the wrong word.",
     "conflict": "The case goes to the headmaster, and the real culprit nearly escapes while the wrong boy is punished.",
@@ -5963,7 +9353,144 @@
       "text": "Stress the right syllable, and let statements fall."
      }
     ]
+   },
+   "subject": "english",
+   "mission": {
+    "codename": "OP. SOUND · RUN 31",
+    "name": "Stress and Intonation",
+    "district": "english",
+    "giver": "mr_adeyemi",
+    "crew": "amaka",
+    "rank": "R5",
+    "section": "Oral English",
+    "stakes": "The case goes to the headmaster, and the real culprit nearly escapes while the wrong boy is punished.",
+    "objective": "Show how stress moves the meaning of the sentence, then say it with the emphasis that clears the innocent pupil.",
+    "reward": {
+     "xp": 82,
+     "item": "printed lyric sheet"
+    },
+    "dialogue": [
+     {
+      "who": "mr_adeyemi",
+      "line": "Come in. The press is running and the front page is still a rumour."
+     },
+     {
+      "who": "amaka",
+      "line": "You're on in five. Please don't say 'basically'."
+     },
+     {
+      "who": "mr_adeyemi",
+      "line": "Tonight's job: Show how stress moves the meaning of the sentence, then say it with the emphasis that clears the innocent pupil."
+     },
+     {
+      "who": "amaka",
+      "line": "See? Plain words. Nobody had to decode you."
+     }
+    ],
+    "decision": {
+     "prompt": "The debate is about to start and the microphone is live.",
+     "options": [
+      {
+       "id": "rehearse",
+       "label": "Read your opening line once more, quietly",
+       "line": "One minute. I want to hear how it sounds before the room hears it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Good. A sentence rehearsed is a sentence that knows its job."
+       }
+      },
+      {
+       "id": "audience",
+       "label": "Watch the audience, not your paper",
+       "line": "I'll start with them, not with my notes.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "mr_adeyemi",
+        "line": "Then you have already begun. Read the room before you read the page."
+       }
+      },
+      {
+       "id": "handoff",
+       "label": "Hand Amaka the counter-argument",
+       "line": "Amaka, you take the reply. I'll set it up for you.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "amaka",
+        "line": "Okay. Just don't leave me a sentence that ends in the middle."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "sound",
+     "name": "Sound",
+     "street": "Stress is what tells people which part of your sentence they should care about. Say the same words flat and the meaning goes missing.",
+     "science": "English vowels are distinguished by tongue height, tongue position and lip shape. Consonants are classified by place and manner of articulation and by voicing. Stress is the relative emphasis on a syllable, and intonation is the pattern of pitch across an utterance; both can change meaning.",
+     "apply": {
+      "prompt": "You say 'I did not take your book' with strong stress on 'your'. What are you emphasising?",
+      "options": [
+       "That you did not take it at all",
+       "That the book belongs to the other person, not to you",
+       "That the action happened in the past"
+      ],
+      "answer": 1,
+      "why": "Stress narrows the contrast. Emphasising 'your' contrasts ownership; emphasising 'not' would deny the action, and 'did' would insist on the past tense."
+     },
+     "test": {
+      "prompt": "Which pair differs only by a single vowel sound in standard English?",
+      "options": [
+       "ship / sheep",
+       "ship / shop",
+       "ship / chip"
+      ],
+      "answer": 0,
+      "why": "'Ship' and 'sheep' differ in one vowel sound, /ɪ/ versus /iː/. 'Chip' differs in the initial consonant, and 'shop' in the vowel, but 'ship/sheep' is the classic minimal pair."
+     }
+    },
+    "debrief": {
+     "giver": "Now the sentence belongs to the reader, not to your nerves.",
+     "crew": "Okay, that was steeze. Controlled steeze, not the loud kind.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "printed lyric sheet"
    }
   }
- ]
+ ],
+ "district": {
+  "id": "english",
+  "name": "Ìwé Lane",
+  "short": "Ìwé Lane",
+  "codename": "THE PRESS CLUB",
+  "x": 0.52,
+  "y": 0.2,
+  "accent": "mango",
+  "art": "hall",
+  "mentor": "mr_adeyemi",
+  "crew": "amaka",
+  "blurb": "Printers, proof-readers and one radio station on the same narrow street. The Daily Compass still sets type by hand; Radio Ọ̀pṣ́ 91.1 fills the gap between the presses and the roundabout where anybody can take the microphone.",
+  "stakes": "A notice is being printed tonight that will put forty families out by morning, and the wording is doing the evicting.",
+  "item": "mic tape",
+  "landmarks": [
+   "the Daily Compass press",
+   "Radio Ọ̀pṣ́ 91.1",
+   "Speaker’s Corner",
+   "the proof room"
+  ],
+  "conflict": "A land notice uses one quiet clause to turn a repairs order into an eviction. Whoever reads it carefully can stop the presses; whoever reads it fast will print it.",
+  "link": "North mainland, uphill from the market. The presses are the only thing in the city that runs on words instead of current.",
+  "sound": "press rollers, a needle dropping, somebody testing a microphone"
+ }
 }

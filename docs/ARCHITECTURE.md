@@ -37,7 +37,7 @@ file and one `preload` in its parent.
 | --- | --- |
 | `home_screen.gd` | Campaign entry: daily goal, streak, subject list, recall queue, co-op entry. |
 | `subject_screen.gd` | Sections and topics for one subject with per-topic mastery. |
-| `episode_screen.gd` | The twelve-beat player. Records mastery at the quiz beat and schedules recall. |
+| `episode_screen.gd` | The fifteen-beat mission player: brief, scene, decision, intel, metaphor, apply, test, diagram, field, worked, guided, rush, exam, debrief, recall. |
 | `recall_screen.gd` | Daily recall session over due topics. |
 | `room_screen.gd` | Host/join, lobby, round, result for co-op rooms. |
 | `share_screen.gd` | Renders the 1080×1350 card, copies the caption, opens the share sheet. |

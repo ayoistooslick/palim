@@ -4,13 +4,13 @@ Sections follow the published WAEC Biology outline: cell biology, nutrition,
 transport, respiration and excretion, coordination, reproduction, genetics and
 evolution, ecology, health and microbiology.
 
-Campaign frame: Aminu's farm and the teaching laboratory at Gboko, where a
+Campaign frame: the floating plots and the creek clinic at Ẹgàn Creek, where a
 blight is spreading and the laboratory has one season to explain it.
 """
 from model import T, subject
 
 SID = "biology"
-WORLD = "Aminu's farm and the teaching laboratory at Gboko"
+WORLD = "the creek plots and the teaching clinic at Ẹgàn Creek"
 MENTOR = "Dr Ify Okonkwo, the plant pathologist who runs the laboratory"
 
 SECTIONS = [

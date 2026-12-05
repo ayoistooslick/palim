@@ -5,14 +5,14 @@ A Number and Numeration, B Algebraic Processes, C Mensuration, D Plane Geometry,
 E Coordinate Geometry, F Trigonometry, G Introductory Calculus,
 H Statistics and Probability, I Vectors and Transformation.
 
-Campaign frame: Kwoi market, where every stall runs on tallies and the town
+Campaign frame: Ọjà-Ìlé market in Ìsọ̀kan, where every stall runs on tallies and the ward
 ledger has gone missing. Mama Zainab keeps what can still be counted.
 """
 from model import T, subject
 
 SID = "mathematics"
-WORLD = "Kwoi market, where every stall is settled with tallies chalked on a board"
-MENTOR = "Mama Zainab, ledger keeper of Kwoi"
+WORLD = "Ọjà-Ìlé market, where every stall is settled with tallies chalked on a board"
+MENTOR = "Mama Zainab, ledger keeper of Ọjà-Ìlé"
 
 SECTIONS = [
     "Number and Numeration",
@@ -43,7 +43,7 @@ TOPICS = [
                 ["45 \u00f7 3 = 15 remainder 0", "15 \u00f7 3 = 5 remainder 0", "5 \u00f7 3 = 1 remainder 2", "1 \u00f7 3 = 0 remainder 1", "Read the remainders upwards: 1200\u2083"]),
         guided=("Convert 2A\u2081\u2086 to base ten.", "In base sixteen, A stands for ten and the place values are 16 and 1.", "42"),
         story=(WORLD, MENTOR,
-               "The chalk board at Kwoi market is wiped clean the night before the harvest tally, and the only surviving note reads 101101 in a hand nobody recognises.",
+               "The chalk board at Ọjà-Ìlé market is wiped clean the night before the harvest tally, and the only surviving note reads 101101 in a hand nobody recognises.",
                "Three families claim the same crate of yams, and each one counts in a different base, so every answer sounds correct.",
                "Rebuild the tally in base ten, then carry the total back into each family's own base so all three boards agree.",
                "By dawn the boards match, and Mama Zainab writes one rule above the gate: a number without a base is only a rumour."),
@@ -71,7 +71,7 @@ TOPICS = [
                 ["Multiply normally: 3 \u00d7 5 = 15.", "Divide 15 by 6: 6 \u00d7 2 = 12, remainder 3.", "So 3 \u00d7 5 \u2261 3 (mod 6)."]),
         guided=("Find 4 \u2212 6 (mod 5).", "A negative result wraps forward by adding the modulus until it is between 0 and 4.", "3"),
         story=(WORLD, MENTOR,
-               "Kwoi's market rotates through five villages, but the rotation list is lost and the fifth village has not traded for weeks.",
+               "Ọjà-Ìlé's market rotates through five villages, but the rotation list is lost and the fifth village has not traded for weeks.",
                "Traders arrive on the wrong days, yams rot in the sun, and two villages both claim the same market morning.",
                "Work out the market-day cycle modulo five and name which village trades on the tenth market morning.",
                "The rotation is restored, and the gate chalk now reads the day number modulo five so nobody can lose count again."),

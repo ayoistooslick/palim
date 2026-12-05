@@ -181,7 +181,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The transmitter's cooling fan is replaced with a part measured by eye, and the mounting holes no longer line up.",
     "conflict": "The fan vibrates loose during the evening news, the transmitter overheats, and the station goes off air mid-sentence.",
@@ -262,6 +262,119 @@
       "text": "Every reading is a number, a unit and an honest precision."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. MOTION · RUN 01",
+    "name": "Measurement and Units",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R1",
+    "section": "Mechanics",
+    "stakes": "The fan vibrates loose during the evening news, the transmitter overheats, and the station goes off air mid-sentence.",
+    "objective": "Measure the mounting plate with a vernier calliper, record every reading to the correct precision, and order the right part.",
+    "reward": {
+     "xp": 50,
+     "item": "copper wire"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Gloves. The mast has been up since morning and it is still angry."
+     },
+     {
+      "who": "chidi",
+      "line": "Mind the cable. It bites when it's tired."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Measure the mounting plate with a vernier calliper, record every reading to the correct precision, and order the right part."
+     },
+     {
+      "who": "chidi",
+      "line": "You fixed it? Sharp sharp. I was already planning my escape route."
+     }
+    ],
+    "decision": {
+     "prompt": "The transmitter is live and the reading is jumping.",
+     "options": [
+      {
+       "id": "three",
+       "label": "Take three readings and compare them",
+       "line": "Give me a minute. One reading is a rumour.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Now you are measuring instead of hoping."
+       }
+      },
+      {
+       "id": "circuit",
+       "label": "Check the circuit before touching anything",
+       "line": "Let me trace it first. I'm not shaking hands with a live wire.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Correct. The fault can wait. Your heart cannot."
+       }
+      },
+      {
+       "id": "mast",
+       "label": "Send Chidi up the mast with the torch",
+       "line": "Chidi, take the torch. I'll watch the meter from here.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "I'm going. If I shout, it's either the view or the voltage."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "scale",
+     "name": "Scale",
+     "street": "Scale is why a small paper map can carry a whole town. Change the size, keep the proportions, and the thing still tells the truth.",
+     "science": "Scale compares a drawing or model to the real object using a ratio. In similar shapes, corresponding lengths are in the same ratio, areas are in the square of that ratio, and volumes are in its cube. Measurement is only meaningful when the unit is stated.",
+     "apply": {
+      "prompt": "A market map uses a scale of 1 cm to 5 m. Two stalls are 4 cm apart on the map. How far apart are they in the market?",
+      "options": [
+       "9 m",
+       "20 m",
+       "2 m"
+      ],
+      "answer": 1,
+      "why": "Each centimetre represents 5 m, so 4 cm represents 4 × 5 = 20 m. Adding the numbers instead of multiplying would treat the scale as a difference."
+     },
+     "test": {
+      "prompt": "Two similar rectangles have corresponding sides in the ratio 1:3. What is the ratio of their areas?",
+      "options": [
+       "1:3",
+       "1:6",
+       "1:9"
+      ],
+      "answer": 2,
+      "why": "Area scales with the square of the length ratio: (1:3)² = 1:9. The volume ratio of similar solids would be 1:27."
+     }
+    },
+    "debrief": {
+     "giver": "Reading holds. Transmit.",
+     "crew": "Log it before Ada asks. She will ask.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "copper wire"
    }
   },
   {
@@ -371,7 +484,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's antenna is guyed by two cables pulling at an angle, and the mast is slowly leaning.",
     "conflict": "The rigger tightens one cable, the lean worsens, and the signal drifts off frequency during the news.",
@@ -452,6 +565,119 @@
       "text": "Direction changes the sum; resolve before you add."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. MOTION · RUN 02",
+    "name": "Scalars and Vectors",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R1",
+    "section": "Mechanics",
+    "stakes": "The rigger tightens one cable, the lean worsens, and the signal drifts off frequency during the news.",
+    "objective": "Resolve both cable tensions into horizontal and vertical components, find the resultant, and set the tensions that hold the mast true.",
+    "reward": {
+     "xp": 50,
+     "item": "fuse"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Reading first. Opinion after."
+     },
+     {
+      "who": "chidi",
+      "line": "If the light flickers, don't scream. Screaming doesn't stabilise voltage."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Resolve both cable tensions into horizontal and vertical components, find the resultant, and set the tensions that hold the mast true."
+     },
+     {
+      "who": "chidi",
+      "line": "Log it before Ada asks. She will ask."
+     }
+    ],
+    "decision": {
+     "prompt": "Power cuts and the room goes dark mid-measurement.",
+     "options": [
+      {
+       "id": "paper",
+       "label": "Work it out on paper before the light returns",
+       "line": "Torch on the page. Let me finish the calculation while I can still see it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Darkness does not suspend the mathematics."
+       }
+      },
+      {
+       "id": "fault",
+       "label": "Find the fault with a torch",
+       "line": "Where did it go? Hand me the torch, I'll trace the line.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Line dey behind the panel. Mind your elbow."
+       }
+      },
+      {
+       "id": "calm",
+       "label": "Keep Chidi talking so nobody panics",
+       "line": "Chidi, talk to me. What do you hear?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Generator still humming. Somebody just forgot to pay attention."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "arrow",
+     "name": "The Direction",
+     "street": "‘The party is far’ is a scalar: it tells you a size and leaves you walking. ‘Two streets past the Brass Clock, towards the creek’ is a vector: size with a direction, and now you can actually arrive.",
+     "science": "A scalar has magnitude only, such as distance, speed, mass and energy. A vector has magnitude and direction, such as displacement, velocity, acceleration and force. Vectors add by resolving into perpendicular components and combining those, not by adding their sizes. Two 3 N forces at right angles give a resultant of 5 N, not 6 N.",
+     "apply": {
+      "prompt": "A rider walks 3 km east, then 4 km north. What is the displacement from the start?",
+      "options": [
+       "5 km on a bearing north-east",
+       "7 km east",
+       "1 km north"
+      ],
+      "answer": 0,
+      "why": "The two legs are perpendicular, so the resultant is √(3² + 4²) = 5 km. Adding 3 + 4 treats vectors as scalars and ignores direction."
+     },
+     "test": {
+      "prompt": "Two forces of 3 N and 4 N act at right angles on the same point. What single force is equivalent?",
+      "options": [
+       "5 N at an angle between them",
+       "7 N along the larger force",
+       "1 N opposite the larger force"
+      ],
+      "answer": 0,
+      "why": "Perpendicular vectors combine by Pythagoras: √(9 + 16) = 5 N, directed between the two. 7 N would only be right if they acted along the same line."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Label it so the next engineer does not have to guess.",
+     "crew": "Next time, I'm holding the torch and you're doing the climbing.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "fuse"
    }
   },
   {
@@ -561,7 +787,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's outside-broadcast van is late for a live interview, and the driver insists he kept to the speed limit.",
     "conflict": "The producer has only the trip meter and the clock, and the interviewee is about to walk out.",
@@ -642,6 +868,119 @@
       "text": "Gradient is acceleration; area is distance."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "THE 6:40 BUS",
+    "name": "Motion and Its Graphs",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R1",
+    "section": "Mechanics",
+    "stakes": "The producer has only the trip meter and the clock, and the interviewee is about to walk out.",
+    "objective": "Read the journey as a velocity-time graph, compute the average speed and the distance, and show whether the van could have arrived on time.",
+    "reward": {
+     "xp": 50,
+     "item": "torch battery"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "You are four minutes late. The fault arrived on time."
+     },
+     {
+      "who": "chidi",
+      "line": "Engine sounds healthy. The reading is the one with the attitude."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Read the journey as a velocity-time graph, compute the average speed and the distance, and show whether the van could have arrived on time."
+     },
+     {
+      "who": "chidi",
+      "line": "Next time, I'm holding the torch and you're doing the climbing."
+     }
+    ],
+    "decision": {
+     "prompt": "The needle settles on two different values. Again.",
+     "options": [
+      {
+       "id": "repeat",
+       "label": "Repeat the measurement from the start",
+       "line": "From the top. Same steps, same order, clean page.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "That is how a reading earns trust. Repetition, not confidence."
+       }
+      },
+      {
+       "id": "zero",
+       "label": "Check the instrument's zero first",
+       "line": "Before we blame the physics, let's blame the screwdriver.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Finally, somebody checks the instrument before the universe."
+       }
+      },
+      {
+       "id": "trust",
+       "label": "Ask Ada which reading she trusts",
+       "line": "Which one would you sign your name under?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Neither yet. But I trust the one we can reproduce."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "motion",
+     "name": "Motion",
+     "street": "Motion is the difference between 'we go soon' and the bus actually leaving the park. Everybody talks about movement; motion is the thing you can measure.",
+     "science": "In physics, motion is a change of position measured against a reference point. Speed is distance divided by time. Velocity is speed with a direction. Acceleration is the rate at which velocity changes, so a bus can move fast and still have zero acceleration if its velocity is steady.",
+     "apply": {
+      "prompt": "The 6:40 bus leaves the park at a steady 60 km/h. A keke follows the same road at 45 km/h. What does the difference in their speeds actually tell you?",
+      "options": [
+       "The bus accelerates faster than the keke",
+       "The bus covers more distance in the same time",
+       "The bus has more momentum because it is bigger"
+      ],
+      "answer": 1,
+      "why": "Speed compares distance to time. At 60 km/h the bus covers 60 km in an hour; the keke covers 45 km. Nothing here says which one accelerates faster, and momentum also needs mass."
+     },
+     "test": {
+      "prompt": "A bus covers 120 km in 2 hours, waits at a park for 1 hour, then covers another 60 km in 1 hour. What is its average speed for the whole trip?",
+      "options": [
+       "60 km/h",
+       "45 km/h",
+       "54 km/h"
+      ],
+      "answer": 1,
+      "why": "Average speed uses total distance over total time: 180 km divided by 4 hours = 45 km/h. The waiting hour counts, so the answer is lower than the moving speed."
+     }
+    },
+    "debrief": {
+     "giver": "Fault cleared. Log the time and the weather.",
+     "crew": "Okay. I owe you a cold drink. Room temperature, but still.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "torch battery"
    }
   },
   {
@@ -750,7 +1089,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station runs a charity football match and the ball is kicked over the perimeter wall into the ravine.",
     "conflict": "The groundskeeper blames the wind, the players blame the ball, and the match is abandoned.",
@@ -831,6 +1170,119 @@
       "text": "Split into two motions; time is the only shared quantity."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. MOTION · RUN 04",
+    "name": "Projectile Motion",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R1",
+    "section": "Mechanics",
+    "stakes": "The groundskeeper blames the wind, the players blame the ball, and the match is abandoned.",
+    "objective": "Model the kick as a projectile, compute its range for the measured speed and angle, and show where the ball actually went.",
+    "reward": {
+     "xp": 50,
+     "item": "insulation tape"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Stand there. If that needle moves, do not touch anything."
+     },
+     {
+      "who": "chidi",
+      "line": "Up NEPA! ...Okay, NEPA has left. We're on generator."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Model the kick as a projectile, compute its range for the measured speed and angle, and show where the ball actually went."
+     },
+     {
+      "who": "chidi",
+      "line": "Okay. I owe you a cold drink. Room temperature, but still."
+     }
+    ],
+    "decision": {
+     "prompt": "The transmitter is live and the reading is jumping.",
+     "options": [
+      {
+       "id": "three",
+       "label": "Take three readings and compare them",
+       "line": "Give me a minute. One reading is a rumour.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Now you are measuring instead of hoping."
+       }
+      },
+      {
+       "id": "circuit",
+       "label": "Check the circuit before touching anything",
+       "line": "Let me trace it first. I'm not shaking hands with a live wire.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Correct. The fault can wait. Your heart cannot."
+       }
+      },
+      {
+       "id": "mast",
+       "label": "Send Chidi up the mast with the torch",
+       "line": "Chidi, take the torch. I'll watch the meter from here.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "I'm going. If I shout, it's either the view or the voltage."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "motion",
+     "name": "Motion",
+     "street": "Motion is the difference between 'we go soon' and the bus actually leaving the park. Everybody talks about movement; motion is the thing you can measure.",
+     "science": "In physics, motion is a change of position measured against a reference point. Speed is distance divided by time. Velocity is speed with a direction. Acceleration is the rate at which velocity changes, so a bus can move fast and still have zero acceleration if its velocity is steady.",
+     "apply": {
+      "prompt": "The 6:40 bus leaves the park at a steady 60 km/h. A keke follows the same road at 45 km/h. What does the difference in their speeds actually tell you?",
+      "options": [
+       "The bus accelerates faster than the keke",
+       "The bus covers more distance in the same time",
+       "The bus has more momentum because it is bigger"
+      ],
+      "answer": 1,
+      "why": "Speed compares distance to time. At 60 km/h the bus covers 60 km in an hour; the keke covers 45 km. Nothing here says which one accelerates faster, and momentum also needs mass."
+     },
+     "test": {
+      "prompt": "A bus covers 120 km in 2 hours, waits at a park for 1 hour, then covers another 60 km in 1 hour. What is its average speed for the whole trip?",
+      "options": [
+       "60 km/h",
+       "45 km/h",
+       "54 km/h"
+      ],
+      "answer": 1,
+      "why": "Average speed uses total distance over total time: 180 km divided by 4 hours = 45 km/h. The waiting hour counts, so the answer is lower than the moving speed."
+     }
+    },
+    "debrief": {
+     "giver": "You kept your head. That is most of the job and none of the credit.",
+     "crew": "We dey live! Signal strong, generator happy, Chidi happy.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "insulation tape"
    }
   },
   {
@@ -940,7 +1392,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's generator is mounted on a trolley that will not move when the technician pushes it.",
     "conflict": "He pushes harder, the wheels skid, and the generator arrives late for the morning broadcast.",
@@ -1021,6 +1473,119 @@
       "text": "Add the forces, subtract friction, then divide by mass."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. MOTION · RUN 05",
+    "name": "Newton's Laws and Friction",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R1",
+    "section": "Mechanics",
+    "stakes": "He pushes harder, the wheels skid, and the generator arrives late for the morning broadcast.",
+    "objective": "Measure the friction on the trolley, compute the force actually needed to accelerate it, and choose a ramp that works.",
+    "reward": {
+     "xp": 50,
+     "item": "copper wire"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Substation four is holding. That is the sentence I want to keep saying."
+     },
+     {
+      "who": "chidi",
+      "line": "I heard the mast hum from the road. That's either good or very bad."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Measure the friction on the trolley, compute the force actually needed to accelerate it, and choose a ramp that works."
+     },
+     {
+      "who": "chidi",
+      "line": "We dey live! Signal strong, generator happy, Chidi happy."
+     }
+    ],
+    "decision": {
+     "prompt": "Power cuts and the room goes dark mid-measurement.",
+     "options": [
+      {
+       "id": "paper",
+       "label": "Work it out on paper before the light returns",
+       "line": "Torch on the page. Let me finish the calculation while I can still see it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Darkness does not suspend the mathematics."
+       }
+      },
+      {
+       "id": "fault",
+       "label": "Find the fault with a torch",
+       "line": "Where did it go? Hand me the torch, I'll trace the line.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Line dey behind the panel. Mind your elbow."
+       }
+      },
+      {
+       "id": "calm",
+       "label": "Keep Chidi talking so nobody panics",
+       "line": "Chidi, talk to me. What do you hear?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Generator still humming. Somebody just forgot to pay attention."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "motion",
+     "name": "Motion",
+     "street": "Motion is the difference between 'we go soon' and the bus actually leaving the park. Everybody talks about movement; motion is the thing you can measure.",
+     "science": "In physics, motion is a change of position measured against a reference point. Speed is distance divided by time. Velocity is speed with a direction. Acceleration is the rate at which velocity changes, so a bus can move fast and still have zero acceleration if its velocity is steady.",
+     "apply": {
+      "prompt": "The 6:40 bus leaves the park at a steady 60 km/h. A keke follows the same road at 45 km/h. What does the difference in their speeds actually tell you?",
+      "options": [
+       "The bus accelerates faster than the keke",
+       "The bus covers more distance in the same time",
+       "The bus has more momentum because it is bigger"
+      ],
+      "answer": 1,
+      "why": "Speed compares distance to time. At 60 km/h the bus covers 60 km in an hour; the keke covers 45 km. Nothing here says which one accelerates faster, and momentum also needs mass."
+     },
+     "test": {
+      "prompt": "A bus covers 120 km in 2 hours, waits at a park for 1 hour, then covers another 60 km in 1 hour. What is its average speed for the whole trip?",
+      "options": [
+       "60 km/h",
+       "45 km/h",
+       "54 km/h"
+      ],
+      "answer": 1,
+      "why": "Average speed uses total distance over total time: 180 km divided by 4 hours = 45 km/h. The waiting hour counts, so the answer is lower than the moving speed."
+     }
+    },
+    "debrief": {
+     "giver": "Power is back. Do not celebrate on the mast.",
+     "crew": "You fixed it? Sharp sharp. I was already planning my escape route.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "copper wire"
    }
   },
   {
@@ -1130,7 +1695,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "A delivery motorcycle skids into the station gate, and the rider claims he was barely moving.",
     "conflict": "The gate is bent, the rider is unhurt, and the insurance assessor needs the speed from the skid marks.",
@@ -1211,6 +1776,119 @@
       "text": "Impulse changes momentum; totals stay constant in a collision."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. MOTION · RUN 06",
+    "name": "Momentum and Impulse",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R1",
+    "section": "Mechanics",
+    "stakes": "The gate is bent, the rider is unhurt, and the insurance assessor needs the speed from the skid marks.",
+    "objective": "Use the change in momentum and the stopping distance to estimate the speed, then explain how the crumple zone reduced the force.",
+    "reward": {
+     "xp": 50,
+     "item": "fuse"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Gloves. The mast has been up since morning and it is still angry."
+     },
+     {
+      "who": "chidi",
+      "line": "Mind the cable. It bites when it's tired."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Use the change in momentum and the stopping distance to estimate the speed, then explain how the crumple zone reduced the force."
+     },
+     {
+      "who": "chidi",
+      "line": "You fixed it? Sharp sharp. I was already planning my escape route."
+     }
+    ],
+    "decision": {
+     "prompt": "The needle settles on two different values. Again.",
+     "options": [
+      {
+       "id": "repeat",
+       "label": "Repeat the measurement from the start",
+       "line": "From the top. Same steps, same order, clean page.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "That is how a reading earns trust. Repetition, not confidence."
+       }
+      },
+      {
+       "id": "zero",
+       "label": "Check the instrument's zero first",
+       "line": "Before we blame the physics, let's blame the screwdriver.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Finally, somebody checks the instrument before the universe."
+       }
+      },
+      {
+       "id": "trust",
+       "label": "Ask Ada which reading she trusts",
+       "line": "Which one would you sign your name under?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Neither yet. But I trust the one we can reproduce."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "momentum",
+     "name": "Momentum",
+     "street": "Momentum is how hard it is to stop something once it is already moving. A small thing moving fast can be harder to stop than a big thing moving slowly.",
+     "science": "Linear momentum is mass times velocity, p = mv, and it is a vector. Impulse is the change in momentum caused by a force acting over time, Ft = Δp. In a closed system with no external resultant force, total momentum is conserved.",
+     "apply": {
+      "prompt": "A loaded bus and a keke are moving at the same speed. Which is harder to stop, and why?",
+      "options": [
+       "The keke, because it is lighter and can turn faster",
+       "The bus, because it has more mass and therefore more momentum at that speed",
+       "Neither, because they have the same speed"
+      ],
+      "answer": 1,
+      "why": "Momentum is mass times velocity. At equal speed, the larger mass has more momentum and needs a larger impulse to stop."
+     },
+     "test": {
+      "prompt": "A 0.5 kg ball moves at 8 m/s. A force stops it in 0.2 s. What is the magnitude of the stopping force?",
+      "options": [
+       "20 N",
+       "4 N",
+       "0.8 N"
+      ],
+      "answer": 0,
+      "why": "Momentum is 0.5 × 8 = 4 kg m/s. Impulse Ft = Δp, so F = 4 / 0.2 = 20 N. Dividing by time, not multiplying, is the key step."
+     }
+    },
+    "debrief": {
+     "giver": "Reading holds. Transmit.",
+     "crew": "Log it before Ada asks. She will ask.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "fuse"
    }
   },
   {
@@ -1319,7 +1997,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's satellite dish must track a satellite passing overhead, but the motor keeps losing the signal at the fastest part of the pass.",
     "conflict": "The dish swings wide, the feed cuts, and the evening bulletin loses its live link.",
@@ -1400,6 +2078,119 @@
       "text": "Circular motion needs a force pointing at the centre."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. MOTION · RUN 07",
+    "name": "Circular Motion",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R1",
+    "section": "Mechanics",
+    "stakes": "The dish swings wide, the feed cuts, and the evening bulletin loses its live link.",
+    "objective": "Compute the centripetal acceleration the mount must withstand at the satellite's speed, then specify a motor that can supply the force.",
+    "reward": {
+     "xp": 50,
+     "item": "torch battery"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Reading first. Opinion after."
+     },
+     {
+      "who": "chidi",
+      "line": "If the light flickers, don't scream. Screaming doesn't stabilise voltage."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Compute the centripetal acceleration the mount must withstand at the satellite's speed, then specify a motor that can supply the force."
+     },
+     {
+      "who": "chidi",
+      "line": "Log it before Ada asks. She will ask."
+     }
+    ],
+    "decision": {
+     "prompt": "The transmitter is live and the reading is jumping.",
+     "options": [
+      {
+       "id": "three",
+       "label": "Take three readings and compare them",
+       "line": "Give me a minute. One reading is a rumour.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Now you are measuring instead of hoping."
+       }
+      },
+      {
+       "id": "circuit",
+       "label": "Check the circuit before touching anything",
+       "line": "Let me trace it first. I'm not shaking hands with a live wire.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Correct. The fault can wait. Your heart cannot."
+       }
+      },
+      {
+       "id": "mast",
+       "label": "Send Chidi up the mast with the torch",
+       "line": "Chidi, take the torch. I'll watch the meter from here.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "I'm going. If I shout, it's either the view or the voltage."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "motion",
+     "name": "Motion",
+     "street": "Motion is the difference between 'we go soon' and the bus actually leaving the park. Everybody talks about movement; motion is the thing you can measure.",
+     "science": "In physics, motion is a change of position measured against a reference point. Speed is distance divided by time. Velocity is speed with a direction. Acceleration is the rate at which velocity changes, so a bus can move fast and still have zero acceleration if its velocity is steady.",
+     "apply": {
+      "prompt": "The 6:40 bus leaves the park at a steady 60 km/h. A keke follows the same road at 45 km/h. What does the difference in their speeds actually tell you?",
+      "options": [
+       "The bus accelerates faster than the keke",
+       "The bus covers more distance in the same time",
+       "The bus has more momentum because it is bigger"
+      ],
+      "answer": 1,
+      "why": "Speed compares distance to time. At 60 km/h the bus covers 60 km in an hour; the keke covers 45 km. Nothing here says which one accelerates faster, and momentum also needs mass."
+     },
+     "test": {
+      "prompt": "A bus covers 120 km in 2 hours, waits at a park for 1 hour, then covers another 60 km in 1 hour. What is its average speed for the whole trip?",
+      "options": [
+       "60 km/h",
+       "45 km/h",
+       "54 km/h"
+      ],
+      "answer": 1,
+      "why": "Average speed uses total distance over total time: 180 km divided by 4 hours = 45 km/h. The waiting hour counts, so the answer is lower than the moving speed."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Label it so the next engineer does not have to guess.",
+     "crew": "Next time, I'm holding the torch and you're doing the climbing.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "torch battery"
    }
   },
   {
@@ -1509,7 +2300,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's backup power comes from a falling-water wheel that no longer turns the generator fast enough.",
     "conflict": "The lights dim during the news, the transmitter drops power, and listeners in the valley lose the signal.",
@@ -1590,6 +2381,119 @@
       "text": "Energy changes form, never disappears; efficiency measures the useful part."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "CARRY YOUR OWN LOAD",
+    "name": "Work, Energy and Power",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R1",
+    "section": "Mechanics",
+    "stakes": "The lights dim during the news, the transmitter drops power, and listeners in the valley lose the signal.",
+    "objective": "Compute the potential energy available from the fall, compare it with the electrical output, and find where the energy is being lost.",
+    "reward": {
+     "xp": 50,
+     "item": "insulation tape"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "You are four minutes late. The fault arrived on time."
+     },
+     {
+      "who": "chidi",
+      "line": "Engine sounds healthy. The reading is the one with the attitude."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Compute the potential energy available from the fall, compare it with the electrical output, and find where the energy is being lost."
+     },
+     {
+      "who": "chidi",
+      "line": "Next time, I'm holding the torch and you're doing the climbing."
+     }
+    ],
+    "decision": {
+     "prompt": "Power cuts and the room goes dark mid-measurement.",
+     "options": [
+      {
+       "id": "paper",
+       "label": "Work it out on paper before the light returns",
+       "line": "Torch on the page. Let me finish the calculation while I can still see it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Darkness does not suspend the mathematics."
+       }
+      },
+      {
+       "id": "fault",
+       "label": "Find the fault with a torch",
+       "line": "Where did it go? Hand me the torch, I'll trace the line.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Line dey behind the panel. Mind your elbow."
+       }
+      },
+      {
+       "id": "calm",
+       "label": "Keep Chidi talking so nobody panics",
+       "line": "Chidi, talk to me. What do you hear?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Generator still humming. Somebody just forgot to pay attention."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "potential",
+     "name": "Potential",
+     "street": "Potential is the ability that has not moved yet: the friend who can sing but has never touched a microphone. It is real, but it is not the same as doing the thing.",
+     "science": "Potential energy is stored energy due to position or state. Near the Earth it is mgh for a mass raised through a height h. Electric potential is potential energy per unit charge at a point in a field. Potential difference, measured in volts, is the work done per unit charge moving between two points.",
+     "apply": {
+      "prompt": "A ball sits at the top of a ramp. Which statement is accurate?",
+      "options": [
+       "It has kinetic energy because it will move soon",
+       "It has gravitational potential energy because of its height",
+       "It has no energy until somebody pushes it"
+      ],
+      "answer": 1,
+      "why": "Height in a gravitational field gives it stored energy, mgh. It has no kinetic energy while at rest, but that does not mean it has no energy."
+     },
+     "test": {
+      "prompt": "A 2 kg bag is lifted 3 m. Taking g = 10 m/s², how much gravitational potential energy does it gain?",
+      "options": [
+       "6 J",
+       "60 J",
+       "20 J"
+      ],
+      "answer": 1,
+      "why": "mgh = 2 × 10 × 3 = 60 J. The gain is the work done against gravity, not the weight alone."
+     }
+    },
+    "debrief": {
+     "giver": "Fault cleared. Log the time and the weather.",
+     "crew": "Okay. I owe you a cold drink. Room temperature, but still.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "insulation tape"
    }
   },
   {
@@ -1700,7 +2604,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station must raise a heavy spare transmitter to the roof, and the pulley block on site is seized with rust.",
     "conflict": "The crew pulls until the rope frays, the load swings, and the spare is nearly dropped.",
@@ -1781,6 +2685,119 @@
       "text": "Force is multiplied by distance; work is not free."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. MOTION · RUN 09",
+    "name": "Simple Machines",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R1",
+    "section": "Mechanics",
+    "stakes": "The crew pulls until the rope frays, the load swings, and the spare is nearly dropped.",
+    "objective": "Compute the advantage the block should give, find the friction that is eating it, and choose the right combination of pulleys.",
+    "reward": {
+     "xp": 50,
+     "item": "copper wire"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Stand there. If that needle moves, do not touch anything."
+     },
+     {
+      "who": "chidi",
+      "line": "Up NEPA! ...Okay, NEPA has left. We're on generator."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Compute the advantage the block should give, find the friction that is eating it, and choose the right combination of pulleys."
+     },
+     {
+      "who": "chidi",
+      "line": "Okay. I owe you a cold drink. Room temperature, but still."
+     }
+    ],
+    "decision": {
+     "prompt": "The needle settles on two different values. Again.",
+     "options": [
+      {
+       "id": "repeat",
+       "label": "Repeat the measurement from the start",
+       "line": "From the top. Same steps, same order, clean page.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "That is how a reading earns trust. Repetition, not confidence."
+       }
+      },
+      {
+       "id": "zero",
+       "label": "Check the instrument's zero first",
+       "line": "Before we blame the physics, let's blame the screwdriver.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Finally, somebody checks the instrument before the universe."
+       }
+      },
+      {
+       "id": "trust",
+       "label": "Ask Ada which reading she trusts",
+       "line": "Which one would you sign your name under?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Neither yet. But I trust the one we can reproduce."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "work",
+     "name": "Work",
+     "street": "Work is not 'I was busy all day'. Work is moving something against a force. Carrying a load on your head across a flat road feels hard, but physics is strict about what counts.",
+     "science": "Work is done when a force moves an object through a distance in the direction of the force: W = Fs cos θ. If the force is perpendicular to the motion, no work is done by that force. Work is measured in joules, and power is the rate of doing work.",
+     "apply": {
+      "prompt": "You carry a bag horizontally at a steady height across a flat market. How much work does gravity do on the bag?",
+      "options": [
+       "A lot, because the bag is heavy",
+       "Zero, because the motion is horizontal and gravity acts vertically",
+       "It depends on how fast you walk"
+      ],
+      "answer": 1,
+      "why": "W = Fs cos θ. Gravity points down, the displacement is horizontal, so the angle is 90° and cos 90° = 0. Your muscles still use energy, but gravity does no work on the bag."
+     },
+     "test": {
+      "prompt": "A force of 10 N moves a box 3 m in the direction of the force. How much work is done?",
+      "options": [
+       "30 J",
+       "13 J",
+       "3.3 J"
+      ],
+      "answer": 0,
+      "why": "W = Fs = 10 × 3 = 30 J. The force and displacement are in the same direction, so the full product counts."
+     }
+    },
+    "debrief": {
+     "giver": "You kept your head. That is most of the job and none of the credit.",
+     "crew": "We dey live! Signal strong, generator happy, Chidi happy.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "copper wire"
    }
   },
   {
@@ -1890,7 +2907,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's antenna mast is held by a single stay wire, and the base begins to lift on the windward side.",
     "conflict": "The engineer adds weight to the wrong side, the lean worsens, and the mast creaks during every broadcast.",
@@ -1971,6 +2988,119 @@
       "text": "Balance the moments about the pivot."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. MOTION · RUN 10",
+    "name": "Moments and Equilibrium",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R1",
+    "section": "Mechanics",
+    "stakes": "The engineer adds weight to the wrong side, the lean worsens, and the mast creaks during every broadcast.",
+    "objective": "Take moments about the base, compute the tension the stay must supply, and position the anchor so the mast stays in equilibrium.",
+    "reward": {
+     "xp": 50,
+     "item": "fuse"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Substation four is holding. That is the sentence I want to keep saying."
+     },
+     {
+      "who": "chidi",
+      "line": "I heard the mast hum from the road. That's either good or very bad."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Take moments about the base, compute the tension the stay must supply, and position the anchor so the mast stays in equilibrium."
+     },
+     {
+      "who": "chidi",
+      "line": "We dey live! Signal strong, generator happy, Chidi happy."
+     }
+    ],
+    "decision": {
+     "prompt": "The transmitter is live and the reading is jumping.",
+     "options": [
+      {
+       "id": "three",
+       "label": "Take three readings and compare them",
+       "line": "Give me a minute. One reading is a rumour.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Now you are measuring instead of hoping."
+       }
+      },
+      {
+       "id": "circuit",
+       "label": "Check the circuit before touching anything",
+       "line": "Let me trace it first. I'm not shaking hands with a live wire.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Correct. The fault can wait. Your heart cannot."
+       }
+      },
+      {
+       "id": "mast",
+       "label": "Send Chidi up the mast with the torch",
+       "line": "Chidi, take the torch. I'll watch the meter from here.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "I'm going. If I shout, it's either the view or the voltage."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "work",
+     "name": "Work",
+     "street": "Work is not 'I was busy all day'. Work is moving something against a force. Carrying a load on your head across a flat road feels hard, but physics is strict about what counts.",
+     "science": "Work is done when a force moves an object through a distance in the direction of the force: W = Fs cos θ. If the force is perpendicular to the motion, no work is done by that force. Work is measured in joules, and power is the rate of doing work.",
+     "apply": {
+      "prompt": "You carry a bag horizontally at a steady height across a flat market. How much work does gravity do on the bag?",
+      "options": [
+       "A lot, because the bag is heavy",
+       "Zero, because the motion is horizontal and gravity acts vertically",
+       "It depends on how fast you walk"
+      ],
+      "answer": 1,
+      "why": "W = Fs cos θ. Gravity points down, the displacement is horizontal, so the angle is 90° and cos 90° = 0. Your muscles still use energy, but gravity does no work on the bag."
+     },
+     "test": {
+      "prompt": "A force of 10 N moves a box 3 m in the direction of the force. How much work is done?",
+      "options": [
+       "30 J",
+       "13 J",
+       "3.3 J"
+      ],
+      "answer": 0,
+      "why": "W = Fs = 10 × 3 = 30 J. The force and displacement are in the same direction, so the full product counts."
+     }
+    },
+    "debrief": {
+     "giver": "Power is back. Do not celebrate on the mast.",
+     "crew": "You fixed it? Sharp sharp. I was already planning my escape route.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "fuse"
    }
   },
   {
@@ -2080,7 +3210,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's water tank sits on the roof, but the tap in the studio barely runs.",
     "conflict": "The plumber raises the tank without checking the pipe, the joint bursts, and the control room floods before the news.",
@@ -2161,6 +3291,119 @@
       "text": "Pressure grows with depth and density, not with the container's shape."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "TYRE PRESSURE",
+    "name": "Pressure in Fluids",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R1",
+    "section": "Mechanics",
+    "stakes": "The plumber raises the tank without checking the pipe, the joint bursts, and the control room floods before the news.",
+    "objective": "Compute the pressure at the studio tap from the tank height, compare it with what the pipe can take, and choose a safe height.",
+    "reward": {
+     "xp": 50,
+     "item": "torch battery"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Gloves. The mast has been up since morning and it is still angry."
+     },
+     {
+      "who": "chidi",
+      "line": "Mind the cable. It bites when it's tired."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Compute the pressure at the studio tap from the tank height, compare it with what the pipe can take, and choose a safe height."
+     },
+     {
+      "who": "chidi",
+      "line": "You fixed it? Sharp sharp. I was already planning my escape route."
+     }
+    ],
+    "decision": {
+     "prompt": "Power cuts and the room goes dark mid-measurement.",
+     "options": [
+      {
+       "id": "paper",
+       "label": "Work it out on paper before the light returns",
+       "line": "Torch on the page. Let me finish the calculation while I can still see it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Darkness does not suspend the mathematics."
+       }
+      },
+      {
+       "id": "fault",
+       "label": "Find the fault with a torch",
+       "line": "Where did it go? Hand me the torch, I'll trace the line.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Line dey behind the panel. Mind your elbow."
+       }
+      },
+      {
+       "id": "calm",
+       "label": "Keep Chidi talking so nobody panics",
+       "line": "Chidi, talk to me. What do you hear?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Generator still humming. Somebody just forgot to pay attention."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "pressure",
+     "name": "Pressure",
+     "street": "Pressure is what a whole street puts on one person to sort something out by Friday. Same force, smaller space, heavier weight.",
+     "science": "Pressure is force spread over area, P = F/A, measured in pascals. The same force over a smaller area gives a larger pressure, which is why a sharp heel sinks into soft ground. In a fluid, pressure also increases with depth because the fluid above adds weight.",
+     "apply": {
+      "prompt": "A bus tyre is low on air, so more of the tyre touches the road. If the bus's weight stays the same, what happens to the pressure the tyre puts on the road?",
+      "options": [
+       "It increases, because the tyre is flatter",
+       "It decreases, because the same force is spread over a larger area",
+       "It stays the same, because the weight did not change"
+      ],
+      "answer": 1,
+      "why": "P = F/A. The weight is unchanged but the contact area grows, so the pressure falls. That is also why wide tyres are used on soft ground."
+     },
+     "test": {
+      "prompt": "A crate pushes down on the floor with 600 N. It stands on a face of 0.3 m². The crate is turned onto a face of 0.15 m². What happens to the pressure on the floor?",
+      "options": [
+       "It halves",
+       "It doubles",
+       "It stays the same"
+      ],
+      "answer": 1,
+      "why": "First pressure is 600 / 0.3 = 2000 Pa. Second is 600 / 0.15 = 4000 Pa. Halving the area doubles the pressure when the force is fixed."
+     }
+    },
+    "debrief": {
+     "giver": "Reading holds. Transmit.",
+     "crew": "Log it before Ada asks. She will ask.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "torch battery"
    }
   },
   {
@@ -2270,7 +3513,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "A barge delivering diesel to the station sits too low in the river, and the crew cannot tell how much cargo is safe.",
     "conflict": "The barge scrapes the riverbed, the fuel is delayed, and the generator runs dry before the morning broadcast.",
@@ -2351,6 +3594,119 @@
       "text": "Upthrust equals the weight of fluid pushed aside."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. MOTION · RUN 12",
+    "name": "Upthrust and Flotation",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R1",
+    "section": "Mechanics",
+    "stakes": "The barge scrapes the riverbed, the fuel is delayed, and the generator runs dry before the morning broadcast.",
+    "objective": "Use the barge's loaded and unloaded weights to compute the upthrust, then state the maximum cargo the river depth allows.",
+    "reward": {
+     "xp": 50,
+     "item": "insulation tape"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Reading first. Opinion after."
+     },
+     {
+      "who": "chidi",
+      "line": "If the light flickers, don't scream. Screaming doesn't stabilise voltage."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Use the barge's loaded and unloaded weights to compute the upthrust, then state the maximum cargo the river depth allows."
+     },
+     {
+      "who": "chidi",
+      "line": "Log it before Ada asks. She will ask."
+     }
+    ],
+    "decision": {
+     "prompt": "The needle settles on two different values. Again.",
+     "options": [
+      {
+       "id": "repeat",
+       "label": "Repeat the measurement from the start",
+       "line": "From the top. Same steps, same order, clean page.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "That is how a reading earns trust. Repetition, not confidence."
+       }
+      },
+      {
+       "id": "zero",
+       "label": "Check the instrument's zero first",
+       "line": "Before we blame the physics, let's blame the screwdriver.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Finally, somebody checks the instrument before the universe."
+       }
+      },
+      {
+       "id": "trust",
+       "label": "Ask Ada which reading she trusts",
+       "line": "Which one would you sign your name under?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Neither yet. But I trust the one we can reproduce."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "pressure",
+     "name": "Pressure",
+     "street": "Pressure is what a whole street puts on one person to sort something out by Friday. Same force, smaller space, heavier weight.",
+     "science": "Pressure is force spread over area, P = F/A, measured in pascals. The same force over a smaller area gives a larger pressure, which is why a sharp heel sinks into soft ground. In a fluid, pressure also increases with depth because the fluid above adds weight.",
+     "apply": {
+      "prompt": "A bus tyre is low on air, so more of the tyre touches the road. If the bus's weight stays the same, what happens to the pressure the tyre puts on the road?",
+      "options": [
+       "It increases, because the tyre is flatter",
+       "It decreases, because the same force is spread over a larger area",
+       "It stays the same, because the weight did not change"
+      ],
+      "answer": 1,
+      "why": "P = F/A. The weight is unchanged but the contact area grows, so the pressure falls. That is also why wide tyres are used on soft ground."
+     },
+     "test": {
+      "prompt": "A crate pushes down on the floor with 600 N. It stands on a face of 0.3 m². The crate is turned onto a face of 0.15 m². What happens to the pressure on the floor?",
+      "options": [
+       "It halves",
+       "It doubles",
+       "It stays the same"
+      ],
+      "answer": 1,
+      "why": "First pressure is 600 / 0.3 = 2000 Pa. Second is 600 / 0.15 = 4000 Pa. Halving the area doubles the pressure when the force is fixed."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Label it so the next engineer does not have to guess.",
+     "crew": "Next time, I'm holding the torch and you're doing the climbing.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "insulation tape"
    }
   },
   {
@@ -2461,7 +3817,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's transmitter room is cooled by a fan controlled by a thermometer borrowed from the kitchen.",
     "conflict": "The thermometer reads in Fahrenheit, the engineer reads it as Celsius, and the fan runs the wrong way round.",
@@ -2542,6 +3898,119 @@
       "text": "Heat is energy; temperature is the average it produces."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. HEAT · RUN 13",
+    "name": "Temperature and Heat",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R2",
+    "section": "Thermal Physics",
+    "stakes": "The thermometer reads in Fahrenheit, the engineer reads it as Celsius, and the fan runs the wrong way round.",
+    "objective": "Convert every reading to one scale, set the correct trip point in kelvin, and label the gauge so nobody misreads it again.",
+    "reward": {
+     "xp": 58,
+     "item": "copper wire"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "You are four minutes late. The fault arrived on time."
+     },
+     {
+      "who": "chidi",
+      "line": "Engine sounds healthy. The reading is the one with the attitude."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Convert every reading to one scale, set the correct trip point in kelvin, and label the gauge so nobody misreads it again."
+     },
+     {
+      "who": "chidi",
+      "line": "Next time, I'm holding the torch and you're doing the climbing."
+     }
+    ],
+    "decision": {
+     "prompt": "The transmitter is live and the reading is jumping.",
+     "options": [
+      {
+       "id": "three",
+       "label": "Take three readings and compare them",
+       "line": "Give me a minute. One reading is a rumour.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Now you are measuring instead of hoping."
+       }
+      },
+      {
+       "id": "circuit",
+       "label": "Check the circuit before touching anything",
+       "line": "Let me trace it first. I'm not shaking hands with a live wire.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Correct. The fault can wait. Your heart cannot."
+       }
+      },
+      {
+       "id": "mast",
+       "label": "Send Chidi up the mast with the torch",
+       "line": "Chidi, take the torch. I'll watch the meter from here.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "I'm going. If I shout, it's either the view or the voltage."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "heat",
+     "name": "Heat",
+     "street": "Heat is not the same as hotness. A bucket of warm water carries more heat than a spoon of boiling water, because there is simply more of it.",
+     "science": "Heat is energy transferred because of a temperature difference. Temperature measures the average kinetic energy of particles. Specific heat capacity is the energy needed to raise 1 kg by 1 K. During a change of state, energy goes into breaking or forming bonds, so temperature can stay constant.",
+     "apply": {
+      "prompt": "A metal spoon and a plastic spoon sit in the same pot of hot soup. The metal one feels hotter. Why?",
+      "options": [
+       "The metal is at a higher temperature than the soup",
+       "The metal conducts heat to your hand faster",
+       "The plastic has no heat in it at all"
+      ],
+      "answer": 1,
+      "why": "Both are at the soup's temperature, but metals conduct heat quickly to your skin. Feeling hot is about the rate of energy transfer, not just temperature."
+     },
+     "test": {
+      "prompt": "Water has a very high specific heat capacity. What does that explain?",
+      "options": [
+       "Water boils at a low temperature",
+       "Water needs a lot of energy to warm up, so it heats and cools slowly",
+       "Water cannot transfer heat at all"
+      ],
+      "answer": 1,
+      "why": "High specific heat capacity means more energy per kilogram per degree. That is why water is slow to heat and slow to cool, which matters for engines and for the climate."
+     }
+    },
+    "debrief": {
+     "giver": "Fault cleared. Log the time and the weather.",
+     "crew": "Okay. I owe you a cold drink. Room temperature, but still.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "fuse"
    }
   },
   {
@@ -2650,7 +4119,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's new steel antenna support is bolted tight at dawn, and by afternoon it bows and twists the dish.",
     "conflict": "The signal wanders, the dish misaligns, and the evening news is full of static.",
@@ -2731,6 +4200,119 @@
       "text": "Heat makes solids grow; water near freezing is the exception."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. HEAT · RUN 14",
+    "name": "Thermal Expansion",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R2",
+    "section": "Thermal Physics",
+    "stakes": "The signal wanders, the dish misaligns, and the evening news is full of static.",
+    "objective": "Compute the expansion of the steel over the day's temperature range, then redesign the mount with the right allowance.",
+    "reward": {
+     "xp": 58,
+     "item": "fuse"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Stand there. If that needle moves, do not touch anything."
+     },
+     {
+      "who": "chidi",
+      "line": "Up NEPA! ...Okay, NEPA has left. We're on generator."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Compute the expansion of the steel over the day's temperature range, then redesign the mount with the right allowance."
+     },
+     {
+      "who": "chidi",
+      "line": "Okay. I owe you a cold drink. Room temperature, but still."
+     }
+    ],
+    "decision": {
+     "prompt": "Power cuts and the room goes dark mid-measurement.",
+     "options": [
+      {
+       "id": "paper",
+       "label": "Work it out on paper before the light returns",
+       "line": "Torch on the page. Let me finish the calculation while I can still see it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Darkness does not suspend the mathematics."
+       }
+      },
+      {
+       "id": "fault",
+       "label": "Find the fault with a torch",
+       "line": "Where did it go? Hand me the torch, I'll trace the line.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Line dey behind the panel. Mind your elbow."
+       }
+      },
+      {
+       "id": "calm",
+       "label": "Keep Chidi talking so nobody panics",
+       "line": "Chidi, talk to me. What do you hear?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Generator still humming. Somebody just forgot to pay attention."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "heat",
+     "name": "Heat",
+     "street": "Heat is not the same as hotness. A bucket of warm water carries more heat than a spoon of boiling water, because there is simply more of it.",
+     "science": "Heat is energy transferred because of a temperature difference. Temperature measures the average kinetic energy of particles. Specific heat capacity is the energy needed to raise 1 kg by 1 K. During a change of state, energy goes into breaking or forming bonds, so temperature can stay constant.",
+     "apply": {
+      "prompt": "A metal spoon and a plastic spoon sit in the same pot of hot soup. The metal one feels hotter. Why?",
+      "options": [
+       "The metal is at a higher temperature than the soup",
+       "The metal conducts heat to your hand faster",
+       "The plastic has no heat in it at all"
+      ],
+      "answer": 1,
+      "why": "Both are at the soup's temperature, but metals conduct heat quickly to your skin. Feeling hot is about the rate of energy transfer, not just temperature."
+     },
+     "test": {
+      "prompt": "Water has a very high specific heat capacity. What does that explain?",
+      "options": [
+       "Water boils at a low temperature",
+       "Water needs a lot of energy to warm up, so it heats and cools slowly",
+       "Water cannot transfer heat at all"
+      ],
+      "answer": 1,
+      "why": "High specific heat capacity means more energy per kilogram per degree. That is why water is slow to heat and slow to cool, which matters for engines and for the climate."
+     }
+    },
+    "debrief": {
+     "giver": "You kept your head. That is most of the job and none of the credit.",
+     "crew": "We dey live! Signal strong, generator happy, Chidi happy.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "torch battery"
    }
   },
   {
@@ -2840,7 +4422,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's standby generator overheats because its coolant is replaced with a liquid that heats too quickly.",
     "conflict": "The engine seizes during a live broadcast, and the engineer has one hour to find a coolant that can carry the heat away.",
@@ -2921,6 +4503,119 @@
       "text": "Temperature rises with heat, except during a change of state."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. HEAT · RUN 15",
+    "name": "Heat Capacity and Latent Heat",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R2",
+    "section": "Thermal Physics",
+    "stakes": "The engine seizes during a live broadcast, and the engineer has one hour to find a coolant that can carry the heat away.",
+    "objective": "Compare the specific heat capacities of the candidates, compute the heat each can absorb, and choose the coolant that keeps the engine safe.",
+    "reward": {
+     "xp": 58,
+     "item": "torch battery"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Substation four is holding. That is the sentence I want to keep saying."
+     },
+     {
+      "who": "chidi",
+      "line": "I heard the mast hum from the road. That's either good or very bad."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Compare the specific heat capacities of the candidates, compute the heat each can absorb, and choose the coolant that keeps the engine safe."
+     },
+     {
+      "who": "chidi",
+      "line": "We dey live! Signal strong, generator happy, Chidi happy."
+     }
+    ],
+    "decision": {
+     "prompt": "The needle settles on two different values. Again.",
+     "options": [
+      {
+       "id": "repeat",
+       "label": "Repeat the measurement from the start",
+       "line": "From the top. Same steps, same order, clean page.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "That is how a reading earns trust. Repetition, not confidence."
+       }
+      },
+      {
+       "id": "zero",
+       "label": "Check the instrument's zero first",
+       "line": "Before we blame the physics, let's blame the screwdriver.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Finally, somebody checks the instrument before the universe."
+       }
+      },
+      {
+       "id": "trust",
+       "label": "Ask Ada which reading she trusts",
+       "line": "Which one would you sign your name under?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Neither yet. But I trust the one we can reproduce."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "heat",
+     "name": "Heat",
+     "street": "Heat is not the same as hotness. A bucket of warm water carries more heat than a spoon of boiling water, because there is simply more of it.",
+     "science": "Heat is energy transferred because of a temperature difference. Temperature measures the average kinetic energy of particles. Specific heat capacity is the energy needed to raise 1 kg by 1 K. During a change of state, energy goes into breaking or forming bonds, so temperature can stay constant.",
+     "apply": {
+      "prompt": "A metal spoon and a plastic spoon sit in the same pot of hot soup. The metal one feels hotter. Why?",
+      "options": [
+       "The metal is at a higher temperature than the soup",
+       "The metal conducts heat to your hand faster",
+       "The plastic has no heat in it at all"
+      ],
+      "answer": 1,
+      "why": "Both are at the soup's temperature, but metals conduct heat quickly to your skin. Feeling hot is about the rate of energy transfer, not just temperature."
+     },
+     "test": {
+      "prompt": "Water has a very high specific heat capacity. What does that explain?",
+      "options": [
+       "Water boils at a low temperature",
+       "Water needs a lot of energy to warm up, so it heats and cools slowly",
+       "Water cannot transfer heat at all"
+      ],
+      "answer": 1,
+      "why": "High specific heat capacity means more energy per kilogram per degree. That is why water is slow to heat and slow to cool, which matters for engines and for the climate."
+     }
+    },
+    "debrief": {
+     "giver": "Power is back. Do not celebrate on the mast.",
+     "crew": "You fixed it? Sharp sharp. I was already planning my escape route.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "insulation tape"
    }
   },
   {
@@ -3029,7 +4724,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's pressurised cable duct is sealed on a cool morning, and by afternoon the joints are hissing.",
     "conflict": "The seal fails, moisture enters the transmitter, and the signal drops during the news.",
@@ -3110,6 +4805,119 @@
       "text": "Use kelvin, then let the ratios do the work."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. HEAT · RUN 16",
+    "name": "Gas Laws",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R2",
+    "section": "Thermal Physics",
+    "stakes": "The seal fails, moisture enters the transmitter, and the signal drops during the news.",
+    "objective": "Use the gas laws to predict the pressure rise over the day's temperature range, then set a vent that keeps the duct safe.",
+    "reward": {
+     "xp": 58,
+     "item": "insulation tape"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Gloves. The mast has been up since morning and it is still angry."
+     },
+     {
+      "who": "chidi",
+      "line": "Mind the cable. It bites when it's tired."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Use the gas laws to predict the pressure rise over the day's temperature range, then set a vent that keeps the duct safe."
+     },
+     {
+      "who": "chidi",
+      "line": "You fixed it? Sharp sharp. I was already planning my escape route."
+     }
+    ],
+    "decision": {
+     "prompt": "The transmitter is live and the reading is jumping.",
+     "options": [
+      {
+       "id": "three",
+       "label": "Take three readings and compare them",
+       "line": "Give me a minute. One reading is a rumour.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Now you are measuring instead of hoping."
+       }
+      },
+      {
+       "id": "circuit",
+       "label": "Check the circuit before touching anything",
+       "line": "Let me trace it first. I'm not shaking hands with a live wire.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Correct. The fault can wait. Your heart cannot."
+       }
+      },
+      {
+       "id": "mast",
+       "label": "Send Chidi up the mast with the torch",
+       "line": "Chidi, take the torch. I'll watch the meter from here.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "I'm going. If I shout, it's either the view or the voltage."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "pressure",
+     "name": "Pressure",
+     "street": "Pressure is what a whole street puts on one person to sort something out by Friday. Same force, smaller space, heavier weight.",
+     "science": "Pressure is force spread over area, P = F/A, measured in pascals. The same force over a smaller area gives a larger pressure, which is why a sharp heel sinks into soft ground. In a fluid, pressure also increases with depth because the fluid above adds weight.",
+     "apply": {
+      "prompt": "A bus tyre is low on air, so more of the tyre touches the road. If the bus's weight stays the same, what happens to the pressure the tyre puts on the road?",
+      "options": [
+       "It increases, because the tyre is flatter",
+       "It decreases, because the same force is spread over a larger area",
+       "It stays the same, because the weight did not change"
+      ],
+      "answer": 1,
+      "why": "P = F/A. The weight is unchanged but the contact area grows, so the pressure falls. That is also why wide tyres are used on soft ground."
+     },
+     "test": {
+      "prompt": "A crate pushes down on the floor with 600 N. It stands on a face of 0.3 m². The crate is turned onto a face of 0.15 m². What happens to the pressure on the floor?",
+      "options": [
+       "It halves",
+       "It doubles",
+       "It stays the same"
+      ],
+      "answer": 1,
+      "why": "First pressure is 600 / 0.3 = 2000 Pa. Second is 600 / 0.15 = 4000 Pa. Halving the area doubles the pressure when the force is fixed."
+     }
+    },
+    "debrief": {
+     "giver": "Reading holds. Transmit.",
+     "crew": "Log it before Ada asks. She will ask.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "copper wire"
    }
   },
   {
@@ -3218,7 +5026,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's transmitter room has one small window, and the equipment overheats every afternoon.",
     "conflict": "A fan is installed but blows hot air around the room, and the transmitter shuts down mid-broadcast.",
@@ -3299,6 +5107,119 @@
       "text": "Solids conduct, fluids convect, waves radiate."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. HEAT · RUN 17",
+    "name": "Heat Transfer",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R2",
+    "section": "Thermal Physics",
+    "stakes": "A fan is installed but blows hot air around the room, and the transmitter shuts down mid-broadcast.",
+    "objective": "Trace how heat enters and leaves the room by each mode, then design a vent and surface finish that actually removes it.",
+    "reward": {
+     "xp": 58,
+     "item": "copper wire"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Reading first. Opinion after."
+     },
+     {
+      "who": "chidi",
+      "line": "If the light flickers, don't scream. Screaming doesn't stabilise voltage."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Trace how heat enters and leaves the room by each mode, then design a vent and surface finish that actually removes it."
+     },
+     {
+      "who": "chidi",
+      "line": "Log it before Ada asks. She will ask."
+     }
+    ],
+    "decision": {
+     "prompt": "Power cuts and the room goes dark mid-measurement.",
+     "options": [
+      {
+       "id": "paper",
+       "label": "Work it out on paper before the light returns",
+       "line": "Torch on the page. Let me finish the calculation while I can still see it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Darkness does not suspend the mathematics."
+       }
+      },
+      {
+       "id": "fault",
+       "label": "Find the fault with a torch",
+       "line": "Where did it go? Hand me the torch, I'll trace the line.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Line dey behind the panel. Mind your elbow."
+       }
+      },
+      {
+       "id": "calm",
+       "label": "Keep Chidi talking so nobody panics",
+       "line": "Chidi, talk to me. What do you hear?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Generator still humming. Somebody just forgot to pay attention."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "heat",
+     "name": "Heat",
+     "street": "Heat is not the same as hotness. A bucket of warm water carries more heat than a spoon of boiling water, because there is simply more of it.",
+     "science": "Heat is energy transferred because of a temperature difference. Temperature measures the average kinetic energy of particles. Specific heat capacity is the energy needed to raise 1 kg by 1 K. During a change of state, energy goes into breaking or forming bonds, so temperature can stay constant.",
+     "apply": {
+      "prompt": "A metal spoon and a plastic spoon sit in the same pot of hot soup. The metal one feels hotter. Why?",
+      "options": [
+       "The metal is at a higher temperature than the soup",
+       "The metal conducts heat to your hand faster",
+       "The plastic has no heat in it at all"
+      ],
+      "answer": 1,
+      "why": "Both are at the soup's temperature, but metals conduct heat quickly to your skin. Feeling hot is about the rate of energy transfer, not just temperature."
+     },
+     "test": {
+      "prompt": "Water has a very high specific heat capacity. What does that explain?",
+      "options": [
+       "Water boils at a low temperature",
+       "Water needs a lot of energy to warm up, so it heats and cools slowly",
+       "Water cannot transfer heat at all"
+      ],
+      "answer": 1,
+      "why": "High specific heat capacity means more energy per kilogram per degree. That is why water is slow to heat and slow to cool, which matters for engines and for the climate."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Label it so the next engineer does not have to guess.",
+     "crew": "Next time, I'm holding the torch and you're doing the climbing.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "fuse"
    }
   },
   {
@@ -3408,7 +5329,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's FM signal fades whenever the antenna is tuned by ear, and the engineer has no idea which wavelength she is broadcasting.",
     "conflict": "Listeners in the valley report static, and the regulator asks for the station's operating wavelength.",
@@ -3489,6 +5410,119 @@
       "text": "Speed equals frequency times wavelength."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "THE HUMMING MAST",
+    "name": "Wave Properties",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R3",
+    "section": "Waves",
+    "stakes": "Listeners in the valley report static, and the regulator asks for the station's operating wavelength.",
+    "objective": "Compute the wavelength from the broadcast frequency, tune the antenna to that wavelength, and file the correct figure.",
+    "reward": {
+     "xp": 66,
+     "item": "fuse"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "You are four minutes late. The fault arrived on time."
+     },
+     {
+      "who": "chidi",
+      "line": "Engine sounds healthy. The reading is the one with the attitude."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Compute the wavelength from the broadcast frequency, tune the antenna to that wavelength, and file the correct figure."
+     },
+     {
+      "who": "chidi",
+      "line": "Next time, I'm holding the torch and you're doing the climbing."
+     }
+    ],
+    "decision": {
+     "prompt": "The needle settles on two different values. Again.",
+     "options": [
+      {
+       "id": "repeat",
+       "label": "Repeat the measurement from the start",
+       "line": "From the top. Same steps, same order, clean page.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "That is how a reading earns trust. Repetition, not confidence."
+       }
+      },
+      {
+       "id": "zero",
+       "label": "Check the instrument's zero first",
+       "line": "Before we blame the physics, let's blame the screwdriver.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Finally, somebody checks the instrument before the universe."
+       }
+      },
+      {
+       "id": "trust",
+       "label": "Ask Ada which reading she trusts",
+       "line": "Which one would you sign your name under?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Neither yet. But I trust the one we can reproduce."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "frequency",
+     "name": "Frequency",
+     "street": "Frequency is how often you show up. Once is a coincidence; every week is a pattern people can build on.",
+     "science": "Frequency is the number of complete cycles per second, measured in hertz, f = 1/T where T is the period. Higher frequency means a shorter period. For a wave, speed equals frequency times wavelength, v = fλ.",
+     "apply": {
+      "prompt": "A radio signal has a period of 0.01 s. What is its frequency?",
+      "options": [
+       "10 Hz",
+       "100 Hz",
+       "0.01 Hz"
+      ],
+      "answer": 1,
+      "why": "f = 1/T = 1/0.01 = 100 Hz. The period is the time for one cycle, so the frequency is how many fit into a second."
+     },
+     "test": {
+      "prompt": "Two waves travel at the same speed. Wave A has twice the frequency of wave B. What does that mean for their wavelengths?",
+      "options": [
+       "Wave A has twice the wavelength of B",
+       "Wave A has half the wavelength of B",
+       "They have the same wavelength because speed is the same"
+      ],
+      "answer": 1,
+      "why": "v = fλ. At fixed speed, doubling frequency halves wavelength. The two quantities trade off."
+     }
+    },
+    "debrief": {
+     "giver": "Fault cleared. Log the time and the weather.",
+     "crew": "Okay. I owe you a cold drink. Room temperature, but still.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "insulation tape"
    }
   },
   {
@@ -3598,7 +5632,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's studio has a hum that listeners can hear under every broadcast, and the engineer cannot find it.",
     "conflict": "The hum is traced to a ventilation fan running at almost the same frequency as the mains.",
@@ -3679,6 +5713,119 @@
       "text": "Sound needs a medium; close notes beat."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. WAVE · RUN 19",
+    "name": "Sound Waves",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R3",
+    "section": "Waves",
+    "stakes": "The hum is traced to a ventilation fan running at almost the same frequency as the mains.",
+    "objective": "Measure the fan speed, compute the beat frequency against the mains hum, and adjust the fan until the beat disappears.",
+    "reward": {
+     "xp": 66,
+     "item": "torch battery"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Stand there. If that needle moves, do not touch anything."
+     },
+     {
+      "who": "chidi",
+      "line": "Up NEPA! ...Okay, NEPA has left. We're on generator."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Measure the fan speed, compute the beat frequency against the mains hum, and adjust the fan until the beat disappears."
+     },
+     {
+      "who": "chidi",
+      "line": "Okay. I owe you a cold drink. Room temperature, but still."
+     }
+    ],
+    "decision": {
+     "prompt": "The transmitter is live and the reading is jumping.",
+     "options": [
+      {
+       "id": "three",
+       "label": "Take three readings and compare them",
+       "line": "Give me a minute. One reading is a rumour.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Now you are measuring instead of hoping."
+       }
+      },
+      {
+       "id": "circuit",
+       "label": "Check the circuit before touching anything",
+       "line": "Let me trace it first. I'm not shaking hands with a live wire.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Correct. The fault can wait. Your heart cannot."
+       }
+      },
+      {
+       "id": "mast",
+       "label": "Send Chidi up the mast with the torch",
+       "line": "Chidi, take the torch. I'll watch the meter from here.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "I'm going. If I shout, it's either the view or the voltage."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "frequency",
+     "name": "Frequency",
+     "street": "Frequency is how often you show up. Once is a coincidence; every week is a pattern people can build on.",
+     "science": "Frequency is the number of complete cycles per second, measured in hertz, f = 1/T where T is the period. Higher frequency means a shorter period. For a wave, speed equals frequency times wavelength, v = fλ.",
+     "apply": {
+      "prompt": "A radio signal has a period of 0.01 s. What is its frequency?",
+      "options": [
+       "10 Hz",
+       "100 Hz",
+       "0.01 Hz"
+      ],
+      "answer": 1,
+      "why": "f = 1/T = 1/0.01 = 100 Hz. The period is the time for one cycle, so the frequency is how many fit into a second."
+     },
+     "test": {
+      "prompt": "Two waves travel at the same speed. Wave A has twice the frequency of wave B. What does that mean for their wavelengths?",
+      "options": [
+       "Wave A has twice the wavelength of B",
+       "Wave A has half the wavelength of B",
+       "They have the same wavelength because speed is the same"
+      ],
+      "answer": 1,
+      "why": "v = fλ. At fixed speed, doubling frequency halves wavelength. The two quantities trade off."
+     }
+    },
+    "debrief": {
+     "giver": "You kept your head. That is most of the job and none of the credit.",
+     "crew": "We dey live! Signal strong, generator happy, Chidi happy.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "copper wire"
    }
   },
   {
@@ -3788,7 +5935,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's security mirror is mounted flat, and the guard cannot see the gate approach because the reflection points at the wall.",
     "conflict": "Deliveries are missed, the gate stays open, and the guard blames the mirror's size.",
@@ -3869,6 +6016,119 @@
       "text": "Angle in equals angle out, measured from the normal."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. WAVE · RUN 20",
+    "name": "Reflection of Light",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R3",
+    "section": "Waves",
+    "stakes": "Deliveries are missed, the gate stays open, and the guard blames the mirror's size.",
+    "objective": "Trace the rays from the approach to the mirror, find the angle that sends them to the guard's post, and remount the mirror.",
+    "reward": {
+     "xp": 66,
+     "item": "insulation tape"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Substation four is holding. That is the sentence I want to keep saying."
+     },
+     {
+      "who": "chidi",
+      "line": "I heard the mast hum from the road. That's either good or very bad."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Trace the rays from the approach to the mirror, find the angle that sends them to the guard's post, and remount the mirror."
+     },
+     {
+      "who": "chidi",
+      "line": "We dey live! Signal strong, generator happy, Chidi happy."
+     }
+    ],
+    "decision": {
+     "prompt": "Power cuts and the room goes dark mid-measurement.",
+     "options": [
+      {
+       "id": "paper",
+       "label": "Work it out on paper before the light returns",
+       "line": "Torch on the page. Let me finish the calculation while I can still see it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Darkness does not suspend the mathematics."
+       }
+      },
+      {
+       "id": "fault",
+       "label": "Find the fault with a torch",
+       "line": "Where did it go? Hand me the torch, I'll trace the line.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Line dey behind the panel. Mind your elbow."
+       }
+      },
+      {
+       "id": "calm",
+       "label": "Keep Chidi talking so nobody panics",
+       "line": "Chidi, talk to me. What do you hear?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Generator still humming. Somebody just forgot to pay attention."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "light",
+     "name": "Light",
+     "street": "Light is the reason you can see a problem before you touch it. Change the angle and the same thing looks completely different.",
+     "science": "Light travels in straight lines in a uniform medium. Reflection follows the law that the angle of incidence equals the angle of reflection. Refraction occurs when light changes speed at a boundary, bending toward the normal when it slows. Lenses use refraction to converge or diverge light and form images.",
+     "apply": {
+      "prompt": "A straw looks bent at the surface of a glass of water. What causes it?",
+      "options": [
+       "The water pushes the straw sideways",
+       "Light from the straw bends as it leaves water and enters air",
+       "The straw is actually bent below the surface"
+      ],
+      "answer": 1,
+      "why": "Light changes speed at the water-air boundary and refracts, so the image of the submerged part appears displaced. The straw itself is straight."
+     },
+     "test": {
+      "prompt": "A ray hits a plane mirror at 30° to the normal. What is the angle of reflection?",
+      "options": [
+       "30°",
+       "60°",
+       "90°"
+      ],
+      "answer": 0,
+      "why": "The angle of incidence equals the angle of reflection, and both are measured from the normal. So the reflected ray is also 30° from the normal."
+     }
+    },
+    "debrief": {
+     "giver": "Power is back. Do not celebrate on the mast.",
+     "crew": "You fixed it? Sharp sharp. I was already planning my escape route.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "fuse"
    }
   },
   {
@@ -3979,7 +6239,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's fibre link to the transmitter loses signal at every sharp bend in the conduit.",
     "conflict": "The engineer replaces the cable, the loss stays, and the evening bulletin is nearly read from a phone.",
@@ -4060,6 +6320,119 @@
       "text": "Light bends on changing speed; past the critical angle it reflects."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. WAVE · RUN 21",
+    "name": "Refraction and Lenses",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R3",
+    "section": "Waves",
+    "stakes": "The engineer replaces the cable, the loss stays, and the evening bulletin is nearly read from a phone.",
+    "objective": "Find the critical angle for the fibre, measure the bend radius, and show where the light is escaping instead of reflecting.",
+    "reward": {
+     "xp": 66,
+     "item": "copper wire"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Gloves. The mast has been up since morning and it is still angry."
+     },
+     {
+      "who": "chidi",
+      "line": "Mind the cable. It bites when it's tired."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Find the critical angle for the fibre, measure the bend radius, and show where the light is escaping instead of reflecting."
+     },
+     {
+      "who": "chidi",
+      "line": "You fixed it? Sharp sharp. I was already planning my escape route."
+     }
+    ],
+    "decision": {
+     "prompt": "The needle settles on two different values. Again.",
+     "options": [
+      {
+       "id": "repeat",
+       "label": "Repeat the measurement from the start",
+       "line": "From the top. Same steps, same order, clean page.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "That is how a reading earns trust. Repetition, not confidence."
+       }
+      },
+      {
+       "id": "zero",
+       "label": "Check the instrument's zero first",
+       "line": "Before we blame the physics, let's blame the screwdriver.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Finally, somebody checks the instrument before the universe."
+       }
+      },
+      {
+       "id": "trust",
+       "label": "Ask Ada which reading she trusts",
+       "line": "Which one would you sign your name under?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Neither yet. But I trust the one we can reproduce."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "light",
+     "name": "Light",
+     "street": "Light is the reason you can see a problem before you touch it. Change the angle and the same thing looks completely different.",
+     "science": "Light travels in straight lines in a uniform medium. Reflection follows the law that the angle of incidence equals the angle of reflection. Refraction occurs when light changes speed at a boundary, bending toward the normal when it slows. Lenses use refraction to converge or diverge light and form images.",
+     "apply": {
+      "prompt": "A straw looks bent at the surface of a glass of water. What causes it?",
+      "options": [
+       "The water pushes the straw sideways",
+       "Light from the straw bends as it leaves water and enters air",
+       "The straw is actually bent below the surface"
+      ],
+      "answer": 1,
+      "why": "Light changes speed at the water-air boundary and refracts, so the image of the submerged part appears displaced. The straw itself is straight."
+     },
+     "test": {
+      "prompt": "A ray hits a plane mirror at 30° to the normal. What is the angle of reflection?",
+      "options": [
+       "30°",
+       "60°",
+       "90°"
+      ],
+      "answer": 0,
+      "why": "The angle of incidence equals the angle of reflection, and both are measured from the normal. So the reflected ray is also 30° from the normal."
+     }
+    },
+    "debrief": {
+     "giver": "Reading holds. Transmit.",
+     "crew": "Log it before Ada asks. She will ask.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "torch battery"
    }
   },
   {
@@ -4169,7 +6542,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's newsreader cannot read the autocue from the desk, and the broadcast is full of pauses.",
     "conflict": "The engineer tries moving the screen, then dimming the lights, and the pauses get worse on air.",
@@ -4250,6 +6623,119 @@
       "text": "Lens problems are about where the image lands."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. WAVE · RUN 22",
+    "name": "Optical Instruments and the Eye",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R3",
+    "section": "Waves",
+    "stakes": "The engineer tries moving the screen, then dimming the lights, and the pauses get worse on air.",
+    "objective": "Measure the reading distance and the screen size, compute the lens power the reader needs, and set up the autocue correctly.",
+    "reward": {
+     "xp": 66,
+     "item": "fuse"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Reading first. Opinion after."
+     },
+     {
+      "who": "chidi",
+      "line": "If the light flickers, don't scream. Screaming doesn't stabilise voltage."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Measure the reading distance and the screen size, compute the lens power the reader needs, and set up the autocue correctly."
+     },
+     {
+      "who": "chidi",
+      "line": "Log it before Ada asks. She will ask."
+     }
+    ],
+    "decision": {
+     "prompt": "The transmitter is live and the reading is jumping.",
+     "options": [
+      {
+       "id": "three",
+       "label": "Take three readings and compare them",
+       "line": "Give me a minute. One reading is a rumour.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Now you are measuring instead of hoping."
+       }
+      },
+      {
+       "id": "circuit",
+       "label": "Check the circuit before touching anything",
+       "line": "Let me trace it first. I'm not shaking hands with a live wire.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Correct. The fault can wait. Your heart cannot."
+       }
+      },
+      {
+       "id": "mast",
+       "label": "Send Chidi up the mast with the torch",
+       "line": "Chidi, take the torch. I'll watch the meter from here.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "I'm going. If I shout, it's either the view or the voltage."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "light",
+     "name": "Light",
+     "street": "Light is the reason you can see a problem before you touch it. Change the angle and the same thing looks completely different.",
+     "science": "Light travels in straight lines in a uniform medium. Reflection follows the law that the angle of incidence equals the angle of reflection. Refraction occurs when light changes speed at a boundary, bending toward the normal when it slows. Lenses use refraction to converge or diverge light and form images.",
+     "apply": {
+      "prompt": "A straw looks bent at the surface of a glass of water. What causes it?",
+      "options": [
+       "The water pushes the straw sideways",
+       "Light from the straw bends as it leaves water and enters air",
+       "The straw is actually bent below the surface"
+      ],
+      "answer": 1,
+      "why": "Light changes speed at the water-air boundary and refracts, so the image of the submerged part appears displaced. The straw itself is straight."
+     },
+     "test": {
+      "prompt": "A ray hits a plane mirror at 30° to the normal. What is the angle of reflection?",
+      "options": [
+       "30°",
+       "60°",
+       "90°"
+      ],
+      "answer": 0,
+      "why": "The angle of incidence equals the angle of reflection, and both are measured from the normal. So the reflected ray is also 30° from the normal."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Label it so the next engineer does not have to guess.",
+     "crew": "Next time, I'm holding the torch and you're doing the climbing.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "insulation tape"
    }
   },
   {
@@ -4358,7 +6844,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "Dust clings to the transmitter's plastic casing and every wipe leaves it charged, so the dust returns within minutes.",
     "conflict": "The casing sparks when touched, the technician refuses to work on it, and maintenance stops for a week.",
@@ -4439,6 +6925,119 @@
       "text": "Unlike attract, like repel, and distance matters squared."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. CURRENT · RUN 23",
+    "name": "Electrostatics",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R4",
+    "section": "Electricity and Magnetism",
+    "stakes": "The casing sparks when touched, the technician refuses to work on it, and maintenance stops for a week.",
+    "objective": "Explain the charging by friction, find a grounded cleaning method, and remove the charge before the dust can return.",
+    "reward": {
+     "xp": 74,
+     "item": "torch battery"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "You are four minutes late. The fault arrived on time."
+     },
+     {
+      "who": "chidi",
+      "line": "Engine sounds healthy. The reading is the one with the attitude."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Explain the charging by friction, find a grounded cleaning method, and remove the charge before the dust can return."
+     },
+     {
+      "who": "chidi",
+      "line": "Next time, I'm holding the torch and you're doing the climbing."
+     }
+    ],
+    "decision": {
+     "prompt": "Power cuts and the room goes dark mid-measurement.",
+     "options": [
+      {
+       "id": "paper",
+       "label": "Work it out on paper before the light returns",
+       "line": "Torch on the page. Let me finish the calculation while I can still see it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Darkness does not suspend the mathematics."
+       }
+      },
+      {
+       "id": "fault",
+       "label": "Find the fault with a torch",
+       "line": "Where did it go? Hand me the torch, I'll trace the line.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Line dey behind the panel. Mind your elbow."
+       }
+      },
+      {
+       "id": "calm",
+       "label": "Keep Chidi talking so nobody panics",
+       "line": "Chidi, talk to me. What do you hear?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Generator still humming. Somebody just forgot to pay attention."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "field",
+     "name": "Field",
+     "street": "A field is the space where somebody's influence reaches without them touching you. You can feel it before you can explain it.",
+     "science": "A field is a region where a force acts on a suitable object. Electric field lines point from positive to negative charge, and magnetic field lines run from north to south outside a magnet. A changing magnetic field can induce an emf in a conductor, which is the basis of transformers and generators.",
+     "apply": {
+      "prompt": "A magnet is moved through a coil and a small current appears. Which change would increase the induced emf?",
+      "options": [
+       "Moving the magnet more slowly",
+       "Using fewer turns of wire",
+       "Moving the magnet faster through more turns"
+      ],
+      "answer": 2,
+      "why": "Induced emf rises with the rate of change of magnetic flux and with the number of turns. Faster motion and more turns both increase it."
+     },
+     "test": {
+      "prompt": "A transformer steps 240 V down to 12 V. If the primary has 600 turns, how many turns does the secondary have?",
+      "options": [
+       "30",
+       "300",
+       "1200"
+      ],
+      "answer": 0,
+      "why": "For an ideal transformer, Vp/Vs = Np/Ns. So 240/12 = 20, and 600/20 = 30 turns. A step-down voltage needs fewer secondary turns."
+     }
+    },
+    "debrief": {
+     "giver": "Fault cleared. Log the time and the weather.",
+     "crew": "Okay. I owe you a cold drink. Room temperature, but still.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "fuse"
    }
   },
   {
@@ -4548,7 +7147,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's cable run to the antenna is too thin, and the voltage at the transmitter sags whenever the signal peaks.",
     "conflict": "The transmitter cuts out on loud passages, and listeners hear the news in fragments.",
@@ -4629,6 +7228,119 @@
       "text": "Current is charge per second; V equals IR."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "UP NEPA",
+    "name": "Current and Ohm's Law",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R4",
+    "section": "Electricity and Magnetism",
+    "stakes": "The transmitter cuts out on loud passages, and listeners hear the news in fragments.",
+    "objective": "Calculate the cable resistance from its length and area, find the voltage drop, and specify a cable that carries the load.",
+    "reward": {
+     "xp": 74,
+     "item": "insulation tape"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Stand there. If that needle moves, do not touch anything."
+     },
+     {
+      "who": "chidi",
+      "line": "Up NEPA! ...Okay, NEPA has left. We're on generator."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Calculate the cable resistance from its length and area, find the voltage drop, and specify a cable that carries the load."
+     },
+     {
+      "who": "chidi",
+      "line": "Okay. I owe you a cold drink. Room temperature, but still."
+     }
+    ],
+    "decision": {
+     "prompt": "The needle settles on two different values. Again.",
+     "options": [
+      {
+       "id": "repeat",
+       "label": "Repeat the measurement from the start",
+       "line": "From the top. Same steps, same order, clean page.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "That is how a reading earns trust. Repetition, not confidence."
+       }
+      },
+      {
+       "id": "zero",
+       "label": "Check the instrument's zero first",
+       "line": "Before we blame the physics, let's blame the screwdriver.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Finally, somebody checks the instrument before the universe."
+       }
+      },
+      {
+       "id": "trust",
+       "label": "Ask Ada which reading she trusts",
+       "line": "Which one would you sign your name under?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Neither yet. But I trust the one we can reproduce."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "resistance",
+     "name": "Resistance",
+     "street": "Resistance is the friend who asks 'are you sure?' before every decision. It slows the flow, and sometimes that is exactly what keeps you alive.",
+     "science": "Electrical resistance is how strongly a component opposes current, R = V/I, measured in ohms. A longer wire has more resistance; a thicker wire has less. Resistance also rises with temperature in metals. Ohm's law, V = IR, holds for components that behave ohmicly at a steady temperature.",
+     "apply": {
+      "prompt": "You need a wire for a long run to the generator and you can choose a thicker wire. Why would you?",
+      "options": [
+       "Thicker wire has more resistance, so it wastes more energy as heat",
+       "Thicker wire has less resistance, so less voltage is lost along the run",
+       "Thickness does not affect resistance, only length does"
+      ],
+      "answer": 1,
+      "why": "Resistance falls as cross-sectional area rises. A thicker conductor loses less voltage and produces less heating for the same current."
+     },
+     "test": {
+      "prompt": "A wire is replaced with another of the same material and thickness but twice the length. What happens to its resistance?",
+      "options": [
+       "It halves",
+       "It doubles",
+       "It stays the same"
+      ],
+      "answer": 1,
+      "why": "Resistance is proportional to length. Twice the length means twice the resistance, assuming temperature is unchanged."
+     }
+    },
+    "debrief": {
+     "giver": "You kept your head. That is most of the job and none of the credit.",
+     "crew": "We dey live! Signal strong, generator happy, Chidi happy.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "torch battery"
    }
   },
   {
@@ -4737,7 +7449,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's studio lights are wired in one long chain, and when one bulb fails the whole studio goes dark mid-broadcast.",
     "conflict": "The engineer replaces bulbs one at a time, the news is late, and the presenter threatens to walk.",
@@ -4818,6 +7530,119 @@
       "text": "Series adds, parallel halves for equals."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. CURRENT · RUN 25",
+    "name": "Resistor Networks",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R4",
+    "section": "Electricity and Magnetism",
+    "stakes": "The engineer replaces bulbs one at a time, the news is late, and the presenter threatens to walk.",
+    "objective": "Redesign the circuit in parallel with the correct equivalent resistance, then prove the supply can carry the total current.",
+    "reward": {
+     "xp": 74,
+     "item": "copper wire"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Substation four is holding. That is the sentence I want to keep saying."
+     },
+     {
+      "who": "chidi",
+      "line": "I heard the mast hum from the road. That's either good or very bad."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Redesign the circuit in parallel with the correct equivalent resistance, then prove the supply can carry the total current."
+     },
+     {
+      "who": "chidi",
+      "line": "We dey live! Signal strong, generator happy, Chidi happy."
+     }
+    ],
+    "decision": {
+     "prompt": "The transmitter is live and the reading is jumping.",
+     "options": [
+      {
+       "id": "three",
+       "label": "Take three readings and compare them",
+       "line": "Give me a minute. One reading is a rumour.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Now you are measuring instead of hoping."
+       }
+      },
+      {
+       "id": "circuit",
+       "label": "Check the circuit before touching anything",
+       "line": "Let me trace it first. I'm not shaking hands with a live wire.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Correct. The fault can wait. Your heart cannot."
+       }
+      },
+      {
+       "id": "mast",
+       "label": "Send Chidi up the mast with the torch",
+       "line": "Chidi, take the torch. I'll watch the meter from here.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "I'm going. If I shout, it's either the view or the voltage."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "resistance",
+     "name": "Resistance",
+     "street": "Resistance is the friend who asks 'are you sure?' before every decision. It slows the flow, and sometimes that is exactly what keeps you alive.",
+     "science": "Electrical resistance is how strongly a component opposes current, R = V/I, measured in ohms. A longer wire has more resistance; a thicker wire has less. Resistance also rises with temperature in metals. Ohm's law, V = IR, holds for components that behave ohmicly at a steady temperature.",
+     "apply": {
+      "prompt": "You need a wire for a long run to the generator and you can choose a thicker wire. Why would you?",
+      "options": [
+       "Thicker wire has more resistance, so it wastes more energy as heat",
+       "Thicker wire has less resistance, so less voltage is lost along the run",
+       "Thickness does not affect resistance, only length does"
+      ],
+      "answer": 1,
+      "why": "Resistance falls as cross-sectional area rises. A thicker conductor loses less voltage and produces less heating for the same current."
+     },
+     "test": {
+      "prompt": "A wire is replaced with another of the same material and thickness but twice the length. What happens to its resistance?",
+      "options": [
+       "It halves",
+       "It doubles",
+       "It stays the same"
+      ],
+      "answer": 1,
+      "why": "Resistance is proportional to length. Twice the length means twice the resistance, assuming temperature is unchanged."
+     }
+    },
+    "debrief": {
+     "giver": "Power is back. Do not celebrate on the mast.",
+     "crew": "You fixed it? Sharp sharp. I was already planning my escape route.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "insulation tape"
    }
   },
   {
@@ -4927,7 +7752,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's electricity bill doubles in one month, and the manager accuses the staff of leaving the transmitter on overnight.",
     "conflict": "The staff deny it, the bill is unpaid, and the power company threatens disconnection before the election broadcast.",
@@ -5008,6 +7833,119 @@
       "text": "Power is the rate; energy is power times time."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. CURRENT · RUN 26",
+    "name": "Electrical Energy and Power",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R4",
+    "section": "Electricity and Magnetism",
+    "stakes": "The staff deny it, the bill is unpaid, and the power company threatens disconnection before the election broadcast.",
+    "objective": "Meter each appliance for a week, compute the kWh of each, and find the one that is actually costing the station.",
+    "reward": {
+     "xp": 74,
+     "item": "fuse"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Gloves. The mast has been up since morning and it is still angry."
+     },
+     {
+      "who": "chidi",
+      "line": "Mind the cable. It bites when it's tired."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Meter each appliance for a week, compute the kWh of each, and find the one that is actually costing the station."
+     },
+     {
+      "who": "chidi",
+      "line": "You fixed it? Sharp sharp. I was already planning my escape route."
+     }
+    ],
+    "decision": {
+     "prompt": "Power cuts and the room goes dark mid-measurement.",
+     "options": [
+      {
+       "id": "paper",
+       "label": "Work it out on paper before the light returns",
+       "line": "Torch on the page. Let me finish the calculation while I can still see it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Darkness does not suspend the mathematics."
+       }
+      },
+      {
+       "id": "fault",
+       "label": "Find the fault with a torch",
+       "line": "Where did it go? Hand me the torch, I'll trace the line.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Line dey behind the panel. Mind your elbow."
+       }
+      },
+      {
+       "id": "calm",
+       "label": "Keep Chidi talking so nobody panics",
+       "line": "Chidi, talk to me. What do you hear?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Generator still humming. Somebody just forgot to pay attention."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "power",
+     "name": "Power",
+     "street": "Power is not how loud you are. It is how much you can move, and how fast. The quiet person who finishes the job before noon has more of it than the one still shouting at 6 p.m.",
+     "science": "Power is the rate of transferring energy or doing work: P = W/t, measured in watts. One watt is one joule per second. Electrical power is P = VI, and energy used is power multiplied by time, which is why electricity bills use kilowatt-hours.",
+     "apply": {
+      "prompt": "Two generators lift the same load through the same height. Generator A takes 5 s; generator B takes 10 s. Which one delivers more power?",
+      "options": [
+       "A, because it does the same work in less time",
+       "B, because it runs for longer",
+       "They deliver the same power because the work is the same"
+      ],
+      "answer": 0,
+      "why": "Power is work divided by time. Same work, half the time, double the power. Running longer does not add power."
+     },
+     "test": {
+      "prompt": "A motor does 600 J of work in 4 s. What is its power output?",
+      "options": [
+       "150 W",
+       "2400 W",
+       "0.0067 W"
+      ],
+      "answer": 0,
+      "why": "P = W/t = 600/4 = 150 W. Multiplying would give energy, not power."
+     }
+    },
+    "debrief": {
+     "giver": "Reading holds. Transmit.",
+     "crew": "Log it before Ada asks. She will ask.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "copper wire"
    }
   },
   {
@@ -5117,7 +8055,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's cooling fan motor runs backwards after a repair, blowing hot air onto the transmitter instead of away.",
     "conflict": "The transmitter overheats, the signal drops, and the repairer insists the wiring is correct.",
@@ -5198,6 +8136,119 @@
       "text": "Current in a field feels a force; reverse either and it reverses."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. CURRENT · RUN 27",
+    "name": "Magnetic Fields and the Motor Effect",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R4",
+    "section": "Electricity and Magnetism",
+    "stakes": "The transmitter overheats, the signal drops, and the repairer insists the wiring is correct.",
+    "objective": "Trace the current through the field, find the direction of the force, and reverse the connection that turned the motor around.",
+    "reward": {
+     "xp": 74,
+     "item": "torch battery"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Reading first. Opinion after."
+     },
+     {
+      "who": "chidi",
+      "line": "If the light flickers, don't scream. Screaming doesn't stabilise voltage."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Trace the current through the field, find the direction of the force, and reverse the connection that turned the motor around."
+     },
+     {
+      "who": "chidi",
+      "line": "Log it before Ada asks. She will ask."
+     }
+    ],
+    "decision": {
+     "prompt": "The needle settles on two different values. Again.",
+     "options": [
+      {
+       "id": "repeat",
+       "label": "Repeat the measurement from the start",
+       "line": "From the top. Same steps, same order, clean page.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "That is how a reading earns trust. Repetition, not confidence."
+       }
+      },
+      {
+       "id": "zero",
+       "label": "Check the instrument's zero first",
+       "line": "Before we blame the physics, let's blame the screwdriver.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Finally, somebody checks the instrument before the universe."
+       }
+      },
+      {
+       "id": "trust",
+       "label": "Ask Ada which reading she trusts",
+       "line": "Which one would you sign your name under?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Neither yet. But I trust the one we can reproduce."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "field",
+     "name": "Field",
+     "street": "A field is the space where somebody's influence reaches without them touching you. You can feel it before you can explain it.",
+     "science": "A field is a region where a force acts on a suitable object. Electric field lines point from positive to negative charge, and magnetic field lines run from north to south outside a magnet. A changing magnetic field can induce an emf in a conductor, which is the basis of transformers and generators.",
+     "apply": {
+      "prompt": "A magnet is moved through a coil and a small current appears. Which change would increase the induced emf?",
+      "options": [
+       "Moving the magnet more slowly",
+       "Using fewer turns of wire",
+       "Moving the magnet faster through more turns"
+      ],
+      "answer": 2,
+      "why": "Induced emf rises with the rate of change of magnetic flux and with the number of turns. Faster motion and more turns both increase it."
+     },
+     "test": {
+      "prompt": "A transformer steps 240 V down to 12 V. If the primary has 600 turns, how many turns does the secondary have?",
+      "options": [
+       "30",
+       "300",
+       "1200"
+      ],
+      "answer": 0,
+      "why": "For an ideal transformer, Vp/Vs = Np/Ns. So 240/12 = 20, and 600/20 = 30 turns. A step-down voltage needs fewer secondary turns."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Label it so the next engineer does not have to guess.",
+     "crew": "Next time, I'm holding the torch and you're doing the climbing.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "fuse"
    }
   },
   {
@@ -5307,7 +8358,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's backup generator produces no voltage after a technician rewires the field coil.",
     "conflict": "The engine runs, the lights stay off, and the evening news is read by candlelight from a phone.",
@@ -5388,6 +8439,119 @@
       "text": "Change the flux, get a voltage; it always fights back."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. CURRENT · RUN 28",
+    "name": "Electromagnetic Induction",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R4",
+    "section": "Electricity and Magnetism",
+    "stakes": "The engine runs, the lights stay off, and the evening news is read by candlelight from a phone.",
+    "objective": "Trace the changing flux through the coil, find why no EMF is induced, and restore the connection that lets the field change.",
+    "reward": {
+     "xp": 74,
+     "item": "insulation tape"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "You are four minutes late. The fault arrived on time."
+     },
+     {
+      "who": "chidi",
+      "line": "Engine sounds healthy. The reading is the one with the attitude."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Trace the changing flux through the coil, find why no EMF is induced, and restore the connection that lets the field change."
+     },
+     {
+      "who": "chidi",
+      "line": "Next time, I'm holding the torch and you're doing the climbing."
+     }
+    ],
+    "decision": {
+     "prompt": "The transmitter is live and the reading is jumping.",
+     "options": [
+      {
+       "id": "three",
+       "label": "Take three readings and compare them",
+       "line": "Give me a minute. One reading is a rumour.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Now you are measuring instead of hoping."
+       }
+      },
+      {
+       "id": "circuit",
+       "label": "Check the circuit before touching anything",
+       "line": "Let me trace it first. I'm not shaking hands with a live wire.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Correct. The fault can wait. Your heart cannot."
+       }
+      },
+      {
+       "id": "mast",
+       "label": "Send Chidi up the mast with the torch",
+       "line": "Chidi, take the torch. I'll watch the meter from here.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "I'm going. If I shout, it's either the view or the voltage."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "field",
+     "name": "Field",
+     "street": "A field is the space where somebody's influence reaches without them touching you. You can feel it before you can explain it.",
+     "science": "A field is a region where a force acts on a suitable object. Electric field lines point from positive to negative charge, and magnetic field lines run from north to south outside a magnet. A changing magnetic field can induce an emf in a conductor, which is the basis of transformers and generators.",
+     "apply": {
+      "prompt": "A magnet is moved through a coil and a small current appears. Which change would increase the induced emf?",
+      "options": [
+       "Moving the magnet more slowly",
+       "Using fewer turns of wire",
+       "Moving the magnet faster through more turns"
+      ],
+      "answer": 2,
+      "why": "Induced emf rises with the rate of change of magnetic flux and with the number of turns. Faster motion and more turns both increase it."
+     },
+     "test": {
+      "prompt": "A transformer steps 240 V down to 12 V. If the primary has 600 turns, how many turns does the secondary have?",
+      "options": [
+       "30",
+       "300",
+       "1200"
+      ],
+      "answer": 0,
+      "why": "For an ideal transformer, Vp/Vs = Np/Ns. So 240/12 = 20, and 600/20 = 30 turns. A step-down voltage needs fewer secondary turns."
+     }
+    },
+    "debrief": {
+     "giver": "Fault cleared. Log the time and the weather.",
+     "crew": "Okay. I owe you a cold drink. Room temperature, but still.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "torch battery"
    }
   },
   {
@@ -5498,7 +8662,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's mast lights are wired to a transformer that was chosen by guesswork, and the bulbs keep burning out.",
     "conflict": "The electrician blames the bulbs, the supplier blames the wiring, and the mast goes dark on the night of the broadcast.",
@@ -5579,6 +8743,119 @@
       "text": "Voltage follows turns; less current means less loss."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. CURRENT · RUN 29",
+    "name": "Transformers and AC",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R4",
+    "section": "Electricity and Magnetism",
+    "stakes": "The electrician blames the bulbs, the supplier blames the wiring, and the mast goes dark on the night of the broadcast.",
+    "objective": "Compute the turns ratio the bulbs need, check the transformer's rating, and fit the correct step-down unit.",
+    "reward": {
+     "xp": 74,
+     "item": "copper wire"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Stand there. If that needle moves, do not touch anything."
+     },
+     {
+      "who": "chidi",
+      "line": "Up NEPA! ...Okay, NEPA has left. We're on generator."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Compute the turns ratio the bulbs need, check the transformer's rating, and fit the correct step-down unit."
+     },
+     {
+      "who": "chidi",
+      "line": "Okay. I owe you a cold drink. Room temperature, but still."
+     }
+    ],
+    "decision": {
+     "prompt": "Power cuts and the room goes dark mid-measurement.",
+     "options": [
+      {
+       "id": "paper",
+       "label": "Work it out on paper before the light returns",
+       "line": "Torch on the page. Let me finish the calculation while I can still see it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Darkness does not suspend the mathematics."
+       }
+      },
+      {
+       "id": "fault",
+       "label": "Find the fault with a torch",
+       "line": "Where did it go? Hand me the torch, I'll trace the line.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Line dey behind the panel. Mind your elbow."
+       }
+      },
+      {
+       "id": "calm",
+       "label": "Keep Chidi talking so nobody panics",
+       "line": "Chidi, talk to me. What do you hear?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Generator still humming. Somebody just forgot to pay attention."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "exchange",
+     "name": "The Bureau",
+     "street": "A bureau de change does not create money. You hand over the same value in a different denomination and pay a small cut for the trouble. A transformer is the same trade: it changes the voltage denomination and leaves the power alone.",
+     "science": "A transformer works only on alternating current. Two coils share a soft-iron core; the changing current in the primary sets up a changing magnetic flux, which induces an emf in the secondary. For an ideal transformer, Vp/Vs = Np/Ns and Ip/Is = Ns/Np, so power in equals power out. A step-up transformer has more secondary turns; a step-down has fewer.",
+     "apply": {
+      "prompt": "A transformer has 200 primary turns and 1,000 secondary turns, with 240 V on the primary. What is the secondary voltage?",
+      "options": [
+       "1,200 V",
+       "48 V",
+       "240 V"
+      ],
+      "answer": 0,
+      "why": "Vs/Vp = Ns/Np = 1000/200 = 5, so Vs = 5 × 240 = 1,200 V. It is a step-up transformer, and the current falls by the same factor."
+     },
+     "test": {
+      "prompt": "Why does a transformer not work on a steady direct current?",
+      "options": [
+       "A steady current gives no changing flux, so no emf is induced",
+       "Direct current is too weak to magnetise iron",
+       "The secondary coil would melt immediately"
+      ],
+      "answer": 0,
+      "why": "Induction needs a changing magnetic field. A steady direct current produces a steady flux, so the secondary sees no change and no emf. The iron core magnetises perfectly well either way."
+     }
+    },
+    "debrief": {
+     "giver": "You kept your head. That is most of the job and none of the credit.",
+     "crew": "We dey live! Signal strong, generator happy, Chidi happy.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "insulation tape"
    }
   },
   {
@@ -5688,7 +8965,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "A leaking battery in the station's emergency light releases a gas that sets off the smoke alarm during the news.",
     "conflict": "The staff evacuate, the broadcast is lost, and the alarm company blames the battery's chemistry.",
@@ -5769,6 +9046,119 @@
       "text": "Protons define the element; neutrons define the isotope."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. ATOM · RUN 30",
+    "name": "Atomic Structure",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R5",
+    "section": "Modern Physics",
+    "stakes": "The staff evacuate, the broadcast is lost, and the alarm company blames the battery's chemistry.",
+    "objective": "Identify the isotope involved from its label, count its protons and neutrons, and choose a safer replacement chemistry.",
+    "reward": {
+     "xp": 82,
+     "item": "fuse"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Substation four is holding. That is the sentence I want to keep saying."
+     },
+     {
+      "who": "chidi",
+      "line": "I heard the mast hum from the road. That's either good or very bad."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Identify the isotope involved from its label, count its protons and neutrons, and choose a safer replacement chemistry."
+     },
+     {
+      "who": "chidi",
+      "line": "We dey live! Signal strong, generator happy, Chidi happy."
+     }
+    ],
+    "decision": {
+     "prompt": "The needle settles on two different values. Again.",
+     "options": [
+      {
+       "id": "repeat",
+       "label": "Repeat the measurement from the start",
+       "line": "From the top. Same steps, same order, clean page.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "That is how a reading earns trust. Repetition, not confidence."
+       }
+      },
+      {
+       "id": "zero",
+       "label": "Check the instrument's zero first",
+       "line": "Before we blame the physics, let's blame the screwdriver.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Finally, somebody checks the instrument before the universe."
+       }
+      },
+      {
+       "id": "trust",
+       "label": "Ask Ada which reading she trusts",
+       "line": "Which one would you sign your name under?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Neither yet. But I trust the one we can reproduce."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "shell",
+     "name": "The Household",
+     "street": "Think of an atom as a household with a landlord at the centre and tenants arranged in rings outside. The number of landlords is the family name. The number of people in the house is the weight. Two houses can share a name and still carry different weights.",
+     "science": "The proton number (atomic number, Z) fixes which element an atom is. The nucleon number (mass number, A) counts protons plus neutrons. Isotopes are atoms of the same element with different numbers of neutrons, so they have the same Z and different A. Electrons occupy shells around the nucleus, and the electron arrangement explains chemical behaviour.",
+     "apply": {
+      "prompt": "Atom X has 11 protons, 12 neutrons and 11 electrons. Atom Y has 11 protons, 13 neutrons and 11 electrons. What are they?",
+      "options": [
+       "Different elements, because their masses differ",
+       "Isotopes of the same element",
+       "Ions of two different elements"
+      ],
+      "answer": 1,
+      "why": "Both have 11 protons, so both are sodium. They differ only in neutron number, which makes them isotopes. The 11 electrons also mean both are neutral, not ions."
+     },
+     "test": {
+      "prompt": "An ion has 17 protons, 18 neutrons and 18 electrons. What is its charge and its mass number?",
+      "options": [
+       "-1 and 35",
+       "+1 and 35",
+       "-1 and 36"
+      ],
+      "answer": 0,
+      "why": "Charge is protons minus electrons: 17 - 18 = -1. Mass number counts protons and neutrons only: 17 + 18 = 35. Electrons add almost no mass, so they do not change A."
+     }
+    },
+    "debrief": {
+     "giver": "Power is back. Do not celebrate on the mast.",
+     "crew": "You fixed it? Sharp sharp. I was already planning my escape route.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "fuse"
    }
   },
   {
@@ -5877,7 +9267,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "A smoke detector in the station office is opened during cleaning, and the cleaner is afraid of the tiny source inside.",
     "conflict": "The office is closed for a day, the alarm is disabled, and the station is fined for a missing safety check.",
@@ -5958,6 +9348,119 @@
       "text": "Count the half-lives, halve each time."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. ATOM · RUN 31",
+    "name": "Radioactivity",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R5",
+    "section": "Modern Physics",
+    "stakes": "The office is closed for a day, the alarm is disabled, and the station is fined for a missing safety check.",
+    "objective": "Identify the radiation type and its range, show why the sealed source is safe when intact, and restore the detector correctly.",
+    "reward": {
+     "xp": 82,
+     "item": "torch battery"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Gloves. The mast has been up since morning and it is still angry."
+     },
+     {
+      "who": "chidi",
+      "line": "Mind the cable. It bites when it's tired."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Identify the radiation type and its range, show why the sealed source is safe when intact, and restore the detector correctly."
+     },
+     {
+      "who": "chidi",
+      "line": "You fixed it? Sharp sharp. I was already planning my escape route."
+     }
+    ],
+    "decision": {
+     "prompt": "The transmitter is live and the reading is jumping.",
+     "options": [
+      {
+       "id": "three",
+       "label": "Take three readings and compare them",
+       "line": "Give me a minute. One reading is a rumour.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Now you are measuring instead of hoping."
+       }
+      },
+      {
+       "id": "circuit",
+       "label": "Check the circuit before touching anything",
+       "line": "Let me trace it first. I'm not shaking hands with a live wire.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Correct. The fault can wait. Your heart cannot."
+       }
+      },
+      {
+       "id": "mast",
+       "label": "Send Chidi up the mast with the torch",
+       "line": "Chidi, take the torch. I'll watch the meter from here.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "I'm going. If I shout, it's either the view or the voltage."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "decay",
+     "name": "Decay",
+     "street": "Decay is the slow forgetting of a rumour. It never disappears all at once; every period, half of what is left goes quiet.",
+     "science": "Radioactive decay is the spontaneous emission of particles or radiation from unstable nuclei. It is random for an individual nucleus but predictable for a large sample. Half-life is the time for half the nuclei in a sample to decay. Activity is measured in becquerels, one decay per second.",
+     "apply": {
+      "prompt": "A sample has a half-life of 5 days. After 15 days, what fraction of the original radioactive nuclei remains?",
+      "options": [
+       "One half",
+       "One eighth",
+       "One third"
+      ],
+      "answer": 1,
+      "why": "15 days is three half-lives. Each halves the remainder: 1 → 1/2 → 1/4 → 1/8. Dividing by three would confuse half-life with a linear rate."
+     },
+     "test": {
+      "prompt": "A source is left for four half-lives. What fraction of its original activity remains?",
+      "options": [
+       "1/4",
+       "1/8",
+       "1/16"
+      ],
+      "answer": 2,
+      "why": "After n half-lives the fraction is (1/2)ⁿ. For n = 4, that is 1/16. Activity follows the same exponential pattern as the number of undecayed nuclei."
+     }
+    },
+    "debrief": {
+     "giver": "Reading holds. Transmit.",
+     "crew": "Log it before Ada asks. She will ask.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "torch battery"
    }
   },
   {
@@ -6067,7 +9570,7 @@
     }
    ],
    "episode": {
-    "world": "the radio station on Okigwe ridge, where the transmitter hums over the valley",
+    "world": "the transmission station on Ìnà Ridge, where the mast hums over the valley",
     "mentor": "Engr. Ada Nwosu, the station's chief engineer",
     "hook": "The station's automatic light sensor fails at dusk, and the mast lights stay off while the transmitter still works.",
     "conflict": "The engineer replaces the lamp, the sensor still fails, and the mast is dark for three nights.",
@@ -6148,7 +9651,144 @@
       "text": "Photon energy sets the threshold; brightness only sets the count."
      }
     ]
+   },
+   "subject": "physics",
+   "mission": {
+    "codename": "OP. ATOM · RUN 32",
+    "name": "The Photoelectric Effect",
+    "district": "physics",
+    "giver": "engr_ada",
+    "crew": "chidi",
+    "rank": "R5",
+    "section": "Modern Physics",
+    "stakes": "The engineer replaces the lamp, the sensor still fails, and the mast is dark for three nights.",
+    "objective": "Use the photoelectric threshold to explain why the sensor's lamp no longer triggers it, then fit a lamp above the threshold frequency.",
+    "reward": {
+     "xp": 82,
+     "item": "insulation tape"
+    },
+    "dialogue": [
+     {
+      "who": "engr_ada",
+      "line": "Reading first. Opinion after."
+     },
+     {
+      "who": "chidi",
+      "line": "If the light flickers, don't scream. Screaming doesn't stabilise voltage."
+     },
+     {
+      "who": "engr_ada",
+      "line": "Tonight's job: Use the photoelectric threshold to explain why the sensor's lamp no longer triggers it, then fit a lamp above the threshold frequency."
+     },
+     {
+      "who": "chidi",
+      "line": "Log it before Ada asks. She will ask."
+     }
+    ],
+    "decision": {
+     "prompt": "Power cuts and the room goes dark mid-measurement.",
+     "options": [
+      {
+       "id": "paper",
+       "label": "Work it out on paper before the light returns",
+       "line": "Torch on the page. Let me finish the calculation while I can still see it.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "engr_ada",
+        "line": "Good. Darkness does not suspend the mathematics."
+       }
+      },
+      {
+       "id": "fault",
+       "label": "Find the fault with a torch",
+       "line": "Where did it go? Hand me the torch, I'll trace the line.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Line dey behind the panel. Mind your elbow."
+       }
+      },
+      {
+       "id": "calm",
+       "label": "Keep Chidi talking so nobody panics",
+       "line": "Chidi, talk to me. What do you hear?",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "chidi",
+        "line": "Generator still humming. Somebody just forgot to pay attention."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "potential",
+     "name": "Potential",
+     "street": "Potential is the ability that has not moved yet: the friend who can sing but has never touched a microphone. It is real, but it is not the same as doing the thing.",
+     "science": "Potential energy is stored energy due to position or state. Near the Earth it is mgh for a mass raised through a height h. Electric potential is potential energy per unit charge at a point in a field. Potential difference, measured in volts, is the work done per unit charge moving between two points.",
+     "apply": {
+      "prompt": "A ball sits at the top of a ramp. Which statement is accurate?",
+      "options": [
+       "It has kinetic energy because it will move soon",
+       "It has gravitational potential energy because of its height",
+       "It has no energy until somebody pushes it"
+      ],
+      "answer": 1,
+      "why": "Height in a gravitational field gives it stored energy, mgh. It has no kinetic energy while at rest, but that does not mean it has no energy."
+     },
+     "test": {
+      "prompt": "A 2 kg bag is lifted 3 m. Taking g = 10 m/s², how much gravitational potential energy does it gain?",
+      "options": [
+       "6 J",
+       "60 J",
+       "20 J"
+      ],
+      "answer": 1,
+      "why": "mgh = 2 × 10 × 3 = 60 J. The gain is the work done against gravity, not the weight alone."
+     }
+    },
+    "debrief": {
+     "giver": "Good. Label it so the next engineer does not have to guess.",
+     "crew": "Next time, I'm holding the torch and you're doing the climbing.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "insulation tape"
    }
   }
- ]
+ ],
+ "district": {
+  "id": "physics",
+  "name": "Ìnà Ridge",
+  "short": "Ìnà Ridge",
+  "codename": "THE GRID",
+  "x": 0.82,
+  "y": 0.32,
+  "accent": "sky",
+  "art": "ridge",
+  "mentor": "engr_ada",
+  "crew": "chidi",
+  "blurb": "High ground above the river: the transmission mast, the old rail workshop and the funicular that groans up the face of the ridge. From here you can see every ward that will go dark if the grid does.",
+  "stakes": "The ridge carries the city’s current and its warnings. Lose both and the creek floods with no alarm.",
+  "item": "copper wire",
+  "landmarks": [
+   "the transmission mast",
+   "the rail workshop",
+   "the funicular",
+   "substation 4"
+  ],
+  "conflict": "Cable is disappearing from the ridge at night. Every theft shifts the load onto older lines, and the wards downstream take the brownout.",
+  "link": "North-east high ground. The Ọ̀pṣ́ rises here, so every reading on the ridge reaches the creek as water.",
+  "sound": "transformer hum, rain on corrugated iron, a funicular cable tightening"
+ }
 }

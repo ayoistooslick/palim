@@ -3,13 +3,13 @@
 Sections follow the published WAEC English Language outline:
 Lexis, Structure, Comprehension and Summary, Continuous Writing, Oral English.
 
-Campaign frame: the debate hall of Government Secondary School, Ilesha, where
+Campaign frame: the press room and Speaker’s Corner on Ìwé Lane, Ìsọ̀kan, where
 a notice board has been rewritten badly and the town cannot agree on anything.
 """
 from model import T, subject
 
 SID = "english"
-WORLD = "the debate hall of Government Secondary School, Ilesha"
+WORLD = "the press room on Ìwé Lane, where the night edition is still being set"
 MENTOR = "Mr Adeyemi, the wordsmith who keeps the school's notice board"
 
 SECTIONS = [
@@ -289,7 +289,7 @@ TOPICS = [
                 ["Insist is followed by on.", "It takes a noun phrase after it.", "The committee insisted on a recount."]),
         guided=("Complete: He apologised ___ arriving late.", "Apologise pairs with for.", "for"),
         story=(WORLD, MENTOR,
-               "A transfer letter says a teacher is 'posted in Ilesha at September', and the teacher reports to the wrong office on the wrong day.",
+               "A transfer letter says a teacher is 'posted in Ìwé Lane at September', and the teacher reports to the wrong office on the wrong day.",
                "The school loses a week of lessons, and the education office blames the teacher for misreading a clear letter.",
                "Correct every preposition of place and time, then rewrite the posting so no one can arrive at the wrong office.",
                "The letter is reissued and the teacher arrives on the right day, at the right school, in the right month."),

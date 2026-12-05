@@ -8,6 +8,7 @@ signal finished(score: int, total: int, passed: bool)
 const DURATION: float = 50.0
 
 var accent: Color = PalimKit.LIME
+var bonus_seconds: int = 0
 var time_left: float = DURATION
 var score: int = 0
 var total: int = 0
@@ -21,11 +22,12 @@ var _selected_term: int = -1
 var _pairs: Array = []
 
 
-func setup(pairs: Array, tint: Color = PalimKit.LIME) -> void:
+func setup(pairs: Array, tint: Color = PalimKit.LIME, bonus: int = 0) -> void:
 	accent = tint
+	bonus_seconds = bonus
 	_pairs = pairs.duplicate(true)
 	total = _pairs.size()
-	time_left = DURATION
+	time_left = DURATION + float(bonus)
 	score = 0
 	add_theme_constant_override("separation", 14)
 	size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -33,13 +35,15 @@ func setup(pairs: Array, tint: Color = PalimKit.LIME) -> void:
 	var head := PalimKit.row(12)
 	var meter := PalimKit.stack(6)
 	meter.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	_timer_label = PalimKit.txt("0:50", 16, PalimKit.PAPER, 700)
+	_timer_label = PalimKit.txt(PalimKit.mmss(int(DURATION) + bonus_seconds), 18, PalimKit.PAPER, 750)
 	_score_label = PalimKit.txt("Pairs 0 / %d" % total, 13, PalimKit.MUTED, 500)
 	meter.add_child(_timer_label)
 	meter.add_child(_score_label)
 	head.add_child(meter)
 	add_child(head)
 	add_child(PalimKit.divider())
+	if bonus_seconds > 0:
+		add_child(PalimKit.tag("sharp eye +%ds" % bonus_seconds, PalimKit.SKY))
 
 	var columns := PalimKit.row(12)
 	columns.size_flags_vertical = Control.SIZE_EXPAND_FILL

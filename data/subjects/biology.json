@@ -200,7 +200,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "A new insect appears on the farm, and three labourers give it three different local names, so nobody can agree on what is eating the crop.",
     "conflict": "The spray ordered for one name does nothing, the blight spreads, and the harvest is at risk.",
@@ -281,6 +281,119 @@
       "text": "Seven life processes, two names, one species."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. CELL · RUN 01",
+    "name": "Characteristics and Classification of Living Things",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R1",
+    "section": "Cell Biology",
+    "stakes": "The spray ordered for one name does nothing, the blight spreads, and the harvest is at risk.",
+    "objective": "Use shared features to identify the insect to order and family, record its scientific name, and match the treatment to the organism.",
+    "reward": {
+     "xp": 50,
+     "item": "seed packet"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Come and see. Don't touch yet."
+     },
+     {
+      "who": "nneka",
+      "line": "Put on the boots. The mud has opinions."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Use shared features to identify the insect to order and family, record its scientific name, and match the treatment to the organism."
+     },
+     {
+      "who": "nneka",
+      "line": "Okay, you pass. Small pass. I'm still watching you."
+     }
+    ],
+    "decision": {
+     "prompt": "A row of seedlings is wilting and nobody knows why.",
+     "options": [
+      {
+       "id": "leaves",
+       "label": "Check the leaves, then the soil",
+       "line": "Leaves first, then the soil under them. Top to bottom.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Good order. Symptoms above, causes below. Usually."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Dr Ify what she sees",
+       "line": "What am I missing? You looked at it before I did.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "The middle row is fine. That is the clue nobody is looking at."
+       }
+      },
+      {
+       "id": "far",
+       "label": "Send Nneka to the far rows",
+       "line": "Nneka, take the far rows. Compare them with these.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "On it. If I find the problem first, you're buying me a cold one."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "cell",
+     "name": "Cell",
+     "street": "A cell is a whole compound in miniature: walls, gates, a generator, a kitchen, a records office and a security post, all doing different jobs in one small space.",
+     "science": "A cell is the basic structural and functional unit of living things. The nucleus holds genetic material and controls activity. Mitochondria release energy through respiration; chloroplasts carry out photosynthesis in plant cells; ribosomes build proteins. Plant cells also have a cellulose cell wall and a large permanent vacuole, which animal cells lack.",
+     "apply": {
+      "prompt": "A plant cell is given a drug that stops its chloroplasts working. Which process fails first?",
+      "options": [
+       "Respiration",
+       "Photosynthesis",
+       "Protein synthesis"
+      ],
+      "answer": 1,
+      "why": "Chloroplasts contain chlorophyll and are the site of photosynthesis. Mitochondria handle respiration and ribosomes handle protein synthesis, so those would not fail first."
+     },
+     "test": {
+      "prompt": "Which structure is present in a plant cell but absent in an animal cell?",
+      "options": [
+       "Cell membrane",
+       "Cellulose cell wall",
+       "Nucleus"
+      ],
+      "answer": 1,
+      "why": "Both cell types have a membrane and a nucleus. A cellulose cell wall is characteristic of plant cells, along with a large permanent vacuole and chloroplasts in photosynthesising cells."
+     }
+    },
+    "debrief": {
+     "giver": "There. Now the row has a chance.",
+     "crew": "The row looks better already. Don't let it hear you celebrating.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "seed packet"
    }
   },
   {
@@ -391,7 +504,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "The laboratory receives leaf samples from the blighted farm, and the microscope shows cells that have lost their green bodies.",
     "conflict": "The farm assumes the soil is poisoned, buys fertiliser it does not need, and the blight continues.",
@@ -472,6 +585,119 @@
       "text": "Structure follows function at every level of the cell."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. CELL · RUN 02",
+    "name": "Cell Structure and Organelles",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R1",
+    "section": "Cell Biology",
+    "stakes": "The farm assumes the soil is poisoned, buys fertiliser it does not need, and the blight continues.",
+    "objective": "Identify the affected organelles under the microscope, compare healthy and diseased cells, and name the process that has stopped.",
+    "reward": {
+     "xp": 50,
+     "item": "lab slide"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "The leaf was fine on Tuesday. On Wednesday it had an opinion."
+     },
+     {
+      "who": "nneka",
+      "line": "Dr Ify said wait. I waited ten minutes. That's basically forever."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Identify the affected organelles under the microscope, compare healthy and diseased cells, and name the process that has stopped."
+     },
+     {
+      "who": "nneka",
+      "line": "The row looks better already. Don't let it hear you celebrating."
+     }
+    ],
+    "decision": {
+     "prompt": "The lab results disagree with what the farm is showing.",
+     "options": [
+      {
+       "id": "sample",
+       "label": "Test a second sample from a different row",
+       "line": "One sample is a story. Let's see if the next one tells the same story.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Yes. Two samples turn a story into evidence."
+       }
+      },
+      {
+       "id": "method",
+       "label": "Read the method again, line by line",
+       "line": "Before we doubt the plant, let's doubt our own method.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "That is not doubt. That is care wearing a lab coat."
+       }
+      },
+      {
+       "id": "notes",
+       "label": "Let Nneka walk you through the field notes",
+       "line": "Nneka, read me what you wrote on Tuesday.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "I wrote it down because somebody said I wouldn't. Listen."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "cell",
+     "name": "Cell",
+     "street": "A cell is a whole compound in miniature: walls, gates, a generator, a kitchen, a records office and a security post, all doing different jobs in one small space.",
+     "science": "A cell is the basic structural and functional unit of living things. The nucleus holds genetic material and controls activity. Mitochondria release energy through respiration; chloroplasts carry out photosynthesis in plant cells; ribosomes build proteins. Plant cells also have a cellulose cell wall and a large permanent vacuole, which animal cells lack.",
+     "apply": {
+      "prompt": "A plant cell is given a drug that stops its chloroplasts working. Which process fails first?",
+      "options": [
+       "Respiration",
+       "Photosynthesis",
+       "Protein synthesis"
+      ],
+      "answer": 1,
+      "why": "Chloroplasts contain chlorophyll and are the site of photosynthesis. Mitochondria handle respiration and ribosomes handle protein synthesis, so those would not fail first."
+     },
+     "test": {
+      "prompt": "Which structure is present in a plant cell but absent in an animal cell?",
+      "options": [
+       "Cell membrane",
+       "Cellulose cell wall",
+       "Nucleus"
+      ],
+      "answer": 1,
+      "why": "Both cell types have a membrane and a nucleus. A cellulose cell wall is characteristic of plant cells, along with a large permanent vacuole and chloroplasts in photosynthesising cells."
+     }
+    },
+    "debrief": {
+     "giver": "You looked properly. Most people only glance and then have a theory.",
+     "crew": "You won the bet. I'll pay, but I'm complaining while I pay.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "lab slide"
    }
   },
   {
@@ -580,7 +806,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "The farm's seed stock is producing plants that all look identical, and a single disease is wiping out whole rows.",
     "conflict": "The laboratory finds no variation to breed from, and the farm's survival depends on a resistant line that does not exist.",
@@ -661,6 +887,119 @@
       "text": "Mitosis copies, meiosis shuffles and halves."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. CELL · RUN 03",
+    "name": "Cell Division",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R1",
+    "section": "Cell Biology",
+    "stakes": "The laboratory finds no variation to breed from, and the farm's survival depends on a resistant line that does not exist.",
+    "objective": "Explain why the seed was produced by mitosis-like cloning, show where meiosis would have created variation, and plan a cross for resistance.",
+    "reward": {
+     "xp": 50,
+     "item": "field notebook"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Put the bag down. The water has been waiting longer than you."
+     },
+     {
+      "who": "nneka",
+      "line": "If you guess, I'm telling everybody. Look first."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Explain why the seed was produced by mitosis-like cloning, show where meiosis would have created variation, and plan a cross for resistance."
+     },
+     {
+      "who": "nneka",
+      "line": "You won the bet. I'll pay, but I'm complaining while I pay."
+     }
+    ],
+    "decision": {
+     "prompt": "Something is eating the crop at night.",
+     "options": [
+      {
+       "id": "trap",
+       "label": "Set a trap and wait for it",
+       "line": "We wait tonight. Whatever it is, it has a routine.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Patience is a field method. Few people write that down."
+       }
+      },
+      {
+       "id": "tracks",
+       "label": "Look for tracks and droppings first",
+       "line": "Before the trap, let's see who left their signature.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Small footprints. Very confident footprints."
+       }
+      },
+      {
+       "id": "watch",
+       "label": "Split the night watch with the crew",
+       "line": "We take shifts. Nobody watches alone.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Fine. But if you sleep, I'm drawing on your face."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "cell",
+     "name": "Cell",
+     "street": "A cell is a whole compound in miniature: walls, gates, a generator, a kitchen, a records office and a security post, all doing different jobs in one small space.",
+     "science": "A cell is the basic structural and functional unit of living things. The nucleus holds genetic material and controls activity. Mitochondria release energy through respiration; chloroplasts carry out photosynthesis in plant cells; ribosomes build proteins. Plant cells also have a cellulose cell wall and a large permanent vacuole, which animal cells lack.",
+     "apply": {
+      "prompt": "A plant cell is given a drug that stops its chloroplasts working. Which process fails first?",
+      "options": [
+       "Respiration",
+       "Photosynthesis",
+       "Protein synthesis"
+      ],
+      "answer": 1,
+      "why": "Chloroplasts contain chlorophyll and are the site of photosynthesis. Mitochondria handle respiration and ribosomes handle protein synthesis, so those would not fail first."
+     },
+     "test": {
+      "prompt": "Which structure is present in a plant cell but absent in an animal cell?",
+      "options": [
+       "Cell membrane",
+       "Cellulose cell wall",
+       "Nucleus"
+      ],
+      "answer": 1,
+      "why": "Both cell types have a membrane and a nucleus. A cellulose cell wall is characteristic of plant cells, along with a large permanent vacuole and chloroplasts in photosynthesising cells."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the notebook. In two weeks it will be worth more than your memory.",
+     "crew": "Come, let's check the far rows before the light goes.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "field notebook"
    }
   },
   {
@@ -770,7 +1109,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "A labourer waters the seedlings with a strong fertiliser mix at midday, and by evening every leaf is limp.",
     "conflict": "The farm believes the seedlings are thirsty and waters them again with the same mix, and the whole bed collapses.",
@@ -851,6 +1190,119 @@
       "text": "Water follows concentration; active transport pays for the reverse."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "SMELL ACROSS THE FENCE",
+    "name": "Transport Across Membranes",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R1",
+    "section": "Cell Biology",
+    "stakes": "The farm believes the seedlings are thirsty and waters them again with the same mix, and the whole bed collapses.",
+    "objective": "Test the soil solution concentration, predict the water movement by osmosis, and prescribe fresh water to reverse the damage.",
+    "reward": {
+     "xp": 50,
+     "item": "hand lens"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Look at this one, then the one beside it. What changed?"
+     },
+     {
+      "who": "nneka",
+      "line": "You dey fear leaf? It's a leaf. Come closer."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Test the soil solution concentration, predict the water movement by osmosis, and prescribe fresh water to reverse the damage."
+     },
+     {
+      "who": "nneka",
+      "line": "Come, let's check the far rows before the light goes."
+     }
+    ],
+    "decision": {
+     "prompt": "A row of seedlings is wilting and nobody knows why.",
+     "options": [
+      {
+       "id": "leaves",
+       "label": "Check the leaves, then the soil",
+       "line": "Leaves first, then the soil under them. Top to bottom.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Good order. Symptoms above, causes below. Usually."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Dr Ify what she sees",
+       "line": "What am I missing? You looked at it before I did.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "The middle row is fine. That is the clue nobody is looking at."
+       }
+      },
+      {
+       "id": "far",
+       "label": "Send Nneka to the far rows",
+       "line": "Nneka, take the far rows. Compare them with these.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "On it. If I find the problem first, you're buying me a cold one."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "diffusion",
+     "name": "Diffusion",
+     "street": "Diffusion is how news moves through a compound without anybody announcing it. One person tells two, those two tell four, and soon everybody knows.",
+     "science": "Diffusion is the net movement of particles from a region of higher concentration to a region of lower concentration, driven by random motion. It continues until the concentration is even, unless a membrane or a pump maintains a difference. Higher temperature means faster diffusion.",
+     "apply": {
+      "prompt": "A pot of stew is opened at one end of the compound. Soon everybody is talking about it. Which process is the closest physical match?",
+      "options": [
+       "Osmosis, because water is moving",
+       "Diffusion, because the smell spreads from high to low concentration",
+       "Active transport, because the smell is being pushed"
+      ],
+      "answer": 1,
+      "why": "The smell particles spread from where there are many to where there are few, which is diffusion. Osmosis is specifically the movement of water across a membrane, and active transport needs energy."
+     },
+     "test": {
+      "prompt": "A drop of ink is placed in cold water and another in hot water. What is observed, and why?",
+      "options": [
+       "The cold water spreads faster because particles are packed together",
+       "The hot water spreads faster because its particles move faster",
+       "Both spread at the same rate because the ink is the same"
+      ],
+      "answer": 1,
+      "why": "Higher temperature gives particles more kinetic energy, so they move and mix faster. Diffusion rate rises with temperature."
+     }
+    },
+    "debrief": {
+     "giver": "The fish did the work. You stopped interrupting it long enough to notice.",
+     "crew": "See? Not magic. Just looking properly.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "hand lens"
    }
   },
   {
@@ -960,7 +1412,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "The farm's silage pit turns sour within a day, and the cattle refuse it even though the grass was fresh.",
     "conflict": "The farmer adds more salt, the smell worsens, and the laboratory is asked to explain before the herd goes hungry.",
@@ -1041,6 +1493,119 @@
       "text": "Enzymes are shape-specific; heat destroys the shape."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. FUEL · RUN 05",
+    "name": "Enzymes",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R2",
+    "section": "Nutrition",
+    "stakes": "The farmer adds more salt, the smell worsens, and the laboratory is asked to explain before the herd goes hungry.",
+    "objective": "Test how the pit's temperature and acidity affect the fermenting enzymes, then set conditions that let the right microbes work.",
+    "reward": {
+     "xp": 58,
+     "item": "seed packet"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Nneka said you were careful. I am checking for myself."
+     },
+     {
+      "who": "nneka",
+      "line": "I've been in this row since six. The plants are tired of my face."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Test how the pit's temperature and acidity affect the fermenting enzymes, then set conditions that let the right microbes work."
+     },
+     {
+      "who": "nneka",
+      "line": "See? Not magic. Just looking properly."
+     }
+    ],
+    "decision": {
+     "prompt": "The lab results disagree with what the farm is showing.",
+     "options": [
+      {
+       "id": "sample",
+       "label": "Test a second sample from a different row",
+       "line": "One sample is a story. Let's see if the next one tells the same story.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Yes. Two samples turn a story into evidence."
+       }
+      },
+      {
+       "id": "method",
+       "label": "Read the method again, line by line",
+       "line": "Before we doubt the plant, let's doubt our own method.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "That is not doubt. That is care wearing a lab coat."
+       }
+      },
+      {
+       "id": "notes",
+       "label": "Let Nneka walk you through the field notes",
+       "line": "Nneka, read me what you wrote on Tuesday.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "I wrote it down because somebody said I wouldn't. Listen."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "catalyst",
+     "name": "Catalyst",
+     "street": "A catalyst is the person who introduces two people who needed to meet. They do not join the relationship, and they are still there when it ends.",
+     "science": "A catalyst increases the rate of a reaction by providing an alternative pathway with lower activation energy. It is not consumed by the reaction and does not change the position of equilibrium or the overall energy change. Enzymes are biological catalysts, usually proteins, and many are specific to one substrate.",
+     "apply": {
+      "prompt": "A reaction is slow at room temperature. Adding a catalyst speeds it up. What has the catalyst actually changed?",
+      "options": [
+       "The activation energy needed for the reaction to proceed",
+       "The overall energy released by the reaction",
+       "The amount of product the reaction can eventually make"
+      ],
+      "answer": 0,
+      "why": "A catalyst lowers the activation energy, so more collisions succeed. It does not change the energy difference between reactants and products, nor the final equilibrium position."
+     },
+     "test": {
+      "prompt": "An enzyme is heated far above its optimum temperature. Why does its rate often fall sharply?",
+      "options": [
+       "The substrate becomes too concentrated",
+       "The enzyme's active site changes shape and no longer fits the substrate",
+       "The enzyme is used up in the reaction"
+      ],
+      "answer": 1,
+      "why": "High heat denatures the enzyme, changing the shape of its active site. Enzymes are not used up, and higher substrate concentration usually increases rate."
+     }
+    },
+    "debrief": {
+     "giver": "Wash your hands, then tell Nneka before she tells you.",
+     "crew": "Okay, you pass. Small pass. I'm still watching you.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "lab slide"
    }
   },
   {
@@ -1151,7 +1716,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "The farm's greenhouse tomatoes grow tall but produce little fruit, and the farmer adds more fertiliser with no effect.",
     "conflict": "The laboratory measures light, carbon dioxide and temperature in the greenhouse and finds the roof glass is dirty.",
@@ -1232,6 +1797,119 @@
       "text": "Light builds glucose; the shortest factor sets the rate."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "THE LEAF AT MIDNIGHT",
+    "name": "Photosynthesis",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R2",
+    "section": "Nutrition",
+    "stakes": "The laboratory measures light, carbon dioxide and temperature in the greenhouse and finds the roof glass is dirty.",
+    "objective": "Test each factor in turn, identify the limiting one from the graph, and correct the greenhouse before the fruiting season ends.",
+    "reward": {
+     "xp": 58,
+     "item": "lab slide"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Come and see. Don't touch yet."
+     },
+     {
+      "who": "nneka",
+      "line": "Put on the boots. The mud has opinions."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Test each factor in turn, identify the limiting one from the graph, and correct the greenhouse before the fruiting season ends."
+     },
+     {
+      "who": "nneka",
+      "line": "Okay, you pass. Small pass. I'm still watching you."
+     }
+    ],
+    "decision": {
+     "prompt": "Something is eating the crop at night.",
+     "options": [
+      {
+       "id": "trap",
+       "label": "Set a trap and wait for it",
+       "line": "We wait tonight. Whatever it is, it has a routine.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Patience is a field method. Few people write that down."
+       }
+      },
+      {
+       "id": "tracks",
+       "label": "Look for tracks and droppings first",
+       "line": "Before the trap, let's see who left their signature.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Small footprints. Very confident footprints."
+       }
+      },
+      {
+       "id": "watch",
+       "label": "Split the night watch with the crew",
+       "line": "We take shifts. Nobody watches alone.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Fine. But if you sleep, I'm drawing on your face."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "fuel",
+     "name": "Fuel",
+     "street": "Fuel is what keeps the compound running. Somebody has to buy it, somebody has to store it, and somebody has to deal with what is left after it burns.",
+     "science": "Photosynthesis uses light energy to convert carbon dioxide and water into glucose and oxygen in chloroplasts. Respiration releases energy from glucose, using oxygen in aerobic respiration and producing carbon dioxide and water. Excretion removes metabolic waste, while homeostasis keeps internal conditions stable.",
+     "apply": {
+      "prompt": "A plant is kept in a sealed clear box with water and carbon dioxide but no light. What happens to photosynthesis?",
+      "options": [
+       "It continues because carbon dioxide is present",
+       "It stops because light is needed to drive it",
+       "It speeds up because the box is sealed"
+      ],
+      "answer": 1,
+      "why": "Photosynthesis needs light energy, not just the raw materials. Without light the light-dependent stage cannot run, even though carbon dioxide and water are available."
+     },
+     "test": {
+      "prompt": "During vigorous exercise, muscles may respire anaerobically. What is produced in human muscle cells?",
+      "options": [
+       "Ethanol and carbon dioxide",
+       "Lactic acid",
+       "Only oxygen"
+      ],
+      "answer": 1,
+      "why": "Human muscle cells produce lactic acid during anaerobic respiration. Yeast produces ethanol and carbon dioxide; oxygen is a reactant, not a product."
+     }
+    },
+    "debrief": {
+     "giver": "There. Now the row has a chance.",
+     "crew": "The row looks better already. Don't let it hear you celebrating.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "field notebook"
    }
   },
   {
@@ -1340,7 +2018,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "Half of Aminu's maize turns yellow from the bottom leaves upward, and the farmer buys the most expensive fertiliser in the market.",
     "conflict": "The yellowing spreads, the cost rises, and the laboratory finds the soil is short of one specific mineral, not all of them.",
@@ -1421,6 +2099,119 @@
       "text": "Read the leaf pattern to name the missing mineral."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. FUEL · RUN 07",
+    "name": "Mineral Nutrition in Plants",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R2",
+    "section": "Nutrition",
+    "stakes": "The yellowing spreads, the cost rises, and the laboratory finds the soil is short of one specific mineral, not all of them.",
+    "objective": "Diagnose the deficiency from the leaf pattern, test the soil, and prescribe the mineral the crop actually lacks.",
+    "reward": {
+     "xp": 58,
+     "item": "field notebook"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "The leaf was fine on Tuesday. On Wednesday it had an opinion."
+     },
+     {
+      "who": "nneka",
+      "line": "Dr Ify said wait. I waited ten minutes. That's basically forever."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Diagnose the deficiency from the leaf pattern, test the soil, and prescribe the mineral the crop actually lacks."
+     },
+     {
+      "who": "nneka",
+      "line": "The row looks better already. Don't let it hear you celebrating."
+     }
+    ],
+    "decision": {
+     "prompt": "A row of seedlings is wilting and nobody knows why.",
+     "options": [
+      {
+       "id": "leaves",
+       "label": "Check the leaves, then the soil",
+       "line": "Leaves first, then the soil under them. Top to bottom.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Good order. Symptoms above, causes below. Usually."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Dr Ify what she sees",
+       "line": "What am I missing? You looked at it before I did.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "The middle row is fine. That is the clue nobody is looking at."
+       }
+      },
+      {
+       "id": "far",
+       "label": "Send Nneka to the far rows",
+       "line": "Nneka, take the far rows. Compare them with these.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "On it. If I find the problem first, you're buying me a cold one."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "fuel",
+     "name": "Fuel",
+     "street": "Fuel is what keeps the compound running. Somebody has to buy it, somebody has to store it, and somebody has to deal with what is left after it burns.",
+     "science": "Photosynthesis uses light energy to convert carbon dioxide and water into glucose and oxygen in chloroplasts. Respiration releases energy from glucose, using oxygen in aerobic respiration and producing carbon dioxide and water. Excretion removes metabolic waste, while homeostasis keeps internal conditions stable.",
+     "apply": {
+      "prompt": "A plant is kept in a sealed clear box with water and carbon dioxide but no light. What happens to photosynthesis?",
+      "options": [
+       "It continues because carbon dioxide is present",
+       "It stops because light is needed to drive it",
+       "It speeds up because the box is sealed"
+      ],
+      "answer": 1,
+      "why": "Photosynthesis needs light energy, not just the raw materials. Without light the light-dependent stage cannot run, even though carbon dioxide and water are available."
+     },
+     "test": {
+      "prompt": "During vigorous exercise, muscles may respire anaerobically. What is produced in human muscle cells?",
+      "options": [
+       "Ethanol and carbon dioxide",
+       "Lactic acid",
+       "Only oxygen"
+      ],
+      "answer": 1,
+      "why": "Human muscle cells produce lactic acid during anaerobic respiration. Yeast produces ethanol and carbon dioxide; oxygen is a reactant, not a product."
+     }
+    },
+    "debrief": {
+     "giver": "You looked properly. Most people only glance and then have a theory.",
+     "crew": "You won the bet. I'll pay, but I'm complaining while I pay.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "hand lens"
    }
   },
   {
@@ -1531,7 +2322,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "A farmhand collapses during harvest and is found to be eating only cassava, which lacks complete protein.",
     "conflict": "He weakens through the season, the farm loses a worker, and the clinic asks the laboratory to explain the diet.",
@@ -1612,6 +2403,119 @@
       "text": "Each region of the gut has the enzyme its conditions suit."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. FUEL · RUN 08",
+    "name": "Nutrition in Animals",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R2",
+    "section": "Nutrition",
+    "stakes": "He weakens through the season, the farm loses a worker, and the clinic asks the laboratory to explain the diet.",
+    "objective": "Analyse the diet for the missing nutrients, explain which enzymes and foods are needed, and design a cheap local meal plan.",
+    "reward": {
+     "xp": 58,
+     "item": "hand lens"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Put the bag down. The water has been waiting longer than you."
+     },
+     {
+      "who": "nneka",
+      "line": "If you guess, I'm telling everybody. Look first."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Analyse the diet for the missing nutrients, explain which enzymes and foods are needed, and design a cheap local meal plan."
+     },
+     {
+      "who": "nneka",
+      "line": "You won the bet. I'll pay, but I'm complaining while I pay."
+     }
+    ],
+    "decision": {
+     "prompt": "The lab results disagree with what the farm is showing.",
+     "options": [
+      {
+       "id": "sample",
+       "label": "Test a second sample from a different row",
+       "line": "One sample is a story. Let's see if the next one tells the same story.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Yes. Two samples turn a story into evidence."
+       }
+      },
+      {
+       "id": "method",
+       "label": "Read the method again, line by line",
+       "line": "Before we doubt the plant, let's doubt our own method.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "That is not doubt. That is care wearing a lab coat."
+       }
+      },
+      {
+       "id": "notes",
+       "label": "Let Nneka walk you through the field notes",
+       "line": "Nneka, read me what you wrote on Tuesday.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "I wrote it down because somebody said I wouldn't. Listen."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "fuel",
+     "name": "Fuel",
+     "street": "Fuel is what keeps the compound running. Somebody has to buy it, somebody has to store it, and somebody has to deal with what is left after it burns.",
+     "science": "Photosynthesis uses light energy to convert carbon dioxide and water into glucose and oxygen in chloroplasts. Respiration releases energy from glucose, using oxygen in aerobic respiration and producing carbon dioxide and water. Excretion removes metabolic waste, while homeostasis keeps internal conditions stable.",
+     "apply": {
+      "prompt": "A plant is kept in a sealed clear box with water and carbon dioxide but no light. What happens to photosynthesis?",
+      "options": [
+       "It continues because carbon dioxide is present",
+       "It stops because light is needed to drive it",
+       "It speeds up because the box is sealed"
+      ],
+      "answer": 1,
+      "why": "Photosynthesis needs light energy, not just the raw materials. Without light the light-dependent stage cannot run, even though carbon dioxide and water are available."
+     },
+     "test": {
+      "prompt": "During vigorous exercise, muscles may respire anaerobically. What is produced in human muscle cells?",
+      "options": [
+       "Ethanol and carbon dioxide",
+       "Lactic acid",
+       "Only oxygen"
+      ],
+      "answer": 1,
+      "why": "Human muscle cells produce lactic acid during anaerobic respiration. Yeast produces ethanol and carbon dioxide; oxygen is a reactant, not a product."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the notebook. In two weeks it will be worth more than your memory.",
+     "crew": "Come, let's check the far rows before the light goes.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "seed packet"
    }
   },
   {
@@ -1722,7 +2626,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "The farm's transplanted seedlings wilt every afternoon even though the soil is wet.",
     "conflict": "The farmer waters more, the roots begin to rot, and the laboratory is asked why wet soil is not saving the plants.",
@@ -1803,6 +2707,119 @@
       "text": "Xylem lifts water, phloem carries sugar."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. FLOW · RUN 09",
+    "name": "Transport in Plants",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R3",
+    "section": "Transport",
+    "stakes": "The farmer waters more, the roots begin to rot, and the laboratory is asked why wet soil is not saving the plants.",
+    "objective": "Measure transpiration and root damage, show why the roots cannot absorb, and change the transplant method to protect the root hairs.",
+    "reward": {
+     "xp": 66,
+     "item": "seed packet"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Look at this one, then the one beside it. What changed?"
+     },
+     {
+      "who": "nneka",
+      "line": "You dey fear leaf? It's a leaf. Come closer."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Measure transpiration and root damage, show why the roots cannot absorb, and change the transplant method to protect the root hairs."
+     },
+     {
+      "who": "nneka",
+      "line": "Come, let's check the far rows before the light goes."
+     }
+    ],
+    "decision": {
+     "prompt": "Something is eating the crop at night.",
+     "options": [
+      {
+       "id": "trap",
+       "label": "Set a trap and wait for it",
+       "line": "We wait tonight. Whatever it is, it has a routine.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Patience is a field method. Few people write that down."
+       }
+      },
+      {
+       "id": "tracks",
+       "label": "Look for tracks and droppings first",
+       "line": "Before the trap, let's see who left their signature.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Small footprints. Very confident footprints."
+       }
+      },
+      {
+       "id": "watch",
+       "label": "Split the night watch with the crew",
+       "line": "We take shifts. Nobody watches alone.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Fine. But if you sleep, I'm drawing on your face."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "diffusion",
+     "name": "Diffusion",
+     "street": "Diffusion is how news moves through a compound without anybody announcing it. One person tells two, those two tell four, and soon everybody knows.",
+     "science": "Diffusion is the net movement of particles from a region of higher concentration to a region of lower concentration, driven by random motion. It continues until the concentration is even, unless a membrane or a pump maintains a difference. Higher temperature means faster diffusion.",
+     "apply": {
+      "prompt": "A pot of stew is opened at one end of the compound. Soon everybody is talking about it. Which process is the closest physical match?",
+      "options": [
+       "Osmosis, because water is moving",
+       "Diffusion, because the smell spreads from high to low concentration",
+       "Active transport, because the smell is being pushed"
+      ],
+      "answer": 1,
+      "why": "The smell particles spread from where there are many to where there are few, which is diffusion. Osmosis is specifically the movement of water across a membrane, and active transport needs energy."
+     },
+     "test": {
+      "prompt": "A drop of ink is placed in cold water and another in hot water. What is observed, and why?",
+      "options": [
+       "The cold water spreads faster because particles are packed together",
+       "The hot water spreads faster because its particles move faster",
+       "Both spread at the same rate because the ink is the same"
+      ],
+      "answer": 1,
+      "why": "Higher temperature gives particles more kinetic energy, so they move and mix faster. Diffusion rate rises with temperature."
+     }
+    },
+    "debrief": {
+     "giver": "The fish did the work. You stopped interrupting it long enough to notice.",
+     "crew": "See? Not magic. Just looking properly.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "field notebook"
    }
   },
   {
@@ -1913,7 +2930,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "A farm dog collapses after a long chase, and the vet finds a heart murmur that the owner never noticed.",
     "conflict": "The dog is retired from work, the farm loses its herder, and the laboratory is asked to explain the circulation.",
@@ -1994,6 +3011,119 @@
       "text": "Right to the lungs, left to the body."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. FLOW · RUN 10",
+    "name": "Transport in Animals",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R3",
+    "section": "Transport",
+    "stakes": "The dog is retired from work, the farm loses its herder, and the laboratory is asked to explain the circulation.",
+    "objective": "Trace the blood through the four chambers, show where the murmur disrupts flow, and explain why the dog tires so quickly.",
+    "reward": {
+     "xp": 66,
+     "item": "lab slide"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Nneka said you were careful. I am checking for myself."
+     },
+     {
+      "who": "nneka",
+      "line": "I've been in this row since six. The plants are tired of my face."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Trace the blood through the four chambers, show where the murmur disrupts flow, and explain why the dog tires so quickly."
+     },
+     {
+      "who": "nneka",
+      "line": "See? Not magic. Just looking properly."
+     }
+    ],
+    "decision": {
+     "prompt": "A row of seedlings is wilting and nobody knows why.",
+     "options": [
+      {
+       "id": "leaves",
+       "label": "Check the leaves, then the soil",
+       "line": "Leaves first, then the soil under them. Top to bottom.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Good order. Symptoms above, causes below. Usually."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Dr Ify what she sees",
+       "line": "What am I missing? You looked at it before I did.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "The middle row is fine. That is the clue nobody is looking at."
+       }
+      },
+      {
+       "id": "far",
+       "label": "Send Nneka to the far rows",
+       "line": "Nneka, take the far rows. Compare them with these.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "On it. If I find the problem first, you're buying me a cold one."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "diffusion",
+     "name": "Diffusion",
+     "street": "Diffusion is how news moves through a compound without anybody announcing it. One person tells two, those two tell four, and soon everybody knows.",
+     "science": "Diffusion is the net movement of particles from a region of higher concentration to a region of lower concentration, driven by random motion. It continues until the concentration is even, unless a membrane or a pump maintains a difference. Higher temperature means faster diffusion.",
+     "apply": {
+      "prompt": "A pot of stew is opened at one end of the compound. Soon everybody is talking about it. Which process is the closest physical match?",
+      "options": [
+       "Osmosis, because water is moving",
+       "Diffusion, because the smell spreads from high to low concentration",
+       "Active transport, because the smell is being pushed"
+      ],
+      "answer": 1,
+      "why": "The smell particles spread from where there are many to where there are few, which is diffusion. Osmosis is specifically the movement of water across a membrane, and active transport needs energy."
+     },
+     "test": {
+      "prompt": "A drop of ink is placed in cold water and another in hot water. What is observed, and why?",
+      "options": [
+       "The cold water spreads faster because particles are packed together",
+       "The hot water spreads faster because its particles move faster",
+       "Both spread at the same rate because the ink is the same"
+      ],
+      "answer": 1,
+      "why": "Higher temperature gives particles more kinetic energy, so they move and mix faster. Diffusion rate rises with temperature."
+     }
+    },
+    "debrief": {
+     "giver": "Wash your hands, then tell Nneka before she tells you.",
+     "crew": "Okay, you pass. Small pass. I'm still watching you.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "hand lens"
    }
   },
   {
@@ -2103,7 +3233,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "The farm's palm wine tapper finds his wine sour by midday, and the buyers refuse the batch.",
     "conflict": "He adds more sugar, the sourness worsens, and the laboratory is asked what the yeast is doing.",
@@ -2184,6 +3314,119 @@
       "text": "Oxygen gives full breakdown; without it, acid builds up."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. BREATHE · RUN 11",
+    "name": "Respiration",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R4",
+    "section": "Respiration and Excretion",
+    "stakes": "He adds more sugar, the sourness worsens, and the laboratory is asked what the yeast is doing.",
+    "objective": "Explain aerobic versus anaerobic respiration in the fermenting palm sap, find the oxygen leak, and seal the container correctly.",
+    "reward": {
+     "xp": 74,
+     "item": "field notebook"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Come and see. Don't touch yet."
+     },
+     {
+      "who": "nneka",
+      "line": "Put on the boots. The mud has opinions."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Explain aerobic versus anaerobic respiration in the fermenting palm sap, find the oxygen leak, and seal the container correctly."
+     },
+     {
+      "who": "nneka",
+      "line": "Okay, you pass. Small pass. I'm still watching you."
+     }
+    ],
+    "decision": {
+     "prompt": "The lab results disagree with what the farm is showing.",
+     "options": [
+      {
+       "id": "sample",
+       "label": "Test a second sample from a different row",
+       "line": "One sample is a story. Let's see if the next one tells the same story.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Yes. Two samples turn a story into evidence."
+       }
+      },
+      {
+       "id": "method",
+       "label": "Read the method again, line by line",
+       "line": "Before we doubt the plant, let's doubt our own method.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "That is not doubt. That is care wearing a lab coat."
+       }
+      },
+      {
+       "id": "notes",
+       "label": "Let Nneka walk you through the field notes",
+       "line": "Nneka, read me what you wrote on Tuesday.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "I wrote it down because somebody said I wouldn't. Listen."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "fuel",
+     "name": "Fuel",
+     "street": "Fuel is what keeps the compound running. Somebody has to buy it, somebody has to store it, and somebody has to deal with what is left after it burns.",
+     "science": "Photosynthesis uses light energy to convert carbon dioxide and water into glucose and oxygen in chloroplasts. Respiration releases energy from glucose, using oxygen in aerobic respiration and producing carbon dioxide and water. Excretion removes metabolic waste, while homeostasis keeps internal conditions stable.",
+     "apply": {
+      "prompt": "A plant is kept in a sealed clear box with water and carbon dioxide but no light. What happens to photosynthesis?",
+      "options": [
+       "It continues because carbon dioxide is present",
+       "It stops because light is needed to drive it",
+       "It speeds up because the box is sealed"
+      ],
+      "answer": 1,
+      "why": "Photosynthesis needs light energy, not just the raw materials. Without light the light-dependent stage cannot run, even though carbon dioxide and water are available."
+     },
+     "test": {
+      "prompt": "During vigorous exercise, muscles may respire anaerobically. What is produced in human muscle cells?",
+      "options": [
+       "Ethanol and carbon dioxide",
+       "Lactic acid",
+       "Only oxygen"
+      ],
+      "answer": 1,
+      "why": "Human muscle cells produce lactic acid during anaerobic respiration. Yeast produces ethanol and carbon dioxide; oxygen is a reactant, not a product."
+     }
+    },
+    "debrief": {
+     "giver": "There. Now the row has a chance.",
+     "crew": "The row looks better already. Don't let it hear you celebrating.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "lab slide"
    }
   },
   {
@@ -2294,7 +3537,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "A farm worker collapses in the heat and passes almost no urine for a day.",
     "conflict": "The clinic suspects kidney damage, the family fears the worst, and the laboratory measures his fluid balance.",
@@ -2375,6 +3618,119 @@
       "text": "Filter, then reabsorb; waste leaves, water stays."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. BREATHE · RUN 12",
+    "name": "Excretion and Homeostasis",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R4",
+    "section": "Respiration and Excretion",
+    "stakes": "The clinic suspects kidney damage, the family fears the worst, and the laboratory measures his fluid balance.",
+    "objective": "Explain how the kidney responds to dehydration, interpret the urine concentration, and treat the water loss before damage occurs.",
+    "reward": {
+     "xp": 74,
+     "item": "hand lens"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "The leaf was fine on Tuesday. On Wednesday it had an opinion."
+     },
+     {
+      "who": "nneka",
+      "line": "Dr Ify said wait. I waited ten minutes. That's basically forever."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Explain how the kidney responds to dehydration, interpret the urine concentration, and treat the water loss before damage occurs."
+     },
+     {
+      "who": "nneka",
+      "line": "The row looks better already. Don't let it hear you celebrating."
+     }
+    ],
+    "decision": {
+     "prompt": "Something is eating the crop at night.",
+     "options": [
+      {
+       "id": "trap",
+       "label": "Set a trap and wait for it",
+       "line": "We wait tonight. Whatever it is, it has a routine.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Patience is a field method. Few people write that down."
+       }
+      },
+      {
+       "id": "tracks",
+       "label": "Look for tracks and droppings first",
+       "line": "Before the trap, let's see who left their signature.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Small footprints. Very confident footprints."
+       }
+      },
+      {
+       "id": "watch",
+       "label": "Split the night watch with the crew",
+       "line": "We take shifts. Nobody watches alone.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Fine. But if you sleep, I'm drawing on your face."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "waste",
+     "name": "The Soakaway",
+     "street": "A compound works because the soakaway takes the waste away and the gate is kept at the same height all night. If the waste stays, the whole place starts to smell like a decision nobody made. Remove the waste, hold the conditions, and the household keeps working.",
+     "science": "Excretion is the removal of metabolic waste such as carbon dioxide, urea and excess salts; egestion is the removal of undigested food, which is not excretion. The kidneys filter blood, reabsorb what is useful and excrete urine, adjusting water and salt to keep the internal environment steady. Homeostasis is this regulation by negative feedback, which corrects a deviation rather than amplifying it.",
+     "apply": {
+      "prompt": "On a hot day a farmer sweats heavily and produces less urine. What is the body regulating?",
+      "options": [
+       "Water balance, by conserving water in the kidneys",
+       "Urea production, by stopping it completely",
+       "Body temperature only, with no effect on the kidneys"
+      ],
+      "answer": 0,
+      "why": "Sweat loses water, so the kidneys reabsorb more and urine volume falls. That is negative feedback holding water balance. Urea is still produced; temperature regulation is also happening, but the kidney change is the water response."
+     },
+     "test": {
+      "prompt": "Which of these is egestion rather than excretion?",
+      "options": [
+       "Passing out undigested fibre in faeces",
+       "Removing carbon dioxide through the lungs",
+       "Removing excess salt through the skin"
+      ],
+      "answer": 0,
+      "why": "Faeces contain material that never entered the body's cells, so removing it is egestion. Carbon dioxide and excess salt are products of metabolism, so removing them is excretion."
+     }
+    },
+    "debrief": {
+     "giver": "You looked properly. Most people only glance and then have a theory.",
+     "crew": "You won the bet. I'll pay, but I'm complaining while I pay.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "field notebook"
    }
   },
   {
@@ -2486,7 +3842,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "A farmhand is bitten by a snake and the leg swells before anyone can decide what to do.",
     "conflict": "The farm clinic has no antivenom, the journey to town takes hours, and the laboratory is asked how the body is responding.",
@@ -2567,6 +3923,119 @@
       "text": "Receptor, sensory, relay, motor, effector."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. SIGNAL · RUN 13",
+    "name": "Nervous Coordination",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R5",
+    "section": "Coordination and Control",
+    "stakes": "The farm clinic has no antivenom, the journey to town takes hours, and the laboratory is asked how the body is responding.",
+    "objective": "Map the reflex and inflammatory response, explain the swelling, and set out the first-aid steps that buy time.",
+    "reward": {
+     "xp": 82,
+     "item": "seed packet"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Put the bag down. The water has been waiting longer than you."
+     },
+     {
+      "who": "nneka",
+      "line": "If you guess, I'm telling everybody. Look first."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Map the reflex and inflammatory response, explain the swelling, and set out the first-aid steps that buy time."
+     },
+     {
+      "who": "nneka",
+      "line": "You won the bet. I'll pay, but I'm complaining while I pay."
+     }
+    ],
+    "decision": {
+     "prompt": "A row of seedlings is wilting and nobody knows why.",
+     "options": [
+      {
+       "id": "leaves",
+       "label": "Check the leaves, then the soil",
+       "line": "Leaves first, then the soil under them. Top to bottom.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Good order. Symptoms above, causes below. Usually."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Dr Ify what she sees",
+       "line": "What am I missing? You looked at it before I did.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "The middle row is fine. That is the clue nobody is looking at."
+       }
+      },
+      {
+       "id": "far",
+       "label": "Send Nneka to the far rows",
+       "line": "Nneka, take the far rows. Compare them with these.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "On it. If I find the problem first, you're buying me a cold one."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "signal",
+     "name": "Signal",
+     "street": "A signal is how one part of the compound tells another part to move now, without everybody shouting at once.",
+     "science": "The nervous system transmits electrical impulses along neurons and communicates across synapses with neurotransmitters. Reflex actions are rapid, involuntary responses that bypass conscious decision-making. The endocrine system uses hormones carried in the blood; hormones are slower but can act for longer and affect several organs.",
+     "apply": {
+      "prompt": "You touch a hot pot and pull your hand away before you feel the pain. Which explains the speed?",
+      "options": [
+       "The brain consciously decided very quickly",
+       "A reflex arc routed the response through the spinal cord",
+       "The skin repaired itself instantly"
+      ],
+      "answer": 1,
+      "why": "A reflex arc sends the impulse to the spinal cord and straight back out, so the response is faster than a conscious decision. The brain receives the signal too, which is why you feel it just after."
+     },
+     "test": {
+      "prompt": "After a meal, blood glucose rises. Which hormone lowers it?",
+      "options": [
+       "Adrenaline",
+       "Insulin",
+       "Testosterone"
+      ],
+      "answer": 1,
+      "why": "Insulin, released by the pancreas, increases glucose uptake and storage, lowering blood glucose. Adrenaline raises it; testosterone is not the main glucose regulator."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the notebook. In two weeks it will be worth more than your memory.",
+     "crew": "Come, let's check the far rows before the light goes.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "seed packet"
    }
   },
   {
@@ -2676,7 +4145,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "A farm worker is always thirsty and tired, and the clinic finds sugar in his urine.",
     "conflict": "The family assumes witchcraft, the worker keeps working, and he collapses during harvest.",
@@ -2757,6 +4226,119 @@
       "text": "Gland, blood, receptor, response — slower but longer."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. SIGNAL · RUN 14",
+    "name": "Hormonal Coordination",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R5",
+    "section": "Coordination and Control",
+    "stakes": "The family assumes witchcraft, the worker keeps working, and he collapses during harvest.",
+    "objective": "Explain the insulin feedback loop, interpret the urine test, and get the worker to treatment before the next crisis.",
+    "reward": {
+     "xp": 82,
+     "item": "lab slide"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Look at this one, then the one beside it. What changed?"
+     },
+     {
+      "who": "nneka",
+      "line": "You dey fear leaf? It's a leaf. Come closer."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Explain the insulin feedback loop, interpret the urine test, and get the worker to treatment before the next crisis."
+     },
+     {
+      "who": "nneka",
+      "line": "Come, let's check the far rows before the light goes."
+     }
+    ],
+    "decision": {
+     "prompt": "The lab results disagree with what the farm is showing.",
+     "options": [
+      {
+       "id": "sample",
+       "label": "Test a second sample from a different row",
+       "line": "One sample is a story. Let's see if the next one tells the same story.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Yes. Two samples turn a story into evidence."
+       }
+      },
+      {
+       "id": "method",
+       "label": "Read the method again, line by line",
+       "line": "Before we doubt the plant, let's doubt our own method.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "That is not doubt. That is care wearing a lab coat."
+       }
+      },
+      {
+       "id": "notes",
+       "label": "Let Nneka walk you through the field notes",
+       "line": "Nneka, read me what you wrote on Tuesday.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "I wrote it down because somebody said I wouldn't. Listen."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "signal",
+     "name": "Signal",
+     "street": "A signal is how one part of the compound tells another part to move now, without everybody shouting at once.",
+     "science": "The nervous system transmits electrical impulses along neurons and communicates across synapses with neurotransmitters. Reflex actions are rapid, involuntary responses that bypass conscious decision-making. The endocrine system uses hormones carried in the blood; hormones are slower but can act for longer and affect several organs.",
+     "apply": {
+      "prompt": "You touch a hot pot and pull your hand away before you feel the pain. Which explains the speed?",
+      "options": [
+       "The brain consciously decided very quickly",
+       "A reflex arc routed the response through the spinal cord",
+       "The skin repaired itself instantly"
+      ],
+      "answer": 1,
+      "why": "A reflex arc sends the impulse to the spinal cord and straight back out, so the response is faster than a conscious decision. The brain receives the signal too, which is why you feel it just after."
+     },
+     "test": {
+      "prompt": "After a meal, blood glucose rises. Which hormone lowers it?",
+      "options": [
+       "Adrenaline",
+       "Insulin",
+       "Testosterone"
+      ],
+      "answer": 1,
+      "why": "Insulin, released by the pancreas, increases glucose uptake and storage, lowering blood glucose. Adrenaline raises it; testosterone is not the main glucose regulator."
+     }
+    },
+    "debrief": {
+     "giver": "The fish did the work. You stopped interrupting it long enough to notice.",
+     "crew": "See? Not magic. Just looking properly.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "lab slide"
    }
   },
   {
@@ -2867,7 +4449,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "The farm's pawpaw trees flower heavily but set almost no fruit, and the farmer cannot understand why.",
     "conflict": "The laboratory finds no insect activity because a nearby field was sprayed, and the wind is too weak to carry the heavy pollen.",
@@ -2948,6 +4530,119 @@
       "text": "Pollen to stigma, gametes fuse, ovary makes fruit."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. LIFE · RUN 15",
+    "name": "Reproduction in Plants",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R6",
+    "section": "Reproduction",
+    "stakes": "The laboratory finds no insect activity because a nearby field was sprayed, and the wind is too weak to carry the heavy pollen.",
+    "objective": "Identify the pollinator the crop depends on, explain why pollination fails, and restore a pollinator strip before flowering ends.",
+    "reward": {
+     "xp": 90,
+     "item": "field notebook"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Nneka said you were careful. I am checking for myself."
+     },
+     {
+      "who": "nneka",
+      "line": "I've been in this row since six. The plants are tired of my face."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Identify the pollinator the crop depends on, explain why pollination fails, and restore a pollinator strip before flowering ends."
+     },
+     {
+      "who": "nneka",
+      "line": "See? Not magic. Just looking properly."
+     }
+    ],
+    "decision": {
+     "prompt": "Something is eating the crop at night.",
+     "options": [
+      {
+       "id": "trap",
+       "label": "Set a trap and wait for it",
+       "line": "We wait tonight. Whatever it is, it has a routine.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Patience is a field method. Few people write that down."
+       }
+      },
+      {
+       "id": "tracks",
+       "label": "Look for tracks and droppings first",
+       "line": "Before the trap, let's see who left their signature.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Small footprints. Very confident footprints."
+       }
+      },
+      {
+       "id": "watch",
+       "label": "Split the night watch with the crew",
+       "line": "We take shifts. Nobody watches alone.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Fine. But if you sleep, I'm drawing on your face."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "growth",
+     "name": "Growth",
+     "street": "Growth is not just getting bigger. It is getting organised enough to do something you could not do before.",
+     "science": "Growth is a permanent increase in size and mass, often through cell division and cell enlargement. Development is the process of becoming more specialised and complex. Reproduction produces new individuals: sexual reproduction involves gametes and genetic variation, while asexual reproduction produces genetically identical offspring.",
+     "apply": {
+      "prompt": "A farmer wants many identical banana plants quickly. Which method fits best?",
+      "options": [
+       "Sexual reproduction from seed",
+       "Asexual reproduction such as suckers or tissue culture",
+       "Cross-pollination with a wild variety"
+      ],
+      "answer": 1,
+      "why": "Asexual reproduction produces genetically identical offspring and is faster for a uniform crop. Sexual reproduction introduces variation, which is useful for breeding but not for copying one plant exactly."
+     },
+     "test": {
+      "prompt": "Which statement about growth is accurate?",
+      "options": [
+       "Growth is always just an increase in cell number",
+       "Growth can occur by cell division and cell enlargement",
+       "Development and growth mean exactly the same thing"
+      ],
+      "answer": 1,
+      "why": "Growth can happen through more cells or larger cells. Development is different: it is the increase in complexity and specialisation."
+     }
+    },
+    "debrief": {
+     "giver": "Wash your hands, then tell Nneka before she tells you.",
+     "crew": "Okay, you pass. Small pass. I'm still watching you.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "hand lens"
    }
   },
   {
@@ -3058,7 +4753,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "The farm pond has stopped producing frogs, and the paddy yield falls because the insects the frogs ate are now thriving.",
     "conflict": "Pesticide is sprayed, the frogs stay away, and the laboratory finds the breeding season was disrupted by a dry pond.",
@@ -3139,6 +4834,119 @@
       "text": "Water for external, bodies for internal."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. LIFE · RUN 16",
+    "name": "Reproduction in Animals",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R6",
+    "section": "Reproduction",
+    "stakes": "Pesticide is sprayed, the frogs stay away, and the laboratory finds the breeding season was disrupted by a dry pond.",
+    "objective": "Explain the frog's external fertilisation and its water dependence, then restore the pond hydrology before the rains.",
+    "reward": {
+     "xp": 90,
+     "item": "hand lens"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Come and see. Don't touch yet."
+     },
+     {
+      "who": "nneka",
+      "line": "Put on the boots. The mud has opinions."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Explain the frog's external fertilisation and its water dependence, then restore the pond hydrology before the rains."
+     },
+     {
+      "who": "nneka",
+      "line": "Okay, you pass. Small pass. I'm still watching you."
+     }
+    ],
+    "decision": {
+     "prompt": "A row of seedlings is wilting and nobody knows why.",
+     "options": [
+      {
+       "id": "leaves",
+       "label": "Check the leaves, then the soil",
+       "line": "Leaves first, then the soil under them. Top to bottom.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Good order. Symptoms above, causes below. Usually."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Dr Ify what she sees",
+       "line": "What am I missing? You looked at it before I did.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "The middle row is fine. That is the clue nobody is looking at."
+       }
+      },
+      {
+       "id": "far",
+       "label": "Send Nneka to the far rows",
+       "line": "Nneka, take the far rows. Compare them with these.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "On it. If I find the problem first, you're buying me a cold one."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "growth",
+     "name": "Growth",
+     "street": "Growth is not just getting bigger. It is getting organised enough to do something you could not do before.",
+     "science": "Growth is a permanent increase in size and mass, often through cell division and cell enlargement. Development is the process of becoming more specialised and complex. Reproduction produces new individuals: sexual reproduction involves gametes and genetic variation, while asexual reproduction produces genetically identical offspring.",
+     "apply": {
+      "prompt": "A farmer wants many identical banana plants quickly. Which method fits best?",
+      "options": [
+       "Sexual reproduction from seed",
+       "Asexual reproduction such as suckers or tissue culture",
+       "Cross-pollination with a wild variety"
+      ],
+      "answer": 1,
+      "why": "Asexual reproduction produces genetically identical offspring and is faster for a uniform crop. Sexual reproduction introduces variation, which is useful for breeding but not for copying one plant exactly."
+     },
+     "test": {
+      "prompt": "Which statement about growth is accurate?",
+      "options": [
+       "Growth is always just an increase in cell number",
+       "Growth can occur by cell division and cell enlargement",
+       "Development and growth mean exactly the same thing"
+      ],
+      "answer": 1,
+      "why": "Growth can happen through more cells or larger cells. Development is different: it is the increase in complexity and specialisation."
+     }
+    },
+    "debrief": {
+     "giver": "There. Now the row has a chance.",
+     "crew": "The row looks better already. Don't let it hear you celebrating.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "seed packet"
    }
   },
   {
@@ -3249,7 +5057,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "A young couple on the farm has waited two years for a pregnancy, and the family blames the wife.",
     "conflict": "The couple stops seeking help, the marriage strains, and the laboratory is asked what can actually be tested.",
@@ -3330,6 +5138,119 @@
       "text": "Ovulation, oviduct, implantation, or a period."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. LIFE · RUN 17",
+    "name": "Reproduction in Humans",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R6",
+    "section": "Reproduction",
+    "stakes": "The couple stops seeking help, the marriage strains, and the laboratory is asked what can actually be tested.",
+    "objective": "Explain fertilisation and the cycle, list the tests that apply to both partners, and direct the couple to a proper clinic.",
+    "reward": {
+     "xp": 90,
+     "item": "seed packet"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "The leaf was fine on Tuesday. On Wednesday it had an opinion."
+     },
+     {
+      "who": "nneka",
+      "line": "Dr Ify said wait. I waited ten minutes. That's basically forever."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Explain fertilisation and the cycle, list the tests that apply to both partners, and direct the couple to a proper clinic."
+     },
+     {
+      "who": "nneka",
+      "line": "The row looks better already. Don't let it hear you celebrating."
+     }
+    ],
+    "decision": {
+     "prompt": "The lab results disagree with what the farm is showing.",
+     "options": [
+      {
+       "id": "sample",
+       "label": "Test a second sample from a different row",
+       "line": "One sample is a story. Let's see if the next one tells the same story.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Yes. Two samples turn a story into evidence."
+       }
+      },
+      {
+       "id": "method",
+       "label": "Read the method again, line by line",
+       "line": "Before we doubt the plant, let's doubt our own method.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "That is not doubt. That is care wearing a lab coat."
+       }
+      },
+      {
+       "id": "notes",
+       "label": "Let Nneka walk you through the field notes",
+       "line": "Nneka, read me what you wrote on Tuesday.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "I wrote it down because somebody said I wouldn't. Listen."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "growth",
+     "name": "Growth",
+     "street": "Growth is not just getting bigger. It is getting organised enough to do something you could not do before.",
+     "science": "Growth is a permanent increase in size and mass, often through cell division and cell enlargement. Development is the process of becoming more specialised and complex. Reproduction produces new individuals: sexual reproduction involves gametes and genetic variation, while asexual reproduction produces genetically identical offspring.",
+     "apply": {
+      "prompt": "A farmer wants many identical banana plants quickly. Which method fits best?",
+      "options": [
+       "Sexual reproduction from seed",
+       "Asexual reproduction such as suckers or tissue culture",
+       "Cross-pollination with a wild variety"
+      ],
+      "answer": 1,
+      "why": "Asexual reproduction produces genetically identical offspring and is faster for a uniform crop. Sexual reproduction introduces variation, which is useful for breeding but not for copying one plant exactly."
+     },
+     "test": {
+      "prompt": "Which statement about growth is accurate?",
+      "options": [
+       "Growth is always just an increase in cell number",
+       "Growth can occur by cell division and cell enlargement",
+       "Development and growth mean exactly the same thing"
+      ],
+      "answer": 1,
+      "why": "Growth can happen through more cells or larger cells. Development is different: it is the increase in complexity and specialisation."
+     }
+    },
+    "debrief": {
+     "giver": "You looked properly. Most people only glance and then have a theory.",
+     "crew": "You won the bet. I'll pay, but I'm complaining while I pay.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "lab slide"
    }
   },
   {
@@ -3438,7 +5359,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "The farm's chicks hatch together but half of them stop growing after two weeks, while the rest thrive.",
     "conflict": "The farmer blames the feed, changes brands twice, and the laboratory finds the slow birds are in a cold, crowded pen.",
@@ -3519,6 +5440,119 @@
       "text": "Growth adds size; development adds complexity."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. LIFE · RUN 18",
+    "name": "Growth and Development",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R6",
+    "section": "Reproduction",
+    "stakes": "The farmer blames the feed, changes brands twice, and the laboratory finds the slow birds are in a cold, crowded pen.",
+    "objective": "Measure growth rates against temperature and space, explain the plateau on the growth curve, and change the pen conditions.",
+    "reward": {
+     "xp": 90,
+     "item": "lab slide"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Put the bag down. The water has been waiting longer than you."
+     },
+     {
+      "who": "nneka",
+      "line": "If you guess, I'm telling everybody. Look first."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Measure growth rates against temperature and space, explain the plateau on the growth curve, and change the pen conditions."
+     },
+     {
+      "who": "nneka",
+      "line": "You won the bet. I'll pay, but I'm complaining while I pay."
+     }
+    ],
+    "decision": {
+     "prompt": "Something is eating the crop at night.",
+     "options": [
+      {
+       "id": "trap",
+       "label": "Set a trap and wait for it",
+       "line": "We wait tonight. Whatever it is, it has a routine.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Patience is a field method. Few people write that down."
+       }
+      },
+      {
+       "id": "tracks",
+       "label": "Look for tracks and droppings first",
+       "line": "Before the trap, let's see who left their signature.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Small footprints. Very confident footprints."
+       }
+      },
+      {
+       "id": "watch",
+       "label": "Split the night watch with the crew",
+       "line": "We take shifts. Nobody watches alone.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Fine. But if you sleep, I'm drawing on your face."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "growth",
+     "name": "Growth",
+     "street": "Growth is not just getting bigger. It is getting organised enough to do something you could not do before.",
+     "science": "Growth is a permanent increase in size and mass, often through cell division and cell enlargement. Development is the process of becoming more specialised and complex. Reproduction produces new individuals: sexual reproduction involves gametes and genetic variation, while asexual reproduction produces genetically identical offspring.",
+     "apply": {
+      "prompt": "A farmer wants many identical banana plants quickly. Which method fits best?",
+      "options": [
+       "Sexual reproduction from seed",
+       "Asexual reproduction such as suckers or tissue culture",
+       "Cross-pollination with a wild variety"
+      ],
+      "answer": 1,
+      "why": "Asexual reproduction produces genetically identical offspring and is faster for a uniform crop. Sexual reproduction introduces variation, which is useful for breeding but not for copying one plant exactly."
+     },
+     "test": {
+      "prompt": "Which statement about growth is accurate?",
+      "options": [
+       "Growth is always just an increase in cell number",
+       "Growth can occur by cell division and cell enlargement",
+       "Development and growth mean exactly the same thing"
+      ],
+      "answer": 1,
+      "why": "Growth can happen through more cells or larger cells. Development is different: it is the increase in complexity and specialisation."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the notebook. In two weeks it will be worth more than your memory.",
+     "crew": "Come, let's check the far rows before the light goes.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "field notebook"
    }
   },
   {
@@ -3632,7 +5666,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "A farmer saves seed from his best tall maize, and the next generation is half short and yields poorly.",
     "conflict": "He accuses the seed seller, the seller accuses the soil, and the laboratory is asked to explain the field.",
@@ -3713,6 +5747,119 @@
       "text": "Alleles pair, separate, and recombine 3:1."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. GENE · RUN 19",
+    "name": "Mendelian Genetics",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R7",
+    "section": "Genetics and Evolution",
+    "stakes": "He accuses the seed seller, the seller accuses the soil, and the laboratory is asked to explain the field.",
+    "objective": "Test the parent plants, draw the cross, and show why a heterozygous parent produces short offspring.",
+    "reward": {
+     "xp": 50,
+     "item": "field notebook"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Look at this one, then the one beside it. What changed?"
+     },
+     {
+      "who": "nneka",
+      "line": "You dey fear leaf? It's a leaf. Come closer."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Test the parent plants, draw the cross, and show why a heterozygous parent produces short offspring."
+     },
+     {
+      "who": "nneka",
+      "line": "Come, let's check the far rows before the light goes."
+     }
+    ],
+    "decision": {
+     "prompt": "A row of seedlings is wilting and nobody knows why.",
+     "options": [
+      {
+       "id": "leaves",
+       "label": "Check the leaves, then the soil",
+       "line": "Leaves first, then the soil under them. Top to bottom.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Good order. Symptoms above, causes below. Usually."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Dr Ify what she sees",
+       "line": "What am I missing? You looked at it before I did.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "The middle row is fine. That is the clue nobody is looking at."
+       }
+      },
+      {
+       "id": "far",
+       "label": "Send Nneka to the far rows",
+       "line": "Nneka, take the far rows. Compare them with these.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "On it. If I find the problem first, you're buying me a cold one."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "gene",
+     "name": "Gene",
+     "street": "A gene is the family resemblance that skipped one person and landed on another. It is information passed on without anybody writing it down.",
+     "science": "A gene is a section of DNA that codes for a protein or trait. Alleles are alternative versions of a gene; an organism may be homozygous or heterozygous. In complete dominance, the dominant allele is expressed in the heterozygote. Evolution is a change in allele frequencies in a population over generations, driven by variation, selection, mutation, gene flow and genetic drift.",
+     "apply": {
+      "prompt": "Two parents are both heterozygous for a dominant trait (Tt). What fraction of their children are expected to show the recessive trait?",
+      "options": [
+       "One quarter",
+       "One half",
+       "None"
+      ],
+      "answer": 0,
+      "why": "A Tt × Tt cross gives TT, Tt, Tt and tt. Only tt, one of four outcomes, shows the recessive trait, so the expected fraction is 1/4."
+     },
+     "test": {
+      "prompt": "A population of insects becomes resistant to a pesticide over several generations. Which explanation fits evolution by natural selection?",
+      "options": [
+       "Individual insects decided to become resistant",
+       "Resistant variants survived and reproduced more",
+       "The pesticide taught the insects a new gene"
+      ],
+      "answer": 1,
+      "why": "Variation existed before the pesticide. Resistant individuals survived and passed on their alleles, so resistance became more common. Acquired changes are not inherited this way."
+     }
+    },
+    "debrief": {
+     "giver": "The fish did the work. You stopped interrupting it long enough to notice.",
+     "crew": "See? Not magic. Just looking properly.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "seed packet"
    }
   },
   {
@@ -3822,7 +5969,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "A new variety of cassava on the farm resists mosaic disease, but nobody knows where the resistance came from.",
     "conflict": "The farm wants to sell the cuttings, the laboratory must prove the trait is inherited, and a buyer demands evidence.",
@@ -3903,6 +6050,119 @@
       "text": "DNA makes genes, meiosis shuffles them, mutation changes them."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. GENE · RUN 20",
+    "name": "Chromosomes and Variation",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R7",
+    "section": "Genetics and Evolution",
+    "stakes": "The farm wants to sell the cuttings, the laboratory must prove the trait is inherited, and a buyer demands evidence.",
+    "objective": "Trace the trait through the parent plants, explain the source of the variation, and show the cross that proves it is genetic.",
+    "reward": {
+     "xp": 50,
+     "item": "hand lens"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Nneka said you were careful. I am checking for myself."
+     },
+     {
+      "who": "nneka",
+      "line": "I've been in this row since six. The plants are tired of my face."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Trace the trait through the parent plants, explain the source of the variation, and show the cross that proves it is genetic."
+     },
+     {
+      "who": "nneka",
+      "line": "See? Not magic. Just looking properly."
+     }
+    ],
+    "decision": {
+     "prompt": "The lab results disagree with what the farm is showing.",
+     "options": [
+      {
+       "id": "sample",
+       "label": "Test a second sample from a different row",
+       "line": "One sample is a story. Let's see if the next one tells the same story.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Yes. Two samples turn a story into evidence."
+       }
+      },
+      {
+       "id": "method",
+       "label": "Read the method again, line by line",
+       "line": "Before we doubt the plant, let's doubt our own method.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "That is not doubt. That is care wearing a lab coat."
+       }
+      },
+      {
+       "id": "notes",
+       "label": "Let Nneka walk you through the field notes",
+       "line": "Nneka, read me what you wrote on Tuesday.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "I wrote it down because somebody said I wouldn't. Listen."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "gene",
+     "name": "Gene",
+     "street": "A gene is the family resemblance that skipped one person and landed on another. It is information passed on without anybody writing it down.",
+     "science": "A gene is a section of DNA that codes for a protein or trait. Alleles are alternative versions of a gene; an organism may be homozygous or heterozygous. In complete dominance, the dominant allele is expressed in the heterozygote. Evolution is a change in allele frequencies in a population over generations, driven by variation, selection, mutation, gene flow and genetic drift.",
+     "apply": {
+      "prompt": "Two parents are both heterozygous for a dominant trait (Tt). What fraction of their children are expected to show the recessive trait?",
+      "options": [
+       "One quarter",
+       "One half",
+       "None"
+      ],
+      "answer": 0,
+      "why": "A Tt × Tt cross gives TT, Tt, Tt and tt. Only tt, one of four outcomes, shows the recessive trait, so the expected fraction is 1/4."
+     },
+     "test": {
+      "prompt": "A population of insects becomes resistant to a pesticide over several generations. Which explanation fits evolution by natural selection?",
+      "options": [
+       "Individual insects decided to become resistant",
+       "Resistant variants survived and reproduced more",
+       "The pesticide taught the insects a new gene"
+      ],
+      "answer": 1,
+      "why": "Variation existed before the pesticide. Resistant individuals survived and passed on their alleles, so resistance became more common. Acquired changes are not inherited this way."
+     }
+    },
+    "debrief": {
+     "giver": "Wash your hands, then tell Nneka before she tells you.",
+     "crew": "Okay, you pass. Small pass. I'm still watching you.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "lab slide"
    }
   },
   {
@@ -4012,7 +6272,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "The farm's pesticide stops working after three seasons, and the farmer doubles the dose without success.",
     "conflict": "The cost rises, the pests return stronger, and the laboratory is asked why the chemical has failed.",
@@ -4093,6 +6353,119 @@
       "text": "Variation plus pressure equals change over generations."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. GENE · RUN 21",
+    "name": "Evolution and Adaptation",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R7",
+    "section": "Genetics and Evolution",
+    "stakes": "The cost rises, the pests return stronger, and the laboratory is asked why the chemical has failed.",
+    "objective": "Explain how resistance evolved in the pest population, show the selection pressure, and plan a rotation that slows it down.",
+    "reward": {
+     "xp": 50,
+     "item": "seed packet"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Come and see. Don't touch yet."
+     },
+     {
+      "who": "nneka",
+      "line": "Put on the boots. The mud has opinions."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Explain how resistance evolved in the pest population, show the selection pressure, and plan a rotation that slows it down."
+     },
+     {
+      "who": "nneka",
+      "line": "Okay, you pass. Small pass. I'm still watching you."
+     }
+    ],
+    "decision": {
+     "prompt": "Something is eating the crop at night.",
+     "options": [
+      {
+       "id": "trap",
+       "label": "Set a trap and wait for it",
+       "line": "We wait tonight. Whatever it is, it has a routine.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Patience is a field method. Few people write that down."
+       }
+      },
+      {
+       "id": "tracks",
+       "label": "Look for tracks and droppings first",
+       "line": "Before the trap, let's see who left their signature.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Small footprints. Very confident footprints."
+       }
+      },
+      {
+       "id": "watch",
+       "label": "Split the night watch with the crew",
+       "line": "We take shifts. Nobody watches alone.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Fine. But if you sleep, I'm drawing on your face."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "gene",
+     "name": "Gene",
+     "street": "A gene is the family resemblance that skipped one person and landed on another. It is information passed on without anybody writing it down.",
+     "science": "A gene is a section of DNA that codes for a protein or trait. Alleles are alternative versions of a gene; an organism may be homozygous or heterozygous. In complete dominance, the dominant allele is expressed in the heterozygote. Evolution is a change in allele frequencies in a population over generations, driven by variation, selection, mutation, gene flow and genetic drift.",
+     "apply": {
+      "prompt": "Two parents are both heterozygous for a dominant trait (Tt). What fraction of their children are expected to show the recessive trait?",
+      "options": [
+       "One quarter",
+       "One half",
+       "None"
+      ],
+      "answer": 0,
+      "why": "A Tt × Tt cross gives TT, Tt, Tt and tt. Only tt, one of four outcomes, shows the recessive trait, so the expected fraction is 1/4."
+     },
+     "test": {
+      "prompt": "A population of insects becomes resistant to a pesticide over several generations. Which explanation fits evolution by natural selection?",
+      "options": [
+       "Individual insects decided to become resistant",
+       "Resistant variants survived and reproduced more",
+       "The pesticide taught the insects a new gene"
+      ],
+      "answer": 1,
+      "why": "Variation existed before the pesticide. Resistant individuals survived and passed on their alleles, so resistance became more common. Acquired changes are not inherited this way."
+     }
+    },
+    "debrief": {
+     "giver": "There. Now the row has a chance.",
+     "crew": "The row looks better already. Don't let it hear you celebrating.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "field notebook"
    }
   },
   {
@@ -4203,7 +6576,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "The farm's fish pond produces less each year although the farmer feeds the fish more.",
     "conflict": "The feed sinks, the water clouds, and the laboratory finds the pond's food chain has collapsed because the plants at the bottom died.",
@@ -4284,6 +6657,119 @@
       "text": "Energy shrinks by about nine tenths at every step."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. WEB · RUN 22",
+    "name": "Ecosystems and Energy Flow",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R8",
+    "section": "Ecology",
+    "stakes": "The feed sinks, the water clouds, and the laboratory finds the pond's food chain has collapsed because the plants at the bottom died.",
+    "objective": "Trace the energy flow through the pond, explain the loss at each level, and restore the producers before adding more feed.",
+    "reward": {
+     "xp": 58,
+     "item": "lab slide"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "The leaf was fine on Tuesday. On Wednesday it had an opinion."
+     },
+     {
+      "who": "nneka",
+      "line": "Dr Ify said wait. I waited ten minutes. That's basically forever."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Trace the energy flow through the pond, explain the loss at each level, and restore the producers before adding more feed."
+     },
+     {
+      "who": "nneka",
+      "line": "The row looks better already. Don't let it hear you celebrating."
+     }
+    ],
+    "decision": {
+     "prompt": "A row of seedlings is wilting and nobody knows why.",
+     "options": [
+      {
+       "id": "leaves",
+       "label": "Check the leaves, then the soil",
+       "line": "Leaves first, then the soil under them. Top to bottom.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Good order. Symptoms above, causes below. Usually."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Dr Ify what she sees",
+       "line": "What am I missing? You looked at it before I did.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "The middle row is fine. That is the clue nobody is looking at."
+       }
+      },
+      {
+       "id": "far",
+       "label": "Send Nneka to the far rows",
+       "line": "Nneka, take the far rows. Compare them with these.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "On it. If I find the problem first, you're buying me a cold one."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "web",
+     "name": "Web",
+     "street": "A web is why you cannot fix one part of a compound and ignore the rest. Pull one thread and something three houses away feels it.",
+     "science": "An ecosystem is a community of organisms interacting with one another and with their physical environment. Energy enters through producers and is lost as heat at each trophic level, so food chains rarely have more than four or five links. Nutrient cycles such as the carbon and nitrogen cycles recycle matter rather than energy.",
+     "apply": {
+      "prompt": "A farmer removes all the snakes from a field. What is the most likely short-term effect?",
+      "options": [
+       "The crops grow faster because there are fewer animals",
+       "Rodent numbers rise because their predator is gone",
+       "The soil gains more nitrogen immediately"
+      ],
+      "answer": 1,
+      "why": "Snakes are predators of rodents. Removing them releases rodent populations from predation, which can damage crops. The effect travels through the food web."
+     },
+     "test": {
+      "prompt": "Why is only about 10% of energy passed from one trophic level to the next?",
+      "options": [
+       "Most energy is lost as heat and used in life processes",
+       "Predators do not eat enough",
+       "Energy is destroyed completely at each level"
+      ],
+      "answer": 0,
+      "why": "Organisms use energy for respiration, movement and maintenance, and much is lost as heat. Energy is not destroyed; it is transferred and dissipated, which limits food chain length."
+     }
+    },
+    "debrief": {
+     "giver": "You looked properly. Most people only glance and then have a theory.",
+     "crew": "You won the bet. I'll pay, but I'm complaining while I pay.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "seed packet"
    }
   },
   {
@@ -4392,7 +6878,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "The farm's poultry house holds twice the birds it was built for, and disease spreads through the flock in days.",
     "conflict": "The farmer blames the feed, the vet blames the crowding, and the laboratory measures the house conditions.",
@@ -4473,6 +6959,119 @@
       "text": "Physical limits and living pressures cap every population."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. WEB · RUN 23",
+    "name": "Ecological Factors and Populations",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R8",
+    "section": "Ecology",
+    "stakes": "The farmer blames the feed, the vet blames the crowding, and the laboratory measures the house conditions.",
+    "objective": "Identify the limiting factors in the house, explain the population crash, and set a stocking density the flock can survive.",
+    "reward": {
+     "xp": 58,
+     "item": "field notebook"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Put the bag down. The water has been waiting longer than you."
+     },
+     {
+      "who": "nneka",
+      "line": "If you guess, I'm telling everybody. Look first."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Identify the limiting factors in the house, explain the population crash, and set a stocking density the flock can survive."
+     },
+     {
+      "who": "nneka",
+      "line": "You won the bet. I'll pay, but I'm complaining while I pay."
+     }
+    ],
+    "decision": {
+     "prompt": "The lab results disagree with what the farm is showing.",
+     "options": [
+      {
+       "id": "sample",
+       "label": "Test a second sample from a different row",
+       "line": "One sample is a story. Let's see if the next one tells the same story.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Yes. Two samples turn a story into evidence."
+       }
+      },
+      {
+       "id": "method",
+       "label": "Read the method again, line by line",
+       "line": "Before we doubt the plant, let's doubt our own method.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "That is not doubt. That is care wearing a lab coat."
+       }
+      },
+      {
+       "id": "notes",
+       "label": "Let Nneka walk you through the field notes",
+       "line": "Nneka, read me what you wrote on Tuesday.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "I wrote it down because somebody said I wouldn't. Listen."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "web",
+     "name": "Web",
+     "street": "A web is why you cannot fix one part of a compound and ignore the rest. Pull one thread and something three houses away feels it.",
+     "science": "An ecosystem is a community of organisms interacting with one another and with their physical environment. Energy enters through producers and is lost as heat at each trophic level, so food chains rarely have more than four or five links. Nutrient cycles such as the carbon and nitrogen cycles recycle matter rather than energy.",
+     "apply": {
+      "prompt": "A farmer removes all the snakes from a field. What is the most likely short-term effect?",
+      "options": [
+       "The crops grow faster because there are fewer animals",
+       "Rodent numbers rise because their predator is gone",
+       "The soil gains more nitrogen immediately"
+      ],
+      "answer": 1,
+      "why": "Snakes are predators of rodents. Removing them releases rodent populations from predation, which can damage crops. The effect travels through the food web."
+     },
+     "test": {
+      "prompt": "Why is only about 10% of energy passed from one trophic level to the next?",
+      "options": [
+       "Most energy is lost as heat and used in life processes",
+       "Predators do not eat enough",
+       "Energy is destroyed completely at each level"
+      ],
+      "answer": 0,
+      "why": "Organisms use energy for respiration, movement and maintenance, and much is lost as heat. Energy is not destroyed; it is transferred and dissipated, which limits food chain length."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the notebook. In two weeks it will be worth more than your memory.",
+     "crew": "Come, let's check the far rows before the light goes.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "lab slide"
    }
   },
   {
@@ -4583,7 +7182,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "The farm burns its crop residues every year, and the soil yields less each season despite added fertiliser.",
     "conflict": "The farmer blames the fertiliser, the seller blames the rain, and the laboratory measures soil carbon and nitrogen.",
@@ -4664,6 +7263,119 @@
       "text": "Energy flows, matter cycles."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. WEB · RUN 24",
+    "name": "Nutrient Cycles",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R8",
+    "section": "Ecology",
+    "stakes": "The farmer blames the fertiliser, the seller blames the rain, and the laboratory measures soil carbon and nitrogen.",
+    "objective": "Trace the carbon and nitrogen cycles on the farm, explain what burning removes, and plan a compost system that returns it.",
+    "reward": {
+     "xp": 58,
+     "item": "hand lens"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Look at this one, then the one beside it. What changed?"
+     },
+     {
+      "who": "nneka",
+      "line": "You dey fear leaf? It's a leaf. Come closer."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Trace the carbon and nitrogen cycles on the farm, explain what burning removes, and plan a compost system that returns it."
+     },
+     {
+      "who": "nneka",
+      "line": "Come, let's check the far rows before the light goes."
+     }
+    ],
+    "decision": {
+     "prompt": "Something is eating the crop at night.",
+     "options": [
+      {
+       "id": "trap",
+       "label": "Set a trap and wait for it",
+       "line": "We wait tonight. Whatever it is, it has a routine.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Patience is a field method. Few people write that down."
+       }
+      },
+      {
+       "id": "tracks",
+       "label": "Look for tracks and droppings first",
+       "line": "Before the trap, let's see who left their signature.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Small footprints. Very confident footprints."
+       }
+      },
+      {
+       "id": "watch",
+       "label": "Split the night watch with the crew",
+       "line": "We take shifts. Nobody watches alone.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Fine. But if you sleep, I'm drawing on your face."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "web",
+     "name": "Web",
+     "street": "A web is why you cannot fix one part of a compound and ignore the rest. Pull one thread and something three houses away feels it.",
+     "science": "An ecosystem is a community of organisms interacting with one another and with their physical environment. Energy enters through producers and is lost as heat at each trophic level, so food chains rarely have more than four or five links. Nutrient cycles such as the carbon and nitrogen cycles recycle matter rather than energy.",
+     "apply": {
+      "prompt": "A farmer removes all the snakes from a field. What is the most likely short-term effect?",
+      "options": [
+       "The crops grow faster because there are fewer animals",
+       "Rodent numbers rise because their predator is gone",
+       "The soil gains more nitrogen immediately"
+      ],
+      "answer": 1,
+      "why": "Snakes are predators of rodents. Removing them releases rodent populations from predation, which can damage crops. The effect travels through the food web."
+     },
+     "test": {
+      "prompt": "Why is only about 10% of energy passed from one trophic level to the next?",
+      "options": [
+       "Most energy is lost as heat and used in life processes",
+       "Predators do not eat enough",
+       "Energy is destroyed completely at each level"
+      ],
+      "answer": 0,
+      "why": "Organisms use energy for respiration, movement and maintenance, and much is lost as heat. Energy is not destroyed; it is transferred and dissipated, which limits food chain length."
+     }
+    },
+    "debrief": {
+     "giver": "The fish did the work. You stopped interrupting it long enough to notice.",
+     "crew": "See? Not magic. Just looking properly.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "field notebook"
    }
   },
   {
@@ -4773,7 +7485,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "A logging company begins clearing the hillside above the farm, and the stream that waters the fields turns brown.",
     "conflict": "The farm's yield falls, the company claims no connection, and the laboratory records the sediment in the water.",
@@ -4854,6 +7566,119 @@
       "text": "Protect the habitat and the species follow."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. WEB · RUN 25",
+    "name": "Conservation and Human Impact",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R8",
+    "section": "Ecology",
+    "stakes": "The farm's yield falls, the company claims no connection, and the laboratory records the sediment in the water.",
+    "objective": "Measure the erosion and stream damage, link it to the clearing, and propose a conservation plan the community can enforce.",
+    "reward": {
+     "xp": 58,
+     "item": "seed packet"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Nneka said you were careful. I am checking for myself."
+     },
+     {
+      "who": "nneka",
+      "line": "I've been in this row since six. The plants are tired of my face."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Measure the erosion and stream damage, link it to the clearing, and propose a conservation plan the community can enforce."
+     },
+     {
+      "who": "nneka",
+      "line": "See? Not magic. Just looking properly."
+     }
+    ],
+    "decision": {
+     "prompt": "A row of seedlings is wilting and nobody knows why.",
+     "options": [
+      {
+       "id": "leaves",
+       "label": "Check the leaves, then the soil",
+       "line": "Leaves first, then the soil under them. Top to bottom.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Good order. Symptoms above, causes below. Usually."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Dr Ify what she sees",
+       "line": "What am I missing? You looked at it before I did.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "The middle row is fine. That is the clue nobody is looking at."
+       }
+      },
+      {
+       "id": "far",
+       "label": "Send Nneka to the far rows",
+       "line": "Nneka, take the far rows. Compare them with these.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "On it. If I find the problem first, you're buying me a cold one."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "web",
+     "name": "Web",
+     "street": "A web is why you cannot fix one part of a compound and ignore the rest. Pull one thread and something three houses away feels it.",
+     "science": "An ecosystem is a community of organisms interacting with one another and with their physical environment. Energy enters through producers and is lost as heat at each trophic level, so food chains rarely have more than four or five links. Nutrient cycles such as the carbon and nitrogen cycles recycle matter rather than energy.",
+     "apply": {
+      "prompt": "A farmer removes all the snakes from a field. What is the most likely short-term effect?",
+      "options": [
+       "The crops grow faster because there are fewer animals",
+       "Rodent numbers rise because their predator is gone",
+       "The soil gains more nitrogen immediately"
+      ],
+      "answer": 1,
+      "why": "Snakes are predators of rodents. Removing them releases rodent populations from predation, which can damage crops. The effect travels through the food web."
+     },
+     "test": {
+      "prompt": "Why is only about 10% of energy passed from one trophic level to the next?",
+      "options": [
+       "Most energy is lost as heat and used in life processes",
+       "Predators do not eat enough",
+       "Energy is destroyed completely at each level"
+      ],
+      "answer": 0,
+      "why": "Organisms use energy for respiration, movement and maintenance, and much is lost as heat. Energy is not destroyed; it is transferred and dissipated, which limits food chain length."
+     }
+    },
+    "debrief": {
+     "giver": "Wash your hands, then tell Nneka before she tells you.",
+     "crew": "Okay, you pass. Small pass. I'm still watching you.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "hand lens"
    }
   },
   {
@@ -4963,7 +7788,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "Half the farm's workers fall ill with diarrhoea in the same week, and the farmer suspects the food.",
     "conflict": "The cook is blamed, the kitchen is closed, and the illness continues because the water source is the real route.",
@@ -5044,6 +7869,119 @@
       "text": "Find the route, then block it."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. GERM · RUN 26",
+    "name": "Microorganisms and Disease",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R9",
+    "section": "Health and Microbiology",
+    "stakes": "The cook is blamed, the kitchen is closed, and the illness continues because the water source is the real route.",
+    "objective": "Test the water and food, identify the transmission route, and set the treatment that stops the outbreak.",
+    "reward": {
+     "xp": 66,
+     "item": "lab slide"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Come and see. Don't touch yet."
+     },
+     {
+      "who": "nneka",
+      "line": "Put on the boots. The mud has opinions."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Test the water and food, identify the transmission route, and set the treatment that stops the outbreak."
+     },
+     {
+      "who": "nneka",
+      "line": "Okay, you pass. Small pass. I'm still watching you."
+     }
+    ],
+    "decision": {
+     "prompt": "The lab results disagree with what the farm is showing.",
+     "options": [
+      {
+       "id": "sample",
+       "label": "Test a second sample from a different row",
+       "line": "One sample is a story. Let's see if the next one tells the same story.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Yes. Two samples turn a story into evidence."
+       }
+      },
+      {
+       "id": "method",
+       "label": "Read the method again, line by line",
+       "line": "Before we doubt the plant, let's doubt our own method.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "That is not doubt. That is care wearing a lab coat."
+       }
+      },
+      {
+       "id": "notes",
+       "label": "Let Nneka walk you through the field notes",
+       "line": "Nneka, read me what you wrote on Tuesday.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "I wrote it down because somebody said I wouldn't. Listen."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "defence",
+     "name": "Defence",
+     "street": "Defence is not only walls. It is the gate man who remembers faces, the neighbour who raises an alarm, and the record book that makes the next attack easier to stop.",
+     "science": "The immune system defends against pathogens using physical barriers, innate responses such as inflammation and phagocytosis, and adaptive responses involving B cells, T cells and antibodies. Vaccination exposes the body to a harmless antigen so memory cells form before the real infection. Not all microorganisms are harmful; many are used in food production, medicine and waste treatment.",
+     "apply": {
+      "prompt": "A vaccine contains a weakened or inactivated pathogen. Why does it not usually cause the disease?",
+      "options": [
+       "It contains no antigens at all",
+       "It cannot reproduce enough to cause illness but still triggers an immune response",
+       "It destroys all bacteria in the body immediately"
+      ],
+      "answer": 1,
+      "why": "The antigen is present enough to stimulate an immune response and memory cells, but the pathogen is weakened or killed so it cannot establish the disease. That is the principle of vaccination."
+     },
+     "test": {
+      "prompt": "Which is a useful role of microorganisms?",
+      "options": [
+       "Producing antibiotics and fermenting food",
+       "Causing every known disease",
+       "Preventing all genetic variation"
+      ],
+      "answer": 0,
+      "why": "Microorganisms are used to make antibiotics, yoghurt, bread, ethanol and more. Only some are pathogens, which is why the useful roles matter."
+     }
+    },
+    "debrief": {
+     "giver": "There. Now the row has a chance.",
+     "crew": "The row looks better already. Don't let it hear you celebrating.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "lab slide"
    }
   },
   {
@@ -5154,7 +8092,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "A measles outbreak reaches the farm, and the parents are divided over whether to vaccinate their children.",
     "conflict": "Rumours spread faster than the clinic can answer them, and two children become seriously ill.",
@@ -5235,6 +8173,119 @@
       "text": "Antigen in, antibody made, memory kept."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. GERM · RUN 27",
+    "name": "Immunity and Vaccination",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R9",
+    "section": "Health and Microbiology",
+    "stakes": "Rumours spread faster than the clinic can answer them, and two children become seriously ill.",
+    "objective": "Explain how the vaccine works, answer the specific fears with evidence, and organise a clinic day before the outbreak widens.",
+    "reward": {
+     "xp": 66,
+     "item": "field notebook"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "The leaf was fine on Tuesday. On Wednesday it had an opinion."
+     },
+     {
+      "who": "nneka",
+      "line": "Dr Ify said wait. I waited ten minutes. That's basically forever."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Explain how the vaccine works, answer the specific fears with evidence, and organise a clinic day before the outbreak widens."
+     },
+     {
+      "who": "nneka",
+      "line": "The row looks better already. Don't let it hear you celebrating."
+     }
+    ],
+    "decision": {
+     "prompt": "Something is eating the crop at night.",
+     "options": [
+      {
+       "id": "trap",
+       "label": "Set a trap and wait for it",
+       "line": "We wait tonight. Whatever it is, it has a routine.",
+       "effect": {
+        "xp": 18,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Patience is a field method. Few people write that down."
+       }
+      },
+      {
+       "id": "tracks",
+       "label": "Look for tracks and droppings first",
+       "line": "Before the trap, let's see who left their signature.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Small footprints. Very confident footprints."
+       }
+      },
+      {
+       "id": "watch",
+       "label": "Split the night watch with the crew",
+       "line": "We take shifts. Nobody watches alone.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 2
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "Fine. But if you sleep, I'm drawing on your face."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "defence",
+     "name": "Defence",
+     "street": "Defence is not only walls. It is the gate man who remembers faces, the neighbour who raises an alarm, and the record book that makes the next attack easier to stop.",
+     "science": "The immune system defends against pathogens using physical barriers, innate responses such as inflammation and phagocytosis, and adaptive responses involving B cells, T cells and antibodies. Vaccination exposes the body to a harmless antigen so memory cells form before the real infection. Not all microorganisms are harmful; many are used in food production, medicine and waste treatment.",
+     "apply": {
+      "prompt": "A vaccine contains a weakened or inactivated pathogen. Why does it not usually cause the disease?",
+      "options": [
+       "It contains no antigens at all",
+       "It cannot reproduce enough to cause illness but still triggers an immune response",
+       "It destroys all bacteria in the body immediately"
+      ],
+      "answer": 1,
+      "why": "The antigen is present enough to stimulate an immune response and memory cells, but the pathogen is weakened or killed so it cannot establish the disease. That is the principle of vaccination."
+     },
+     "test": {
+      "prompt": "Which is a useful role of microorganisms?",
+      "options": [
+       "Producing antibiotics and fermenting food",
+       "Causing every known disease",
+       "Preventing all genetic variation"
+      ],
+      "answer": 0,
+      "why": "Microorganisms are used to make antibiotics, yoghurt, bread, ethanol and more. Only some are pathogens, which is why the useful roles matter."
+     }
+    },
+    "debrief": {
+     "giver": "You looked properly. Most people only glance and then have a theory.",
+     "crew": "You won the bet. I'll pay, but I'm complaining while I pay.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "field notebook"
    }
   },
   {
@@ -5344,7 +8395,7 @@
     }
    ],
    "episode": {
-    "world": "Aminu's farm and the teaching laboratory at Gboko",
+    "world": "the creek plots and the teaching clinic at Ẹgàn Creek",
     "mentor": "Dr Ify Okonkwo, the plant pathologist who runs the laboratory",
     "hook": "The farm's new yoghurt venture fails because the milk sours unpredictably and customers return it.",
     "conflict": "The farmer blames the milk, the supplier blames the weather, and the laboratory finds the cultures are contaminated.",
@@ -5425,7 +8476,144 @@
       "text": "Microbes do chemistry; control the culture to control the product."
      }
     ]
+   },
+   "subject": "biology",
+   "mission": {
+    "codename": "OP. GERM · RUN 28",
+    "name": "Microorganisms in Industry",
+    "district": "biology",
+    "giver": "dr_ify",
+    "crew": "nneka",
+    "rank": "R9",
+    "section": "Health and Microbiology",
+    "stakes": "The farmer blames the milk, the supplier blames the weather, and the laboratory finds the cultures are contaminated.",
+    "objective": "Explain the fermentation the product needs, identify the contamination, and set a clean culture routine the farm can follow.",
+    "reward": {
+     "xp": 66,
+     "item": "hand lens"
+    },
+    "dialogue": [
+     {
+      "who": "dr_ify",
+      "line": "Put the bag down. The water has been waiting longer than you."
+     },
+     {
+      "who": "nneka",
+      "line": "If you guess, I'm telling everybody. Look first."
+     },
+     {
+      "who": "dr_ify",
+      "line": "Tonight's job: Explain the fermentation the product needs, identify the contamination, and set a clean culture routine the farm can follow."
+     },
+     {
+      "who": "nneka",
+      "line": "You won the bet. I'll pay, but I'm complaining while I pay."
+     }
+    ],
+    "decision": {
+     "prompt": "A row of seedlings is wilting and nobody knows why.",
+     "options": [
+      {
+       "id": "leaves",
+       "label": "Check the leaves, then the soil",
+       "line": "Leaves first, then the soil under them. Top to bottom.",
+       "effect": {
+        "xp": 15,
+        "focus": 0,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "Good order. Symptoms above, causes below. Usually."
+       }
+      },
+      {
+       "id": "ask",
+       "label": "Ask Dr Ify what she sees",
+       "line": "What am I missing? You looked at it before I did.",
+       "effect": {
+        "xp": 0,
+        "focus": 1,
+        "bond": 0
+       },
+       "reply": {
+        "who": "dr_ify",
+        "line": "The middle row is fine. That is the clue nobody is looking at."
+       }
+      },
+      {
+       "id": "far",
+       "label": "Send Nneka to the far rows",
+       "line": "Nneka, take the far rows. Compare them with these.",
+       "effect": {
+        "xp": 0,
+        "focus": 0,
+        "bond": 1
+       },
+       "reply": {
+        "who": "nneka",
+        "line": "On it. If I find the problem first, you're buying me a cold one."
+       }
+      }
+     ]
+    },
+    "metaphor": {
+     "id": "defence",
+     "name": "Defence",
+     "street": "Defence is not only walls. It is the gate man who remembers faces, the neighbour who raises an alarm, and the record book that makes the next attack easier to stop.",
+     "science": "The immune system defends against pathogens using physical barriers, innate responses such as inflammation and phagocytosis, and adaptive responses involving B cells, T cells and antibodies. Vaccination exposes the body to a harmless antigen so memory cells form before the real infection. Not all microorganisms are harmful; many are used in food production, medicine and waste treatment.",
+     "apply": {
+      "prompt": "A vaccine contains a weakened or inactivated pathogen. Why does it not usually cause the disease?",
+      "options": [
+       "It contains no antigens at all",
+       "It cannot reproduce enough to cause illness but still triggers an immune response",
+       "It destroys all bacteria in the body immediately"
+      ],
+      "answer": 1,
+      "why": "The antigen is present enough to stimulate an immune response and memory cells, but the pathogen is weakened or killed so it cannot establish the disease. That is the principle of vaccination."
+     },
+     "test": {
+      "prompt": "Which is a useful role of microorganisms?",
+      "options": [
+       "Producing antibiotics and fermenting food",
+       "Causing every known disease",
+       "Preventing all genetic variation"
+      ],
+      "answer": 0,
+      "why": "Microorganisms are used to make antibiotics, yoghurt, bread, ethanol and more. Only some are pathogens, which is why the useful roles matter."
+     }
+    },
+    "debrief": {
+     "giver": "Keep the notebook. In two weeks it will be worth more than your memory.",
+     "crew": "Come, let's check the far rows before the light goes.",
+     "next": "The board has another run on it. The night is not finished."
+    },
+    "item": "hand lens"
    }
   }
- ]
+ ],
+ "district": {
+  "id": "biology",
+  "name": "Ḳgàn Creek",
+  "short": "Ḳgàn Creek",
+  "codename": "THE CREEK CLINIC",
+  "x": 0.66,
+  "y": 0.76,
+  "accent": "mint",
+  "art": "farm",
+  "mentor": "dr_ify",
+  "crew": "nneka",
+  "blurb": "Stilt houses, a mangrove boardwalk and floating farm plots where the river slows into the lagoon. The creek clinic treats people in the morning and whatever the water is doing in the afternoon.",
+  "stakes": "The fish are dying upstream of the drinking point, and nobody has told the fishermen why.",
+  "item": "seed packet",
+  "landmarks": [
+   "the boardwalk",
+   "the floating plots",
+   "the creek clinic",
+   "the fish-smoking sheds"
+  ],
+  "conflict": "A kill upstream has emptied the nets for three days. The clinic has cases and no cause; the works upstream has a discharge pipe and no comment.",
+  "link": "The delta. Everything the ridge and the works put into the Ọ̀pṣ́ arrives here first.",
+  "sound": "mangrove roots knocking, a boat paddle, the clinic generator"
+ }
 }

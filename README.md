@@ -2,11 +2,20 @@
 
 **NOTHING LEARNED DISAPPEARS.**
 
-PALIM is a native Android learning campaign for the WAEC 2026/2027 syllabus. It is built with
-Godot 4.7.2 (Compatibility renderer, typed GDScript) and ships its content as data, not code.
+PALIM is a native Android RPG for the WAEC 2026/2027 syllabus. You ride the **Nightline**, a bus
+route through five Nigerian districts, and every syllabus topic is a mission with a place, a
+cast, a problem and a consequence. It is built with Godot 4.7.2 (Compatibility renderer, typed
+GDScript) and ships its content as data, not code.
 
-Five subjects. Every syllabus topic gets its own authored episode. Every episode ends with a
-retrieval record and a scheduled recall, so the work you did in October is still there in March.
+Five districts: Ìjà-Ilé (Mathematics), Ìwé Lane (English), Ìnà Ridge (Physics), Ọ̀gàn Creek
+(Biology) and Sábà Works (Chemistry). A visible player character, a discoverable route map,
+mission boards, crew bonds, skills, fits and recall all sit on the same saved profile. Every
+mission ends with a retrieval record and a scheduled recall, so the work you did in October is
+still there in March.
+
+The tone and the teaching method are documented: [docs/VOICE.md](docs/VOICE.md) for the cast,
+dialogue and slang rules, and [docs/CONTENT_STYLE.md](docs/CONTENT_STYLE.md) for missions,
+decisions and the five-step metaphor contract.
 
 | Subject | Role | Topics |
 | --- | --- | --- |
@@ -19,24 +28,34 @@ retrieval record and a scheduled recall, so the work you did in October is still
 
 ## What an episode contains
 
-Each of the 157 topics is a twelve-beat episode, authored in `content_src/` and validated before it
-can load in the app:
+Each of the 157 topics is a fifteen-beat mission, authored in `content_src/` and validated before
+it can load in the app:
 
-1. **Story cold open** — a named character, a real problem, no exposition dump.
-2. **Conflict** — what goes wrong if the idea is missing.
-3. **Mission** — the question the episode will answer.
-4. **Concept** — the explanation written for that topic, plus its formula.
-5. **Diagram** — one of sixteen procedural diagram kinds, drawn from data (no stock art).
-6. **Field example** — the idea applied once, concretely.
-7. **Worked example** — exam-style solution revealed step by step.
-8. **Guided practice** — typed answer with a hint and answer matching.
-9. **Recall rush** — a timed four-pair matching game.
-10. **Retrieval and exam questions** — three to four questions with explanations and marks.
-11. **Story conclusion** — the loop closes in the same world it opened in.
-12. **Recall record** — mastery is recorded and the next recall is scheduled.
+1. **Brief** — codename, title, stakes, objective, giver, crew and reward.
+2. **Cold open** — a specific place, a problem already in motion, three to six dialogue lines.
+3. **Decision** — three defensible options with XP, focus or bond consequences.
+4. **Intel** — the accurate explanation, key ideas and formula the exam will use.
+5. **Metaphor** — the street image, the concept name and the real definition.
+6. **Apply** — use the concept inside the mission's situation.
+7. **Test** — a new case that cannot be answered by repeating the definition.
+8. **Diagram** — one of sixteen procedural diagram kinds, drawn from data (no stock art).
+9. **Field example** — the idea applied once, concretely.
+10. **Worked example** — exam-style solution revealed step by step.
+11. **Guided practice** — typed answer with a hint and answer matching.
+12. **Recall rush** — a timed four-pair matching game.
+13. **Exam** — three to four explained questions with marks, recorded against the topic.
+14. **Debrief** — the choice returns, the cast reacts, mastery and reward show.
+15. **Recall record** — mastery is recorded and the next recall is scheduled.
 
 ## Features
 
+- **The Nightline** — a home hub with the recommended run, a tappable district map, side jobs and
+  the crew, plus a full route screen and per-district mission boards.
+- **A visible player** — procedural portrait, five accents, five fits, a room and a profile.
+- **Character-driven missions** — ten recurring characters with separate voices, decisions that
+  change the debrief, crew bond, items and skills.
+- **Metaphor-first teaching** — 46 street-to-science devices across the five subjects, each with
+  an apply step and a transfer test. Slang never replaces the definition.
 - **Campaign map** per subject, section by section, with mastery per topic.
 - **Mastery tracking** — episode accuracy and recall strength combine into a 0–100 mastery value;
   a topic is marked mastered at 80.
@@ -69,9 +88,10 @@ to turn on real rooms.
 godot --headless --path . res://tests/test_main.tscn
 ```
 
-The suite checks content completeness (12 beats, valid answers, 4 pairs, 3+ worked steps), progress
-and recall scheduling, the quiz and recall-rush widgets, all six screens, both transports, and the
-share caption. It exits non-zero on any failure and the CI job fails with it.
+The suite checks content completeness (15-beat missions, valid answers, 4 pairs, 3+ worked steps),
+the world layer, progress and recall scheduling, the quiz and recall-rush widgets, every screen,
+both transports, and the share caption. It currently reports **83 passed, 0 failed** and exits
+non-zero on any failure.
 
 ## Build the APK
 
@@ -92,11 +112,13 @@ exports, verifies the signature and uploads the APK as an artifact.
 
 ```
 content_src/        authored syllabus content (Python DSL, one file per subject)
-tools/              build_content.py, validate_content.py, make_icons.py, ci_configure_godot.py
-data/               generated shipping content (curriculum.json, subjects/*.json, badges.json)
+content_src/world.py  districts, characters, decisions, metaphors, mission generation
+tools/              build_content.py, validate_content.py, serve_web.py, make_icons.py
+data/               generated content (curriculum.json, world.json, subjects/*.json, badges.json)
 scripts/autoload/   Content, Progress, Net
 scripts/net/        PalimTransport, SupabaseTransport, OfflineTransport
-scripts/ui/         theme kit, screen base, main shell, screens/
+scripts/ui/         theme kit, screen base, main shell, avatar/backdrop/district art, route map
+scripts/ui/screens/ home, map, subject board, 15-beat mission, crew, recall, profile, room
 scripts/game/       diagram, quiz, recall rush
 scripts/services/   share card renderer
 supabase/           SQL migrations: schema, RLS, RPCs, Realtime policies
@@ -108,20 +130,28 @@ docs/               architecture, content, multiplayer, privacy, build, syllabus
 
 What has actually been run on this codebase:
 
-- `tools/build_content.py` and `tools/validate_content.py` pass for all 157 topics.
+- `tools/build_content.py` and `tools/validate_content.py` pass: 5 subjects, 157 topics, 471 quiz
+  items, 5 districts, 10 characters and 46 metaphors.
 - `godot --headless --import` completes without script errors.
-- The headless suite reports **50 passed, 0 failed**.
-- A debug APK exports, is signed with the Android debug key, and contains all five subject packs,
-  the curriculum, badges and fonts (`ng.palim.campaign`, `minSdkVersion 24`).
+- The headless suite reports **83 passed, 0 failed**.
+- The Web export loads in the cloud browser at a 430 x 932 phone viewport. The home hub, mission
+  brief, cold open and dialogue, decision with consequences, intel, metaphor, apply feedback and
+  the `Number Bases` mission flow were visually inspected.
+- A debug APK previously exported, was signed with the Android debug key, and contains all five
+  subject packs, the curriculum, badges and fonts (`ng.palim.campaign`, `minSdkVersion 24`).
 
 What has **not** been verified, and is not claimed:
 
-- The app has not been run on a physical device or emulator, and no screen has been visually
-  inspected. Layout, touch targets and font rendering are unverified.
+- No physical device or emulator run. Touch behaviour on Android, system back, the share sheet and
+  the Android soft keyboard are unverified.
+- The full 15-beat mission has not been played to the exam and debrief in the browser; the timed
+  rush and the final recall record were exercised by the headless suite, not visually.
+- The map, crew, recall, profile and room screens have not all been visually reviewed.
+- Every district and every one of the 157 missions has not been read end to end; the content
+  validator and the generated mission data are the coverage gate.
 - The Supabase migrations have not been applied to a hosted project, because no project URL or
   keys were provided. Multiplayer has only been exercised through `OfflineTransport` in tests.
-- `.github/workflows/android.yml` has not executed yet; it is written and committed, but no CI run
-  has happened.
+- `.github/workflows/android.yml` has not executed; no CI run has happened.
 
 ## Licence and content
 

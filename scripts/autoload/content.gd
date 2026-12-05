@@ -3,9 +3,11 @@ extends Node
 ## Stable IDs are the join key between curriculum, story, progress and multiplayer.
 
 const CURRICULUM_PATH: String = "res://data/curriculum.json"
+const WORLD_PATH: String = "res://data/world.json"
 const SUBJECT_DIR: String = "res://data/subjects"
 
 var curriculum: Dictionary = {}
+var world: Dictionary = {}
 var subjects: Array[Dictionary] = []
 var topics: Dictionary = {}          ## topic_id -> topic dictionary (with "episode")
 var load_errors: Array[String] = []
@@ -17,6 +19,7 @@ func _ready() -> void:
 
 func reload() -> void:
 	curriculum = _read_json(CURRICULUM_PATH)
+	world = _read_json(WORLD_PATH)
 	subjects.clear()
 	topics.clear()
 	load_errors.clear()
@@ -24,6 +27,10 @@ func reload() -> void:
 	if curriculum.is_empty():
 		load_errors.append("Could not read " + CURRICULUM_PATH)
 		return
+	if world.is_empty():
+		load_errors.append("Could not read " + WORLD_PATH)
+	if world.get("districts", []).size() != 5:
+		load_errors.append("World layer does not contain five districts")
 
 	for raw_subject in curriculum.get("subjects", []):
 		var meta: Dictionary = raw_subject
@@ -84,6 +91,49 @@ func has_topic(topic_id: String) -> bool:
 func episode(topic_id: String) -> Dictionary:
 	var t: Dictionary = topic(topic_id)
 	return t.get("episode", {})
+
+
+func mission(topic_id: String) -> Dictionary:
+	var t: Dictionary = topic(topic_id)
+	return t.get("mission", {})
+
+
+func districts() -> Array[Dictionary]:
+	var out: Array[Dictionary] = []
+	for raw in world.get("districts", []):
+		out.append(raw)
+	return out
+
+
+func district(district_id: String) -> Dictionary:
+	for d in districts():
+		if str(d.get("id", "")) == district_id:
+			return d
+	return {}
+
+
+func characters() -> Dictionary:
+	return world.get("characters", {})
+
+
+func character(character_id: String) -> Dictionary:
+	return characters().get(character_id, {})
+
+
+func metaphor(metaphor_id: String) -> Dictionary:
+	return world.get("metaphors", {}).get(metaphor_id, {})
+
+
+func looks() -> Dictionary:
+	return world.get("looks", {})
+
+
+func skills() -> Array:
+	return world.get("skills", [])
+
+
+func city() -> Dictionary:
+	return world.get("city", {})
 
 
 func topics_for(subject_id: String) -> Array[Dictionary]:
