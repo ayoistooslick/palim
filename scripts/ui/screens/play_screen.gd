@@ -36,7 +36,7 @@ func build() -> void:
 		app.call("set_immersive", true)
 
 	_viewport = SubViewport.new()
-	_viewport.size = Vector2i(480, 854)
+	_viewport.size = Vector2i(1280, 720)
 	_viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
 	_viewport.handle_input_locally = false
 	_viewport.msaa_2d = Viewport.MSAA_DISABLED

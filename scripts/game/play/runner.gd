@@ -46,6 +46,10 @@ func _ready() -> void:
 	z_index = 5
 	collision_layer = 2
 	collision_mask = 1
+	floor_max_angle = deg_to_rad(52.0)
+	floor_snap_length = 12.0
+	floor_stop_on_slope = false
+	floor_constant_speed = true
 	var shape := CollisionShape2D.new()
 	var capsule := CapsuleShape2D.new()
 	capsule.radius = 13.0

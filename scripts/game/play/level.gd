@@ -344,12 +344,12 @@ func _build_runner() -> void:
 
 	camera = Camera2D.new()
 	camera.position_smoothing_enabled = true
-	camera.position_smoothing_speed = 6.0
+	camera.position_smoothing_speed = 8.0
 	camera.limit_left = 0
 	camera.limit_top = 0
 	camera.limit_right = int(world_size.x)
 	camera.limit_bottom = int(world_size.y)
-	camera.position = runner.position + Vector2(0, -90)
+	camera.position = runner.position + Vector2(0, -120)
 	add_child(camera)
 	camera.make_current()
 
@@ -388,10 +388,11 @@ func _process(delta: float) -> void:
 	_elapsed += delta
 	if runner == null or camera == null:
 		return
-	var target: Vector2 = runner.global_position + Vector2(runner.facing * 40.0, -110.0)
-	target.x = clampf(target.x, 0.0, world_size.x)
-	target.y = clampf(target.y, 0.0, world_size.y)
-	camera.global_position = camera.global_position.lerp(target, clampf(delta * 5.2, 0.0, 1.0))
+	var look_ahead: float = runner.facing * clampf(absf(runner.velocity.x) * 0.18, 20.0, 140.0)
+	var target: Vector2 = runner.global_position + Vector2(look_ahead, -130.0)
+	target.x = clampf(target.x, 120.0, world_size.x - 120.0)
+	target.y = clampf(target.y, 120.0, world_size.y - 120.0)
+	camera.global_position = camera.global_position.lerp(target, clampf(delta * 6.4, 0.0, 1.0))
 	if runner.global_position.y > world_size.y + 120.0:
 		_respawn()
 
