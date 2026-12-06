@@ -2,7 +2,8 @@
 
 **NOTHING LEARNED DISAPPEARS.**
 
-PALIM is a native Android RPG for the WAEC 2026/2027 syllabus. You ride the **Nightline**, a bus
+PALIM is a native Android game for the WAEC 2026/2027 syllabus: a landscape 2D platformer
+wrapped in the campaign, curriculum and progress systems described below. You ride the **Nightline**, a bus
 route through five Nigerian districts, and every syllabus topic is a mission with a place, a
 cast, a problem and a consequence. It is built with Godot 4.7.2 (Compatibility renderer, typed
 GDScript) and ships its content as data, not code.
@@ -12,6 +13,28 @@ Five districts: Ìjà-Ilé (Mathematics), Ìwé Lane (English), Ìnà Ridge (Phy
 mission boards, crew bonds, skills, fits and recall all sit on the same saved profile. Every
 mission ends with a retrieval record and a scheduled recall, so the work you did in October is
 still there in March.
+
+## The game
+
+The app opens on the PALIM title screen and **PLAY** drops you into a full landscape 2D platform
+level: momentum run-and-jump movement, enemies, moving platforms, spikes, a checkpoint and
+parallax scenery, where WAEC terminals physically block the route until you answer a real
+exam-bank question. The terminal shows the topic's field note first, then the question; a correct
+answer opens the gate and records mastery, a wrong one explains the method and lets you retry.
+
+* Level 1 — *The Board That Lied* (Ọjà-Ìlé, Mathematics, number bases), two gates, 150 s par.
+* Level 2 — *The Fan That Would Not Fit* (Ìnà Ridge, Physics, measurement), its own authored route.
+* Every district episode launched from the hub now routes into the level for its topic.
+
+```bash
+godot --path .                                                       # play
+godot --headless --path . res://tests/game_smoke.tscn                # 34 gameplay checks
+godot --headless --path . res://tests/test_main.tscn                 # 98 app/curriculum checks
+```
+
+Android: `dist/palim-debug.apk` — landscape-locked, `ng.palim.campaign`, minSdk 24.
+Engine choice, level-authoring legend, controls, art attribution and an honest verification
+report (what was and was not tested) live in [docs/PLATFORMER.md](docs/PLATFORMER.md).
 
 The tone and the teaching method are documented: [docs/VOICE.md](docs/VOICE.md) for the cast,
 dialogue and slang rules, and [docs/CONTENT_STYLE.md](docs/CONTENT_STYLE.md) for missions,

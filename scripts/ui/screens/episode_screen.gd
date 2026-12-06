@@ -4,7 +4,6 @@ extends PalimScreen
 ## recall rush, exam, debrief and the recall record.
 
 const ShareScreen := preload("res://scripts/ui/screens/share_screen.gd")
-const PlayScreen := preload("res://scripts/ui/screens/play_screen.gd")
 
 const BEATS: Array[String] = [
 	"brief", "scene", "decision", "intel", "metaphor", "apply", "test",
@@ -228,9 +227,9 @@ func _beat_brief() -> void:
 
 
 func _enter_district() -> void:
-	var screen: PalimScreen = PlayScreen.new()
-	screen.topic_id = topic_id
-	go(screen)
+	# The episode briefing drops the learner straight into the playable level.
+	PalimGameLevel.requested_level = str(PalimLevels.for_topic(topic_id).get("id", PalimLevels.LEVELS[0]["id"]))
+	get_tree().change_scene_to_file("res://scenes/game/level.tscn")
 
 
 # --------------------------------------------------------------------------

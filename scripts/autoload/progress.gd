@@ -724,3 +724,79 @@ func recap_line() -> String:
 	return "%d episodes \u00b7 %d day streak \u00b7 %d%% average mastery" % [
 		completed_episodes(), streak_days(), retention()
 	]
+
+
+# --------------------------------------------------------------------------
+# Platformer runs
+# --------------------------------------------------------------------------
+
+## A knowledge gate answered inside a route. It writes the same durable topic
+## state an episode writes, so mastery keeps one meaning across the product.
+func record_gate(topic_id: String, correct: int, total: int, gate_marks: int = 0) -> Dictionary:
+	if topic_id.is_empty() or not Content.has_topic(topic_id):
+		return {"mastery": 0, "xp": 0}
+	var accuracy: float = 0.0 if total <= 0 else clampf(float(correct) / float(total), 0.0, 1.0)
+	var state: Dictionary = topic_state(topic_id)
+	var before: int = int(state.get("mastery", 0))
+	var performance: float = 38.0 + 46.0 * accuracy
+	var after: int = clampi(int(round(float(before) * 0.4 + performance * 0.6)), 0, 100)
+	if after < before:
+		# A correct answer never lowers mastery; a wrong one can only soften it.
+		after = before if accuracy >= 1.0 else maxi(before - 4, 0)
+	state["mastery"] = after
+	state["attempts"] = int(state.get("attempts", 0)) + 1
+	state["seen"] = true
+	state["last_seen"] = today()
+	state["gates"] = int(state.get("gates", 0)) + 1
+	profile["topics"][topic_id] = state
+	var xp_gain: int = 8 + gate_marks * 6 + int(round(accuracy * 12.0))
+	profile["xp"] = xp() + xp_gain
+	_touch_streak()
+	_roll_daily()
+	save()
+	changed.emit()
+	return {"mastery": after, "xp": xp_gain, "before": before}
+
+
+## A finished platformer route: best time, best haul and the clear itself.
+func record_level(level_id: String, summary: Dictionary) -> Dictionary:
+	if level_id.is_empty():
+		return {"mastery": 0, "xp": 0}
+	var levels: Dictionary = profile.get("levels", {})
+	var previous: Dictionary = levels.get(level_id, {})
+	var time: float = float(summary.get("seconds", 0.0))
+	var best_time: float = float(previous.get("best_time", 0.0))
+	if time > 0.0 and (best_time <= 0.0 or time < best_time):
+		best_time = time
+	levels[level_id] = {
+		"runs": int(previous.get("runs", 0)) + 1,
+		"best_time": best_time,
+		"best_coins": maxi(int(previous.get("best_coins", 0)), int(summary.get("coins", 0))),
+		"best_shards": maxi(int(previous.get("best_shards", 0)), int(summary.get("shards", 0))),
+		"gates": int(summary.get("gates", 0)),
+		"cleared": true,
+		"last_run": today(),
+	}
+	profile["levels"] = levels
+	var xp_gain: int = 40 + int(summary.get("shards", 0)) * 6 + int(summary.get("marks", 0)) * 4
+	if bool(summary.get("under_par", false)):
+		xp_gain += 25
+	profile["xp"] = xp() + xp_gain
+	_touch_streak()
+	_roll_daily()
+	save()
+	changed.emit()
+	var topic_id: String = str(summary.get("topic", ""))
+	return {"mastery": mastery(topic_id) if not topic_id.is_empty() else 0, "xp": xp_gain}
+
+
+func level_record(level_id: String) -> Dictionary:
+	return profile.get("levels", {}).get(level_id, {})
+
+
+func levels_cleared() -> int:
+	var count: int = 0
+	for record in profile.get("levels", {}).values():
+		if bool(record.get("cleared", false)):
+			count += 1
+	return count

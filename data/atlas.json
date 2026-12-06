@@ -1,0 +1,2608 @@
+{
+"backgrounds": {
+"background_clouds": [
+256,
+512,
+256,
+256
+],
+"background_color_desert": [
+768,
+0,
+256,
+256
+],
+"background_color_hills": [
+512,
+768,
+256,
+256
+],
+"background_color_mushrooms": [
+512,
+512,
+256,
+256
+],
+"background_color_trees": [
+512,
+256,
+256,
+256
+],
+"background_fade_desert": [
+512,
+0,
+256,
+256
+],
+"background_fade_hills": [
+256,
+768,
+256,
+256
+],
+"background_fade_mushrooms": [
+768,
+256,
+256,
+256
+],
+"background_fade_trees": [
+256,
+256,
+256,
+256
+],
+"background_solid_cloud": [
+256,
+0,
+256,
+256
+],
+"background_solid_dirt": [
+0,
+768,
+256,
+256
+],
+"background_solid_grass": [
+0,
+512,
+256,
+256
+],
+"background_solid_sand": [
+0,
+256,
+256,
+256
+],
+"background_solid_sky": [
+0,
+0,
+256,
+256
+]
+},
+"characters": {
+"character_beige_climb_a": [
+256,
+768,
+128,
+128
+],
+"character_beige_climb_b": [
+640,
+384,
+128,
+128
+],
+"character_beige_duck": [
+640,
+256,
+128,
+128
+],
+"character_beige_front": [
+640,
+128,
+128,
+128
+],
+"character_beige_hit": [
+640,
+0,
+128,
+128
+],
+"character_beige_idle": [
+512,
+896,
+128,
+128
+],
+"character_beige_jump": [
+512,
+768,
+128,
+128
+],
+"character_beige_walk_a": [
+512,
+640,
+128,
+128
+],
+"character_beige_walk_b": [
+512,
+512,
+128,
+128
+],
+"character_green_climb_a": [
+512,
+384,
+128,
+128
+],
+"character_green_climb_b": [
+512,
+256,
+128,
+128
+],
+"character_green_duck": [
+512,
+128,
+128,
+128
+],
+"character_green_front": [
+512,
+0,
+128,
+128
+],
+"character_green_hit": [
+384,
+896,
+128,
+128
+],
+"character_green_idle": [
+384,
+768,
+128,
+128
+],
+"character_green_jump": [
+384,
+640,
+128,
+128
+],
+"character_green_walk_a": [
+384,
+512,
+128,
+128
+],
+"character_green_walk_b": [
+384,
+384,
+128,
+128
+],
+"character_pink_climb_a": [
+384,
+256,
+128,
+128
+],
+"character_pink_climb_b": [
+384,
+128,
+128,
+128
+],
+"character_pink_duck": [
+384,
+0,
+128,
+128
+],
+"character_pink_front": [
+256,
+896,
+128,
+128
+],
+"character_pink_hit": [
+640,
+512,
+128,
+128
+],
+"character_pink_idle": [
+256,
+640,
+128,
+128
+],
+"character_pink_jump": [
+256,
+512,
+128,
+128
+],
+"character_pink_walk_a": [
+256,
+384,
+128,
+128
+],
+"character_pink_walk_b": [
+256,
+256,
+128,
+128
+],
+"character_purple_climb_a": [
+256,
+128,
+128,
+128
+],
+"character_purple_climb_b": [
+256,
+0,
+128,
+128
+],
+"character_purple_duck": [
+128,
+896,
+128,
+128
+],
+"character_purple_front": [
+128,
+768,
+128,
+128
+],
+"character_purple_hit": [
+128,
+640,
+128,
+128
+],
+"character_purple_idle": [
+128,
+512,
+128,
+128
+],
+"character_purple_jump": [
+128,
+384,
+128,
+128
+],
+"character_purple_walk_a": [
+128,
+256,
+128,
+128
+],
+"character_purple_walk_b": [
+128,
+128,
+128,
+128
+],
+"character_yellow_climb_a": [
+128,
+0,
+128,
+128
+],
+"character_yellow_climb_b": [
+0,
+896,
+128,
+128
+],
+"character_yellow_duck": [
+0,
+768,
+128,
+128
+],
+"character_yellow_front": [
+0,
+640,
+128,
+128
+],
+"character_yellow_hit": [
+0,
+512,
+128,
+128
+],
+"character_yellow_idle": [
+0,
+384,
+128,
+128
+],
+"character_yellow_jump": [
+0,
+256,
+128,
+128
+],
+"character_yellow_walk_a": [
+0,
+128,
+128,
+128
+],
+"character_yellow_walk_b": [
+0,
+0,
+128,
+128
+]
+},
+"enemies": {
+"barnacle_attack_a": [
+0,
+128,
+64,
+64
+],
+"barnacle_attack_b": [
+0,
+64,
+64,
+64
+],
+"barnacle_attack_rest": [
+0,
+0,
+64,
+64
+],
+"bee_a": [
+192,
+320,
+64,
+64
+],
+"bee_b": [
+448,
+128,
+64,
+64
+],
+"bee_rest": [
+448,
+64,
+64,
+64
+],
+"block_fall": [
+448,
+0,
+64,
+64
+],
+"block_idle": [
+384,
+448,
+64,
+64
+],
+"block_rest": [
+384,
+384,
+64,
+64
+],
+"fish_blue_rest": [
+384,
+320,
+64,
+64
+],
+"fish_blue_swim_a": [
+384,
+256,
+64,
+64
+],
+"fish_blue_swim_b": [
+384,
+192,
+64,
+64
+],
+"fish_purple_down": [
+384,
+128,
+64,
+64
+],
+"fish_purple_rest": [
+384,
+64,
+64,
+64
+],
+"fish_purple_up": [
+384,
+0,
+64,
+64
+],
+"fish_yellow_rest": [
+320,
+448,
+64,
+64
+],
+"fish_yellow_swim_a": [
+320,
+384,
+64,
+64
+],
+"fish_yellow_swim_b": [
+320,
+320,
+64,
+64
+],
+"fly_a": [
+320,
+256,
+64,
+64
+],
+"fly_b": [
+320,
+192,
+64,
+64
+],
+"fly_rest": [
+320,
+128,
+64,
+64
+],
+"frog_idle": [
+320,
+64,
+64,
+64
+],
+"frog_jump": [
+320,
+0,
+64,
+64
+],
+"frog_rest": [
+256,
+448,
+64,
+64
+],
+"ladybug_fly": [
+256,
+384,
+64,
+64
+],
+"ladybug_rest": [
+256,
+320,
+64,
+64
+],
+"ladybug_walk_a": [
+256,
+256,
+64,
+64
+],
+"ladybug_walk_b": [
+256,
+192,
+64,
+64
+],
+"mouse_rest": [
+256,
+128,
+64,
+64
+],
+"mouse_walk_a": [
+256,
+64,
+64,
+64
+],
+"mouse_walk_b": [
+256,
+0,
+64,
+64
+],
+"saw_a": [
+192,
+448,
+64,
+64
+],
+"saw_b": [
+192,
+384,
+64,
+64
+],
+"saw_rest": [
+448,
+192,
+64,
+64
+],
+"slime_block_jump": [
+192,
+256,
+64,
+64
+],
+"slime_block_rest": [
+192,
+192,
+64,
+64
+],
+"slime_block_walk_a": [
+192,
+128,
+64,
+64
+],
+"slime_block_walk_b": [
+192,
+64,
+64,
+64
+],
+"slime_fire_flat": [
+192,
+0,
+64,
+64
+],
+"slime_fire_rest": [
+128,
+448,
+64,
+64
+],
+"slime_fire_walk_a": [
+128,
+384,
+64,
+64
+],
+"slime_fire_walk_b": [
+128,
+320,
+64,
+64
+],
+"slime_normal_flat": [
+128,
+256,
+64,
+64
+],
+"slime_normal_rest": [
+128,
+192,
+64,
+64
+],
+"slime_normal_walk_a": [
+128,
+128,
+64,
+64
+],
+"slime_normal_walk_b": [
+128,
+64,
+64,
+64
+],
+"slime_spike_flat": [
+128,
+0,
+64,
+64
+],
+"slime_spike_rest": [
+64,
+448,
+64,
+64
+],
+"slime_spike_walk_a": [
+64,
+384,
+64,
+64
+],
+"slime_spike_walk_b": [
+64,
+320,
+64,
+64
+],
+"snail_rest": [
+64,
+256,
+64,
+64
+],
+"snail_shell": [
+64,
+192,
+64,
+64
+],
+"snail_walk_a": [
+64,
+128,
+64,
+64
+],
+"snail_walk_b": [
+64,
+64,
+64,
+64
+],
+"worm_normal_move_a": [
+64,
+0,
+64,
+64
+],
+"worm_normal_move_b": [
+0,
+448,
+64,
+64
+],
+"worm_normal_rest": [
+0,
+384,
+64,
+64
+],
+"worm_ring_move_a": [
+0,
+320,
+64,
+64
+],
+"worm_ring_move_b": [
+0,
+256,
+64,
+64
+],
+"worm_ring_rest": [
+0,
+192,
+64,
+64
+]
+},
+"tiles": {
+"block_blue": [
+0,
+0,
+64,
+64
+],
+"block_coin": [
+512,
+768,
+64,
+64
+],
+"block_coin_active": [
+1088,
+384,
+64,
+64
+],
+"block_empty": [
+1088,
+320,
+64,
+64
+],
+"block_empty_warning": [
+1088,
+256,
+64,
+64
+],
+"block_exclamation": [
+1088,
+192,
+64,
+64
+],
+"block_exclamation_active": [
+1088,
+128,
+64,
+64
+],
+"block_green": [
+1088,
+64,
+64,
+64
+],
+"block_plank": [
+1088,
+0,
+64,
+64
+],
+"block_planks": [
+1024,
+1088,
+64,
+64
+],
+"block_red": [
+1024,
+1024,
+64,
+64
+],
+"block_spikes": [
+1024,
+960,
+64,
+64
+],
+"block_strong_coin": [
+1024,
+896,
+64,
+64
+],
+"block_strong_coin_active": [
+1024,
+832,
+64,
+64
+],
+"block_strong_danger": [
+1024,
+768,
+64,
+64
+],
+"block_strong_danger_active": [
+1024,
+704,
+64,
+64
+],
+"block_strong_empty": [
+1024,
+640,
+64,
+64
+],
+"block_strong_empty_active": [
+1024,
+576,
+64,
+64
+],
+"block_strong_exclamation": [
+1024,
+512,
+64,
+64
+],
+"block_strong_exclamation_active": [
+1024,
+448,
+64,
+64
+],
+"block_yellow": [
+1024,
+384,
+64,
+64
+],
+"bomb": [
+1024,
+320,
+64,
+64
+],
+"bomb_active": [
+1024,
+256,
+64,
+64
+],
+"brick_brown": [
+1024,
+192,
+64,
+64
+],
+"brick_brown_diagonal": [
+1024,
+128,
+64,
+64
+],
+"brick_grey": [
+1024,
+64,
+64,
+64
+],
+"brick_grey_diagonal": [
+1024,
+0,
+64,
+64
+],
+"bricks_brown": [
+960,
+1088,
+64,
+64
+],
+"bricks_grey": [
+960,
+1024,
+64,
+64
+],
+"bridge": [
+960,
+960,
+64,
+64
+],
+"bridge_logs": [
+960,
+896,
+64,
+64
+],
+"bush": [
+960,
+832,
+64,
+64
+],
+"cactus": [
+960,
+768,
+64,
+64
+],
+"chain": [
+960,
+704,
+64,
+64
+],
+"coin_bronze": [
+960,
+640,
+64,
+64
+],
+"coin_bronze_side": [
+960,
+576,
+64,
+64
+],
+"coin_gold": [
+960,
+512,
+64,
+64
+],
+"coin_gold_side": [
+960,
+448,
+64,
+64
+],
+"coin_silver": [
+960,
+384,
+64,
+64
+],
+"coin_silver_side": [
+960,
+320,
+64,
+64
+],
+"conveyor": [
+960,
+256,
+64,
+64
+],
+"door_closed": [
+960,
+192,
+64,
+64
+],
+"door_closed_top": [
+960,
+128,
+64,
+64
+],
+"door_open": [
+960,
+64,
+64,
+64
+],
+"door_open_top": [
+960,
+0,
+64,
+64
+],
+"fence": [
+896,
+1088,
+64,
+64
+],
+"fence_broken": [
+896,
+1024,
+64,
+64
+],
+"fireball": [
+896,
+960,
+64,
+64
+],
+"flag_blue_a": [
+896,
+896,
+64,
+64
+],
+"flag_blue_b": [
+896,
+832,
+64,
+64
+],
+"flag_green_a": [
+896,
+768,
+64,
+64
+],
+"flag_green_b": [
+896,
+704,
+64,
+64
+],
+"flag_off": [
+896,
+640,
+64,
+64
+],
+"flag_red_a": [
+896,
+576,
+64,
+64
+],
+"flag_red_b": [
+896,
+512,
+64,
+64
+],
+"flag_yellow_a": [
+896,
+448,
+64,
+64
+],
+"flag_yellow_b": [
+896,
+384,
+64,
+64
+],
+"gem_blue": [
+896,
+320,
+64,
+64
+],
+"gem_green": [
+896,
+256,
+64,
+64
+],
+"gem_red": [
+896,
+192,
+64,
+64
+],
+"gem_yellow": [
+896,
+128,
+64,
+64
+],
+"grass": [
+896,
+64,
+64,
+64
+],
+"grass_purple": [
+896,
+0,
+64,
+64
+],
+"heart": [
+832,
+1088,
+64,
+64
+],
+"hill": [
+832,
+1024,
+64,
+64
+],
+"hill_top": [
+832,
+960,
+64,
+64
+],
+"hill_top_smile": [
+832,
+896,
+64,
+64
+],
+"hud_character_0": [
+832,
+832,
+64,
+64
+],
+"hud_character_1": [
+832,
+768,
+64,
+64
+],
+"hud_character_2": [
+832,
+704,
+64,
+64
+],
+"hud_character_3": [
+832,
+640,
+64,
+64
+],
+"hud_character_4": [
+832,
+576,
+64,
+64
+],
+"hud_character_5": [
+832,
+512,
+64,
+64
+],
+"hud_character_6": [
+832,
+448,
+64,
+64
+],
+"hud_character_7": [
+832,
+384,
+64,
+64
+],
+"hud_character_8": [
+832,
+320,
+64,
+64
+],
+"hud_character_9": [
+832,
+256,
+64,
+64
+],
+"hud_character_multiply": [
+832,
+192,
+64,
+64
+],
+"hud_character_percent": [
+832,
+128,
+64,
+64
+],
+"hud_coin": [
+832,
+64,
+64,
+64
+],
+"hud_heart": [
+832,
+0,
+64,
+64
+],
+"hud_heart_empty": [
+768,
+1088,
+64,
+64
+],
+"hud_heart_half": [
+768,
+1024,
+64,
+64
+],
+"hud_key_blue": [
+768,
+960,
+64,
+64
+],
+"hud_key_green": [
+768,
+896,
+64,
+64
+],
+"hud_key_red": [
+768,
+832,
+64,
+64
+],
+"hud_key_yellow": [
+768,
+768,
+64,
+64
+],
+"hud_player_beige": [
+768,
+704,
+64,
+64
+],
+"hud_player_green": [
+768,
+640,
+64,
+64
+],
+"hud_player_helmet_beige": [
+768,
+576,
+64,
+64
+],
+"hud_player_helmet_green": [
+768,
+512,
+64,
+64
+],
+"hud_player_helmet_pink": [
+768,
+448,
+64,
+64
+],
+"hud_player_helmet_purple": [
+768,
+384,
+64,
+64
+],
+"hud_player_helmet_yellow": [
+768,
+320,
+64,
+64
+],
+"hud_player_pink": [
+768,
+256,
+64,
+64
+],
+"hud_player_purple": [
+768,
+192,
+64,
+64
+],
+"hud_player_yellow": [
+768,
+128,
+64,
+64
+],
+"key_blue": [
+768,
+64,
+64,
+64
+],
+"key_green": [
+768,
+0,
+64,
+64
+],
+"key_red": [
+704,
+1088,
+64,
+64
+],
+"key_yellow": [
+704,
+1024,
+64,
+64
+],
+"ladder_bottom": [
+704,
+960,
+64,
+64
+],
+"ladder_middle": [
+704,
+896,
+64,
+64
+],
+"ladder_top": [
+704,
+832,
+64,
+64
+],
+"lava": [
+704,
+768,
+64,
+64
+],
+"lava_top": [
+704,
+704,
+64,
+64
+],
+"lava_top_low": [
+704,
+640,
+64,
+64
+],
+"lever": [
+704,
+576,
+64,
+64
+],
+"lever_left": [
+704,
+512,
+64,
+64
+],
+"lever_right": [
+704,
+448,
+64,
+64
+],
+"lock_blue": [
+704,
+384,
+64,
+64
+],
+"lock_green": [
+704,
+320,
+64,
+64
+],
+"lock_red": [
+704,
+256,
+64,
+64
+],
+"lock_yellow": [
+704,
+192,
+64,
+64
+],
+"mushroom_brown": [
+704,
+128,
+64,
+64
+],
+"mushroom_red": [
+704,
+64,
+64,
+64
+],
+"ramp": [
+704,
+0,
+64,
+64
+],
+"rock": [
+640,
+1088,
+64,
+64
+],
+"rop_attached": [
+640,
+1024,
+64,
+64
+],
+"rope": [
+640,
+960,
+64,
+64
+],
+"saw": [
+640,
+896,
+64,
+64
+],
+"sign": [
+640,
+832,
+64,
+64
+],
+"sign_exit": [
+640,
+768,
+64,
+64
+],
+"sign_left": [
+640,
+704,
+64,
+64
+],
+"sign_right": [
+640,
+640,
+64,
+64
+],
+"snow": [
+640,
+576,
+64,
+64
+],
+"spikes": [
+640,
+512,
+64,
+64
+],
+"spring": [
+640,
+448,
+64,
+64
+],
+"spring_out": [
+640,
+384,
+64,
+64
+],
+"star": [
+640,
+320,
+64,
+64
+],
+"switch_blue": [
+640,
+256,
+64,
+64
+],
+"switch_blue_pressed": [
+640,
+192,
+64,
+64
+],
+"switch_green": [
+640,
+128,
+64,
+64
+],
+"switch_green_pressed": [
+640,
+64,
+64,
+64
+],
+"switch_red": [
+640,
+0,
+64,
+64
+],
+"switch_red_pressed": [
+576,
+1088,
+64,
+64
+],
+"switch_yellow": [
+576,
+1024,
+64,
+64
+],
+"switch_yellow_pressed": [
+576,
+960,
+64,
+64
+],
+"terrain_dirt_block": [
+576,
+896,
+64,
+64
+],
+"terrain_dirt_block_bottom": [
+576,
+832,
+64,
+64
+],
+"terrain_dirt_block_bottom_left": [
+576,
+768,
+64,
+64
+],
+"terrain_dirt_block_bottom_right": [
+576,
+704,
+64,
+64
+],
+"terrain_dirt_block_center": [
+576,
+640,
+64,
+64
+],
+"terrain_dirt_block_left": [
+576,
+576,
+64,
+64
+],
+"terrain_dirt_block_right": [
+576,
+512,
+64,
+64
+],
+"terrain_dirt_block_top": [
+576,
+448,
+64,
+64
+],
+"terrain_dirt_block_top_left": [
+576,
+384,
+64,
+64
+],
+"terrain_dirt_block_top_right": [
+576,
+320,
+64,
+64
+],
+"terrain_dirt_cloud": [
+576,
+256,
+64,
+64
+],
+"terrain_dirt_cloud_background": [
+576,
+192,
+64,
+64
+],
+"terrain_dirt_cloud_left": [
+576,
+128,
+64,
+64
+],
+"terrain_dirt_cloud_middle": [
+576,
+64,
+64,
+64
+],
+"terrain_dirt_cloud_right": [
+576,
+0,
+64,
+64
+],
+"terrain_dirt_horizontal_left": [
+512,
+1088,
+64,
+64
+],
+"terrain_dirt_horizontal_middle": [
+512,
+1024,
+64,
+64
+],
+"terrain_dirt_horizontal_overhang_left": [
+512,
+960,
+64,
+64
+],
+"terrain_dirt_horizontal_overhang_right": [
+512,
+896,
+64,
+64
+],
+"terrain_dirt_horizontal_right": [
+512,
+832,
+64,
+64
+],
+"terrain_dirt_ramp_long_a": [
+1088,
+448,
+64,
+64
+],
+"terrain_dirt_ramp_long_b": [
+512,
+704,
+64,
+64
+],
+"terrain_dirt_ramp_long_c": [
+512,
+640,
+64,
+64
+],
+"terrain_dirt_ramp_short_a": [
+512,
+576,
+64,
+64
+],
+"terrain_dirt_ramp_short_b": [
+512,
+512,
+64,
+64
+],
+"terrain_dirt_vertical_bottom": [
+512,
+448,
+64,
+64
+],
+"terrain_dirt_vertical_middle": [
+512,
+384,
+64,
+64
+],
+"terrain_dirt_vertical_top": [
+512,
+320,
+64,
+64
+],
+"terrain_grass_block": [
+512,
+256,
+64,
+64
+],
+"terrain_grass_block_bottom": [
+512,
+192,
+64,
+64
+],
+"terrain_grass_block_bottom_left": [
+512,
+128,
+64,
+64
+],
+"terrain_grass_block_bottom_right": [
+512,
+64,
+64,
+64
+],
+"terrain_grass_block_center": [
+512,
+0,
+64,
+64
+],
+"terrain_grass_block_left": [
+448,
+1088,
+64,
+64
+],
+"terrain_grass_block_right": [
+448,
+1024,
+64,
+64
+],
+"terrain_grass_block_top": [
+448,
+960,
+64,
+64
+],
+"terrain_grass_block_top_left": [
+448,
+896,
+64,
+64
+],
+"terrain_grass_block_top_right": [
+448,
+832,
+64,
+64
+],
+"terrain_grass_cloud": [
+448,
+768,
+64,
+64
+],
+"terrain_grass_cloud_background": [
+448,
+704,
+64,
+64
+],
+"terrain_grass_cloud_left": [
+448,
+640,
+64,
+64
+],
+"terrain_grass_cloud_middle": [
+448,
+576,
+64,
+64
+],
+"terrain_grass_cloud_right": [
+448,
+512,
+64,
+64
+],
+"terrain_grass_horizontal_left": [
+448,
+448,
+64,
+64
+],
+"terrain_grass_horizontal_middle": [
+448,
+384,
+64,
+64
+],
+"terrain_grass_horizontal_overhang_left": [
+448,
+320,
+64,
+64
+],
+"terrain_grass_horizontal_overhang_right": [
+448,
+256,
+64,
+64
+],
+"terrain_grass_horizontal_right": [
+448,
+192,
+64,
+64
+],
+"terrain_grass_ramp_long_a": [
+448,
+128,
+64,
+64
+],
+"terrain_grass_ramp_long_b": [
+448,
+64,
+64,
+64
+],
+"terrain_grass_ramp_long_c": [
+448,
+0,
+64,
+64
+],
+"terrain_grass_ramp_short_a": [
+384,
+1088,
+64,
+64
+],
+"terrain_grass_ramp_short_b": [
+384,
+1024,
+64,
+64
+],
+"terrain_grass_vertical_bottom": [
+384,
+960,
+64,
+64
+],
+"terrain_grass_vertical_middle": [
+384,
+896,
+64,
+64
+],
+"terrain_grass_vertical_top": [
+384,
+832,
+64,
+64
+],
+"terrain_purple_block": [
+384,
+768,
+64,
+64
+],
+"terrain_purple_block_bottom": [
+384,
+704,
+64,
+64
+],
+"terrain_purple_block_bottom_left": [
+384,
+640,
+64,
+64
+],
+"terrain_purple_block_bottom_right": [
+384,
+576,
+64,
+64
+],
+"terrain_purple_block_center": [
+384,
+512,
+64,
+64
+],
+"terrain_purple_block_left": [
+384,
+448,
+64,
+64
+],
+"terrain_purple_block_right": [
+384,
+384,
+64,
+64
+],
+"terrain_purple_block_top": [
+384,
+320,
+64,
+64
+],
+"terrain_purple_block_top_left": [
+384,
+256,
+64,
+64
+],
+"terrain_purple_block_top_right": [
+384,
+192,
+64,
+64
+],
+"terrain_purple_cloud": [
+384,
+128,
+64,
+64
+],
+"terrain_purple_cloud_background": [
+384,
+64,
+64,
+64
+],
+"terrain_purple_cloud_left": [
+384,
+0,
+64,
+64
+],
+"terrain_purple_cloud_middle": [
+320,
+1088,
+64,
+64
+],
+"terrain_purple_cloud_right": [
+320,
+1024,
+64,
+64
+],
+"terrain_purple_horizontal_left": [
+320,
+960,
+64,
+64
+],
+"terrain_purple_horizontal_middle": [
+320,
+896,
+64,
+64
+],
+"terrain_purple_horizontal_overhang_left": [
+320,
+832,
+64,
+64
+],
+"terrain_purple_horizontal_overhang_right": [
+320,
+768,
+64,
+64
+],
+"terrain_purple_horizontal_right": [
+320,
+704,
+64,
+64
+],
+"terrain_purple_ramp_long_a": [
+320,
+640,
+64,
+64
+],
+"terrain_purple_ramp_long_b": [
+320,
+576,
+64,
+64
+],
+"terrain_purple_ramp_long_c": [
+320,
+512,
+64,
+64
+],
+"terrain_purple_ramp_short_a": [
+320,
+448,
+64,
+64
+],
+"terrain_purple_ramp_short_b": [
+320,
+384,
+64,
+64
+],
+"terrain_purple_vertical_bottom": [
+320,
+320,
+64,
+64
+],
+"terrain_purple_vertical_middle": [
+320,
+256,
+64,
+64
+],
+"terrain_purple_vertical_top": [
+320,
+192,
+64,
+64
+],
+"terrain_sand_block": [
+320,
+128,
+64,
+64
+],
+"terrain_sand_block_bottom": [
+320,
+64,
+64,
+64
+],
+"terrain_sand_block_bottom_left": [
+320,
+0,
+64,
+64
+],
+"terrain_sand_block_bottom_right": [
+256,
+1088,
+64,
+64
+],
+"terrain_sand_block_center": [
+256,
+1024,
+64,
+64
+],
+"terrain_sand_block_left": [
+256,
+960,
+64,
+64
+],
+"terrain_sand_block_right": [
+256,
+896,
+64,
+64
+],
+"terrain_sand_block_top": [
+256,
+832,
+64,
+64
+],
+"terrain_sand_block_top_left": [
+256,
+768,
+64,
+64
+],
+"terrain_sand_block_top_right": [
+256,
+704,
+64,
+64
+],
+"terrain_sand_cloud": [
+256,
+640,
+64,
+64
+],
+"terrain_sand_cloud_background": [
+256,
+576,
+64,
+64
+],
+"terrain_sand_cloud_left": [
+256,
+512,
+64,
+64
+],
+"terrain_sand_cloud_middle": [
+256,
+448,
+64,
+64
+],
+"terrain_sand_cloud_right": [
+256,
+384,
+64,
+64
+],
+"terrain_sand_horizontal_left": [
+256,
+320,
+64,
+64
+],
+"terrain_sand_horizontal_middle": [
+256,
+256,
+64,
+64
+],
+"terrain_sand_horizontal_overhang_left": [
+256,
+192,
+64,
+64
+],
+"terrain_sand_horizontal_overhang_right": [
+256,
+128,
+64,
+64
+],
+"terrain_sand_horizontal_right": [
+256,
+64,
+64,
+64
+],
+"terrain_sand_ramp_long_a": [
+256,
+0,
+64,
+64
+],
+"terrain_sand_ramp_long_b": [
+192,
+1088,
+64,
+64
+],
+"terrain_sand_ramp_long_c": [
+192,
+1024,
+64,
+64
+],
+"terrain_sand_ramp_short_a": [
+192,
+960,
+64,
+64
+],
+"terrain_sand_ramp_short_b": [
+192,
+896,
+64,
+64
+],
+"terrain_sand_vertical_bottom": [
+192,
+832,
+64,
+64
+],
+"terrain_sand_vertical_middle": [
+192,
+768,
+64,
+64
+],
+"terrain_sand_vertical_top": [
+192,
+704,
+64,
+64
+],
+"terrain_snow_block": [
+192,
+640,
+64,
+64
+],
+"terrain_snow_block_bottom": [
+192,
+576,
+64,
+64
+],
+"terrain_snow_block_bottom_left": [
+192,
+512,
+64,
+64
+],
+"terrain_snow_block_bottom_right": [
+192,
+448,
+64,
+64
+],
+"terrain_snow_block_center": [
+192,
+384,
+64,
+64
+],
+"terrain_snow_block_left": [
+192,
+320,
+64,
+64
+],
+"terrain_snow_block_right": [
+192,
+256,
+64,
+64
+],
+"terrain_snow_block_top": [
+192,
+192,
+64,
+64
+],
+"terrain_snow_block_top_left": [
+192,
+128,
+64,
+64
+],
+"terrain_snow_block_top_right": [
+192,
+64,
+64,
+64
+],
+"terrain_snow_cloud": [
+192,
+0,
+64,
+64
+],
+"terrain_snow_cloud_background": [
+128,
+1088,
+64,
+64
+],
+"terrain_snow_cloud_left": [
+128,
+1024,
+64,
+64
+],
+"terrain_snow_cloud_middle": [
+128,
+960,
+64,
+64
+],
+"terrain_snow_cloud_right": [
+128,
+896,
+64,
+64
+],
+"terrain_snow_horizontal_left": [
+128,
+832,
+64,
+64
+],
+"terrain_snow_horizontal_middle": [
+128,
+768,
+64,
+64
+],
+"terrain_snow_horizontal_overhang_left": [
+128,
+704,
+64,
+64
+],
+"terrain_snow_horizontal_overhang_right": [
+128,
+640,
+64,
+64
+],
+"terrain_snow_horizontal_right": [
+128,
+576,
+64,
+64
+],
+"terrain_snow_ramp_long_a": [
+128,
+512,
+64,
+64
+],
+"terrain_snow_ramp_long_b": [
+128,
+448,
+64,
+64
+],
+"terrain_snow_ramp_long_c": [
+128,
+384,
+64,
+64
+],
+"terrain_snow_ramp_short_a": [
+128,
+320,
+64,
+64
+],
+"terrain_snow_ramp_short_b": [
+128,
+256,
+64,
+64
+],
+"terrain_snow_vertical_bottom": [
+128,
+192,
+64,
+64
+],
+"terrain_snow_vertical_middle": [
+128,
+128,
+64,
+64
+],
+"terrain_snow_vertical_top": [
+128,
+64,
+64,
+64
+],
+"terrain_stone_block": [
+128,
+0,
+64,
+64
+],
+"terrain_stone_block_bottom": [
+64,
+1088,
+64,
+64
+],
+"terrain_stone_block_bottom_left": [
+64,
+1024,
+64,
+64
+],
+"terrain_stone_block_bottom_right": [
+64,
+960,
+64,
+64
+],
+"terrain_stone_block_center": [
+64,
+896,
+64,
+64
+],
+"terrain_stone_block_left": [
+64,
+832,
+64,
+64
+],
+"terrain_stone_block_right": [
+64,
+768,
+64,
+64
+],
+"terrain_stone_block_top": [
+64,
+704,
+64,
+64
+],
+"terrain_stone_block_top_left": [
+64,
+640,
+64,
+64
+],
+"terrain_stone_block_top_right": [
+64,
+576,
+64,
+64
+],
+"terrain_stone_cloud": [
+64,
+512,
+64,
+64
+],
+"terrain_stone_cloud_background": [
+64,
+448,
+64,
+64
+],
+"terrain_stone_cloud_left": [
+64,
+384,
+64,
+64
+],
+"terrain_stone_cloud_middle": [
+64,
+320,
+64,
+64
+],
+"terrain_stone_cloud_right": [
+64,
+256,
+64,
+64
+],
+"terrain_stone_horizontal_left": [
+64,
+192,
+64,
+64
+],
+"terrain_stone_horizontal_middle": [
+64,
+128,
+64,
+64
+],
+"terrain_stone_horizontal_overhang_left": [
+64,
+64,
+64,
+64
+],
+"terrain_stone_horizontal_overhang_right": [
+64,
+0,
+64,
+64
+],
+"terrain_stone_horizontal_right": [
+0,
+1088,
+64,
+64
+],
+"terrain_stone_ramp_long_a": [
+0,
+1024,
+64,
+64
+],
+"terrain_stone_ramp_long_b": [
+0,
+960,
+64,
+64
+],
+"terrain_stone_ramp_long_c": [
+0,
+896,
+64,
+64
+],
+"terrain_stone_ramp_short_a": [
+0,
+832,
+64,
+64
+],
+"terrain_stone_ramp_short_b": [
+0,
+768,
+64,
+64
+],
+"terrain_stone_vertical_bottom": [
+0,
+704,
+64,
+64
+],
+"terrain_stone_vertical_middle": [
+0,
+640,
+64,
+64
+],
+"terrain_stone_vertical_top": [
+0,
+576,
+64,
+64
+],
+"torch_off": [
+0,
+512,
+64,
+64
+],
+"torch_on_a": [
+0,
+448,
+64,
+64
+],
+"torch_on_b": [
+0,
+384,
+64,
+64
+],
+"water": [
+0,
+320,
+64,
+64
+],
+"water_top": [
+0,
+256,
+64,
+64
+],
+"water_top_low": [
+0,
+192,
+64,
+64
+],
+"weight": [
+0,
+128,
+64,
+64
+],
+"window": [
+0,
+64,
+64,
+64
+]
+}
+}
