@@ -229,6 +229,7 @@ func _beat_brief() -> void:
 func _enter_district() -> void:
 	# The episode briefing drops the learner straight into the playable level.
 	PalimGameLevel.requested_level = str(PalimLevels.for_topic(topic_id).get("id", PalimLevels.LEVELS[0]["id"]))
+	PalimGameLevel.requested_topic = topic_id
 	get_tree().change_scene_to_file("res://scenes/game/level.tscn")
 
 

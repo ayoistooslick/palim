@@ -8,6 +8,8 @@ var _help: Control
 
 
 func _ready() -> void:
+	if _qa_launch():
+		return
 	theme = PalimKit.theme()
 	set_anchors_preset(Control.PRESET_FULL_RECT)
 	_build_sky()
@@ -17,15 +19,36 @@ func _ready() -> void:
 	_place_art()
 
 
+## A build-and-look hook for QA: ?level=level_03_works&auto=1 opens a district
+## directly. It does nothing in an exported game without those parameters.
+func _qa_launch() -> bool:
+	if not OS.has_feature("web"):
+		return false
+	var hub: Variant = JavaScriptBridge.eval(
+		"new URLSearchParams(location.search).get('hub')", true)
+	if typeof(hub) == TYPE_STRING and str(hub) == "1":
+		get_tree().change_scene_to_file.call_deferred("res://scenes/game/hub.tscn")
+		return true
+	var requested: Variant = JavaScriptBridge.eval(
+		"new URLSearchParams(location.search).get('level')", true)
+	if typeof(requested) != TYPE_STRING or str(requested).is_empty():
+		return false
+	PalimGameLevel.requested_level = str(requested)
+	PalimGameLevel.requested_topic = ""
+	PalimGameLevel.requested_stage = ""
+	var auto: Variant = JavaScriptBridge.eval(
+		"new URLSearchParams(location.search).get('auto')", true)
+	if typeof(auto) == TYPE_STRING and str(auto) == "1":
+		get_tree().change_scene_to_file.call_deferred("res://scenes/game/level.tscn")
+		return true
+	return false
+
+
 func _build_sky() -> void:
-	var sky := ColorRect.new()
-	sky.color = Color("c3e3ff")
-	sky.set_anchors_preset(Control.PRESET_FULL_RECT)
-	sky.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	add_child(sky)
+	add_child(PalimGameUI.style_sky("mathematics"))
 
 	var clouds := TextureRect.new()
-	clouds.texture = load("res://assets/palim/bg/clouds.png")
+	clouds.texture = load("res://assets/palim/bg/mathematics_clouds.png")
 	clouds.texture_repeat = CanvasItem.TEXTURE_REPEAT_ENABLED
 	clouds.stretch_mode = TextureRect.STRETCH_TILE
 	clouds.set_anchors_preset(Control.PRESET_TOP_WIDE)
@@ -33,8 +56,9 @@ func _build_sky() -> void:
 	clouds.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(clouds)
 
-	_add_band("hills_far", 0.78, 0.9)
-	_add_band("hills_near", 1.05, 1.0)
+	_add_band("mathematics_far", 0.72, 0.8)
+	_add_band("mathematics_mid", 0.68, 0.92)
+	_add_band("mathematics_near", 0.86, 0.7)
 
 
 func _add_band(file: String, scale: float, alpha: float) -> void:
@@ -58,11 +82,11 @@ func _build_art() -> void:
 	_art.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(_art)
 
-	_sprite = PalimActors.animated([
-		{"name": "idle", "group": "characters", "frames": ["character_green_idle"], "fps": 4.0, "loop": false},
-		{"name": "cheer", "group": "characters", "frames": ["character_green_walk_a", "character_green_idle"], "fps": 4.0, "loop": true},
-	], 300.0, "characters")
-	_sprite.play("cheer")
+	_sprite = AnimatedSprite2D.new()
+	_sprite.sprite_frames = PalimAtlas.hero_frames()
+	if _sprite.sprite_frames.has_animation("victory"):
+		_sprite.play("victory")
+	_sprite.scale = Vector2(2.7, 2.7)
 	_art.add_child(_sprite)
 
 	var coin := PalimActors.sprite("tiles", "coin_gold", 86.0)
@@ -148,7 +172,9 @@ func _build_menu() -> void:
 	var play := PalimKit.button("PLAY", "primary")
 	play.custom_minimum_size = Vector2(0, 68)
 	play.add_theme_font_size_override("font_size", 24)
-	play.pressed.connect(_start.bind(str(level.get("id", ""))))
+	play.pressed.connect(func() -> void:
+		PalimSfx.play(self, "select", -8.0)
+		get_tree().change_scene_to_file("res://scenes/game/hub.tscn"))
 	box.add_child(play)
 
 	var row := HBoxContainer.new()
@@ -156,7 +182,7 @@ func _build_menu() -> void:
 	var help := PalimKit.small_button("How to play", "quiet")
 	help.pressed.connect(_toggle_help)
 	row.add_child(help)
-	var hub := PalimKit.small_button("Learning hub", "quiet")
+	var hub := PalimKit.small_button("Study dashboard", "quiet")
 	hub.pressed.connect(func() -> void: get_tree().change_scene_to_file("res://scenes/main.tscn"))
 	row.add_child(hub)
 	box.add_child(row)
@@ -178,15 +204,13 @@ func _unhandled_input(event: InputEvent) -> void:
 		var key: int = (event as InputEventKey).physical_keycode
 		pressed = pressed or key == KEY_ENTER or key == KEY_SPACE or key == KEY_KP_ENTER
 	if pressed:
-		var level: Dictionary = PalimLevels.get_level(PalimGameLevel.requested_level)
-		if level.is_empty():
-			level = PalimLevels.level_number(1)
 		get_viewport().set_input_as_handled()
-		_start(str(level.get("id", "level_01_market")))
+		get_tree().change_scene_to_file("res://scenes/game/hub.tscn")
 
 
 func _start(level_id: String) -> void:
 	PalimGameLevel.requested_level = level_id
+	PalimGameLevel.requested_stage = ""
 	PalimSfx.play(self, "select", -8.0)
 	get_tree().change_scene_to_file("res://scenes/game/level.tscn")
 

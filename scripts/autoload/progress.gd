@@ -8,7 +8,7 @@ signal badge_unlocked(badge: Dictionary)
 signal streak_updated(days: int)
 
 const PROFILE_PATH: String = "user://profile.json"
-const SCHEMA: int = 3
+const SCHEMA: int = 4
 const DAY_SECONDS: int = 86400
 const MASTERED_AT: int = 80
 const DAILY_GOAL: int = 8
@@ -70,6 +70,8 @@ func create_profile(display_name: String = "") -> void:
 		"crew": {},
 		"mission_log": {},
 		"inventory": [],
+		"levels": {},
+		"campaign": {"character": "adaeze", "last": "", "seen": [], "outfit": "jacket"},
 	}
 	_unlocked.clear()
 	save()
@@ -115,6 +117,19 @@ func _migrate() -> void:
 			profile[key] = {} if key in ["topics", "recall"] else {}
 	if not profile.has("completed"):
 		profile["completed"] = []
+	if version < 4:
+		if not profile.has("levels"):
+			profile["levels"] = {}
+		if not profile.has("campaign") or typeof(profile.get("campaign")) != TYPE_DICTIONARY:
+			profile["campaign"] = {"character": "adaeze", "last": "", "seen": [], "outfit": "jacket"}
+		else:
+			var campaign: Dictionary = profile["campaign"]
+			campaign["character"] = str(campaign.get("character", "adaeze"))
+			campaign["last"] = str(campaign.get("last", ""))
+			campaign["seen"] = campaign.get("seen", [])
+			campaign["outfit"] = str(campaign.get("outfit", "jacket"))
+			profile["campaign"] = campaign
+		profile["schema"] = SCHEMA
 	if not profile.get("daily", {}).has("day"):
 		profile["daily"] = {"day": today(), "reviewed": 0, "episodes": 0}
 	_roll_daily()
@@ -774,6 +789,8 @@ func record_level(level_id: String, summary: Dictionary) -> Dictionary:
 		"best_coins": maxi(int(previous.get("best_coins", 0)), int(summary.get("coins", 0))),
 		"best_shards": maxi(int(previous.get("best_shards", 0)), int(summary.get("shards", 0))),
 		"gates": int(summary.get("gates", 0)),
+		"stars": maxi(int(previous.get("stars", 0)), _stars(summary)),
+		"accuracy": float(summary.get("accuracy", 0.0)),
 		"cleared": true,
 		"last_run": today(),
 	}
@@ -790,8 +807,117 @@ func record_level(level_id: String, summary: Dictionary) -> Dictionary:
 	return {"mastery": mastery(topic_id) if not topic_id.is_empty() else 0, "xp": xp_gain}
 
 
+func _stars(summary: Dictionary) -> int:
+	var stars: int = 1
+	var gates: int = int(summary.get("gates", 0))
+	var gate_total: int = int(summary.get("gate_total", 0))
+	var trials: int = int(summary.get("trials", 0))
+	var trial_total: int = int(summary.get("trial_total", 0))
+	if gate_total > 0 and gates >= gate_total:
+		stars += 1
+	elif gate_total == 0:
+		stars += 1
+	if bool(summary.get("under_par", false)) and trial_total > 0 and trials >= trial_total:
+		stars += 1
+	elif bool(summary.get("under_par", false)) and trial_total == 0:
+		stars += 1
+	return mini(stars, 3)
+
+
 func level_record(level_id: String) -> Dictionary:
 	return profile.get("levels", {}).get(level_id, {})
+
+
+func stage_cleared(level_id: String) -> bool:
+	return bool(level_record(level_id).get("cleared", false))
+
+
+func stars_for(level_id: String) -> int:
+	return int(level_record(level_id).get("stars", 0))
+
+
+func cleared_stage_count() -> int:
+	var count: int = 0
+	for id in _campaign_ids():
+		if stage_cleared(id):
+			count += 1
+	return count
+
+
+func _campaign_ids() -> Array[String]:
+	var out: Array[String] = []
+	for record_id in profile.get("levels", {}).keys():
+		if str(record_id).begins_with("camp."):
+			out.append(str(record_id))
+	return out
+
+
+func character_id() -> String:
+	return str(_campaign().get("character", "adaeze"))
+
+
+func set_character(id: String) -> bool:
+	if not _character_exists(id):
+		return false
+	if not PalimCharacters.unlocked(id, cleared_stage_count()):
+		return false
+	var campaign := _campaign()
+	campaign["character"] = id
+	profile["campaign"] = campaign
+	save()
+	changed.emit()
+	return true
+
+
+func outfit_id() -> String:
+	return str(_campaign().get("outfit", "jacket"))
+
+
+func set_outfit(id: String) -> void:
+	var campaign := _campaign()
+	campaign["outfit"] = id
+	profile["campaign"] = campaign
+	save()
+	changed.emit()
+
+
+func last_stage() -> String:
+	return str(_campaign().get("last", ""))
+
+
+func set_last_stage(id: String) -> void:
+	var campaign := _campaign()
+	campaign["last"] = id
+	profile["campaign"] = campaign
+	save()
+
+
+func guide_seen(topic_id: String) -> bool:
+	return (topic_id in _campaign().get("seen", []))
+
+
+func mark_guide_seen(topic_id: String) -> void:
+	if topic_id.is_empty() or guide_seen(topic_id):
+		return
+	var campaign := _campaign()
+	var seen: Array = campaign.get("seen", [])
+	seen.append(topic_id)
+	campaign["seen"] = seen
+	profile["campaign"] = campaign
+	save()
+
+
+func _campaign() -> Dictionary:
+	if typeof(profile.get("campaign")) != TYPE_DICTIONARY:
+		profile["campaign"] = {"character": "adaeze", "last": "", "seen": [], "outfit": "jacket"}
+	return profile["campaign"]
+
+
+func _character_exists(id: String) -> bool:
+	for entry in PalimCharacters.all():
+		if str(entry.get("id", "")) == id:
+			return true
+	return false
 
 
 func levels_cleared() -> int:

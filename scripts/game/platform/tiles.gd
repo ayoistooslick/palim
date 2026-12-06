@@ -6,7 +6,13 @@ extends RefCounted
 const TILE: int = 64
 const SOURCE_ID: int = 0
 const SOLID_LAYER: int = 0
-const PALETTES: PackedStringArray = ["grass", "stone", "sand", "snow", "purple"]
+const PALETTES: PackedStringArray = ["mathematics", "physics", "chemistry", "biology", "english", "grass", "stone", "sand", "snow", "purple"]
+## Which Kenney terrain shape family a district draws with. The recolour pass
+## changes the palette; this keeps the atlas lookups on real sprite names.
+const BASE_ART: Dictionary = {
+	"mathematics": "grass", "physics": "stone", "chemistry": "grass",
+	"biology": "grass", "english": "purple",
+}
 
 const VARIANTS: PackedStringArray = [
 	"block", "block_top", "block_bottom", "block_left", "block_right",
@@ -33,19 +39,23 @@ static func build(palette: String) -> TileSet:
 	tileset.set_physics_layer_collision_mask(SOLID_LAYER, 0)
 
 	var source := TileSetAtlasSource.new()
-	source.texture = PalimAtlas.sheet("tiles")
+	source.texture = PalimAtlas.district_sheet(key)
 	source.texture_region_size = Vector2i(TILE, TILE)
 	tileset.add_source(source, SOURCE_ID)
 
+	# The district sheets keep the Kenney layout, so the atlas lookups below are
+	# shared with the untouched pack. Only the palette differs.
+	var tile_group: String = str(BASE_ART.get(key, key))
+
 	for suffix in VARIANTS:
-		_add(source, "terrain_%s_%s" % [key, suffix], _polygon_for(suffix))
+		_add(source, "terrain_%s_%s" % [tile_group, suffix], _polygon_for(suffix))
 
 	for brick in ["bricks_brown", "brick_brown", "bricks_grey", "brick_grey"]:
 		_add(source, brick, _square())
 
 	# A ledge you can jump through from below: the same grass ledge art, but as an
 	# alternative tile with a one-way collision so it never blocks a jump.
-	var ledge: Vector2i = coords("terrain_%s_horizontal_middle" % key)
+	var ledge: Vector2i = coords("terrain_%s_horizontal_middle" % tile_group)
 	if source.has_tile(ledge):
 		var alt: int = source.create_alternative_tile(ledge)
 		var data: TileData = source.get_tile_data(ledge, alt)
@@ -62,8 +72,8 @@ static func build(palette: String) -> TileSet:
 
 ## Atlas coordinates and alternative id of the one-way ledge for a palette.
 static func ledge(palette: String) -> Array:
-	var key: String = palette if PALETTES.has(palette) else "grass"
-	return [coords("terrain_%s_horizontal_middle" % key), int(_ledge_alt.get(key, 0))]
+	var base: String = str(BASE_ART.get(palette, "grass"))
+	return [coords("terrain_%s_horizontal_middle" % base), int(_ledge_alt.get(palette, 0))]
 
 
 static func coords(sprite: String) -> Vector2i:
@@ -73,7 +83,7 @@ static func coords(sprite: String) -> Vector2i:
 
 ## Which terrain piece belongs in a cell, given which neighbours are solid.
 static func terrain(palette: String, up: bool, down: bool, left: bool, right: bool) -> String:
-	var key: String = palette if PALETTES.has(palette) else "grass"
+	var key: String = str(BASE_ART.get(palette, "grass"))
 	var suffix: String = "block_center"
 	if up and down and left and right:
 		suffix = "block_center"

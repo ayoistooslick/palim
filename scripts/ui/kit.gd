@@ -218,6 +218,20 @@ static func glass(accent: Color = LIME, pad: int = 18) -> PanelContainer:
 	return p
 
 
+## A standalone stylebox in the glass language, for panels built in world space.
+static func glass_box(accent: Color = LIME, radius: int = 10, pad: int = 10) -> StyleBoxFlat:
+	var sb := StyleBoxFlat.new()
+	sb.bg_color = Color(0.07, 0.08, 0.12, 0.92)
+	sb.set_corner_radius_all(radius)
+	sb.set_border_width_all(1)
+	sb.border_color = Color(accent.r, accent.g, accent.b, 0.4)
+	sb.content_margin_left = pad
+	sb.content_margin_right = pad
+	sb.content_margin_top = pad * 0.8
+	sb.content_margin_bottom = pad * 0.8
+	return sb
+
+
 static func _box(bg: Color, radius: int = 16) -> StyleBoxFlat:
 	var sb := StyleBoxFlat.new()
 	sb.bg_color = bg

@@ -12,6 +12,7 @@ signal closed
 var topic_id: String = ""
 var quiz_index: int = 0
 var gate_label: String = "Gate"
+var accent: Color = PalimKit.LIME
 
 var _topic: Dictionary = {}
 var _question: Dictionary = {}
@@ -61,7 +62,7 @@ func _build() -> void:
 	card.add_child(_root)
 
 	var head := PalimKit.row(12)
-	head.add_child(PalimKit.chip(gate_label.to_upper(), PalimKit.LIME, PalimKit.INK))
+	head.add_child(PalimKit.chip(gate_label.to_upper(), accent, PalimKit.INK))
 	head.add_child(PalimKit.chip(str(Content.subject(str(_topic.get("subject", ""))).get("name", "Subject")), PalimKit.VIOLET.lightened(0.3), PalimKit.PAPER))
 	head.add_child(PalimKit.grow())
 	head.add_child(PalimKit.eyebrow("WAEC \u00b7 FIELD TERMINAL", PalimKit.MUTED))
@@ -90,7 +91,7 @@ func _build() -> void:
 	var note := PalimKit.card(Color(0.13, 0.16, 0.10, 1.0), 14, 16)
 	var note_box := PalimKit.stack(7)
 	note.add_child(note_box)
-	note_box.add_child(PalimKit.eyebrow("FIELD NOTE", PalimKit.LIME))
+	note_box.add_child(PalimKit.eyebrow("FIELD NOTE", accent))
 	for idea in _topic.get("key_ideas", []):
 		note_box.add_child(PalimKit.txt("\u2022  " + str(idea), 13, PalimKit.PAPER, 470))
 	left.add_child(note)
@@ -164,7 +165,7 @@ func _on_option(choice: int, button: Button) -> void:
 		child.queue_free()
 	var feedback := PalimKit.card(PalimKit.INK_3, 12, 14)
 	var box := PalimKit.stack(5)
-	box.add_child(PalimKit.eyebrow("CORRECT" if _got_it_right else "NOT YET", PalimKit.LIME if _got_it_right else PalimKit.CLAY))
+	box.add_child(PalimKit.eyebrow("CORRECT" if _got_it_right else "NOT YET", accent if _got_it_right else PalimKit.CLAY))
 	box.add_child(PalimKit.txt(str(_question.get("explain", "")), 13, PalimKit.PAPER, 460))
 	feedback.add_child(box)
 	_footer.add_child(feedback)

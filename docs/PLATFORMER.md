@@ -1,10 +1,9 @@
 # PALIM's playable platformer
 
-PALIM is now a landscape 2D side-scrolling platform game built in Godot 4.7.2. The game loads the
+PALIM's play layer is a landscape 2D side-scrolling platform game built in Godot 4.7.2. It loads the
 same curriculum (`content_src/` → `data/`), the same `Content`, `Progress` and `Net` autoloads and
-the same saved learner profile as the rest of the app. What changed is the play layer: it is a real
-level with terrain collision, momentum, enemies, moving platforms, parallax scenery, checkpoints and
-WAEC terminals that gate the route.
+the same saved learner profile as the rest of the app. Everything below the play layer — the
+campaign, the syllabus, mastery, recall, the backend and multiplayer — is unchanged.
 
 ## Engine decision
 
@@ -29,78 +28,114 @@ Those two facts — bespoke NDK toolchain and no network layer for the existing 
 to fail the "standalone Android + educational integration" test, so the second route was taken.
 
 **Godot 4.7.2** was already the project's engine, was already installed with Android export
-templates, and preserves every existing PALIM system unchanged. The level structure follows the
-layout of the CC0 Godot 2D platformer that was suggested as a fallback: a title screen, a level
-scene, data-driven level chunks and a results screen. No code or art from that repository is copied
-here; all gameplay scripts, level data and art choices in this repository are PALIM's own.
+templates, and preserves every existing PALIM system unchanged.
 
 No Open Surge code, art, music or level design is used, so nothing here is derived from GPL-3.0
-source and no Sonic assets are involved. The evaluation above is a reading of the upstream project.
+source and no Sonic assets are involved. Sonic games were studied for *feel and level grammar*; no
+Sonic art, audio, level data or code is present.
 
-## What is actually playable
+## Art direction: risograph West Africa
 
-Run `scenes/game/title.tscn` (the project's main scene) and press **Enter** / **PLAY**.
+The look is flat paper-cut colour, chunky ink outlines, visible paper grain and a warm print
+vignette. It is original art generated from code so the whole set is reproducible and consistent:
 
-* **Title screen** with the route card, the district, the topic and the two exam gates.
-* **One complete level** — *The Board That Lied* (Ọjà-Ìlé, Mathematics, `math.number_bases`) — a
-  156-tile-wide route stitched from six 26-tile segments, built on a `TileMapLayer` with 8-way
-  terrain autotiling, ramps, one-way ledges and pits.
-* **Momentum movement**: acceleration, friction, a speed cap, variable jump height, coyote time, jump
-  buffering and a roll. The hero is an animated sprite (idle, run, jump, fall) with dust particles.
-* **Camera** that follows horizontally with a look-ahead, clamped to the level.
-* **Scenery**: gradient sky, tiled clouds, two layers of baked parallax hills and trees, grass and
-  stone terrain, decorations (fences, crates, torches, mushrooms, signs).
-* **Objects**: coins, knowledge shards, spike hazards, springs, a walker enemy, a flying enemy, a
-  moving platform, a checkpoint torch, two WAEC terminals and a finish flag.
-* **WAEC terminals**: each gate shows a field note (the topic's key ideas, formula and explanation),
-  then one question from the topic's real quiz bank with its marks. A correct answer opens the gate
-  and records the attempt through `Progress.record_gate()`; a wrong answer explains the method and
-  lets the learner retry. The gate is a physical wall — you cannot pass it by jumping.
-* **Checkpoint**: the torch lights and respawn moves to it.
-* **Finish**: the flag opens a results panel with time, coins, shards, gates, XP and mastery, saved
-  to the profile through `Progress.record_level()`.
-* **Touch controls** (left, right, jump, roll) on screen for phones, plus keyboard
-  (arrows / A-D, Space, Shift, E, Esc).
+* `tools/artforge.py` draws the hero puppet sheet (26 frames: idle, run cycle, jump, fall, roll,
+  skid, hurt, cheer, spindash), the portrait, the paper grain and the vignette, then bakes the five
+  district parallax sets and recolours the terrain sheets.
+* Every district swaps sky gradient, cloud bank, far silhouette, mid landmark and near foreground,
+  plus its own soil and rim colour. The five districts do not share a palette.
+* The hero, "Adaeze", is a puppet built from the same flat-shape vocabulary as the world, with a
+  satchel, wrap and cap so she reads at 90 px tall.
 
-Level 2, *The Fan That Would Not Fit* (Ìnà Ridge, Physics, `phys.measurement`), has its own authored
-segments, its own stone palette and its own two gates. Every district episode launched from the hub
-routes into the level for its topic (`PalimLevels.for_topic()`), falling back to level 1.
+## The five districts
+
+| District | Place | Subject | Route | Par |
+| --- | --- | --- | --- | --- |
+| Mathematics | Ọjà-Ìlé market | number bases | *The Board That Lied* | 150 s |
+| Physics | Ìnà Ridge | measurement / Newton's laws | *The Fan That Would Not Fit* | 205 s |
+| Chemistry | Sábà Works | pH and indicators | *The River Remembers* | 200 s |
+| Biology | Ẹgàn Creek | photosynthesis | *The Wilting Plot* | 200 s |
+| English | Ìwé Lane | register and audience | *The Word That Would Not Open* | 190 s |
+
+Each route is a different shape: the market rises and falls over stall roofs, the ridge starts high
+and steps down to a rail, the works is a straight vat hall broken by an outflow trench, the creek is
+a chain of floating garden islands, and the lane is a tight rooftop zig-zag. They share the rules,
+not the layout.
+
+Every one of the 157 topics maps to its subject's district through `PalimLevels.for_topic()`, and the
+exact topic is carried into the gates and the trial by `PalimGameLevel.requested_topic`, so an
+English episode on register still asks register questions.
+
+## Subject mechanics
+
+None of these is a quiz pop-up. Each one is a physical object in the world that has to be operated.
+
+| Subject | Mechanic | What the player does | What it teaches |
+| --- | --- | --- | --- |
+| Mathematics | **Tally pads** | Three pads carry tallies in different bases; jump the one that matches the board | place value and base conversion |
+| Physics | **Crate on plate** | Push a crate onto a pressure plate to open a barrier; mass and friction both matter | force, mass, inertia |
+| Chemistry | **pH match** | Read the vat's indicator colour, then carry the reagent whose pH neutralises it | the indicator scale |
+| Biology | **Sun vine** | Collect light motes and plant them in the vine's nodes; the vine grows into a bridge | light, water and CO₂ in photosynthesis |
+| English | **Word door** | Choose the register that fits the audience on the door's plaque | register, tone, audience |
+
+A wrong operation is not a pop-up: the pads strike, the crate slides back, the vine wilts, the door
+refuses. The gate terminals still exist and still ask real exam-bank questions; the trial is the
+teaching, the gate is the assessment.
+
+## What is playable
+
+Run `scenes/game/title.tscn` (the project's main scene) and press **Enter** / **PLAY**, or open the
+map and pick a district episode.
+
+* Momentum movement: acceleration, friction, a speed cap, variable jump height, coyote time, jump
+  buffering, a roll that tucks under hazards, and a spindash charged by holding roll.
+* Slopes and one-way ledges, alternate upper routes, hidden shard pockets and ring trails.
+* Rings replace hearts: hit and they scatter, and can be recovered before they fade.
+* Checkpoints, springs, dash pads, breakable crates, walkers, flyers, moving platforms.
+* WAEC terminals are physical walls — the route cannot be jumped past.
+* Touch controls (left, right, roll, jump) sized for thumbs and inset for notches and gesture bars;
+  keyboard (arrows / A-D, Space, Shift, E, Esc) on desktop.
+* Pause, results and the profile write-back through `Progress.record_level()`.
 
 ## Level authoring
 
-`scripts/game/platform/levels.gd` holds each level as sixteen 26-character rows per segment,
-stitched left to right. The legend is the comment block at the top of that file:
+`scripts/game/platform/levels.gd` holds each district as eight authored 24-character segments of 18
+rows, stitched left to right. The legend is the comment block at the top of that file:
 
 | glyph | meaning | glyph | meaning |
 | --- | --- | --- | --- |
-| `.` / space | sky | `g` | ground |
-| `#` | solid block | `W` | brick wall (gatehouse) |
-| `a` `b` | shallow ramps | `x` `y` | steep ramps |
-| `=` | one-way ledge | `c` | coin |
-| `*` | knowledge shard | `n` | sign |
-| `^` | spikes | `S` | spring |
-| `w` | walker | `E` | flyer |
-| `M` | moving platform | `K` | checkpoint |
-| `1` `2` | WAEC terminal 1 / 2 | `P` | player spawn |
-| `F` | finish flag | | |
+| `g` | ground (filled below) | `#` | solid block |
+| `W` | brick pillar | `a` `b` `/` | ramps |
+| `=` | one-way ledge | `~` | breakable brick |
+| `c` | ring | `*` | knowledge shard |
+| `P` | player spawn | `F` | finish flag |
+| `K` | checkpoint | `S` | spring |
+| `>` | dash pad | `M` | moving platform |
+| `m` | vertical lift | `^` | spikes |
+| `E` | walker | `B` | flyer |
+| `1` `2` | knowledge gate (quiz) | `n` | sign |
+| `Q` | tally bridge (maths) | `R` | mass on a plate (physics) |
+| `V` | pH match (chemistry) | `L` | light vine (biology) |
+| `D` | set the word (english) | | |
 
-A gatehouse is an arch: brick rows above, a two-tile doorway at ground level with the terminal's
-collision inside it, so solving the gate is the only way through.
+A gatehouse is an arch: brick rows above, a three-tile doorway at ground level with the terminal's
+collision in it, so solving the gate is the only way through. `PalimLevels.rows()` repairs any
+segment seam that would leave a chasm wider than a jump, so an authored route can never be
+impossible.
 
 ## Build and test
 
 ```bash
 godot --headless --path . --import                                   # register new class_name scripts
-godot --headless --path . res://tests/game_smoke.tscn                # gameplay: 34 checks
+godot --headless --path . res://tests/game_smoke.tscn                # gameplay: 105 checks
 godot --headless --path . res://tests/test_main.tscn                 # app + curriculum: 98 checks
 godot --headless --path . --export-debug "Web" build/web/index.html  # browser build
 JAVA_HOME=... ANDROID_HOME=... godot --headless --path . --export-debug "Android" build/palim-debug.apk
 ```
 
-The gameplay suite builds the real title screen and the real level scene, spawns the hero, runs,
-jumps, lands, walks through an opened gate, activates the checkpoint, answers the gates, finishes the
-route and asserts the clear was written to the profile. It is a test of the game scene, not of the
-level editor.
+The gameplay suite builds the real title screen and the real level scene for all five districts,
+runs, jumps, lands, solves each trial, walks through an opened gate, activates the checkpoint, pauses,
+finishes the route, checks the HUD and asserts that all 157 topics resolve to a district.
 
 ## Android build
 
@@ -111,36 +146,40 @@ level editor.
 | package | `ng.palim.campaign` |
 | version | 1.0.0 (code 1) |
 | min / target SDK | 24 / 36 |
-| orientation | `android.hardware.screen.landscape` (declared by the activity, verified with `aapt dump badging`) |
-| size | ~57 MB (debug build, arm64 + arm32 + x86_64) |
+| orientation | landscape, declared by the activity |
+| size | 62 MB (debug build, arm64 + arm32 + x86_64) |
 | signature | debug keystore |
 
 ## Verification status — read this honestly
 
 **Verified**
 
-* Both headless suites pass (34/34 gameplay, 98/98 app/curriculum).
-* The level was played in a real browser build at 1280×720 through the cloud browser: title → run →
-  jump → gate prompt → WAEC terminal → correct answer → gate opens → checkpoint lights → terminal 2.
-  Screenshots are in `artifacts/shots/` (`10-title.png`, `50-mid.png`, `60-panel.png`,
-  `62-answer.png`, `63-gate-open.png`).
-* The APK builds, is signed, and its manifest declares landscape, `ng.palim.campaign`, minSdk 24.
+* Both headless suites pass: 105/105 gameplay, 98/98 app and curriculum.
+* The five districts were played in the Web build in the cloud browser at 1280×720 with real key
+  input: run, jump, land, fall and respawn, and the world was inspected frame by frame from
+  screenshots. Evidence: `artifacts/shots/f-level_01_market.png`, `g-level_02_ridge.png`,
+  `h-level_03_works.png`, `g-level_04_creek.png`, `h-level_05_lane.png`.
+* The defects those screenshots exposed were fixed and re-checked: terrain that rendered teal, HUD
+  touch buttons that landed at the top of the screen, unreadable sign cards, notice cards that
+  floated and overlapped, backdrops drawn at foreground scale, a camera that lost the ground on a
+  jump, and chasms at segment seams that no jump could clear.
+* The APK builds, is signed, declares landscape and `ng.palim.campaign`, and contains the generated
+  art, the curriculum and all five district tilesets.
 
 **Not verified here**
 
-* No Android device or emulator is available in this environment (no KVM, no GPU, no X11), so the
-  APK has **not** been installed and launched on Android. Touch controls were exercised with mouse
-  input on the web build, which is not the same as a finger on a phone.
-* Hosted multiplayer/Supabase sync is untouched by this work and was not re-tested.
-* Frame rate, battery and memory on a low-end phone are unknown.
+* **No Android device or emulator is available in this environment** (no KVM, no GPU, no X11), so
+  the APK has **not** been installed or launched on Android. Touch controls were exercised with
+  mouse input on the Web build, which is not a finger on a phone. The game is therefore **not
+  claimed to be production-ready**; a real-device pass is the remaining gate.
+* Frame rate, battery, memory and thermal behaviour on a low-end phone are unmeasured.
+* System back, the Android soft keyboard and the share sheet were not exercised on Android.
+* Hosted multiplayer and Supabase sync are untouched by this work and were not re-tested.
 
 ## Licensing and attribution
 
 * Engine: Godot Engine 4.7.2, MIT.
-* Art, tiles and sound effects: **Kenney, "New Platformer Pack" (1.0, 2025), CC0 1.0**, in
-  `assets/kenney/new-platformer/` together with its original `License.txt`. The UI font is the
-  project's existing bundled font.
-* Parallax strips in `assets/palim/bg/` are baked from that CC0 pack by `tools/bake_backgrounds.py`.
+* Terrain base tiles: **Kenney, "New Platformer Pack" (1.0, 2025), CC0 1.0**, in
+  `assets/kenney/new-platformer/` with its `License.txt`, recoloured per district by `artforge.py`.
+* Hero, portrait, backgrounds, grain and vignette: original art generated by `tools/artforge.py`.
 * Curriculum, quiz items and all PALIM text: the project's own, under the repository licence.
-* Open Surge (GPL-3.0) and `godot_2d_platformer` (CC0) were evaluated as foundations; no code or
-  assets from either are included.
