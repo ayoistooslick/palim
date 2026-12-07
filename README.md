@@ -2,7 +2,7 @@
 
 **NOTHING LEARNED DISAPPEARS.**
 
-PALIM is a native Android game for the WAEC 2026/2027 syllabus: a landscape 2D platformer
+Palim, is a native Android game for the WAEC 2026/2027 syllabus: a landscape 2D platformer
 wrapped in the campaign, curriculum and progress systems described below. You ride the **Nightline**, a bus
 route through five Nigerian districts, and every syllabus topic is a mission with a place, a
 cast, a problem and a consequence. It is built with Godot 4.7.2 (Compatibility renderer, typed
